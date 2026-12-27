@@ -1,0 +1,7 @@
+# Archiwa starych wersji i pliki robocze z wcześniejszych tur (zostają lokalnie; historię trzyma git)
+zrodla/archiwum_*/
+zrodla/2026-12-07/*
+!zrodla/2026-12-07/*.ts
+# Python, Excel
+__pycache__/
+~$*.xlsx

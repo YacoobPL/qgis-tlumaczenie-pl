@@ -1,0 +1,227 @@
+[
+ {
+  "en": "mean coordinates",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Suchecka J. (red.), Statystyka przestrzenna, C.H. Beck 2014 (fragment onepress.pl, znany tylko z wyników wyszukiwania; spis treści zawiera „Odległość standardowa”)",
+    "url": "https://onepress.pl/pobierz-fragment/e_3ek0/pdf",
+    "otwarte": false,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W otwartych źródłach nie znaleziono polskiego opisu „średnich współrzędnych”/„średniego środka”; podręcznik Suchecka (Statystyka przestrzenna) znany tylko z wyników wyszukiwania. Propozycja jest zgodna z istotą algorytmu, ale literatura jej nie potwierdziła."
+ },
+ {
+  "en": "measure (M value) / Z value",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „wartości M (miara)” ani „wartości Z”; temat wymaga sprawdzenia w polskim opisie formatów OGC/ISO 19125 lub PostGIS."
+ },
+ {
+  "en": "path type (shortest / fastest)",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa parametru algorytmów sieciowych QGIS; literatura fachowa jej nie zna. Człony „najkrótsza/najszybsza” są ogólnojęzykowe; nie sprawdzano poszczególnych członów w źródłach."
+ },
+ {
+  "en": "playback / loop",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie sprawdzono w Microsoft Learn ani lokalizacjach wolnego oprogramowania; brak otwartego źródła. Propozycja pozostaje bez potwierdzenia."
+ },
+ {
+  "en": "points along geometry",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Politechnika Poznańska, Narzędzia w QGIS – losowanie punktów na warstwach liniowych (znane tylko z wyników wyszukiwania; opisuje algorytm QGIS)",
+    "url": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_losowanie_punktow_warstwy_liniowe.pdf",
+    "otwarte": false,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu istniejąca w QGIS; jedyne znalezione źródło to kurs QGIS powtarzający interfejs, więc nie liczy się jako potwierdzenie. Nie rozstrzyga spójności z „punkty wzdłuż linii”."
+ },
+ {
+  "en": "rate of change",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła używającego „tempo zmian” ani „zmiana wiekowa” w kontekście deklinacji; otwarta strona Wikipedii PL o deklinacji magnetycznej nie zawiera tych form."
+ },
+ {
+  "en": "snap geometries to layer",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu QGIS; nie szukano źródeł dla „przyciągania” (snapping) w literaturze. Literatura nie rozstrzyga formy rozkazującej."
+ },
+ {
+  "en": "speed field",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Parametr algorytmu sieciowego QGIS; źródła fachowego nie znaleziono. „Pole” jest zgodne z przyjętą decyzją (field = pole), co nie jest potwierdzeniem literaturowym."
+ },
+ {
+  "en": "speed over ground",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono otwartego dozwolonego źródła rozstrzygającego między „prędkość względem ziemi” a „prędkość nad dnem”; polskie instrukcje urządzeń nawigacyjnych pominięto jako źródła komercyjnych dostawców. Rozstrzygnięcie wymaga podręcznika nawigacji."
+ },
+ {
+  "en": "standard distance",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Suchecka J. (red.), Statystyka przestrzenna, C.H. Beck 2014 (fragment onepress.pl, znany tylko z wyników wyszukiwania; spis treści zawiera „Odległość standardowa”)",
+    "url": "https://onepress.pl/pobierz-fragment/e_3ek0/pdf",
+    "otwarte": false,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Spis treści polskiego podręcznika statystyki przestrzennej (Suchecka 2014) zawiera podrozdział „Odległość standardowa”, ale tylko z wyniku wyszukiwania, bez otwarcia i cytatu; nie pozwala uznać potwierdzenia."
+ },
+ {
+  "en": "temporal range",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono otwartego polskiego źródła z „zakres czasowy” w znaczeniu przedziału czasu warstwy; GUS i IMGW używają „okres”/„krok czasowy”."
+ },
+ {
+  "en": "time series",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "szereg czasowy",
+  "zrodla": [
+   {
+    "opis": "GUS, Metainformacje: szeregi czasowe (stat.gov.pl): „Szereg czasowy to ciąg obserwacji pokazujący kształtowanie się badanego zjawiska w kolejnych okresach”",
+    "url": "https://stat.gov.pl/metainformacje/szeregi-czasowe-4712/",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   },
+   {
+    "opis": "Wikipedia PL, Szereg czasowy: „ciąg uporządkowanych danych pochodzących z obserwacji lub eksperymentów dokonywanych w określonych jednostkach czasu”",
+    "url": "https://pl.wikipedia.org/wiki/Szereg_czasowy",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "GUS i Wikipedia PL używają dokładnie formy „szereg czasowy” w tym samym znaczeniu (ciąg obserwacji w czasie). Nie rozstrzyga formy „zbiór danych siatki” z uwag."
+ },
+ {
+  "en": "time step",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "krok czasowy",
+  "zrodla": [
+   {
+    "opis": "IMGW-PIB (CMM), Wiarygodność numerycznych modeli pogody, 2023: „Aby model był stabilny, krok czasowy obliczeń jest znacząco mniejszy od 1 godziny, a tym bardziej od 3 godzin.”",
+    "url": "https://modele.imgw.pl/cmm/wp-content/uploads/2023/03/Wiarygodnosc-numerycznych-modeli-pogody.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "IMGW-PIB używa formy „krok czasowy” (obliczeń modelu numerycznego); znaczenie bliskie, choć nie dotyczy animacji GIS. Jedno źródło fachowe."
+ },
+ {
+  "en": "time zone",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "strefa czasowa",
+  "zrodla": [
+   {
+    "opis": "Wikipedia PL, Strefa czasowa: „Strefa czasowa – wytyczony obszar powierzchni Ziemi o szerokości średnio 15° (360°/24) długości geograficznej”",
+    "url": "https://pl.wikipedia.org/wiki/Strefa_czasowa",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedynym otwartym źródłem jest Wikipedia PL (pomocnicze), która używa „strefa czasowa”; samo nie wystarcza do pełnego potwierdzenia. Nie sprawdzono aktów prawnych (czas urzędowy)."
+ },
+ {
+  "en": "topology tolerance",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Parametr algorytmów sieciowych QGIS; polska literatura fachowa go nie zna (znaleziony materiał PP to kurs QGIS, nieotwarty). „Tolerancja” i „topologia” są pojęciami ogólnie znanymi."
+ },
+ {
+  "en": "track / route / waypoint",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "punkt nawigacyjny / trasa",
+  "zrodla": [
+   {
+    "opis": "Wikipedia PL, Waypoint: „W nawigacji GPS istnieje pojęcie trasy, która zwykle definiowana jest jako seria dwóch lub więcej waypointów.”; we wstępie wśród odpowiedników „punkt orientacyjny, punkt nawigacyjny, punkt odniesienia” (brak terminu „ślad” w artykule)",
+    "url": "https://pl.wikipedia.org/wiki/Waypoint",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wikipedia PL (pomocnicze) podaje „punkt nawigacyjny” jako odpowiednik waypoint oraz „trasa” jako serię waypointów; „ślad” nie występuje. Brak fachowego źródła dla pełnego zestawu."
+ },
+ {
+  "en": "track points / route points",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła dla „punkty śladu / punkty trasy”; nazwy warstw OGR to identyfikatory."
+ }
+]

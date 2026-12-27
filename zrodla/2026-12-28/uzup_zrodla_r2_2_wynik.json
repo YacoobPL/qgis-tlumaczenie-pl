@@ -1,0 +1,294 @@
+[
+ {
+  "en": "annotation",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "adnotacja (tekstowa)",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Dodawanie adnotacji tekstowych do diagramów (SSMS): „Aby tworzyć notatki lub komentarze na diagramie, możesz dodać adnotacje tekstowe.”",
+    "url": "https://learn.microsoft.com/pl-pl/ssms/visual-db-tools/add-text-annotations-to-diagrams-visual-database-tools",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Microsoft po polsku używa „adnotacja” dla swobodnej notatki tekstowej nałożonej na diagram, co odpowiada znaczeniu w QGIS (niezależny od danych element opisowy). Nie znaleziono polskiego źródła kartograficznego z „adnotacją” jako elementem mapy (ok. 8 zapytań: GIS, kartografia, BDOT500, bibliotekanauki, edu.pl, learn.microsoft.com). Wątpliwość „opis” vs „adnotacja” źródła nie rozstrzygają."
+ },
+ {
+  "en": "buffer (label/text)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "halo (biała otoczka wokół liter) – pojedyncze użycie",
+  "zrodla": [
+   {
+    "opis": "Brzezińska-Klusek M., Mirończuk A., Drachal J., Kartograficzna prezentacja zabytkowych nazw Pojezierza Wałeckiego (IGiK, Seria Monograficzna nr 19, rozdz. 6): „w przypadku wielu wydzieleń zastosowano tzw. halo (białą otoczkę wokół każdej litery)”",
+    "url": "http://bc.igik.edu.pl/Content/576/PDF/SM+nr+19_8.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "LibreOffice Pomoc, Efekty czcionki: „Wyświetla kontury zaznaczonych znaków.” (efekt „Kontur”, inne znaczenie – obrys liter, nie otoczka)",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020200.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Żadne otwarte źródło nie używa „obwódki” ani „bufora” dla otoczki tekstu etykiety. Jedyne polskie źródło fachowe opisuje to zjawisko jako „halo (białą otoczkę wokół każdej litery)”, więc zwolennicy otoczki/halo mają oparcie, ale „obwódka” nie. Próbowano ok. 8 zapytań (obwódka/aureola/poświata/halo napisu, atlas UW, PPK, bibliotekanauki, LibreOffice)."
+ },
+ {
+  "en": "halo",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "halo",
+  "zrodla": [
+   {
+    "opis": "Brzezińska-Klusek M., Mirończuk A., Drachal J., Kartograficzna prezentacja zabytkowych nazw Pojezierza Wałeckiego (IGiK, Seria Monograficzna nr 19, rozdz. 6): „w przypadku wielu wydzieleń zastosowano tzw. halo (białą otoczkę wokół każdej litery)”",
+    "url": "http://bc.igik.edu.pl/Content/576/PDF/SM+nr+19_8.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Monografia IGiK używa zapożyczenia „halo” w dokładnie tym znaczeniu (biała otoczka wokół liter dla czytelności napisów na tle). Jest to jedno źródło, a hasło należy do przekrojowej decyzji o zapożyczeniach, więc status zostaje do decyzji. Wskazane przez źródło jest też opisowe „otoczka wokół litery”."
+ },
+ {
+  "en": "report",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "raport",
+  "zrodla": [
+   {
+    "opis": "LibreOffice Pomoc, Praca z raportami: „Raport jest dokumentem tekstowym prezentującym sformatowane dane w sposób zorganizowany.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/guide/data_reports.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Polska lokalizacja LibreOffice Base nazywa wielosekcyjny dokument generowany z danych „raportem” (także Kreator/Konstruktor raportów). Jedno źródło, ale znaczenie zgodne z układem raportu w QGIS."
+ },
+ {
+  "en": "scale-dependent visibility",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "przedział skalowy / zakresy skalowe (skala minimalna i maksymalna)",
+  "zrodla": [
+   {
+    "opis": "GIOŚ, e-learning INSPIRE, aplikacja mapowa, Widok: „Użytkownik może określić minimalny i maksymalny przedział skalowy, w którym będą wyświetlane obiekty.”",
+    "url": "https://inspire.gios.gov.pl/portal/e-learning/uzytkownik/aplikacja-mapowa/narzedzia-paska-menu-glownego/widok/",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło urzędowe opisuje to samo działanie, ale terminem „przedział/zakresy skalowe”, bliskim wariantowi „widoczność w zakresie skal”; frazy „widoczność zależna od skali” nie znaleziono poza dokumentacją QGIS. Ok. 7 zapytań (INSPIRE, EGiB, gov.pl, edu.pl)."
+ },
+ {
+  "en": "style",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "styl",
+  "zrodla": [
+   {
+    "opis": "LibreOffice Pomoc, Style: „Obszar Style w panelu bocznym umożliwia stosowanie, tworzenie, edycję, dodawanie i usuwanie stylów formatowania.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/01/styles.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   },
+   {
+    "opis": "LibreOffice Pomoc, Czcionka: „Następujące przyciski pojawiają się tylko dla stylu akapitu i stylu znaku.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020100.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Polska lokalizacja LibreOffice używa „styl” dla zapisanego, wielokrotnie stosowalnego zestawu ustawień wyglądu, co odpowiada stylowi w QGIS. Źródła dotyczą edytora tekstu, nie kartografii."
+ },
+ {
+  "en": "editable",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "edytowalny",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Pole kombi i lista wyboru (Windows apps): „Aby to umożliwić, można uczynić pole kombi edytowalnym.”",
+    "url": "https://learn.microsoft.com/pl-pl/windows/apps/develop/ui/controls/combo-box",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Microsoft po polsku używa przymiotnika „edytowalny” („edytowalne pole kombi”), co wspiera pierwszą część propozycji. Konstrukcja „w trybie edycji” dla warstwy nie była przedmiotem źródła; ponieważ rozbieżność z QGIS pozostaje, do decyzji."
+ },
+ {
+  "en": "expiration period (cache / capabilities)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "czas wygaśnięcia / okres wygaśnięcia",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Pamięć podręczna w pamięci w ASP.NET Core: „wpis pamięci podręcznej jest skonfigurowany z okresem przesuwanego wygaśnięcia wynoszącym 3 sekundy.” oraz „skonfigurowany z ustawionym względnym czasem wygaśnięcia na jeden dzień”",
+    "url": "https://learn.microsoft.com/pl-pl/aspnet/core/performance/caching/memory?view=aspnetcore-10.0",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dokumentacja Microsoft nazywa limit ważności wpisu pamięci podręcznej „czasem/okresem wygaśnięcia”, a nie „okresem ważności”; „okres ważności” nie wystąpił w znalezionych polskich opisach cache (ok. 6 zapytań, w tym nagłówki HTTP, ale tylko blogi). „Przedawnienie” nie występuje. Status „ustalone” z wejścia nie ma potwierdzenia, więc zmieniam na do decyzji."
+ },
+ {
+  "en": "master password",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "hasło główne",
+  "zrodla": [
+   {
+    "opis": "LibreOffice Pomoc, Ustaw hasło główne: „Przypisz hasło główne, aby chronić dostęp do zapisanego hasła.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/01/password_main.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   },
+   {
+    "opis": "LibreOffice Pomoc, Bezpieczeństwo: „Otwiera okno dialogowe Wprowadź hasło główne.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/optionen/01030300.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   },
+   {
+    "opis": "Mozilla Support PL, Użyj hasła głównego, by zabezpieczyć zapisane loginy i hasła (tytuł znany z wyników wyszukiwania; strona nie ładuje treści bez przeglądarki)",
+    "url": "https://support.mozilla.org/pl/kb/uzyj-hasla-glownego-zabezpieczyc-dane-logowania",
+    "otwarte": false,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polskie LibreOffice konsekwentnie pisze „hasło główne” (tak samo tytuł polskiej pomocy Mozilli, nieotwarty). Forma „główne hasło” w literaturze nie wystąpiła. Rozbieżność z QGIS (13 tekstów) zostaje do decyzji grupy."
+ },
+ {
+  "en": "project file",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "plik projektu",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Co to są rozwiązania i projekty programu Visual Studio?: „Plik projektu jest dokumentem XML zawierającym wszystkie informacje i instrukcje, których program MSBuild potrzebuje do zbudowania projektu.”",
+    "url": "https://learn.microsoft.com/pl-pl/visualstudio/ide/solutions-and-projects-in-visual-studio?view=vs-2022",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Microsoft używa dokładnie „plik projektu” (nagłówek i treść) dla pliku opisującego projekt. Znaczenie (plik XML projektu) zgodne z .qgs."
+ },
+ {
+  "en": "anchor point",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Ok. 8 zapytań (punkt zakotwiczenia/zaczepienia/odniesienia napisu, rozmieszczanie napisów, PPK, bibliotekanauki, edu.pl, gov.pl, BDOT500). Polskie źródła fachowe (Włoskowicz PPK 2015, IGiK, instrukcje) opisują rozmieszczanie napisów bez terminu na punkt zakotwiczenia; trafienia „punkt zakotwiczenia” pochodziły tylko z dokumentacji komercyjnej (pominięta)."
+ },
+ {
+  "en": "geospatial PDF / GeoPDF (georeferenced PDF)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "mapa rastrowa z georeferencją (człon „z georeferencją”)",
+  "zrodla": [
+   {
+    "opis": "Bauer R. W., Mapa rastrowa z georeferencją, Kwartalnik Bellona 2009 (IGiK): „Mapy rastrowe z georeferencją – zgodnie z dokumentem MIL–C–89038 – są zapisane w formacie RPF/CADRG”",
+    "url": "http://bc.igik.edu.pl/Content/879/PDF/Mapa%20rastrowa%20z%20georeferencj%C4%85.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Potwierdzony jest tylko człon „z georeferencją” (polska literatura wojskowo-kartograficzna), nie cały termin dla PDF. Polskie teksty o samym formacie pochodzą od dostawców GIS i pominięto je; GUGiK (gov.pl) pisze tylko „plik PDF”. Ok. 7 zapytań (GeoPDF, PDF z georeferencją, gov.pl, edu.pl)."
+ },
+ {
+  "en": "interval (grid interval)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "odstępy linii siatki",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych, załącznik nr 4 (Dz.U. 2012 poz. 1247): „Tabela. Rozdzielczość siatki kilometrowej w zależności od skali mapy … Odstępy linii siatki”",
+    "url": "https://geopoz.poznan.pl/download.php?s=118&id=3925",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Akt prawny nazywa to „odstępami linii siatki” (np. „co 1000 m”), czyli w praktyce potwierdza „odstęp” zamiast „interwału”; dosłowna forma „odstęp siatki” nie występuje, stąd „częściowo”. Przy akceptacji tego wariantu status można zmienić na ustalone."
+ },
+ {
+  "en": "label candidates",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Ok. 8 zapytań (pozycje kandydujące, kandydaci/położenia próbne, automatyczne rozmieszczanie napisów, PPK, Roczniki Geomatyki, bibliotekanauki, mostwiedzy). Polska literatura o rozmieszczaniu napisów (Włoskowicz 2015, IGiK) jest opisowa i nie zawiera terminu; wyniki algorytmiczne były wyłącznie angielskie (candidate positions)."
+ },
+ {
+  "en": "obstacle",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Ok. 6 zapytań (przeszkoda etykiety, kolizje napisów, bibliotekanauki, edu.pl): polska literatura mówi o „kolizji napisów”, a „przeszkoda” jako obiekt unikany przez etykiety jest nazwą funkcji QGIS. Składnik „przeszkoda” jest zwykłym słowem; propozycja poprawna językowo, bez oparcia w literaturze."
+ },
+ {
+  "en": "priority (label priority)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "priorytet",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Pamięć podręczna w pamięci w ASP.NET Core: „Elementy według priorytetu, w których elementy o najniższym priorytecie są najpierw usuwane”",
+    "url": "https://learn.microsoft.com/pl-pl/aspnet/core/performance/caching/memory?view=aspnetcore-10.0",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Potwierdzone jest tylko ogólne użycie „priorytet” jako wagi kolejności; nie znaleziono polskiego źródła kartograficznego o priorytecie etykiet (ok. 6 zapytań). Alternatywa „ważność” nie wystąpiła."
+ },
+ {
+  "en": "text format",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "formatowanie (tekstu)",
+  "zrodla": [
+   {
+    "opis": "LibreOffice Pomoc, Czcionka: „Określ formatowanie i czcionkę, którą chcesz zastosować.”",
+    "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020100.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska pomoc LibreOffice mówi o „formatowaniu” (czynność) i „stylach”, nie o „formacie tekstu” jako obiekcie; fraza „format tekstu” w znaczeniu zapisywalnego zestawu ustawień nie wystąpiła (ok. 6 zapytań: LibreOffice, Microsoft, Inkscape). Nie rozstrzyga to sporu format/formatowanie."
+ }
+]

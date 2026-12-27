@@ -1,0 +1,333 @@
+[
+ {
+  "en": "alpha",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "kanał alfa",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „32 bit - 8bit R x 8bit G x 8bit B x kanał alfa”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Wykład AGH używa formy „kanał alfa” dla czwartego kanału (przezroczystość) w RGBA. Samej formy skróconej „alfa” źródło nie rozstrzyga."
+ },
+ {
+  "en": "cell-by-cell evaluation (local operations)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "operacje lokalne (algebra map)",
+  "zrodla": [
+   {
+    "opis": "Instytut Geografii i Nauk o Środowisku UJK, Systemy informacji geograficznej, laboratorium – algebra map: „Operacje lokalne działają na poszczególnych komórkach rastrowych lub pikselach.”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Literatura akademicka nazywa to „operacjami lokalnymi” algebry map (komórki rastrowe); dosłownej frazy „komórka po komórce” nie znaleziono. Forma z propozycji jest opisowa, a alternatywa „operacje lokalne” ma oparcie."
+ },
+ {
+  "en": "clip to min/max",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „najmniejsza wartość przesunięta do wartości 0 / największa wartość przesunięta do wartości 255”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Opcja interfejsu QGIS; literatura zna normalizację (rozciągnięcie histogramu min–maks → 0–255), ale nie „przycięcie do min/maks” jako opcji. Składnik „rozciągnięcie” ma oparcie, „przytnij” nie rozstrzygnięte."
+ },
+ {
+  "en": "color table",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "paleta kolorów",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „Paleta kolorów”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „8 bit - paleta - 256 zdefiniowanych kolorów”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W jedynym otwartym źródle indeksowany obraz rastrowy ma „paletę kolorów”, nie „tabelę kolorów”; formy „tabela kolorów” nie znaleziono. Źródło jest pojedyncze i ogólnoinformatyczne, więc decyzja należy do grupy (alternatywa „paleta (kolorów) rastra” z glosariusza)."
+ },
+ {
+  "en": "compression",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "kompresja (bezstratna / stratna)",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „opcjonalna, bezstratna: RLE / Huffman 1D (palety), RLE (24bpp)”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „bezstratna, deflate (LZ77+Huffman), poprzedzona filtrami”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Wykład AGH konsekwentnie używa „kompresja” i „kompresja bezstratna” dla formatów rastrowych (BMP, PNG, TIFF)."
+ },
+ {
+  "en": "contrast",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "kontrast",
+  "zrodla": [
+   {
+    "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „W celu maksymalnego podniesienia kontrastu, a co za tym idzie polepszenia czytelności obrazu, należy rozciągnąć zakres odcieni na obrazie źródłowym do zakresu 256 poziomów szarości.”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „Normalizacja (rozciągnięcie histogramu)”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Dwa niezależne skrypty teledetekcyjne/obrazowe używają „kontrast” (wzmacnianie, rozciąganie kontrastu)."
+ },
+ {
+  "en": "COPC",
+  "typ": "nazwa własna lub skrót",
+  "werdykt": "nie wymaga źródła",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Nazwa formatu (Cloud Optimized Point Cloud), nie tłumaczy się."
+ },
+ {
+  "en": "cost distance / cumulative cost raster",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wyniki wyszukiwania pochodziły niemal wyłącznie z dokumentacji Esri (pominięte zgodnie z zakazem); jedyny polski artykuł naukowy (Przegląd Geograficzny 2019, dostępność rolnicza Beskidów) nie otworzył się, więc nie mogę go przytoczyć. Brak potwierdzenia."
+ },
+ {
+  "en": "cumulative count cut",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Histogram skumulowany określa częstość występowania pikseli o wartości radiometrycznej mniejszej bądź równej danej wartości.”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa metody stretch z QGIS; literatura zna składnik „histogram skumulowany” (skumulowana częstość pikseli), co wspiera człon „skumulowanej liczebności”. Cała fraza „odcięcie wg skumulowanej liczebności” nie występuje w źródłach."
+ },
+ {
+  "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Dane satelitarne najczęściej rejestrowane są w postaci 8-bitowej.”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Skrypt mówi o zapisie 8-bitowym/11-bitowym, ale nie używa terminu „typ danych rastra”; polskiej dokumentacji GDAL nie znaleziono. Zapis cyfrowy („8-bitowy”) jest zgodny z uwagami, lecz „typ danych” nie został potwierdzony dla rastrów."
+ },
+ {
+  "en": "extract by mask / clip raster by mask layer / mask layer",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Wyniki wyszukiwania: materiały szkoleniowe QGIS (Polsa, ekoportal.gov.pl) – tylko lista wyników, nieotwarte, opisują interfejs QGIS „Przytnij raster do maski”",
+    "url": "https://www.ekoportal.gov.pl/fileadmin/user_upload/Analizy_przestrzenne_w_QGIS.pdf",
+    "otwarte": false,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znalazłem otwartego źródła akademickiego z terminami „maska / warstwa maski” w tym sensie; znane mi wyniki to kursy QGIS powtarzające interfejs, które nie liczą się jako potwierdzenie."
+ },
+ {
+  "en": "fishnet",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "siatka wektorowa (mozaika poligonów w formie kwadratów)",
+  "zrodla": [
+   {
+    "opis": "GIS w badaniach przyrodniczych (podręcznik, kzzl.urk.edu.pl): „Kolejnym możliwym rozwiązaniem jest siatka wektorowa (vector grid lub pseudogrid), tworzona jako mozaika poligonów w formie kwadratów”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik opisuje to samo pojęcie jako „siatka wektorowa” z kwadratów; „siatka prostokątna” w tym znaczeniu nie wystąpiła. Potwierdza jedynie człon „siatka” i kształt komórek."
+ },
+ {
+  "en": "gamma",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "korekcja gamma",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „Korekcja gamma”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „korekcja gamma”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wykład AGH używa nazwy „korekcja gamma” (przekształcenie punktowe z parametrem gamma); formy „współczynnik gamma” nie sprawdzono. Sama „gamma” jako nazwa parametru jest zgodna z propozycją."
+ },
+ {
+  "en": "grayscale",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "skala szarości",
+  "zrodla": [
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „RGB - konwersja do skali szarości”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „stosowany jest również zapis 11-bitowy, który pozwala na zapisanie 2048 odcieni szarości”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Wykład AGH używa dokładnie „skala szarości”; skrypt PW używa pokrewnych „poziomów/odcieni szarości” (alternatywa z glosariusza). Oba źródła są spójne z propozycją."
+ },
+ {
+  "en": "histogram",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "histogram",
+  "zrodla": [
+   {
+    "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Histogram jednowymiarowy jest to funkcja (wykres lub tablica) przedstawiająca częstość występowania w zbiorze obrazu pikseli o określonej wartości radiometrycznej.”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „histogram to informacja statystyczna prezentująca rozkład liczby pikseli o danej jasności”",
+    "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Termin standardowy w obu źródłach; w literaturze także „wyrównanie histogramu” i „rozciągnięcie histogramu”, co jest zgodne z uwagami hasła."
+ },
+ {
+  "en": "least cost path",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znalazłem otwartego polskiego źródła niekomercyjnego (wyniki to dokumentacja Esri, pominięta)."
+ },
+ {
+  "en": "merge (rasters)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”",
+    "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło opisuje scalanie obrazów jako „łączenie” w „mozaikowaniu”, ale nie rozstrzyga między „scal” a „połącz” dla operacji merge na plikach rastrowych. Brak jednoznacznego potwierdzenia."
+ },
+ {
+  "en": "min / max",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie szukałem źródła dla zapisu skrótów; brak potwierdzenia w otwartych źródłach (polskie skróty „min.” i „maks.” wynikają z ogólnych zasad ortografii)."
+ },
+ {
+  "en": "mosaic",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "mozaikowanie (operacja); mozaika",
+  "zrodla": [
+   {
+    "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”",
+    "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Artykuł AGH używa „mozaikowanie” jako operacji oraz „mozaiki” (np. „tak duże mozaiki”) jako wyniku, zgodnie z propozycją. Jedno źródło fachowe; rozbieżność z QGIS (true) wymaga decyzji grupy."
+ }
+]

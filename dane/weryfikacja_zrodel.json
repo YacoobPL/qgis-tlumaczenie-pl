@@ -1,0 +1,1096 @@
+{
+ "kolumny": [
+  "Termin EN",
+  "Werdykt",
+  "Cytat ze źródła",
+  "Uwaga",
+  "URL"
+ ],
+ "wiersze": [
+  {
+   "Termin EN": "authentication configuration",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "A set of authentication data depending on Authentication Method.",
+   "Uwaga": "Strona podaje polski odpowiednik „Ustawienia uwierzytelniania”, nie „konfiguracja uwierzytelniania”.",
+   "URL": "https://docs.qgis.org/latest/pl/docs/pyqgis_developer_cookbook/authentication.html"
+  },
+  {
+   "Termin EN": "certificate authority (CA)",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "CN = Urząd Certyfikujący Entrust.net (2048)",
+   "Uwaga": "Tytuł strony: „Organy certyfikacji głównej…”; w tekście „Urząd Certyfikujący”, „Urzędy Certyfikacyjne”, nie „urząd certyfikacji”.",
+   "URL": "https://help.webex.com/pl-pl/article/nqb3d03"
+  },
+  {
+   "Termin EN": "contrast enhancement",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "2.2 Wzmacnianie kontrastu",
+   "Uwaga": "Forma „wzmacnianie kontrastu”, propozycja „wzmocnienie kontrastu”; PDF tekstowy",
+   "URL": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf"
+  },
+  {
+   "Termin EN": "decimal places",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "W polu Miejsca wpisz liczbę dodatnią dla cyfr z prawej strony przecinka dziesiętnego",
+   "Uwaga": "Źródło używa „miejsc dziesiętnych”; „cyfr po przecinku” dosłownie nie występuje.",
+   "URL": "https://support.microsoft.com/pl-pl/excel/round-a-number-to-the-decimal-places-i-want-in-excel"
+  },
+  {
+   "Termin EN": "dock / docked / undock",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "pasek narzędzi w środowisku IDE może być zmieniany, zadokowany po dowolnej stronie głównego okna ide",
+   "Uwaga": "„zadokowany” jest; „zadokuj” i „oddokuj” nie występują.",
+   "URL": "https://learn.microsoft.com/pl-pl/visualstudio/extensibility/adding-a-toolbar?view=visualstudio"
+  },
+  {
+   "Termin EN": "elevation profile",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Nowa funkcjonalność „Profil terenu” w Analizach NMT",
+   "Uwaga": "Źródło używa „profil terenu”, nie „profil wysokościowy”",
+   "URL": "https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-profil-terenu-w-analizach-nmt/"
+  },
+  {
+   "Termin EN": "eye dome lighting (EDL)",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Eyedome lighting (EDL) is a post-processing effect which compares the depth of each pixel",
+   "Uwaga": "Strona EN, bez polskiego terminu; potwierdza tylko skrót/nazwę EDL i znaczenie.",
+   "URL": "https://changelog.qgis.org/en/entry/1822"
+  },
+  {
+   "Termin EN": "fill sinks / depressions",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Zagłębienia bezodpływowe są stałym elementem krajobrazu młodoglacjalnego",
+   "Uwaga": "Jest „zagłębienia bezodpływowe”; brak „wypełnianie zagłębień”",
+   "URL": "https://www.rcin.org.pl//Content/950/PDF/Wa51_10136_r2010-t82-z1_Przeglad-Geograficzny-Major.pdf"
+  },
+  {
+   "Termin EN": "interface customization",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "użytkownicy mogą dodawać polecenia do paska narzędzi lub usuwać je z niego przy użyciu okna dialogowego Dostosowywanie.",
+   "Uwaga": "Jest „Dostosowywanie” (okno dialogowe), nie „dostosowywanie interfejsu”.",
+   "URL": "https://learn.microsoft.com/pl-pl/visualstudio/extensibility/adding-a-toolbar?view=visualstudio"
+  },
+  {
+   "Termin EN": "letter spacing",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Światła międzyliterowe (tracking) dla treści podstawowych ustawiamy na zero (0).",
+   "Uwaga": "Źródło używa „światło międzyliterowe (tracking)”, nie „odstęp między literami”.",
+   "URL": "https://multitest-v12.uni.lodz.pl/fileadmin/Wydzialy/Wydzial_Prawa_i_Administracji/Struktura/Promocja/Materia%C5%82y_promocyjne_WPiA/rollup_konstrukcja_WPiA.pdf"
+  },
+  {
+   "Termin EN": "line pattern fill",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "wypełnienie znaku - point areas; deseń powierzchni - area pattern",
+   "Uwaga": "Jest „deseń powierzchni” i „wypełnienie znaku”; brak „deseń linii”/„wypełnienie deseniem liniowym”; PDF to OCR-owy skan",
+   "URL": "https://www.czasopisma.pan.pl//Content/121436/PDF/7_GK_TOM_LII_ZESZYT%202_2003_Pedzich_Proba.pdf"
+  },
+  {
+   "Termin EN": "majority / minority",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "suma wartości najczęstsza wartość MAJORITY (majority) najczęściej występująca wartość",
+   "Uwaga": "Źródło używa „najczęstsza/najrzadsza wartość”, nie „większość/mniejszość”.",
+   "URL": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  },
+  {
+   "Termin EN": "materialized view",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Perspektywy zmaterializowane (materialized views -",
+   "Uwaga": "Źródło używa „perspektywa zmaterializowana”, nie „widok zmaterializowany”",
+   "URL": "https://www.cs.put.poznan.pl/rwrembel/dydaktykaPDF/DWS_lab05_Mviews.pdf"
+  },
+  {
+   "Termin EN": "multiband color",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Idea tworzenia kompozycji barwnych RGB.",
+   "Uwaga": "Źródło: „kompozycja barwna RGB”; brak „wielokanałowy kolorowy”",
+   "URL": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf"
+  },
+  {
+   "Termin EN": "network analysis",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Dostępność czasowa sieci drogowej gminy Rokietnica dla ochotniczych straży pożarnych na podstawie modelu sieciowego",
+   "Uwaga": "Jest „model sieciowy”; „analiza sieciowa” tylko po angielsku („module for network analysis”).",
+   "URL": "https://repozytorium.amu.edu.pl/items/7a56beb0-a44d-41cb-9ede-3e786bf3d7d1/full"
+  },
+  {
+   "Termin EN": "snapping tolerance",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Odległość przyciągania",
+   "Uwaga": "Nagłówek sekcji 7.5 „Odległość przyciągania”; frazy „tolerancja przyciągania” brak. Treść strony po angielsku.",
+   "URL": "https://docs.qgis.org/3.40/pl/docs/gentle_gis_introduction/topology.html"
+  },
+  {
+   "Termin EN": "undo / redo",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Tekst interfejsu użytkownika | Ponów",
+   "Uwaga": "Jest tylko „Ponów” (Redo); „Cofnij” nie występuje na tej stronie.",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/api/system.windows.input.applicationcommands.redo"
+  },
+  {
+   "Termin EN": "viewshed",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "Analiza widoczności obszarowej (wykorzystuje dane NMPT)",
+   "Uwaga": "Jest „analiza widoczności (obszarowa)”; fraza „obszar widoczności” nie występuje",
+   "URL": "https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-analizy-nmt-w-module-geodezja-i-kartografia-oraz-planowanie-przestrzenne/"
+  },
+  {
+   "Termin EN": "zonal statistics",
+   "Werdykt": "częściowo",
+   "Cytat ze źródła": "5.4.1 Statystyka stref ... FUNKCJE STREFOWE",
+   "Uwaga": "Termin „statystyki strefowe” nie występuje dosłownie; jest „statystyka stref”/„funkcje strefowe”.",
+   "URL": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  },
+  {
+   "Termin EN": "authentication",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "The authentication system is widely used in QGIS Desktop by data providers",
+   "Uwaga": "Treść po angielsku; „uwierzytelnianie” nie występuje dosłownie.",
+   "URL": "https://docs.qgis.org/latest/pl/docs/pyqgis_developer_cookbook/authentication.html"
+  },
+  {
+   "Termin EN": "browse",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "",
+   "Uwaga": "Słowo „Przeglądaj” nie występuje w pobranej treści.",
+   "URL": "https://learn.microsoft.com/pl-pl/windows/apps/develop/widgets/implement-widget-provider-win32"
+  },
+  {
+   "Termin EN": "eye dome lighting (EDL)",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "Eye-Dome Lighting (EDL) is a non-photorealistic, image-based shading technique",
+   "Uwaga": "Strona angielska, brak polskiego terminu; Kitware to dostawca oprogramowania naukowego (VTK/ParaView), nie GIS/CAD",
+   "URL": "https://www.kitware.com/eye-dome-lighting-a-non-photorealistic-shading-technique/"
+  },
+  {
+   "Termin EN": "isochrone",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "As a result of the cartographic visualization process, isochrone maps and assessment charts were developed.",
+   "Uwaga": "Polskiego słowa „izochrona” nie ma na stronie, tylko angielskie „isochrone”.",
+   "URL": "https://repozytorium.amu.edu.pl/items/7a56beb0-a44d-41cb-9ede-3e786bf3d7d1/full"
+  },
+  {
+   "Termin EN": "master password",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "Password to allow access and decrypt credential stored in the QGIS Authentication DB",
+   "Uwaga": "Treść po angielsku; „hasło główne” nie występuje.",
+   "URL": "https://docs.qgis.org/latest/pl/docs/pyqgis_developer_cookbook/authentication.html"
+  },
+  {
+   "Termin EN": "panel (dock widget)",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "Dodaje nową grupę zadań do kontrolki okienka zadań.",
+   "Uwaga": "Strona używa „okienko zadań” (CMFCTasksPane, CDockablePane), słowa „panel” brak.",
+   "URL": "https://learn.microsoft.com/pl-pl/cpp/mfc/reference/cmfctaskspane-class?view=msvc-170"
+  },
+  {
+   "Termin EN": "proximity (raster distance)",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "gdal_proximity generates a raster proximity map indicating the distance from the center of each pixel",
+   "Uwaga": "Strona EN; polskiego „mapa odległości” brak.",
+   "URL": "https://gdal.org/programs/gdal_proximity.html"
+  },
+  {
+   "Termin EN": "sieve",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "gdal_sieve removes raster polygons smaller than a provided threshold size (in pixels)",
+   "Uwaga": "Strona EN; polskiego „filtr sitowy” brak.",
+   "URL": "https://gdal.org/programs/gdal_sieve.html"
+  },
+  {
+   "Termin EN": "spatial autocorrelation",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "4.1. Statystyka globalna I Morana (Moran I)",
+   "Uwaga": "Wyrażenia „autokorelacja przestrzenna” nie ma w opisie ani spisie treści; są tylko I Morana i LISA.",
+   "URL": "https://www.abc.uw.edu.pl/katalog/ksiazka/10070"
+  },
+  {
+   "Termin EN": "topological editing",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "enable topological editing to improve editing and maintaining common boundaries in polygon layers",
+   "Uwaga": "Treść po angielsku, polskiego „edycja topologiczna” brak.",
+   "URL": "https://docs.qgis.org/3.40/pl/docs/gentle_gis_introduction/topology.html"
+  },
+  {
+   "Termin EN": "track / route / waypoint",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "waypoints : layer of features of OGR type wkbPoint",
+   "Uwaga": "Strona EN; polskich terminów brak.",
+   "URL": "https://gdal.org/drivers/vector/gpx.html"
+  },
+  {
+   "Termin EN": "track points / route points",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "It also supports reading of route points and track points in standalone layers",
+   "Uwaga": "Strona EN; polskich terminów brak.",
+   "URL": "https://gdal.org/drivers/vector/gpx.html"
+  },
+  {
+   "Termin EN": "view",
+   "Werdykt": "nie potwierdza",
+   "Cytat ze źródła": "transakcje ACID, klucze obce, perspektywy, sekwencje",
+   "Uwaga": "Źródło używa „perspektywy” jako odpowiednika view, nie „widok”.",
+   "URL": "https://packages.debian.org/pl/sid/all/postgresql-doc"
+  },
+  {
+   "Termin EN": "band",
+   "Werdykt": "nie potwierdza (komercyjne – usunięte)",
+   "Cytat ze źródła": "The Sentinel-2 data contain 13 UINT16 spectral bands representing TOA reflectance scaled by 10000.",
+   "Uwaga": "Mimo ?hl=pl treść po angielsku; brak polskiego terminu. Źródło Google Earth Engine.",
+   "URL": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_HARMONIZED?hl=pl"
+  },
+  {
+   "Termin EN": "CMYK",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-b4585449-331f-44d8-9394-533c05ee0ecf/c/2017_09_Olejnik.pdf"
+  },
+  {
+   "Termin EN": "CRS / coordinate reference system",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (WebFetch i curl).",
+   "URL": "https://twiki.fotogrametria.agh.edu.pl/pub/Dydaktyka/SIPISZaoGIG/SIP-w4.pdf"
+  },
+  {
+   "Termin EN": "DBSCAN / K-means clustering",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "przekierowanie 302 na stronę główną kdm.wcss.wroc.pl; dokument nieodnaleziony",
+   "URL": "https://dlibra.kdm.wcss.pl//Content/37258/PDF/Sobolewski_Grupowanie_Metoda_K_Srednich_z_Warunkiem_Spojnosci_2017.pdf"
+  },
+  {
+   "Termin EN": "GCP / ground control point",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://bazhum.muzhp.pl/media/files/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1-s381-396/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1-s381-396.pdf"
+  },
+  {
+   "Termin EN": "GCP / ground control point",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-34c4033e-88f7-4618-9b4c-5aa5432cf0d7/c/Beluch.pdf"
+  },
+  {
+   "Termin EN": "ICC profile",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-b4585449-331f-44d8-9394-533c05ee0ecf/c/2017_09_Olejnik.pdf"
+  },
+  {
+   "Termin EN": "WMS / WMTS / WFS / WCS",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 503 (WebFetch i curl)",
+   "URL": "https://capap.gugik.gov.pl/app/edu/mod/resource/view.php?id=291"
+  },
+  {
+   "Termin EN": "aspect",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-93f4c32e-93ed-47b8-bfa8-1820c87a554a/c/Burdziej_Kunz.pdf"
+  },
+  {
+   "Termin EN": "bilinear",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED); curl bez wyniku",
+   "URL": "http://www.geoinfo.amu.edu.pl/geoinf/m/Przet4.pdf"
+  },
+  {
+   "Termin EN": "clip",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "cluster / clustering",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "przekierowanie 302 na stronę główną kdm.wcss.wroc.pl; dokument nieodnaleziony",
+   "URL": "https://dlibra.kdm.wcss.pl//Content/37258/PDF/Sobolewski_Grupowanie_Metoda_K_Srednich_z_Warunkiem_Spojnosci_2017.pdf"
+  },
+  {
+   "Termin EN": "cubic / cubic spline (B-spline)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED); curl bez wyniku",
+   "URL": "http://www.geoinfo.amu.edu.pl/geoinf/m/Przet4.pdf"
+  },
+  {
+   "Termin EN": "curvature",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED) przez WebFetch; curl bez wyniku",
+   "URL": "http://geoinfo.amu.edu.pl/sgp/LA/LA13/LA13_033-046.pdf"
+  },
+  {
+   "Termin EN": "dash pattern / custom dash pattern",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://helpx.adobe.com/pl/indesign/using/applying-line-stroke-settings.html"
+  },
+  {
+   "Termin EN": "delimited text / comma separated values (CSV)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://api.qgis.org/qgisdata/2.8/pl/docs/user_manual/working_with_vector/supported_data.html"
+  },
+  {
+   "Termin EN": "difference",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "edge",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-643dcb54-ecd3-4992-ba91-daaab3f0b81f/c/Lewandowicz.pdf"
+  },
+  {
+   "Termin EN": "event layer / event",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/agro/element/bwmeta1.element.agro-article-5453f5e0-f68e-4b26-ad8d-23b95a242cf4"
+  },
+  {
+   "Termin EN": "extent",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-8d912c3b-5333-47be-b739-5fe68e896c86/c/Bielecka.pdf"
+  },
+  {
+   "Termin EN": "fill sinks / depressions",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-5e6615f8-c135-4ea1-b85f-8a6668c8cd6b/c/art5Wykorzystanie_metod.pdf"
+  },
+  {
+   "Termin EN": "fix / position fix / fix quality",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Domena sww.geoforum.pl nie istnieje (błąd DNS, ENOTFOUND).",
+   "URL": "https://sww.geoforum.pl/upload/files/site_catalog_text/2793_NAWI_luty2007_ebook_z.pdf"
+  },
+  {
+   "Termin EN": "flow direction",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-5e6615f8-c135-4ea1-b85f-8a6668c8cd6b/c/art5Wykorzystanie_metod.pdf"
+  },
+  {
+   "Termin EN": "fuzzy logic / fuzzify",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "błąd certyfikatu TLS (host spoza altnames); nie obchodzono weryfikacji",
+   "URL": "http://www.wikizmsi.zut.edu.pl/uploads/3/3d/EsiStWyklad9.pdf"
+  },
+  {
+   "Termin EN": "georeferencing / georeference",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://bazhum.muzhp.pl/media/files/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1-s381-396/Acta_Scientifica_Academiae_Ostroviensis_Sectio_A_Nauki_Humanistyczne_Spoleczne_i_Techniczne-r2013-t1-s381-396.pdf"
+  },
+  {
+   "Termin EN": "graticule",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://www.geografia24.eu/geo_2025a_dane_pp_1/351_1_obraz_ziemi/pp1_1_02a.pdf"
+  },
+  {
+   "Termin EN": "header",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://api.qgis.org/qgisdata/2.8/pl/docs/user_manual/working_with_vector/supported_data.html"
+  },
+  {
+   "Termin EN": "heatmap",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://doaj.org/article/8cc93841214542578837e2e1c7a02b14"
+  },
+  {
+   "Termin EN": "heatmap / kernel density estimation",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "błąd certyfikatu TLS (host spoza altnames); nie obchodzono weryfikacji",
+   "URL": "https://bulletin.pan.pl/(56-4)347.html"
+  },
+  {
+   "Termin EN": "intersection",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "linear referencing",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/agro/element/bwmeta1.element.agro-article-5453f5e0-f68e-4b26-ad8d-23b95a242cf4"
+  },
+  {
+   "Termin EN": "membership function",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "błąd certyfikatu TLS (host spoza altnames); nie obchodzono weryfikacji",
+   "URL": "http://www.wikizmsi.zut.edu.pl/uploads/3/3d/EsiStWyklad9.pdf"
+  },
+  {
+   "Termin EN": "mesh / mesh layer",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Serwer przekierowuje na stronę „brak dostępu do repozytorium”.",
+   "URL": "https://repozytorium.biblos.pk.edu.pl/redo/resources/35032/file/suwFiles/HachajP_ModelowaniePola.pdf"
+  },
+  {
+   "Termin EN": "mesh / mesh layer",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://www.climrisk.us.edu.pl/images/pliki/Analiza%203.5%20NOWOCZESNE%20METODY%20W%20ZAKRESIE%20PRZECIWDZIALANIA%20SKUTKOM%20POWODZI%20PL.pdf"
+  },
+  {
+   "Termin EN": "nearest neighbour (resampling)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED); curl bez wyniku",
+   "URL": "http://www.geoinfo.amu.edu.pl/geoinf/m/Przet4.pdf"
+  },
+  {
+   "Termin EN": "network analysis",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "network layer",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "node",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-643dcb54-ecd3-4992-ba91-daaab3f0b81f/c/Lewandowicz.pdf"
+  },
+  {
+   "Termin EN": "one-way / forward direction / backward direction / both directions",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "outer glow / inner glow",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://helpx.adobe.com/pl/photoshop/mobile/edit-images/manage-layers/apply-layer-styles.html"
+  },
+  {
+   "Termin EN": "overlay / vector overlay",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "panel (dock widget)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://www.multitran.com/m/a=3&l1=1&l2=14&s=Task&type=1"
+  },
+  {
+   "Termin EN": "plan curvature",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED) przez WebFetch; curl bez wyniku",
+   "URL": "http://geoinfo.amu.edu.pl/sgp/LA/LA13/LA13_033-046.pdf"
+  },
+  {
+   "Termin EN": "profile curvature",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "połączenie odrzucone (ECONNREFUSED) przez WebFetch; curl bez wyniku",
+   "URL": "http://geoinfo.amu.edu.pl/sgp/LA/LA13/LA13_033-046.pdf"
+  },
+  {
+   "Termin EN": "proximity (raster distance)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/Dostepnosc_euklidesowa_PTZ_QGIS_318.pdf"
+  },
+  {
+   "Termin EN": "real-time GPS tracking",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Domena sww.geoforum.pl nie istnieje (błąd DNS, ENOTFOUND).",
+   "URL": "https://sww.geoforum.pl/upload/files/site_catalog_text/2793_NAWI_luty2007_ebook_z.pdf"
+  },
+  {
+   "Termin EN": "residual",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-34c4033e-88f7-4618-9b4c-5aa5432cf0d7/c/Beluch.pdf"
+  },
+  {
+   "Termin EN": "return number / number of returns",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0d0bdce0-b899-4c79-94c6-1a56121c525a/c/Adamczyk.pdf"
+  },
+  {
+   "Termin EN": "scale / map scale",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://www.geografia24.eu/geo_2025a_dane_pp_1/351_1_obraz_ziemi/pp1_1_02a.pdf"
+  },
+  {
+   "Termin EN": "scale bar",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://www.geografia24.eu/geo_2025a_dane_pp_1/351_1_obraz_ziemi/pp1_1_02a.pdf"
+  },
+  {
+   "Termin EN": "service area",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "service area",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-1aa6206b-97af-45dd-87fc-62c080326503/c/4_Lewandowicz_Flisek_Dostepnosc_komunikacyjna_375-389.pdf"
+  },
+  {
+   "Termin EN": "shadow (drop shadow / inner shadow)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://helpx.adobe.com/pl/photoshop/mobile/edit-images/manage-layers/apply-layer-styles.html"
+  },
+  {
+   "Termin EN": "shortest path",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "shortest path (point to point / point to layer / layer to point)",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "Błąd certyfikatu TLS (host dts.put.poznan.pl nie pasuje do certyfikatu atlas.put.poznan.pl); nie omijano weryfikacji",
+   "URL": "https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  },
+  {
+   "Termin EN": "slope",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-93f4c32e-93ed-47b8-bfa8-1820c87a554a/c/Burdziej_Kunz.pdf"
+  },
+  {
+   "Termin EN": "spatial autocorrelation",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "przekierowanie 302 na stronę główną kdm.wcss.wroc.pl; dokument nieodnaleziony",
+   "URL": "https://dlibra.kdm.wcss.pl//Content/34740/Mielecka-Kubien_Przestrzenna_Autokorelacja_Wybranych_Przyczyn_Zgonow_2010.pdf"
+  },
+  {
+   "Termin EN": "symmetrical difference",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "thinning (point cloud) / decimation",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-43ad7af4-030b-4963-addd-0cf222570271/c/AFKiT_2014_26_Bakula.pdf"
+  },
+  {
+   "Termin EN": "topology",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-643dcb54-ecd3-4992-ba91-daaab3f0b81f/c/Lewandowicz.pdf"
+  },
+  {
+   "Termin EN": "union",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404",
+   "URL": "https://dmowska-dydaktyka.web.amu.edu.pl/data/uploads/sig_cw/cwiczenie_3.pdf"
+  },
+  {
+   "Termin EN": "vertex / vertices",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 Forbidden (pełny tekst niedostępny)",
+   "URL": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-643dcb54-ecd3-4992-ba91-daaab3f0b81f/c/Lewandowicz.pdf"
+  },
+  {
+   "Termin EN": "viewshed",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-e51b267c-fd13-4082-9fb1-49245197ccd3/c/msr_20_piskorski.pdf"
+  },
+  {
+   "Termin EN": "watershed / basin / subbasin",
+   "Werdykt": "niedostępne",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 403 (WebFetch i curl)",
+   "URL": "https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-5e6615f8-c135-4ea1-b85f-8a6668c8cd6b/c/art5Wykorzystanie_metod.pdf"
+  },
+  {
+   "Termin EN": "array",
+   "Werdykt": "niedostępne (komercyjne – usunięte)",
+   "Cytat ze źródła": "",
+   "Uwaga": "HTTP 404 Not Found. Źródło to portal poświęcony AutoCAD (Autodesk).",
+   "URL": "https://www.cadforum.cz/en/command.asp?cmd=ARRAY"
+  },
+  {
+   "Termin EN": "DEM / DTM / DSM",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Analiza widoczności wzdłuż zadanej linii (wykorzystuje dane NMPT); narzędzia bazujące na danych NMT",
+   "Uwaga": "NMT i NMPT występują; strona GUGiK nie podaje angielskich skrótów",
+   "URL": "https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-analizy-nmt-w-module-geodezja-i-kartografia-oraz-planowanie-przestrzenne/"
+  },
+  {
+   "Termin EN": "GPX",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "GPX (the GPS Exchange Format) is a light-weight XML data format for the interchange of GPS data",
+   "Uwaga": "Strona EN; potwierdza nazwę formatu, nie polski opis.",
+   "URL": "https://gdal.org/drivers/vector/gpx.html"
+  },
+  {
+   "Termin EN": "NDVI / vegetation index / spectral index",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "NDVI - Znormalizowany różnicowy wskaźnik wegetacji (Normalized Difference Vegetation Index)",
+   "Uwaga": "Potwierdza NDVI i „wskaźnik wegetacji”; „wskaźnik spektralny” nie znaleziono.",
+   "URL": "https://home.agh.edu.pl/~galia/dyda_2020/img/TELE_PS_lab2.pdf"
+  },
+  {
+   "Termin EN": "NDVI / vegetation index / spectral index",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "wskaźnik stosowany w pomiarach teledetekcyjnych, pozwalający określić stan rozwojowy oraz kondycję roślinności",
+   "Uwaga": "Występuje „Znormalizowany różnicowy wskaźnik wegetacji”; „wskaźnik spektralny” nie występuje.",
+   "URL": "https://pl.wikipedia.org/wiki/Znormalizowany_r%C3%B3%C5%BCnicowy_wska%C5%BAnik_wegetacji"
+  },
+  {
+   "Termin EN": "URI / URL",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Używanie interfejsów IRI umożliwia adresowi URL zawieranie znaków Unicode.",
+   "Uwaga": "Pobrana treść to strona API klasy Uri (system.uri): „identyfikator URI” i „adres URL” występują; cytatu „Identyfikator URI to kompaktowa reprezentacja…” nie widziano.",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/fundamentals/runtime-libraries/system-uri"
+  },
+  {
+   "Termin EN": "aggregate (funkcja agregująca)",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "funkcja agregująca count — Azure Databricks",
+   "Uwaga": "Tytuł strony; w treści też „funkcja agregacji liczby”.",
+   "URL": "https://learn.microsoft.com/pl-pl/azure/databricks/sql/language-manual/functions/count"
+  },
+  {
+   "Termin EN": "aggregate (funkcja agregująca)",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "funkcje agregujące w języku SQL",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/access/group-by-clause"
+  },
+  {
+   "Termin EN": "atlas",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "9.1. Atlasy multimedialne ... 191",
+   "Uwaga": "Tylko wpis w spisie treści (słabe źródło); termin „atlas” w znaczeniu książkowym/kartograficznym, nie funkcji QGIS.",
+   "URL": "https://ebookpoint.pl/pobierz-fragment/kartografia-beata-medynska-gulij,e_17v0/pdf"
+  },
+  {
+   "Termin EN": "authentication",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Metoda uwierzytelniania używana do nawiązywania połączenia z usługą SQL Database przy użyciu uwierzytelniania usługi Azure Active Directory.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/api/system.data.sqlclient.sqlconnection.connectionstring?view=netframework-4.6.2"
+  },
+  {
+   "Termin EN": "band",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "zakresy promieniowania, w których zostały one zarejestrowane, nosz[ą] nazw[ę] kanałów",
+   "Uwaga": "Cytat z ekstrakcji PDF (ubytki polskich znaków w warstwie tekstowej).",
+   "URL": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf"
+  },
+  {
+   "Termin EN": "band",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Różnią się one od danych wielospektralnych, które operują liczbą kanałów mniejszą niż 20",
+   "Uwaga": "",
+   "URL": "https://teledetekcja.pw.edu.pl/wp-content/uploads/2017/03/Podstawy_teledetekcji_hiperspektralnej.pdf"
+  },
+  {
+   "Termin EN": "bounding box",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Geograficzny prostokąt ograniczający (E14)",
+   "Uwaga": "Definicja: „Zasięg zbioru w przestrzeni geograficznej, wyrażony za pomocą prostokąta ograniczającego”",
+   "URL": "https://www.gov.pl/attachment/f47864ea-2d0c-4e67-940f-fb8dcf67250e"
+  },
+  {
+   "Termin EN": "connection string",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Parametry połączenia, które zawierają nazwę źródłowej bazy danych i inne parametry potrzebne do nawiązania połączenia początkowego.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/api/system.data.sqlclient.sqlconnection.connectionstring?view=netframework-4.6.2"
+  },
+  {
+   "Termin EN": "constraint",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Szczególnym rodzajem ograniczeń, które można nałożyć na dane, są tzw. więzy integralności.",
+   "Uwaga": "",
+   "URL": "https://zpe.gov.pl/pdf/P12pf2GGl"
+  },
+  {
+   "Termin EN": "database",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Dokumentacja do systemu zarządzania bazą danych PostgreSQL",
+   "Uwaga": "Forma odmieniona „bazą danych”.",
+   "URL": "https://packages.debian.org/pl/sid/all/postgresql-doc"
+  },
+  {
+   "Termin EN": "dataset",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Zharmonizowany zbiór danych przedstawia obiekty geofizyczne na obszarze Polski.",
+   "Uwaga": "",
+   "URL": "https://metadane.pgi.gov.pl/geonetwork/inspire/api/records/3a4aabe6-0457-4360-b1a4-2fe8eaf5d0a3"
+  },
+  {
+   "Termin EN": "endpoint",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Program WCF umożliwia utworzenie usługi, która uwidacznia internetowy punkt końcowy.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/framework/wcf/feature-details/how-to-create-a-basic-wcf-web-http-service"
+  },
+  {
+   "Termin EN": "extent",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Zasięg zbioru w przestrzeni geograficznej, wyrażony za pomocą prostokąta ograniczającego",
+   "Uwaga": "Dokument metadanych INSPIRE",
+   "URL": "https://www.gov.pl/attachment/f47864ea-2d0c-4e67-940f-fb8dcf67250e"
+  },
+  {
+   "Termin EN": "feature (w kontekście edycji)",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "„typ obiektu przestrzennego” (spatial object type) oznacza kategorię obiektów przestrzennych",
+   "Uwaga": "Rozporządzenie INSPIRE, nie kontekst edycji; „obiekt przestrzenny” = spatial object",
+   "URL": "https://www.inforlex.pl/download/akty_pdf,E0L,2010,323,11.pdf"
+  },
+  {
+   "Termin EN": "fill sinks / depressions",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Wypełnienie zagłębień bezodpływowych w CMW: Terrain Analysis - Preprocessig -> Fill Sinks (Wang&Liu).",
+   "Uwaga": "Odpowiada „wypełnianie zagłębień bezodpływowych”; brak polskiej nazwy algorytmu „Wypełnij zagłębienia”",
+   "URL": "https://zhig.ujk.edu.pl/mpg/polecenie_13-14.pdf"
+  },
+  {
+   "Termin EN": "flow accumulation",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Akumulacja spływu (Flow accumulation)",
+   "Uwaga": "Slajdy projektowe URK, PDF przetworzony lokalnie.",
+   "URL": "https://geoforum.pl/upload2/files/projekty_geonaukowe_2024_urk_knl.pdf"
+  },
+  {
+   "Termin EN": "flow direction",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Kierunek spływu (Flow direction) D8 D-infinity",
+   "Uwaga": "Slajdy projektowe URK, PDF przetworzony lokalnie.",
+   "URL": "https://geoforum.pl/upload2/files/projekty_geonaukowe_2024_urk_knl.pdf"
+  },
+  {
+   "Termin EN": "graticule",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "siatka kartograficzna",
+   "Uwaga": "Tylko jako słowo kluczowe na stronie (brak treści artykułu)",
+   "URL": "https://zpe.gov.pl/b/P6RbM78TX"
+  },
+  {
+   "Termin EN": "hash",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Wartość skrótu to wartość liczbowa o stałej długości, która jednoznacznie identyfikuje dane.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/standard/security/ensuring-data-integrity-with-hash-codes"
+  },
+  {
+   "Termin EN": "hash",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Zwraca skrót MD2, MD4, MD5, SHA, SHA1 lub SHA2 swojego wejścia w SQL Serverze.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/sql/t-sql/functions/hashbytes-transact-sql?view=sql-server-ver17"
+  },
+  {
+   "Termin EN": "intersection",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Intersect (QGIS - Iloczyn)",
+   "Uwaga": "Także „część wspólna dwóch obiektów”",
+   "URL": "https://zhig.ujk.edu.pl/sig/SIG_lab9.pdf"
+  },
+  {
+   "Termin EN": "leading zero",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Program Excel automatycznie usuwa zera wiodące i konwertuje duże liczby na wartości w notacji naukowej",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/excel/keeping-leading-zeros-and-large-numbers"
+  },
+  {
+   "Termin EN": "materialized view",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Zmaterializowane widoki przyrostowo obliczają i aktualizują wyniki zwracane przez zapytanie definiujące.",
+   "Uwaga": "Forma mnoga/odmieniona.",
+   "URL": "https://learn.microsoft.com/pl-pl/azure/databricks/views"
+  },
+  {
+   "Termin EN": "operator",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Operator jest znakiem lub symbolem, który określa, jakiego typu obliczenia mają być wykonane w wyrażeniu.",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/access/table-of-operators"
+  },
+  {
+   "Termin EN": "point cloud / point cloud layer",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Pliki chmury punktów w postaci LAS (LAZ) są dostępne bezpłatnie",
+   "Uwaga": "„warstwa chmury punktów” nie występuje dosłownie; jest warstwa „Chmura punktów”",
+   "URL": "https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  },
+  {
+   "Termin EN": "polygonize",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Poligonizacja (wektoryzacja) rastrowej warstwy wynikowej.",
+   "Uwaga": "Także „Raster – Konwersja”; forma czasownikowa „Poligonizuj” niewidoczna w tekście",
+   "URL": "https://www.ekoportal.gov.pl/fileadmin/user_upload/Analizy_przestrzenne_w_QGIS.pdf"
+  },
+  {
+   "Termin EN": "proxy",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Użyj serwera proxy",
+   "Uwaga": "",
+   "URL": "https://protonvpn.com/pl/support/turn-off-proxy-windows"
+  },
+  {
+   "Termin EN": "reproject / reprojection",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Przeliczanie warstw i rastrów wsadowa zmiana układu współrzędnych",
+   "Uwaga": "Także w opisie: „wtyczka przelicza wszystkie obslugiwane pliki wektorowe”.",
+   "URL": "https://plugins.qgis.org/plugins/przeliczanie_Polska/"
+  },
+  {
+   "Termin EN": "reproject / reprojection",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Transformacje (zmiany) układów współrzędnych warstw wektorowych i rastrowych.",
+   "Uwaga": "Także „reprojekcji w locie”",
+   "URL": "https://zhig.ujk.edu.pl/sig/lab_e-learning/e-learning_lab1.pdf"
+  },
+  {
+   "Termin EN": "rounding",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Zaokrąglanie wartości liczbowej do odpowiedniej liczby miejsc dziesiętnych w programie Excel",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/excel/round-a-number-to-the-decimal-places-i-want-in-excel"
+  },
+  {
+   "Termin EN": "scale / map scale",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Skala kartograficzna; skala mapy; skala liczbowa",
+   "Uwaga": "Tylko słowa kluczowe na stronie",
+   "URL": "https://zpe.gov.pl/b/P6RbM78TX"
+  },
+  {
+   "Termin EN": "scale bar",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "podziałka liniowa",
+   "Uwaga": "Tylko słowo kluczowe na stronie",
+   "URL": "https://zpe.gov.pl/b/P6RbM78TX"
+  },
+  {
+   "Termin EN": "schema",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Widok można utworzyć na podstawie tabel i innych widoków w wielu schematach i katalogach.",
+   "Uwaga": "Znaczenie bazodanowe (schemat), zgodne.",
+   "URL": "https://learn.microsoft.com/pl-pl/azure/databricks/views"
+  },
+  {
+   "Termin EN": "shortest path",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Znajdowanie najkrótszych ścieżek pomiędzy węzłami grafu jest jednym z ważnych problemów praktycznych",
+   "Uwaga": "Wykład z teorii grafów, forma odmieniona; znaczenie zgodne.",
+   "URL": "https://kcir.pwr.edu.pl/~witold/akipsi/akipsi_graph2_s.pdf"
+  },
+  {
+   "Termin EN": "shortest path",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Najkrótsza ścieżka to taka ścieżka łącząca dwa wierzchołki grafu, której suma wag krawędzi jest jak najmniejsza",
+   "Uwaga": "",
+   "URL": "https://zpe.gov.pl/watek/LPAT886K9Q/254/a/algorytm-dijkstry---opis-metody/DF4OSE856"
+  },
+  {
+   "Termin EN": "slope",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Do podstawowych zalicza on nachylenie (slope), kierunek nachylenia nazywany także ekspozycją (aspect) oraz krzywiznę (curvature).",
+   "Uwaga": "Artykuł używa narzędzi ArcGIS, ale źródło jest naukowe (nie od dostawcy).",
+   "URL": "https://rcin.org.pl//Content/58004/PDF/WA51_78250_r2014-t38_PEK-Kot.pdf"
+  },
+  {
+   "Termin EN": "spatial index",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Tworzy indeks przestrzenny na określonej tabeli i kolumnie w SQL Server.",
+   "Uwaga": "Microsoft (SQL Server), nie GIS/CAD.",
+   "URL": "https://learn.microsoft.com/pl-pl/SQL/t-SQL/statements/create-spatial-index-transact-sql?view=aps-pdw-2016"
+  },
+  {
+   "Termin EN": "statistics / mean / median / standard deviation",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "średnia, mediana, odchylenie standardowe, zakres, minimum, maksimum, suma, najczęstsza wartość, najrzadsza wartość",
+   "Uwaga": "PDF pobrany i przeszukany lokalnie. Brak dosłownego „statystyki” w tej frazie (jest „Statystyka stref”).",
+   "URL": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  },
+  {
+   "Termin EN": "stretch",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "2.2.1 Rozciągnięcie kontrastu funkcją liniową",
+   "Uwaga": "",
+   "URL": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf"
+  },
+  {
+   "Termin EN": "string",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Korzystanie z operatora Like i symboli wieloznacznych w porównaniach ciągów znaków",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/access/using-the-like-operator-and-wildcard-characters-in-string-comparisons"
+  },
+  {
+   "Termin EN": "supervised / unsupervised classification",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Klasyfikacja nienadzorowana generuje klastry spójne spektralnie.",
+   "Uwaga": "Także „Etapy klasyfikacji nadzorowanej”.",
+   "URL": "https://sat4envi.imgw.pl/elearning/pluginfile.php/2266/mod_resource/content/1/MD-1.4_Podstawowe_przetworzenia_cyfrowe_obrazow_satelitarnych_MMroz.pdf"
+  },
+  {
+   "Termin EN": "supervised / unsupervised classification",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Klasyfikacja nadzorowana (ang. supervised classification) … Klasyfikacja nienadzorowana (ang. unsupervised classification)",
+   "Uwaga": "",
+   "URL": "https://zhig.ujk.edu.pl/ts/polecenie_cw_6.pdf"
+  },
+  {
+   "Termin EN": "symmetrical difference",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Symmetrical difference (QGIS - Różnica symetryczna)",
+   "Uwaga": "",
+   "URL": "https://zhig.ujk.edu.pl/sig/SIG_lab9.pdf"
+  },
+  {
+   "Termin EN": "tab (karta w oknie / formularzu)",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Kontrolka karty nie ma punktów, które można klikać.",
+   "Uwaga": "Strona używa mieszanie „karta” i „Zakładka” (w drzewie).",
+   "URL": "https://learn.microsoft.com/pl-pl/windows/win32/WinAuto/uiauto-supporttabcontroltype"
+  },
+  {
+   "Termin EN": "table",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Widok jest obiektem tylko do odczytu, który jest wynikiem zapytania dotyczącego jednej lub więcej tabel",
+   "Uwaga": "Znaczenie bazodanowe.",
+   "URL": "https://learn.microsoft.com/pl-pl/azure/databricks/views"
+  },
+  {
+   "Termin EN": "terrain",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "pozwala na wygenerowanie profilu terenu z wizualizacją przebiegu gruntu (NMT)",
+   "Uwaga": "Występuje tylko forma „terenu”",
+   "URL": "https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-profil-terenu-w-analizach-nmt/"
+  },
+  {
+   "Termin EN": "timeout",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Wyjątek zgłaszany po upływie określonego limitu czasu.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/dotnet/api/system.serviceprocess.timeoutexception?view=netframework-4.6"
+  },
+  {
+   "Termin EN": "toolbar",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Pasek narzędzi to poziomy lub pionowy pasek zawierający przyciski powiązane z poleceniami.",
+   "Uwaga": "",
+   "URL": "https://learn.microsoft.com/pl-pl/visualstudio/extensibility/adding-a-toolbar?view=visualstudio"
+  },
+  {
+   "Termin EN": "view",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Widok jest obiektem tylko do odczytu, który jest wynikiem zapytania dotyczącego jednej lub więcej tabel",
+   "Uwaga": "Znaczenie bazodanowe.",
+   "URL": "https://learn.microsoft.com/pl-pl/azure/databricks/views"
+  },
+  {
+   "Termin EN": "widget (form widget / editor widget)",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "W tym artykule opisano proces tworzenia prostego dostawcy widżetów, który implementuje interfejs IWidgetProvider.",
+   "Uwaga": "Chodzi o widżety Windows, nie widżety formularza.",
+   "URL": "https://learn.microsoft.com/pl-pl/windows/apps/develop/widgets/implement-widget-provider-win32"
+  },
+  {
+   "Termin EN": "wildcard",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "W poniższej tabeli przedstawiono symbole wieloznaczne, których można używać z operatorem Like",
+   "Uwaga": "",
+   "URL": "https://support.microsoft.com/pl-pl/access/using-the-like-operator-and-wildcard-characters-in-string-comparisons"
+  },
+  {
+   "Termin EN": "wildcard",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Tego zestawu symboli wieloznacznych można używać podczas znajdowania i ewentualnego zamieniania danych",
+   "Uwaga": "Nagłówki: „Symbole wieloznaczne ANSI-89”.",
+   "URL": "https://support.microsoft.com/pl-pl/topic/dokumentacja-symboli-wieloznacznych-programu-access-af00c501-7972-40ee-8889-e18abaad12d1"
+  },
+  {
+   "Termin EN": "zonal statistics",
+   "Werdykt": "potwierdza",
+   "Cytat ze źródła": "Wykorzystać możemy w tym celu algorytm Statystyki strefowe.",
+   "Uwaga": "",
+   "URL": "https://www.ekoportal.gov.pl/fileadmin/user_upload/03_Analizy_i_wizualizacja_w_QGIS_skrypt.pdf"
+  }
+ ]
+}

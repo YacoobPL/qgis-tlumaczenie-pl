@@ -1,0 +1,279 @@
+{
+ "kolumny": [
+  "Termin EN",
+  "Propozycja 11.2026 (literatura)",
+  "Zmiana pod Transifex (12.2026)",
+  "Rekomendacja weryfikacji",
+  "Propozycja w glosariuszu teraz",
+  "Pewność",
+  "Uzasadnienie",
+  "Źródła weryfikacji",
+  "Decyzja grupy"
+ ],
+ "wiersze": [
+  {
+   "Termin EN": "cubic / cubic spline (B-spline)",
+   "Propozycja 11.2026 (literatura)": "sześcienna (jądro 4×4); sześcienna B-sklejana (jądro 4×4)",
+   "Zmiana pod Transifex (12.2026)": "sześcienna (jądro 4×4); sześcienna funkcja B-sklejana (jądro 4×4)",
+   "Rekomendacja weryfikacji": "przyjąć nową – kosmetyczna",
+   "Propozycja w glosariuszu teraz": "sześcienna (jądro 4×4); sześcienna funkcja B-sklejana (jądro 4×4)",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Zmiana dotyczy tylko dopisku „funkcja”; rodzaj żeński (spójny z „dwuliniowa”) jest ten sam w obu wersjach. Metoda sześcienna w teledetekcji bywa nazywana „splotem sześciennym” (cubic convolution), ale polskiego źródła nie otwarto, więc nie rozstrzygam.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] UAM, „Przetwarzanie obrazów, zajęcia 4” (znane tylko z wyniku wyszukiwania, nie otwarto): http://www.geoinfo.amu.edu.pl/geoinf/m/Przet4.pdf",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "heatmap / kernel density estimation",
+   "Propozycja 11.2026 (literatura)": "Mapa gęstości (estymacja jądrowa)",
+   "Zmiana pod Transifex (12.2026)": "Mapa cieplna (estymacja gęstości jądrowej)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "Mapa gęstości (estymacja jądrowa)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Autorzy z UW (Polish Cartographical Review 2021) definiują heat map jako rastrową prezentację gęstości uzyskaną przez estymację jądrową, więc „mapa gęstości” i „mapa cieplna” opisują ten sam wynik. Nie znalazłem polskiej publikacji kartograficznej z potwierdzoną polską nazwą (strona artykułu jest tylko po angielsku). Rozstrzygnięcie powinno być spójne z hasłem „heatmap” (poz. 13).",
+   "Źródła weryfikacji": "[otwarte] Pokojski, Panecki, Słomska-Przech, Polish Cartographical Review 2021 – strona wydawcy otwarta, tylko angielskie streszczenie: „Heat Maps (HM)”; polskiej nazwy brak: https://reference-global.com/article/10.2478/pcr-2021-0003\n[tylko wyniki wyszukiwania] Streszczenie z wyszukiwarki: „Heat maps are graphical representations of geographic data density in the form of raster maps, elaborated by applying kernel density estimation” (nie otwarto pełnego tekstu): https://doaj.org/article/8cc93841214542578837e2e1c7a02b14",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "raster calculator / map algebra",
+   "Propozycja 11.2026 (literatura)": "Kalkulator rastrów",
+   "Zmiana pod Transifex (12.2026)": "Kalkulator rastra",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "Kalkulator rastrów",
+   "Pewność": "niska",
+   "Uzasadnienie": "Brak źródła fachowego dla żadnej z form; różnica to liczba (rastra/rastrów). Obie są poprawne, a przeważa praktyka QGIS, która wg briefu nie jest autorytetem. Decyzja powinna objąć też „Kalkulator rastra (wirtualny)” (poz. 16).",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "spatial join / join attributes by location",
+   "Propozycja 11.2026 (literatura)": "złączenie przestrzenne; algorytm: „Złącz atrybuty według położenia”",
+   "Zmiana pod Transifex (12.2026)": "złączenie przestrzenne; algorytm: „Złącz atrybuty według lokalizacji”",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "złączenie przestrzenne; algorytm: „Złącz atrybuty według położenia”",
+   "Pewność": "niska",
+   "Uzasadnienie": "Rdzeń „złączenie przestrzenne” zgodny z decyzją join = złączenie. „Położenie” vs „lokalizacja”: nie znalazłem polskiego źródła fachowego rozstrzygającego; „położenie” jest klasyczne w geodezji, ale zmiana dotyczy całej rodziny algorytmów „*według lokalizacji/położenia” (np. „Wybierz według lokalizacji”). Wymaga jednej decyzji dla rodziny.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "temporal",
+   "Propozycja 11.2026 (literatura)": "czasowy (przymiotnik); zakładka/sekcja: „Czas”",
+   "Zmiana pod Transifex (12.2026)": "czasowy (przymiotnik); zakładka/sekcja: „Czas”; Temporal Controller: „Sterowanie czasem”",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "czasowy (przymiotnik); zakładka/sekcja: „Czas”",
+   "Pewność": "niska",
+   "Uzasadnienie": "Nie znalazłem źródła fachowego dla „Temporal Controller”. „Sterowanie czasem” (nowa) i „Kontroler czasu” (stara uwaga) są obie zrozumiałe; część „czasowy / zakładka Czas” bez zmian w obu wersjach. Unikać „temporalny” – to jedyna pewna wskazówka.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "overwrite",
+   "Propozycja 11.2026 (literatura)": "zastąp (polecenie/przycisk); nadpisać / nadpisywanie (w opisach i pytaniach)",
+   "Zmiana pod Transifex (12.2026)": "nadpisz (polecenie/przycisk); nadpisać / nadpisywanie",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "zastąp (polecenie/przycisk); nadpisać / nadpisywanie (w opisach i pytaniach)",
+   "Pewność": "średnia",
+   "Uzasadnienie": "W QGIS występuje też osobno „zastąp” (replace), a „nadpisz” pozwala odróżnić overwrite od replace i od append („dołącz”). „Nadpisać” jest ugruntowanym terminem informatycznym. Nie znalazłem źródła w literaturze fachowej GIS, więc pewność średnia.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "trust policy",
+   "Propozycja 11.2026 (literatura)": "zasady zaufania",
+   "Zmiana pod Transifex (12.2026)": "polityka zaufania",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "zasady zaufania",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Polskie dokumenty PKI (polityki certyfikacji, polityki świadczenia usług zaufania: NBP, MF, Sigillum, Certum) konsekwentnie używają słowa „polityka” dla dokumentu określającego reguły zaufania do certyfikatów; „zasady” występuje w nich jako część („zasady używania certyfikatu”). Dokumentów nie otwierano, tylko wyniki wyszukiwania, stąd pewność średnia.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Wyniki wyszukiwania: NBP „Polityka certyfikacji ESCB Podpis”; PWPW/Sigillum „Polityka świadczenia usług zaufania” (nie otwarto): https://www.pki.nbp.pl/pdf/pc_podpis.pdf\n[tylko wyniki wyszukiwania] Sigillum, Polityka świadczenia usług zaufania (nie otwarto): https://sigillum.pl/binaries/content/assets/Pliki/Polityki/Polityka_s_wiadczenia_uslug_zaufania_cuz_sigillum.1.9.pdf",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "zoom full",
+   "Propozycja 11.2026 (literatura)": "Pełny zasięg",
+   "Zmiana pod Transifex (12.2026)": "Cały zasięg",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "Pełny zasięg",
+   "Pewność": "niska",
+   "Uzasadnienie": "Nie znalazłem polskiego źródła fachowego dla etykiety. Podręcznik QGIS PL używa „Powiększ do całego zasięgu” (wynik wyszukiwania), co jest tylko praktyką. Obie formy poprawne; ujednolicić jedyny wyjątek.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Podręcznik QGIS PL (wynik wyszukiwania): „Powiększ do całego zasięgu” – to praktyka, nie autorytet: https://docs.qgis.org/3.44/pl/docs/training_manual/basic_map/mapviewnavigation.html",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "circular string",
+   "Propozycja 11.2026 (literatura)": "łuk kołowy (CircularString)",
+   "Zmiana pod Transifex (12.2026)": "ciąg łuków kołowych (CircularString)",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "łuk kołowy (CircularString)",
+   "Pewność": "średnia",
+   "Uzasadnienie": "CircularString jest krzywą złożoną z ciągu segmentów łuków kołowych, więc „łuk kołowy” opisywałby tylko pojedynczy łuk; „ciąg łuków kołowych (CircularString)” jest dokładniejsze, a nazwa typu zostaje w nawiasie. Źródło Microsoft (segmenty łuku okręgu) znane z wcześniejszej analizy, nieotwarte w tej sesji; definicji OGC/ISO 19107 nie otwierano.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Microsoft Learn PL – typy danych przestrzennych: „segmenty łuku okręgu” (z wcześniejszej analizy, nie otwarto w tej weryfikacji): https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/spatial-data-types-overview",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "decimal places",
+   "Propozycja 11.2026 (literatura)": "liczba miejsc po przecinku",
+   "Zmiana pod Transifex (12.2026)": "liczba cyfr po przecinku",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "liczba miejsc po przecinku",
+   "Pewność": "niska",
+   "Uzasadnienie": "Obie formy są poprawne i znaczą to samo. Stara ma wcześniejsze oparcie (skrypt GDOŚ „miejsc po przecinku”, Microsoft „miejsca dziesiętne”), ale tych źródeł nie otwierano w tej weryfikacji; dla nowej nie znalazłem żadnego. Nie mylić z „dokładność/precyzja”.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Ekoportal GDOŚ, skrypt 2025 – z poprzedniej analizy, nie otwarto ponownie: ",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "display expression",
+   "Propozycja 11.2026 (literatura)": "wyrażenie wyświetlane",
+   "Zmiana pod Transifex (12.2026)": "wyrażenie wyświetlania",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "wyrażenie wyświetlane",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Wyrażenie nie jest wyświetlane, lecz określa sposób wyświetlania obiektu, więc „wyrażenie wyświetlania” (rzeczownik w dopełniaczu, jak w „Wyrażenie wyświetlania bieżącego obiektu atlasu”) oddaje sens lepiej niż imiesłów „wyświetlane”. Argument językowy, bez źródła fachowego.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "overlaps",
+   "Propozycja 11.2026 (literatura)": "nachodzi na (rel.: nachodzą na siebie)",
+   "Zmiana pod Transifex (12.2026)": "nakłada się na (rel.: nakładają się na siebie)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "nachodzi na (rel.: nachodzą na siebie)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Stara forma ma źródło (Kisielińska, PW 2013: „Nachodzi na”, wcześniej otwarte). Nowa ma oparcie w terminologii topologii („nakładające się” granice/poligony w podręczniku QGIS PL), ale nie znalazłem aktu prawnego ani normy z tym sformułowaniem. Ryzyko kolizji z „nakładka/overlay”; uwzględnić, że „pokrywa” = covers.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Podręcznik QGIS PL, Topologia (wynik wyszukiwania): „nakładające się granice”, „nie mogą na siebie zachodzić” – nie otwarto: https://docs.qgis.org/3.40/pl/docs/gentle_gis_introduction/topology.html",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "unique ID",
+   "Propozycja 11.2026 (literatura)": "unikatowy identyfikator (ID)",
+   "Zmiana pod Transifex (12.2026)": "unikalny identyfikator (ID)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "unikatowy identyfikator (ID)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Nie rozstrzygam – decyzja przekrojowa grupy. Poradnik Językowy UW ma sześć wpisów o „unikalny/unikatowy”, w tym D. Buttler, „Przyczynek do sporu o przymiotnik unikalny” (1989), ale znam tylko spis treści, nie stanowisko. Pole „finalne” pokazuje formę stałą do czasu decyzji.",
+   "Źródła weryfikacji": "[otwarte] Poradnik Językowy UW, hasło „unikalny/unikatowy” – otwarty tylko indeks, bez treści artykułów: https://poradnik-jezykowy.uw.edu.pl/word/25592",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "heatmap",
+   "Propozycja 11.2026 (literatura)": "Mapa ciepła",
+   "Zmiana pod Transifex (12.2026)": "Mapa cieplna",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "Mapa ciepła",
+   "Pewność": "średnia",
+   "Uzasadnienie": "„Mapa ciepła” (dopełniacz) znaczyłaby „mapa ciepła jako zjawiska”; przymiotnik „cieplna” jest poprawną formą kalki heat map i odpowiada polskiemu „mapy cieplne” używanemu w opracowaniach. Jednak nie znalazłem otwartego polskiego źródła kartograficznego; wybór między „cieplna” a „gęstości” patrz poz. 1.",
+   "Źródła weryfikacji": "[otwarte] Pokojski i in., Polish Cartographical Review 2021 – angielskie streszczenie, polskiej nazwy nie potwierdzono: https://reference-global.com/article/10.2478/pcr-2021-0003",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "natural breaks (Jenks)",
+   "Propozycja 11.2026 (literatura)": "Naturalne przerwy (Jenks)",
+   "Zmiana pod Transifex (12.2026)": "Naturalny podział (Jenks)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "Naturalne przerwy (Jenks)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Dawne uzasadnienie opierało się wyłącznie na Esri, więc odpada. Nie znalazłem polskiego podręcznika kartografii z jednoznaczną nazwą (przeszukanie bez trafienia; dokument GUS o graficznej prezentacji danych dał błąd 404). „Naturalne przerwy” to dosłowne tłumaczenie natural breaks, „naturalny podział” – swobodniejsze; żadna nie ma potwierdzenia fachowego.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "NDVI / vegetation index / spectral index",
+   "Propozycja 11.2026 (literatura)": "NDVI (znormalizowany różnicowy wskaźnik roślinności); wskaźnik roślinności; wskaźnik spektralny",
+   "Zmiana pod Transifex (12.2026)": "NDVI (znormalizowany różnicowy wskaźnik wegetacji); wskaźnik wegetacji; wskaźnik spektralny",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "NDVI (znormalizowany różnicowy wskaźnik roślinności); wskaźnik roślinności; wskaźnik spektralny",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Otwarty scenariusz ESA/ATG (Polska Agencja Kosmiczna/LSA) używa obu form: pełna nazwa NDVI to „znormalizowany różnicowy wskaźnik wegetacji”, a ogólnie „wskaźniki roślinności”. Obie mają oparcie; nowa jest spójna z praktyką QGIS i z rozwinięciem NDVI w tym źródle. „Wskaźnik” zamiast „indeks”.",
+   "Źródła weryfikacji": "[otwarte] ESA/ATG/LSA, scenariusz warsztatowy „Wskaźniki roślinności” (PDF otwarty, tekst wyodrębniony): „znormalizowanego różnicowego wskaźnika wegetacji NDVI”; „najczęściej wykorzystywanym wskaźnikiem wegetacji”; w tym samym dokumencie: „inne wskaźniki roślinności”, tytuł „WSKAŹNIKI ROŚLINNOŚCI”: https://sat4envi.imgw.pl/elearning/pluginfile.php/2374/mod_resource/content/1/MD_2_2_%5BOZ_2%5D%20WSKA%C5%B9NIKI%20RO%C5%9ALINNO%C5%9ACI.pdf",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "raster calculator (virtual) i pokrewne",
+   "Propozycja 11.2026 (literatura)": "Kalkulator rastrów (wirtualny)",
+   "Zmiana pod Transifex (12.2026)": "Kalkulator rastra; Kalkulator rastra (wirtualny)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "Kalkulator rastrów (wirtualny)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Zależy od decyzji w poz. 2. Niezależnie od niej poprawka „Kalkulator rastra (wirtualny)” zamiast „rastra wirtualnego” jest sensowna, bo wirtualny jest wynik, a nie raster wejściowy. Brak źródła fachowego.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "cluster / clustering",
+   "Propozycja 11.2026 (literatura)": "grupowanie (clustering); skupienie lub klaster (cluster)",
+   "Zmiana pod Transifex (12.2026)": "klaster (cluster); grupowanie (clustering – czynność/metoda)",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "grupowanie (clustering); skupienie lub klaster (cluster)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Nowa forma zawęża starą („skupienie lub klaster”) do „klaster” dla wyniku i „grupowanie” dla czynności; spójna z praktyką i terminologią ML (Sobolewski; Google PL „grupowanie k-średnich”). Uwaga: w polskiej statystyce klasyczny jest też „analiza skupień”, więc „skupienie” nie jest błędne. Źródeł w tej sesji nie otwierano.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Sobolewski i in., „Grupowanie metodą k-średnich z warunkiem spójności” (2017) – z poprzedniej analizy, nie otwarto: https://dlibra.kdm.wcss.pl//Content/37258/PDF/Sobolewski_Grupowanie_Metoda_K_Srednich_z_Warunkiem_Spojnosci_2017.pdf",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "speed over ground",
+   "Propozycja 11.2026 (literatura)": "prędkość względem ziemi (SOG)",
+   "Zmiana pod Transifex (12.2026)": "prędkość względem Ziemi (SOG)",
+   "Rekomendacja weryfikacji": "przywrócić starą",
+   "Propozycja w glosariuszu teraz": "prędkość względem ziemi (SOG); w kontekście morskim także „prędkość nad dnem”",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Zmiana to wielka litera. „Ground” oznacza podłoże, nie planetę, więc pisownia małą literą jest poprawna (jak w lotnictwie „prędkość względem ziemi”); wielka „Ziemia” to planeta. W nawigacji morskiej polskie instrukcje używają „prędkość nad dnem” (SOG; zdanie VTG „kurs i prędkość nad dnem”), ale to instrukcje urządzeń, nie norma.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Instrukcja Garmin PL (wynik wyszukiwania): „prędkość nad dnem” z anteny GPS; VTG „Kurs i prędkość nad dnem” – nie otwarto, źródło wtórne: https://www8.garmin.com/manuals/webhelp/gpsmap1002-1202/PL-PL/GUID-D630B50E-A051-4084-8B3F-5D01A81F2335.html",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "font / font family",
+   "Propozycja 11.2026 (literatura)": "czcionka; font family = krój pisma (rodzina czcionek); font style = odmiana (styl czcionki)",
+   "Zmiana pod Transifex (12.2026)": "czcionka; font family = rodzina czcionek; font style = styl czcionki (lub odmiana)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "czcionka; font family = krój pisma (rodzina czcionek); font style = odmiana (styl czcionki)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Głażewski i in. (2015) używają „krój pisma” (z wcześniejszej analizy), a „krój pisma” = typeface, czyli font family; „rodzina czcionek” jest jednak dosłowne i spójne z „czcionka”. Obie formy mają oparcie, więc proponuję zachować jedną jako główną i drugą w nawiasie.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Głażewski i in., „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015: „krój pisma” – z poprzedniej analizy, nie otwarto ponownie: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "geospatial PDF / GeoPDF (georeferenced PDF)",
+   "Propozycja 11.2026 (literatura)": "PDF z georeferencją (Geospatial PDF)",
+   "Zmiana pod Transifex (12.2026)": "geoprzestrzenny PDF (PDF z georeferencją)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "PDF z georeferencją (Geospatial PDF)",
+   "Pewność": "niska",
+   "Uzasadnienie": "Nie znalazłem utrwalonego polskiego terminu (wyniki wyszukiwania dają tylko nazwy angielskie; strona Adobe PL zwróciła 403). „GeoPDF” to znak towarowy TerraGo, więc nazwa ogólna to Geospatial PDF. Dopisek angielski w nawiasie wskazany w obu wariantach.",
+   "Źródła weryfikacji": "[tylko wyniki wyszukiwania] Wikipedia EN, GeoPDF/Geospatial PDF (wynik wyszukiwania): GeoPDF – znak towarowy TerraGo, nie otwarto: https://en.wikipedia.org/wiki/GeoPDF",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "label candidates",
+   "Propozycja 11.2026 (literatura)": "pozycje kandydujące",
+   "Zmiana pod Transifex (12.2026)": "propozycje etykiet (pozycje kandydujące)",
+   "Rekomendacja weryfikacji": "do decyzji grupy",
+   "Propozycja w glosariuszu teraz": "pozycje kandydujące",
+   "Pewność": "niska",
+   "Uzasadnienie": "Brak źródła fachowego. Nowa forma zachowuje starą w nawiasie, a „propozycje etykiet” odpowiadają dominującej praktyce, ale „pozycje kandydujące” jest dokładniejsze (chodzi o położenia etykiety). Do ujednolicenia także komunikaty z „kandydatami”.",
+   "Źródła weryfikacji": "",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "datum transformation",
+   "Propozycja 11.2026 (literatura)": "transformacja między układami odniesienia",
+   "Zmiana pod Transifex (12.2026)": "transformacja współrzędnych (w oknach wyboru transformacji); transformacja między układami odniesienia (w opisach)",
+   "Rekomendacja weryfikacji": "przyjąć nową",
+   "Propozycja w glosariuszu teraz": "transformacja współrzędnych (w oknach wyboru transformacji); transformacja między układami odniesienia (w opisach)",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Rozporządzenie o PSOP używa sformułowania „transformacja współrzędnych” (§ 15 ust. 5, § 24 ust. 2), co uzasadnia je w oknach wyboru operacji na współrzędnych. W opisach datum transformation zachowujemy „transformacja między układami odniesienia” (datum = układ odniesienia), by nie zatrzeć różnicy względem transformacji CRS.",
+   "Źródła weryfikacji": "[otwarte] Rozp. RM z 15.10.2012 w sprawie PSOP (Dz.U. 2012 poz. 1247), otwarte: § 15 ust. 5 „nie stosuje się transformacji współrzędnych między tymi systemami a układami odniesienia, o których mowa w § 3 ust. 1 pkt 1”; § 24 ust. 2 „wykonanie przeliczeń lub transformacji współrzędnych i wysokości”: https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+   "Decyzja grupy": ""
+  },
+  {
+   "Termin EN": "GCP / ground control point",
+   "Propozycja 11.2026 (literatura)": "punkt dostosowania (GCP)",
+   "Zmiana pod Transifex (12.2026)": "punkt kontrolny (GCP)",
+   "Rekomendacja weryfikacji": "przywrócić starą",
+   "Propozycja w glosariuszu teraz": "punkt dostosowania (GCP); punkt kontrolny (check point) – tylko dla punktów do kontroli",
+   "Pewność": "średnia",
+   "Uzasadnienie": "Polskie przepisy i literatura geodezyjna nazywają punkty służące do wyznaczenia transformacji „punktami dostosowania” (rozp. MSWiA z 9.11.2011, § 49 ust. 2: „Punktami dostosowania mogą być jednoznacznie identyfikowane na mapie punkty”; Beluch, Janicka), a „punkt kontrolny” oznacza zwykle punkt do kontroli dokładności. Rozporządzenie z 2011 uchylono w 2020, nie sprawdziłem następcy. Lorek używa obu nazw.",
+   "Źródła weryfikacji": "[otwarte] Rozp. MSWiA z 9.11.2011 (Dz.U. 2011 nr 263 poz. 1572), § 49 ust. 2, kalibracja rastrów: „Punktami dostosowania mogą być jednoznacznie identyfikowane na mapie punkty:” (strona arslege otwarta; akt uchylony z 22.08.2020): https://arslege.pl/kalibracja-rastrow-map-analogowych/k1176/a75094/\n[tylko wyniki wyszukiwania] Beluch, transformacja Helmerta – „punkty dostosowania” (znane z fragmentów wyników wyszukiwania, nie otwarto): https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-AGH8-0004-0008/c/Beluch.pdf\n[tylko wyniki wyszukiwania] Lorek 2017, UAM – używa „punkty kontrolne (GCP)” i „punkty dostosowania” (z poprzedniej analizy): https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf",
+   "Decyzja grupy": ""
+  }
+ ]
+}

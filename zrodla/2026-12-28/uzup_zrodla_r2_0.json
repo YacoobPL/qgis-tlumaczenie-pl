@@ -1,0 +1,463 @@
+[
+ {
+  "en": "cost distance / cumulative cost raster",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Odległość kosztowa – skumulowany koszt przemieszczenia od źródeł do każdej komórki po rastrze kosztów (oporu); raster skumulowanego kosztu – wynik takiej analizy.",
+  "propozycja_pl": "odległość kosztowa; raster skumulowanego kosztu",
+  "alternatywy": "powierzchnia skumulowanego kosztu, raster kosztów (cost raster), mapa alokacji kosztowej",
+  "obecnie_w_qgis": "„Cumulative cost” → „Koszt skumulowany”, „Maximum cumulative cost” → „Maksymalny koszt skumulowany”, „Cost allocation map” → „Mapa alokacji kosztowej”, „Least cost path” → „Ścieżka najmniejszego kosztu”, „Travel cost” → „Koszt podróży”; opisy r.walk: „skumulowany koszt”. Spójnie „skumulowany”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Praktyka QGIS: „koszt skumulowany”, „mapa alokacji kosztowej” – zgodne z propozycją. „Skumulowany” (nie „akumulowany”) – spójne z „cumulative”. Cost raster = raster kosztów (oporu, tarcia – friction); least cost path = ścieżka najmniejszego kosztu; cost allocation = alokacja kosztowa (obecnie w QGIS) lub przydział kosztowy. Brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Wyniki wyszukiwania pochodziły niemal wyłącznie z dokumentacji Esri (pominięte zgodnie z zakazem); jedyny polski artykuł naukowy (Przegląd Geograficzny 2019, dostępność rolnicza Beskidów) nie otworzył się, więc nie mogę go przytoczyć. Brak potwierdzenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Typ danych rastra – sposób zapisu wartości piksela (liczba bitów, ze znakiem/bez znaku, całkowity/zmiennoprzecinkowy).",
+  "propozycja_pl": "typ danych",
+  "alternatywy": "Byte – 8-bitowa liczba całkowita bez znaku, Int16 – 16-bitowa liczba całkowita ze znakiem, UInt16 – 16-bitowa liczba całkowita bez znaku, Float32 – 32-bitowa liczba zmiennoprzecinkowa",
+  "obecnie_w_qgis": "„Data type” → „typ danych” (ok. 27×, w tym „Wynikowy typ danych”); opisy: „Byte - ośmiobitowa liczba całkowita bez znaku”; nazwy typów (Byte, Int16, Float32) bez tłumaczenia. Spójnie.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "Nazw typów (Byte, Int16, Float32…) nie tłumaczyć – to identyfikatory GDAL. Opisy: zapis cyfrowy krótszy i czytelniejszy („32-bitowa liczba zmiennoprzecinkowa”); poprawić brak rzeczownika w Float32/Float64; typy zespolone: „CInt16 – 16-bitowa liczba całkowita zespolona”. Nie tłumaczyć „Byte” jako „bajt” w liście typów.",
+  "pierwsza_tura": {
+   "typ": "termin ogólnoinformatyczny",
+   "uzasadnienie": "Skrypt mówi o zapisie 8-bitowym/11-bitowym, ale nie używa terminu „typ danych rastra”; polskiej dokumentacji GDAL nie znaleziono. Zapis cyfrowy („8-bitowy”) jest zgodny z uwagami, lecz „typ danych” nie został potwierdzony dla rastrów.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Dane satelitarne najczęściej rejestrowane są w postaci 8-bitowej.”",
+     "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ]
+  }
+ },
+ {
+  "en": "extract by mask / clip raster by mask layer / mask layer",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Wycięcie rastra (lub wektora) do obszaru wyznaczonego przez warstwę maski (poligony); maska – warstwa ograniczająca obszar przetwarzania lub wyświetlania.",
+  "propozycja_pl": "Przytnij raster do warstwy maski; maska; warstwa maski",
+  "alternatywy": "Przytnij raster do maski",
+  "obecnie_w_qgis": "„Clip raster by mask layer” → „Przytnij raster do maski”, „Clip vector by mask layer” → „Przytnij wektor do maski”, „Mask layer” → „Warstwa maski” (3×), „Mask” → „Maska”/„maska”. BŁĄD: „Label mask” → „Warstwa etykiet” (2×); „Raster extraction” → „Raster — przetwarzanie” (2×).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Spójne z glosariuszem clip = Przytnij. Grupa algorytmów „Raster extraction” → „Raster — wyodrębnianie” (lub „wycinanie”), nie „przetwarzanie”. „Extract” w ogólności → „Wyodrębnij”. Poprawić „Maska etykiet”. Brak źródła po usunięciu źródeł komercyjnych – termin wynika z praktyki QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znalazłem otwartego źródła akademickiego z terminami „maska / warstwa maski” w tym sensie; znane mi wyniki to kursy QGIS powtarzające interfejs, które nie liczą się jako potwierdzenie.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Wyniki wyszukiwania: materiały szkoleniowe QGIS (Polsa, ekoportal.gov.pl) – tylko lista wyników, nieotwarte, opisują interfejs QGIS „Przytnij raster do maski”",
+     "url": "https://www.ekoportal.gov.pl/fileadmin/user_upload/Analizy_przestrzenne_w_QGIS.pdf",
+     "otwarte": false,
+     "rodzaj": "kurs QGIS (powtarza interfejs)"
+    }
+   ]
+  }
+ },
+ {
+  "en": "least cost path",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Ścieżka o najmniejszym skumulowanym koszcie przejścia między źródłem a celem na rastrze kosztów.",
+  "propozycja_pl": "ścieżka najmniejszego kosztu",
+  "alternatywy": "ścieżka optymalna",
+  "obecnie_w_qgis": "„Least cost path” → „Ścieżka najmniejszego kosztu” (1×) oraz „ścieżkę najmniejszego kosztu” w opisach GRASS.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Hasło pokrewne do cost distance; praktyka QGIS zgodna z propozycją, ale brak źródła po usunięciu źródeł komercyjnych (nie znalazłem otwartego polskiego źródła).",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znalazłem otwartego polskiego źródła niekomercyjnego (wyniki to dokumentacja Esri, pominięta).",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "merge (rasters)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Scalenie wielu rastrów w jeden plik (GDAL merge / gdal_merge), z ewentualnym ułożeniem jako kanały.",
+  "propozycja_pl": "scal; scalanie rastrów",
+  "alternatywy": "połącz; łączenie rastrów",
+  "obecnie_w_qgis": "„Merge raster layers” → „Złączanie warstw rastrowych” (1×); „Merge” (GDAL, chmura punktów) → „Połącz” (3×); w całym pliku „merge” = „Połącz” (ok. 20×), „Złącz” (ok. 8×), „Scal-” (ok. 3×). Niespójnie.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "„Złączanie” odpada – join = złączenie. Dominująca praktyka QGIS to „Połącz” (merge features = Połącz obiekty); „Scal” lepiej odróżnia operację na rastrach/plikach od edycji obiektów, ale odbiega od praktyki. Do decyzji grupy; w każdym razie nie „Złącz” i nie „Złączanie”.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Źródło opisuje scalanie obrazów jako „łączenie” w „mozaikowaniu”, ale nie rozstrzyga między „scal” a „połącz” dla operacji merge na plikach rastrowych. Brak jednoznacznego potwierdzenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”",
+     "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+     "otwarte": true,
+     "rodzaj": "artykuł naukowy"
+    }
+   ]
+  }
+ },
+ {
+  "en": "min / max",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Wartości minimalna i maksymalna (granice rozciągnięcia lub zakresu).",
+  "propozycja_pl": "min./maks.",
+  "alternatywy": "minimum/maksimum, wartość minimalna i maksymalna",
+  "obecnie_w_qgis": "„Min”/„Max” → „Min”/„Max” (12×), „min”, „max (maksimum)”, „Maks.”, „Min.”, „Maksimum”; skróty z kropką („min./maks.”) tylko w ok. 32 z 150 tekstów; w pełnych nazwach „Minimalny/Maksymalny” (większość). Niespójnie.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "ustalone",
+  "uwagi": "Polskie skróty: „min.” i „maks.” (z kropką; „max” to skrót łaciński/angielski). Tam, gdzie jest miejsce, pisać pełne „minimum/maksimum”.",
+  "pierwsza_tura": {
+   "typ": "termin ogólnoinformatyczny",
+   "uzasadnienie": "Nie szukałem źródła dla zapisu skrótów; brak potwierdzenia w otwartych źródłach (polskie skróty „min.” i „maks.” wynikają z ogólnych zasad ortografii).",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "raster attribute table (RAT)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Tabela przypisana do kanału rastra, opisująca wartości (klasy) pikseli atrybutami, np. nazwą klasy, kolorem.",
+  "propozycja_pl": "tabela atrybutów rastra",
+  "alternatywy": "RAT",
+  "obecnie_w_qgis": "„Raster attribute table” → „tabela atrybutów rastra” (ok. 40× – spójnie; „Tabele atrybutów rastrów”).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "Spójne z hasłem attribute table = tabela atrybutów. Nie skracać do „tabela rastra”. W komunikatach poprawić odmianę i „ramp” → „skala barw”.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znalazłem polskiego źródła fachowego używającego „tabela atrybutów rastra”; wyniki o RAT to dokumentacja GDAL po angielsku lub dokumentacja komercyjna. Skrypt UJK stwierdza jedynie, że klasyczne modele rastrowe nie mają tabeli atrybutów.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "UJK, Systemy Informacji Geograficznej, laboratorium 2 (otwarte; wspomina tylko, że modele rastrowe nie mają tabeli atrybutów), url poniżej",
+     "url": "https://zhig.ujk.edu.pl/sig/SIG_lab2.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ]
+  }
+ },
+ {
+  "en": "raster calculator (virtual) i pokrewne",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Kalkulator rastrów; wariant „virtual” tworzy wynik jako warstwę wirtualną (bez zapisu pliku).",
+  "propozycja_pl": "Kalkulator rastrów (wirtualny)",
+  "alternatywy": "Kalkulator rastrów; praktyka Transifex: Kalkulator rastra; Kalkulator rastra (wirtualny)",
+  "obecnie_w_qgis": "„Raster calculator” → „Kalkulator rastra” (8×), „Raster Calculator Expression” → „Wyrażenie kalkulatora rastra”, „Raster calculator (virtual)” → „Kalkulator rastra wirtualnego” (1×). Spójnie „Kalkulator rastra”.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "Propozycja zmieniona na zgodną z praktyką: „Kalkulator rastra” jest spójną nazwą w całym QGIS. „Kalkulator rastra wirtualnego” to błąd sensu: wirtualny jest wynik, nie raster wejściowy – poprawić na „Kalkulator rastra (wirtualny)”. WERYFIKACJA 12.2026: Zależy od decyzji w poz. 2. Niezależnie od niej poprawka „Kalkulator rastra (wirtualny)” zamiast „rastra wirtualnego” jest sensowna, bo wirtualny jest wynik, a nie raster wejściowy. Brak źródła fachowego.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „kalkulator rastrów / rastra” ani dla wariantu wirtualnego; to nazwa narzędzia, nie termin literatury.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "roughness",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Szorstkość terenu (GDAL): największa różnica wysokości między komórką centralną a jej 8 sąsiadami.",
+  "propozycja_pl": "szorstkość",
+  "alternatywy": "chropowatość, szorstkość terenu",
+  "obecnie_w_qgis": "„Roughness” → „Szorstkość” (2×), „Roughness texture” → „Tekstura szorstkości”, „Clear coat roughness” → „Szorstkość powłoki bezbarwnej” (3D/PBR też „szorstkość”).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "„Szorstkość” jest stosowana w polskiej geomorfometrii (np. „szorstkość terenu”), „chropowatość” częściej w odniesieniu do powierzchni materiałów. Odróżnić od TRI (glosariusz: wskaźnik urozmaicenia terenu). W materiałach 3D (PBR) roughness → „chropowatość” (jak w programach 3D) – rozważyć różne tłumaczenia dla dwóch kontekstów. Brak twardego źródła PL. W nowym pliku PBR również „szorstkość” – jeden termin spójnie, kolizja z „chropowatością” nieistotna.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie otworzyłem żadnego źródła z „szorstkością terenu” jako wskaźnikiem; w wynikach wyszukiwania literatura PL używa zarówno „szorstkość”, jak i „chropowatość”. Podręcznik Urbańskiego używa „mapa szorstkości” tylko w innym znaczeniu (powierzchnia kosztów).",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "AGH, materiały dydaktyczne T. Pirowskiego (laboratorium ILWIS, opis z wyszukiwarki: indeks chropowatości terenu / szorstkość); strona zwróciła 403 przy pobieraniu",
+     "url": "https://fotogrametria.agh.edu.pl/~tpirowsk/Zaaw_zast_GIS_GIFT/laboratoria/Temat_12_Pokrywa_sniezna/12_ILWIS_Pokr_sniezna_op_sasiedztwa.pdf",
+     "otwarte": false,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ]
+  }
+ },
+ {
+  "en": "sieve",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Filtr sitowy (GDAL sieve): usuwa skupiska pikseli mniejsze od progu, zastępując je wartością największego sąsiedniego obszaru; stosowany po klasyfikacji.",
+  "propozycja_pl": "Filtr sitowy",
+  "alternatywy": "Przesiej (usuń małe obszary), Usuń małe skupiska pikseli",
+  "obecnie_w_qgis": "„Sieve” → „Generalizuj raster” (1×), „Sieved” → „Zgenerowalizowany raster” (literówka).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "„Generalizuj” jest za szerokie i koliduje z hasłem generalization. „Filtr sitowy” to kalka, ale przejrzysta; wynik: „Raster po filtracji sitowej”. Poprawić literówkę „Zgenerowalizowany” niezależnie od decyzji.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła dla „filtr sitowy” ani innego tłumaczenia GDAL sieve; literatura mówi ogólnie o filtrach (np. filtr mediany, filtr modalny) i generalizacji.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "translate (convert format)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Algorytm GDAL gdal_translate: konwersja rastra do innego formatu, z opcjonalnym wycięciem, zmianą typu danych, skalowaniem.",
+  "propozycja_pl": "Konwertuj format",
+  "alternatywy": "Konwersja formatu (translate)",
+  "obecnie_w_qgis": "„Convert format” → „Konwertuj format” (1×); „Translate” (geometria) → „Przesuń” (3×), „translate” (słowa kluczowe, nieprzetłumaczone).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "Nie tłumaczyć dosłownie („przetłumacz”). Dwa różne znaczenia „translate”: gdal_translate = konwersja formatu; translate geometry = przesunięcie (translacja). Słowa kluczowe (pdal,…,translate) zostawić po angielsku.",
+  "pierwsza_tura": {
+   "typ": "termin ogólnoinformatyczny",
+   "uzasadnienie": "Nie szukałem źródła poza ogólnym wyszukiwaniem; nie znaleziono polskiego źródła dla „Konwertuj format” jako nazwy gdal_translate.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "virtual raster (VRT)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Plik XML (format GDAL VRT) opisujący raster złożony z innych plików lub przekształceń, bez kopiowania danych.",
+  "propozycja_pl": "raster wirtualny (VRT)",
+  "alternatywy": "wirtualny raster",
+  "obecnie_w_qgis": "„Build virtual raster” → „Twórz wirtualny raster”, „Create VRT” → „Twórz VRT”, „virtual raster layer” → „wirtualnej warstwy rastrowej”; „VRT - Virtual Datasource” bez tłumaczenia. Szyk „wirtualny raster”.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "ustalone",
+  "uwagi": "Oba szyki są poprawne; w nazwach terminów szyk „rzeczownik + przymiotnik” (raster wirtualny, jak „pole wirtualne”, „warstwa wirtualna”) jest spójniejszy. Algorytm: „Utwórz raster wirtualny” (forma dokonana, nie „Twórz” – ujednolicić). „Virtual Datasource” → „wirtualne źródło danych”.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „raster wirtualny” ani „wirtualny raster”; znalezione strony o VRT to dokumentacja GDAL po angielsku.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "warp (reproject)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Przekształcenie geometryczne rastra (gdalwarp): zmiana układu współrzędnych, rektyfikacja, zmiana rozdzielczości z przepróbkowaniem.",
+  "propozycja_pl": "Zmień układ współrzędnych (warp)",
+  "alternatywy": "Przelicz do innego układu współrzędnych, przekształcenie geometryczne rastra (warping)",
+  "obecnie_w_qgis": "„Warp (reproject)” → „Zmień odwzorowanie” (1×); „Use multithreaded warping implementation” → „Reprojekcja wielowątkowa” (2×); „Warping %1” → „Przekształcanie %1” (2×); „Error occurred while warping image” → „…podczas przekształcania obrazu”.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Glosariusz: reproject = zmiana układu współrzędnych; projection = odwzorowanie. „Zmień odwzorowanie” jest nieścisłe i niespójne z glosariuszem; „reprojekcja” to kalka. Nazwę „warp” warto zostawić w nawiasie jako identyfikator GDAL.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Literatura nazywa przeliczenie rastra do nowej geometrii „rektyfikacją” lub „korekcją geometryczną”; nie potwierdza formy „Zmień układ współrzędnych (warp)” ani „warping”.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „należy przeprowadzić operację rektyfikacji”",
+     "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ]
+  }
+ },
+ {
+  "en": "densify",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Dodanie wierzchołków do geometrii (według liczby lub interwału).",
+  "propozycja_pl": "Zagęść (algorytm); zagęszczanie wierzchołków",
+  "alternatywy": "",
+  "obecnie_w_qgis": "Prawie bez tłumaczeń: identyfikatory „densify”, „densify_by_count”, „densify_by_distance” (ok. 7 w kluczach/funkcjach); opisy rzadko zawierają „zagęszczanie”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Nazwy funkcji wyrażeń zostawić bez tłumaczenia. Nazwa algorytmu „Zagęść” zgodna z konwencją trybu rozkazującego. „Wg interwału” można zastąpić „wg odległości”. Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „zagęszczanie wierzchołków”; operacja ma charakter nazwy algorytmu (otwarta decyzja o formie nazw algorytmów).",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "IDW (inverse distance weighting)",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Interpolacja ważona odwrotnością odległości.",
+  "propozycja_pl": "interpolacja IDW (metoda odwrotnych odległości)",
+  "alternatywy": "metoda średniej ważonej odległością, interpolacja ważona odwrotnością odległości",
+  "obecnie_w_qgis": "„IDW” zostawione w skrócie (ok. 11); opisowo: „Interpolacja (metoda odwrotnych odległości)” (7 form), „odwrotne odległości” (1).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Nowa praktyka „metoda odwrotnych odległości” jest zgodna z moją propozycją (wcześniejsze „średnia ważona odległością” gubiło odwrotność). Pełna forma: „ważenie odwrotnością odległości” – nie zweryfikowano w źródle online. Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie otworzono żadnego dokumentu z polską nazwą metody. Z wyników wyszukiwania wynika, że literatura używa m.in. „odwrotnej ważonej odległości”, co nie jest tożsame z propozycją „metoda odwrotnych odległości” – do sprawdzenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Biszof, AFKiT 30 (2018), s. 95–106 (wynik wyszukiwania; wzmianka o metodzie „odwrotnej ważonej odległości (IDW)”, dokument nieotwarty – yadda.icm.edu.pl 403)",
+     "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-ac264bbb-14d3-49ab-805a-c53b8b43461e/c/biszof_mozliwosci_afkit.2018_30.pdf",
+     "otwarte": false,
+     "rodzaj": "artykuł naukowy"
+    }
+   ]
+  }
+ },
+ {
+  "en": "reclassify",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Zastąpienie wartości komórek rastra nowymi według tabeli lub przedziałów.",
+  "propozycja_pl": "Reklasyfikuj (algorytm); reklasyfikacja",
+  "alternatywy": "przeklasyfikowanie",
+  "obecnie_w_qgis": "„Reklasyfikacja (wg tabeli / wg warstwy)”, „Reklasyfikuj” (ok. 11), „reklasyfikacji” (12), „przeklasyfikowania” (1), „reclassify” (2 identyfikatory).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Termin ugruntowany. Formy nazw algorytmów: w QGIS „Reklasyfikacja (wg tabeli)”, a proponowany tryb rozkazującego „Reklasyfikuj” – ujednolicić z konwencją Processing (tryb rozkazujący, np. „Przytnij”). Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Jedyne otwarte źródło to kurs QGIS, więc nie liczy się jako potwierdzenie. Forma nazwy algorytmu (rzeczownik/tryb rozkazujący) to otwarta decyzja.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "UJK, SIG lab. 10: „Dokonaj reklasyfikacji wygenerowanej w ćw. 2. mapy nachylenia” (instrukcja QGIS, powtarza nazwę narzędzia „Reklasyfikacja (wg tabeli)”)",
+     "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+     "otwarte": true,
+     "rodzaj": "kurs QGIS (powtarza interfejs)"
+    }
+   ]
+  }
+ },
+ {
+  "en": "ruggedness index (TRI)",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Wskaźnik zróżnicowania wysokości komórki względem sąsiadów (Riley i in. 1999).",
+  "propozycja_pl": "wskaźnik urozmaicenia terenu (TRI)",
+  "alternatywy": "indeks szorstkości, wskaźnik nierówności terenu",
+  "obecnie_w_qgis": "„Szorstkość” zarówno dla Roughness, jak i Ruggedness (6+); „Indeks szorstkości” (Ruggedness index, 1); TRI (1).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "Brak polskiego źródła. Kolizja potwierdzona: Roughness i Ruggedness tłumaczone tak samo, a w GDAL to różne wskaźniki. Proponuję rezerwować „szorstkość” dla roughness, a ruggedness → „urozmaicenie terenu”. Zostawić skrót TRI. Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła dla Terrain Ruggedness Index; anglojęzyczna publikacja Riley i in. 1999 potwierdza tylko definicję. Propozycja „urozmaicenie terenu” pozostaje niezweryfikowana.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "smooth",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Wygładzenie linii/poligonów przez dodanie wierzchołków (np. metoda Chaikina).",
+  "propozycja_pl": "Wygładź (algorytm); wygładzanie",
+  "alternatywy": "",
+  "obecnie_w_qgis": "Przeważnie nieprzetłumaczone w identyfikatorach („smooth”, „smoothing”); „Parametr wygładzania”, „Wygładź” (2 jako nazwa algorytmu), „wygładzanie”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Praktyka zgodna z propozycją. Nazwy funkcji wyrażeń zostawić. Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie otwarto dokumentu potwierdzającego „wygładzanie”; wynik wyszukiwania sugeruje użycie tego terminu w polskiej literaturze generalizacji, ale to za mało. Forma nazwy algorytmu – decyzja przekrojowa.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Cichociński P., Archiwum Fotogrametrii, Kartografii i Teledetekcji 11 (2001) (wynik wyszukiwania; wzmianka o „wygładzaniu” jako operatorze generalizacji, dokument nieotwarty – yadda 403)",
+     "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-e953ffbb-4bf8-43a6-a11c-5699cf4bcb35/c/arch_v11_2001_s4_67_cichicinski.pdf",
+     "otwarte": false,
+     "rodzaj": "artykuł naukowy"
+    }
+   ]
+  }
+ },
+ {
+  "en": "temporal",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Związany z czasem: wymiar czasowy warstw, kontroler czasu, właściwości czasowe.",
+  "propozycja_pl": "czasowy (przymiotnik); zakładka/sekcja: „Czas”",
+  "alternatywy": "czasowe, temporalny, Kontroler czasu; praktyka Transifex: czasowy (przymiotnik); zakładka/sekcja: „Czas”; Temporal Controller: „Sterowanie czasem”",
+  "obecnie_w_qgis": "Zmiana: Temporal Controller → „Sterowanie czasem” (3); karta „Czas” (3), „Czasowy/Czasowe/Czasowa” (ok. 45), „Właściwości czasu”; „czasoprzestrzenne”. Niespójnie.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "Brak źródła fachowego. Społeczność przyjęła „Sterowanie czasem” (panel) i „Właściwości czasu”; zmieniam propozycję na zgodną z praktyką. Unikać „temporalny”. Brak źródła zewnętrznego; opieram się na praktyce QGIS. WERYFIKACJA 12.2026: Nie znalazłem źródła fachowego dla „Temporal Controller”. „Sterowanie czasem” (nowa) i „Kontroler czasu” (stara uwaga) są obie zrozumiałe; część „czasowy / zakładka Czas” bez zmian w obu wersjach. Unikać „temporalny” – to jedyna pewna wskazówka.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie przeprowadzono szerszego wyszukiwania w literaturze; nie znaleziono źródła dla „Temporal Controller”. Hasło zawiera otwartą kwestię nazwy panelu.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "clump",
+  "kategoria": "Analizy i Processing",
+  "definicja": "Grupa sąsiadujących komórek o tej samej wartości (r.clump).",
+  "propozycja_pl": "skupisko",
+  "alternatywy": "skupienie, grupuj",
+  "obecnie_w_qgis": "„Skupiska” (2), „Skupienia” (2), „Grupuj także komórki…” (1), „clump” (2).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Mieszanie „skupisko/skupienie” i czasownika „grupuj”; ujednolicić na „skupisko” (nie mylić z „mapa skupień”, czyli klasteryzacją). Brak źródła.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła; r.clump to nazwa modułu GRASS. Nie szukano szerzej.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "map units",
+  "kategoria": "Układy odniesienia i georeferencja",
+  "definicja": "Jednostki, w których wyrażone są współrzędne układu współrzędnych mapy/projektu (np. metry, stopnie).",
+  "propozycja_pl": "jednostki mapy",
+  "alternatywy": "jednostki układu współrzędnych",
+  "obecnie_w_qgis": "Przeważnie „jednostki mapy” (54 z 66 tekstów); skrót „jedn. mapy” (7, w wąskich polach), np. „(jedn. mapy do kw.)”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "do decyzji",
+  "uwagi": "Termin poprawny; ujednolicić wielkość liter w etykietach ('Jednostki mapy'). Odróżniać od 'millimeters/points/pixels' (jednostki wydruku/ekranu). Brak źródła w arkuszu.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła fachowego używającego „jednostki mapy”; rozporządzenie PSOP podaje jednostki miary układów, ale bez tego terminu.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "north arrow",
+  "kategoria": "Układy odniesienia i georeferencja",
+  "definicja": "Element mapy wskazujący kierunek północy (geograficznej lub topograficznej).",
+  "propozycja_pl": "strzałka północy",
+  "alternatywy": "strzałka kierunku północy, znak kierunku północy, róża kierunków (gdy pełna róża)",
+  "obecnie_w_qgis": "Spójnie „strzałka północy” (13 z 13 tekstów).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Termin zrozumiały i rozpowszechniony; nie znaleziono normowego brzmienia. W kartografii mówi się też o 'oznaczeniu kierunku północy'. Krótka forma dobrze mieści się w UI. Brak źródła w arkuszu.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "W przeszukanych materiałach edukacyjnych ZPE nie znaleziono ani nazwy elementu mapy „strzałka północy”, ani normowego brzmienia.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "world file",
+  "kategoria": "Układy odniesienia i georeferencja",
+  "definicja": "Plik tekstowy z sześcioma parametrami georeferencji obrazu rastrowego (np. .jgw, .tfw).",
+  "propozycja_pl": "plik georeferencji (world file)",
+  "alternatywy": "plik wpasowania (world)",
+  "obecnie_w_qgis": "Mieszane: „plik wpasowania” (ok. 4), „plik wpasowania world”, „plik world file” (1), „plik wpasowania” także w komunikatach Georeferencera (ok. 12 tekstów).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "„Plik wpasowania” jest mylące (kojarzy się z wpasowaniem/ kalibracją rastra, a nie z plikiem georeferencji); lepiej ujednolicić nazwę z zachowaniem „world file” w nawiasie. Brak źródła po sprawdzeniu – do uzupełnienia.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Źródło potwierdza pojęcie „georeferencja”, lecz nie nazwę pliku (world file / plik georeferencji / plik wpasowania). Polskiego opisu formatu nie znaleziono (wyniki tylko po angielsku lub od komercyjnych dostawców – pominięte).",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "UJK, SIG laboratorium 4 (zhig.ujk.edu.pl/sig/SIG_lab4.pdf): „georeferencja jest jednym z ważniejszych etapów podczas gromadzenia danych (np. z zeskanowanych map rastrowych)”",
+     "url": "https://zhig.ujk.edu.pl/sig/SIG_lab4.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ]
+  }
+ }
+]

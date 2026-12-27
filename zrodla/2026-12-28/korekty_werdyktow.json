@@ -1,0 +1,6 @@
+[
+ {"en": "warp (reproject)", "werdykt": "potwierdza częściowo",
+  "powod": "Agent sam zaznaczył, że to tylko wskazówka: podręcznik nazywa przeliczenie rastra „rektyfikacją” i „transformacją do nowego odwzorowania”, co nie przeczy propozycji, a jedynie nie potwierdza jej dosłownie."},
+ {"en": "clump", "werdykt": "nie znaleziono", "zrodla_jako_pomocnicze": true,
+  "powod": "Forma „grupa komórek (region) / grupowanie” pochodzi z podręcznika opisującego funkcję interfejsu ArcGIS (Region Group), a źródeł opartych na interfejsie programów komercyjnych grupa nie uznaje."}
+]

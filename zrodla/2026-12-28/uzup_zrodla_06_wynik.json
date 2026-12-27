@@ -1,0 +1,290 @@
+[
+ {
+  "en": "anchor point",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Przeszukanie polskiej literatury kartograficznej i pomocy programów graficznych nie dało utrwalonego polskiego terminu na punkt zakotwiczenia etykiety. Wyniki dotyczyły tylko prac angielskich i czeskich."
+ },
+ {
+  "en": "around point / offset from point",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwy trybów rozmieszczania etykiet pochodzą z interfejsu QGIS. Polskie źródła otwarte nie opisują takich trybów."
+ },
+ {
+  "en": "attribute table item",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Element układu wydruku istnieje tylko w QGIS. „Tabela atrybutów” jako składnik nie została sprawdzona w otwartym źródle w tej turze."
+ },
+ {
+  "en": "background shape (label background)",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Opcja etykiet w QGIS. Nie znaleziono źródła fachowego dla „kształtu tła”."
+ },
+ {
+  "en": "data-defined override",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Mechanizm specyficzny dla QGIS. Brak polskiej literatury fachowej o „nadpisaniu definiowanym danymi”; kwestia przekrojowa data-defined pozostaje do decyzji grupy."
+ },
+ {
+  "en": "ellipse marker",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”",
+    "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu w QGIS. Materiał dydaktyczny potwierdza tylko ogólnie, że znaki punktowe to małe graficzne symbole, ale nie nazywa ich „znacznikami”."
+ },
+ {
+  "en": "export (as image / PDF / SVG)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Collabora Office (pochodna LibreOffice), pomoc w wersji polskiej, strona „Eksportuj jako PDF” (nagłówek strony: „Eksportuj jako PDF”)",
+    "url": "https://help.collaboraoffice.com/22.05/pl/text/shared/01/ref_pdf_export.html",
+    "otwarte": true,
+    "rodzaj": "wolne oprogramowanie"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska pomoc Collabora Office (pochodna LibreOffice) używa formy „Eksportuj jako PDF”, co potwierdza człon PDF. Nie sprawdzono w otwartym źródle form „Eksportuj jako obraz” i „Eksportuj jako SVG”."
+ },
+ {
+  "en": "font marker",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu w QGIS. Składniki („czcionka”, „znacznik”) nie zostały potwierdzone w otwartej literaturze fachowej."
+ },
+ {
+  "en": "free (angled) / horizontal (polygon label placement)",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Tryby rozmieszczania etykiet w poligonie to ustawienia QGIS, bez odpowiednika w przeszukanej literaturze."
+ },
+ {
+  "en": "geometry generator",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Funkcja istniejąca tylko w QGIS. Literatura fachowa jej nie zna."
+ },
+ {
+  "en": "geospatial PDF / GeoPDF (georeferenced PDF)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wyszukiwanie nie wskazało polskiego źródła używającego tego terminu; wyniki były angielskie (Wikipedia, Adobe), a strony Adobe nie były otwierane. Nie ma podstaw do potwierdzenia ani zaprzeczenia „PDF z georeferencją”."
+ },
+ {
+  "en": "HTML frame",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Element układu wydruku QGIS. Nie sprawdzono polskiego źródła dla „ramka HTML”."
+ },
+ {
+  "en": "interval (grid interval)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Rady Ministrów w sprawie państwowego systemu odniesień przestrzennych, § 17 (siatka kartograficzna i kilometrowa, rozdzielczość wg załącznika nr 4); znane z wyników wyszukiwania, nieotwarte",
+    "url": "https://lexlege.pl/rozporzadzenie-rady-ministrow-w-sprawie-panstwowego-systemu-odniesien-przestrzennych/paragraf-17/",
+    "otwarte": false,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty materiał dydaktyczny opisuje siatkę kartograficzną, ale nie podaje terminu na odstęp linii siatki. Rozporządzenie o PSOP (§ 17) mówi o rozdzielczości siatki kilometrowej, ale znane tylko z wyników wyszukiwania."
+ },
+ {
+  "en": "label candidates",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W polskich wynikach nie znaleziono terminu dla probnych położeń etykiety; literatura angielska mówi o „candidate positions”, a polskiego odpowiednika nie potwierdzono."
+ },
+ {
+  "en": "legend symbol",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Zintegrowana Platforma Edukacyjna, „Elementy mapy i siatki kartograficzne”: „dawniej określane jako legenda mapy; zawierają spis symboli występujących na mapie i informacje o jej wykonaniu”",
+    "url": "https://zpe.gov.pl/a/elementy-mapy-i-siatki-kartograficzne/DaANpfdsX",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   },
+   {
+    "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”",
+    "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Materiał dydaktyczny potwierdza człony: legenda zawiera „spis symboli występujących na mapie”. Sama fraza „symbol legendy” nie występuje w otwartym źródle."
+ },
+ {
+  "en": "marker line",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”",
+    "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu liniowego w QGIS. Materiał dydaktyczny potwierdza jedynie odrębne pojęcia znaków punktowych i liniowych."
+ },
+ {
+  "en": "obstacle",
+  "typ": "termin własny QGIS",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Pojęcie przeszkody dla etykiet występuje w opisach algorytmów (po angielsku), lecz polskiej literatury fachowej nie znaleziono."
+ },
+ {
+  "en": "picture item",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Element układu wydruku QGIS. Nie znaleziono źródła dla „obraz” w tym znaczeniu."
+ },
+ {
+  "en": "priority (label priority)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego o priorytecie etykiet; ogólne użycie „priorytet” jest oczywiste, ale nie udokumentowane w tej turze."
+ },
+ {
+  "en": "raster image marker",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu w QGIS. Brak źródła fachowego."
+ },
+ {
+  "en": "shapeburst fill",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”",
+    "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa wypełnienia istniejąca tylko w QGIS. Nie znaleziono w otwartych polskich źródłach ani „rozbłysku”, ani opisowego odpowiednika; składnik „wypełnienie” nie był sprawdzany w otwartej literaturze (powierzchniowy znak kartograficzny opisuje materiał ZPE)."
+ },
+ {
+  "en": "simple marker",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu w QGIS. Brak literatury fachowej."
+ },
+ {
+  "en": "SVG marker",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu warstwy symbolu w QGIS; SVG jest skrótem formatu i nie jest tłumaczony."
+ },
+ {
+  "en": "text format",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wyszukiwanie w polskiej pomocy Microsoft dało tylko wyniki o „formatowaniu” tekstu; strony nie były otwierane, więc nie rozstrzygają między „formatem” a „formatowaniem tekstu”."
+ }
+]

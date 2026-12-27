@@ -1,0 +1,459 @@
+[
+ {
+  "en": "cell size / resolution",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "wielkość piksela / wielkość komórki; rozdzielczość przestrzenna",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „stosuje się kod komórki, który zawiera wielkość komórki”",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   },
+   {
+    "opis": "Artykuł w czasopiśmie PAN o wykorzystaniu danych teledetekcyjnych (czasopisma.pan.pl/Content/82752): „najmniejszą wielkością zobrazowanej powierzchni, czyli wielkością piksela”",
+    "url": "https://czasopisma.pan.pl/Content/82752",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Osińska-Skotak K., preskrypt „Przetwarzanie i interpretacja zdjęć satelitarnych”, UJK: „wielkość obrazu, format zapisu, wielkość piksela”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Literatura używa „wielkość piksela/komórki” oraz „rozdzielczość przestrzenna” (= wielkość piksela). Dokładnej formy „rozmiar komórki” nie znaleziono; różnica rozmiar/wielkość jest synonimiczna, decyzja po stronie grupy."
+ },
+ {
+  "en": "convex hull",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Wykład „Geometria obliczeniowa, Wykład 1” (MIMUW, duch.mimuw.edu.pl/~kowaluk): „Otoczka wypukla jest wyznaczona jednoznacznie.” (uwaga: warstwa tekstowa PDF nie zawiera polskich znaków; definicja w wykładzie: najmniejszy wielokąt wypukły zawierający zbiór S)",
+    "url": "https://duch.mimuw.edu.pl/~kowaluk/GEO/wyklad01-25.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin „otoczka wypukła” jest w polskiej geometrii obliczeniowej standardowy; źródło jest akademickie, spoza GIS. Ryzyko kolizji ze słowem „otoczka” (uwagi) nie jest rozstrzygane przez literaturę."
+ },
+ {
+  "en": "densify",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „zagęszczanie wierzchołków”; operacja ma charakter nazwy algorytmu (otwarta decyzja o formie nazw algorytmów)."
+ },
+ {
+  "en": "generalization",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "ZPE, „Generalizacja kartograficzna”: „Proces wyboru i uogólnienia przedstawianych zjawisk na mapie nazywamy generalizacją kartograficzną lub inaczej uogólnieniem mapy”",
+    "url": "https://zpe.gov.pl/a/przeczytaj/DNsS2b5dt",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Cybulski P., Badania Fizjograficzne R. IX A, 2018, s. 35–44 (UAM): „PORÓWNANIE WYNIKÓW ZASTOSOWANIA ALGORYTMÓW GENERALIZACJI KARTOGRAFICZNEJ DO UPROSZCZENIA LINII BRZEGOWEJ WYBRANYCH WÓD POWIERZCHNIOWYCH Z BAZY BDOT10K”",
+    "url": "https://pressto.amu.edu.pl/index.php/bfg/article/download/24444/22663/50257",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Chrobak T. (AGH), „Rola minimalnych wymiarów rysunku w generalizacji obiektów georeferencyjnych baz danych przestrzennych”, Polish Cartographical Review: „Rola minimalnych wymiarów rysunku w generalizacji obiektów georeferencyjnych baz danych przestrzennych”",
+    "url": "https://journals.pan.pl//Content/105915/PDF/art4.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Trzy otwarte źródła używają „generalizacja”; „uogólnienie” występuje jako synonim (ZPE)."
+ },
+ {
+  "en": "IDW (inverse distance weighting)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Biszof, AFKiT 30 (2018), s. 95–106 (wynik wyszukiwania; wzmianka o metodzie „odwrotnej ważonej odległości (IDW)”, dokument nieotwarty – yadda.icm.edu.pl 403)",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-ac264bbb-14d3-49ab-805a-c53b8b43461e/c/biszof_mozliwosci_afkit.2018_30.pdf",
+    "otwarte": false,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie otworzono żadnego dokumentu z polską nazwą metody. Z wyników wyszukiwania wynika, że literatura używa m.in. „odwrotnej ważonej odległości”, co nie jest tożsame z propozycją „metoda odwrotnych odległości” – do sprawdzenia."
+ },
+ {
+  "en": "Lanczos",
+  "typ": "nazwa własna lub skrót",
+  "werdykt": "nie wymaga źródła",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa metody od nazwiska (filtr Lanczosa); nie wymaga źródła. Hasło wiąże się z decyzją o zapożyczeniu „resampling/przepróbkowanie”; nie szukano polskiego opisu."
+ },
+ {
+  "en": "model / Graphical Modeler / Model Designer",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa okna/narzędzia istnieje w QGIS; nie szukano w literaturze fachowej (nazwa komercyjnego odpowiednika pominięta zgodnie z zakazem). Składnik „model” jest oczywisty; sporna jest nazwa „Edytor/Projektant modeli”."
+ },
+ {
+  "en": "raster calculator / map algebra",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "algebra map",
+  "zrodla": [
+   {
+    "opis": "UJK, Systemy informacji geograficznej, laboratorium 9/10 (zhig.ujk.edu.pl/sig/SIG_lab10.pdf): „Algebra map (ang. Map algebra) jest algebrą opartą na zbiorach danych, która służy do manipulowania danymi geograficznymi.”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Pojęcie „algebra map” potwierdzone; nazwy narzędzia „Kalkulator rastra/rastrów” nie znaleziono (otwarta decyzja przekrojowa rastra/rastrów)."
+ },
+ {
+  "en": "reclassify",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "UJK, SIG lab. 10: „Dokonaj reklasyfikacji wygenerowanej w ćw. 2. mapy nachylenia” (instrukcja QGIS, powtarza nazwę narzędzia „Reklasyfikacja (wg tabeli)”)",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+    "otwarte": true,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne otwarte źródło to kurs QGIS, więc nie liczy się jako potwierdzenie. Forma nazwy algorytmu (rzeczownik/tryb rozkazujący) to otwarta decyzja."
+ },
+ {
+  "en": "ruggedness index (TRI)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła dla Terrain Ruggedness Index; anglojęzyczna publikacja Riley i in. 1999 potwierdza tylko definicję. Propozycja „urozmaicenie terenu” pozostaje niezweryfikowana."
+ },
+ {
+  "en": "simplify",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "upraszczanie (linii)",
+  "zrodla": [
+   {
+    "opis": "Cybulski P., Badania Fizjograficzne R. IX A, 2018: „Algorytmem generalizacji, używając którego, otrzymuje się najlepsze wyniki w przypadku upraszczania linii brzegowej w skalach 1 : 50 000 oraz 1 : 100 000, jest algorytm Zhou–Jonesa.”",
+    "url": "https://pressto.amu.edu.pl/index.php/bfg/article/download/24444/22663/50257",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Rzeczownik „upraszczanie linii” potwierdzony w literaturze kartograficznej; forma nazwy algorytmu („Uprość”) jest otwartą decyzją przekrojową."
+ },
+ {
+  "en": "smooth",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Cichociński P., Archiwum Fotogrametrii, Kartografii i Teledetekcji 11 (2001) (wynik wyszukiwania; wzmianka o „wygładzaniu” jako operatorze generalizacji, dokument nieotwarty – yadda 403)",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-e953ffbb-4bf8-43a6-a11c-5699cf4bcb35/c/arch_v11_2001_s4_67_cichicinski.pdf",
+    "otwarte": false,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie otwarto dokumentu potwierdzającego „wygładzanie”; wynik wyszukiwania sugeruje użycie tego terminu w polskiej literaturze generalizacji, ale to za mało. Forma nazwy algorytmu – decyzja przekrojowa."
+ },
+ {
+  "en": "temporal",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie przeprowadzono szerszego wyszukiwania w literaturze; nie znaleziono źródła dla „Temporal Controller”. Hasło zawiera otwartą kwestię nazwy panelu."
+ },
+ {
+  "en": "TIN (triangulated irregular network)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "TIN – model w postaci nieregularnej siatki trójkątów",
+  "zrodla": [
+   {
+    "opis": "geoportal.gov.pl (GUGiK), „Numeryczny model terenu”: „GRID – model w postaci regularnej siatki kwadratów, TIN – model w postaci nieregularnej siatki trójkątów.”",
+    "url": "https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   },
+   {
+    "opis": "Bojarowski K., „Generowanie numerycznego modelu terenu…”, repozytorium PK: „Tworzenie siatki typu TIN realizowane jest na podstawie pomierzonych punktów”",
+    "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/34339/file/suwFiles/BojarowskiK_GenerowanieNumerycznego.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Skrót TIN jest używany powszechnie; rozwinięcie w źródłach to „nieregularna siatka trójkątów”, a nie „sieć” (por. decyzja mesh vs grid). Skrót potwierdzony, rozwinięcie częściowo."
+ },
+ {
+  "en": "mode (statystyka)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "dominanta (synonim: moda)",
+  "zrodla": [
+   {
+    "opis": "GUS, Słownik pojęć stosowanych w statystyce publicznej, hasło Dominanta (źródło definicji: Zeliaś A., Metody statystyczne, PWE 2000): „Wartość cechy, która występuje najczęściej w badanej zbiorowości statystycznej.”",
+    "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/2868,pojecie.html",
+    "otwarte": true,
+    "rodzaj": "słownik"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Słownik GUS podaje „Dominanta; synonim: Moda; nazwa angielska: Dominant”. Rozbieżność z QGIS („Tryb”) pozostaje do decyzji grupy."
+ },
+ {
+  "en": "clump",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła; r.clump to nazwa modułu GRASS. Nie szukano szerzej."
+ },
+ {
+  "en": "azimuth",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "azymut",
+  "zrodla": [
+   {
+    "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Azymut kierunku to kąt poziomy, liczony od kierunku północy w prawo, zawarty między północą a danym kierunkiem.”",
+    "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Kąt utworzony między kierunkiem równoległym do południka osiowego obszaru odwzorowywanego i danym kierunkiem nazywa się azymutem”",
+    "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin „azymut” potwierdzony; literatura rozróżnia też „azymut kartograficzny” (na płaszczyźnie odwzorowania). Kwestia kąta kierunkowego z uwag pozostaje do decyzji."
+ },
+ {
+  "en": "bearing",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "azymut",
+  "zrodla": [
+   {
+    "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Azymut kierunku to kąt poziomy, liczony od kierunku północy w prawo, zawarty między północą a danym kierunkiem.”",
+    "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Definicja azymutu odpowiada definicji bearing w QGIS (kąt od północy). Źródło nie rozstrzyga zakresu „kierunek/namiar/kąt kierunkowy” w innych kontekstach."
+ },
+ {
+  "en": "geodesic / geodesic line",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "linia geodezyjna",
+  "zrodla": [
+   {
+    "opis": "Politechnika Gdańska, karta przedmiotu Geodezja wyższa (ects.pg.edu.pl/pl/subjects/364886): „linia geodezyjna na powierzchni elipsoidy obrotowej”",
+    "url": "https://ects.pg.edu.pl/pl/subjects/364886/card.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "Wikipedia PL, „Linia geodezyjna”: „stanowiąca najkrótszą drogę pomiędzy dwoma punktami dostatecznie bliskimi”",
+    "url": "https://pl.wikipedia.org/wiki/Linia_geodezyjna",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin potwierdzony w programie nauczania geodezji wyższej; brak pełnego podręcznika w otwartych źródłach. Kwestia błędnego „linia zmiany daty” z uwag jest osobna (zob. antimeridian)."
+ },
+ {
+  "en": "map units",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego używającego „jednostki mapy”; rozporządzenie PSOP podaje jednostki miary układów, ale bez tego terminu."
+ },
+ {
+  "en": "north arrow",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W przeszukanych materiałach edukacyjnych ZPE nie znaleziono ani nazwy elementu mapy „strzałka północy”, ani normowego brzmienia."
+ },
+ {
+  "en": "north: true north / grid north",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "południk geograficzny; południk kartograficzny (oś x układu mapy); azymut kartograficzny",
+  "zrodla": [
+   {
+    "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Kąt utworzony między kierunkiem równoległym do południka osiowego obszaru odwzorowywanego i danym kierunkiem nazywa się azymutem”",
+    "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło opisuje oś x mapy i południk geograficzny, ale nie używa nazw „północ geograficzna/topograficzna/siatki”. Terminów propozycji nie potwierdzono dosłownie."
+ },
+ {
+  "en": "on-the-fly reprojection",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "reprojekcja w locie",
+  "zrodla": [
+   {
+    "opis": "UJK, Systemy informacji geograficznej, laboratorium 5 (zhig.ujk.edu.pl/sig/SIG_lab5.pdf): „można używać opcji reprojekcji w locie. Polega ona na tym, iż dane nie zostają fizycznie zmienione”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab5.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Materiał dydaktyczny (oparty na QGIS) używa „reprojekcja w locie”, co odpowiada wariantowi z alternatyw, a nie pełnej propozycji. Hasło dotyka otwartej decyzji CRS."
+ },
+ {
+  "en": "world file",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "UJK, SIG laboratorium 4 (zhig.ujk.edu.pl/sig/SIG_lab4.pdf): „georeferencja jest jednym z ważniejszych etapów podczas gromadzenia danych (np. z zeskanowanych map rastrowych)”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab4.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło potwierdza pojęcie „georeferencja”, lecz nie nazwę pliku (world file / plik georeferencji / plik wpasowania). Polskiego opisu formatu nie znaleziono (wyniki tylko po angielsku lub od komercyjnych dostawców – pominięte)."
+ },
+ {
+  "en": "antimeridian",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "południk 180°",
+  "zrodla": [
+   {
+    "opis": "ZPE, „Która godzina?” (zpe.gov.pl/a/D1HUPG6yD): „Południk ten miejscami przecina jednak zamieszkane tereny, więc przebieg linii zmiany daty poprzesuwano miejscami”",
+    "url": "https://zpe.gov.pl/a/D1HUPG6yD",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło potwierdza, że linia zmiany daty biegnie wzdłuż południka 180°, ale odbiega od niego – czyli nie są tożsame. Nazwy „antypołudnik” w otwartych źródłach nie znaleziono."
+ },
+ {
+  "en": "easting / northing",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "współrzędna wschodnia / współrzędna północna",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Osie układów współrzędnych płaskich prostokątnych ... oznacza się literami: oś północną - literą x, a oś wschodnią - literą y”",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   },
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „x i oznacza współrzędną północną dowolnego punktu z pasa południkowego”",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Rozporządzenie używa dokładnie „współrzędna północna/wschodnia” oraz przypisuje x do północy, y do wschodu. Rozbieżność z QGIS (GRASS) pozostaje do decyzji."
+ },
+ {
+  "en": "spatial reference system (SRS)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "system odniesień przestrzennych (całość PSOP); układ współrzędnych (część)",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Układ współrzędnych płaskich prostokątnych PL-1992 jest utworzony na podstawie matematycznie jednoznacznego przyporządkowania punktów na elipsoidzie odniesienia GRS80”",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   },
+   {
+    "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „w sprawie państwowego systemu odniesień przestrzennych”",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Akt prawny używa „układ współrzędnych” oraz „system odniesień przestrzennych”; „układ odniesienia” oznacza tam geodezyjny układ odniesienia (datum). Hasło należy do otwartej decyzji CRS (układ współrzędnych / system odniesienia)."
+ }
+]

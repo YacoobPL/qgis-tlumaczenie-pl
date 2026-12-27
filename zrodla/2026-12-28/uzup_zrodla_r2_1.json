@@ -1,0 +1,309 @@
+[
+ {
+  "en": "direction field",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Pole atrybutu określające kierunkowość odcinka sieci (jednokierunkowy zgodnie/przeciwnie do digitalizacji, dwukierunkowy).",
+  "propozycja_pl": "pole kierunku",
+  "alternatywy": "pole kierunkowości, pole kierunku ruchu",
+  "obecnie_w_qgis": "„Pole kierunku” (spójnie, 3 opisy: „…ruch jednokierunkowy zgodny z kierunkiem digitalizacji / przeciwny / dwukierunkowy”).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "Bez zmian. W opisach: „Wartość tekstowa w polu kierunku oznaczająca ruch jednokierunkowy zgodny z kierunkiem digitalizacji / przeciwny do kierunku digitalizacji / ruch dwukierunkowy”.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Źródło opisuje to samo pojęcie (kolumna z kierunkiem przejezdności odcinków), ale nazywa je „kolumna”, nie „pole kierunku”; wyrażenia „pole kierunku” nie znaleziono.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, 2012 (kontekst, nie potwierdza): „jaka kolumna informuje o przejezdności w kierunku zgodnym”",
+     "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+     "otwarte": true,
+     "rodzaj": "artykuł naukowy"
+    }
+   ]
+  }
+ },
+ {
+  "en": "frame rate",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Liczba klatek animacji wyświetlanych lub eksportowanych na sekundę (FPS).",
+  "propozycja_pl": "liczba klatek na sekundę",
+  "alternatywy": "częstotliwość klatek, FPS, kl./s",
+  "obecnie_w_qgis": "„Liczba klatek” (2×, „Frame rate”), „Liczba klatek (na sekundę)”, „Klatek na sekundę”, „Pokaż liczbę klatek na sekundę (FPS)”.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "BŁĄD w praktyce: „Liczba klatek” oznacza całkowitą liczbę klatek, nie częstotliwość. Do poprawy 3 teksty → „Liczba klatek na sekundę”.",
+  "pierwsza_tura": {
+   "typ": "termin ogólnoinformatyczny",
+   "uzasadnienie": "W dozwolonych źródłach nie otworzono dokumentu definiującego „liczba klatek na sekundę”; wyszukiwanie dało tylko strony komercyjne/sprzętowe, niedozwolone. Nie ma podstaw do potwierdzenia ani zaprzeczenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "mean coordinates",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Algorytm obliczający punkt o średnich (opcjonalnie ważonych) współrzędnych X i Y dla całej warstwy lub każdej kategorii.",
+  "propozycja_pl": "Średnie współrzędne",
+  "alternatywy": "średni środek (termin centrografii), środek średni",
+  "obecnie_w_qgis": "„Mean coordinate(s)” i „Mean coordinates” → „Środek ciężkości” (2×) – błąd.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "BŁĄD: „Środek ciężkości” to centroid; algorytm uśrednia współrzędne. Poprawnie „Średnie współrzędne”. Termin centrografii „średni środek” potwierdzony w materiałach niekomercyjnych (FU Berlin, EN) – brak polskiego źródła fachowego. brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "W otwartych źródłach nie znaleziono polskiego opisu „średnich współrzędnych”/„średniego środka”; podręcznik Suchecka (Statystyka przestrzenna) znany tylko z wyników wyszukiwania. Propozycja jest zgodna z istotą algorytmu, ale literatura jej nie potwierdziła.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Suchecka J. (red.), Statystyka przestrzenna, C.H. Beck 2014 (fragment onepress.pl, znany tylko z wyników wyszukiwania; spis treści zawiera „Odległość standardowa”)",
+     "url": "https://onepress.pl/pobierz-fragment/e_3ek0/pdf",
+     "otwarte": false,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ]
+  }
+ },
+ {
+  "en": "measure (M value) / Z value",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "M – dodatkowa wartość miary zapisana w wierzchołku (np. kilometraż, czas); Z – wysokość wierzchołka.",
+  "propozycja_pl": "wartość M (miara) / wartość Z",
+  "alternatywy": "miara (M), współrzędna M / współrzędna Z",
+  "obecnie_w_qgis": "„wartość/wartości M” (19+ tekstów), „wartość/wartości Z”, „Pomiar” dla measure tool; „Include M values” → „Zawiera miarę (M)” (3×); „Returns the minimum m value” → „maksymalną wartość m” (błąd); „Returns the m (measure) value of a point” → „wartość p (pomiaru)” (błąd).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Ujednolicić „wartość M/Z”; „Include M values” → „Uwzględnij wartości M”. Błędy merytoryczne w 2 opisach (min/max, „p”).",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „wartości M (miara)” ani „wartości Z”; temat wymaga sprawdzenia w polskim opisie formatów OGC/ISO 19125 lub PostGIS.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "playback / loop",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Odtwarzanie animacji czasowej (odtwórz, wstrzymaj, krok w przód/wstecz) oraz tryb powtarzania od początku.",
+  "propozycja_pl": "odtwarzanie / powtarzaj w pętli",
+  "alternatywy": "zapętl, odtwarzanie w pętli",
+  "obecnie_w_qgis": "„Powtarzaj w pętli” (2), „Sterowanie odtwarzaniem”, „Wyłącz obsługę pętli”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Poprawne. Pokrewne: Play → „Odtwórz”, Pause → „Wstrzymaj”, Next frame → „Następna klatka”. brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin ogólnoinformatyczny",
+   "uzasadnienie": "Nie sprawdzono w Microsoft Learn ani lokalizacjach wolnego oprogramowania; brak otwartego źródła. Propozycja pozostaje bez potwierdzenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "rate of change",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Szybkość zmiany wielkości w czasie; w QGIS dot. funkcji geomagnetycznych (zmiana deklinacji/inklinacji w stopniach na rok).",
+  "propozycja_pl": "tempo zmian",
+  "alternatywy": "szybkość zmian, roczna zmiana (deklinacji) – kontekst magnetyczny, zmiana wiekowa (secular variation)",
+  "obecnie_w_qgis": "Przetłumaczone spójnie „tempo zmian” (6 tekstów, deklinacja/inklinacja magnetyczna).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "Ogólnie „tempo zmian” / „szybkość zmian”. W geomagnetyzmie na mapach topograficznych pisze się o „rocznej zmianie deklinacji magnetycznej”, a fachowo o „zmianie wiekowej”. Propozycja: „Zwraca tempo zmian deklinacji pola magnetycznego w punkcie (w stopniach na rok)”, „Nie można obliczyć tempa zmian deklinacji magnetycznej”. Nie znalazłem polskiego źródła – niska pewność.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła używającego „tempo zmian” ani „zmiana wiekowa” w kontekście deklinacji; otwarta strona Wikipedii PL o deklinacji magnetycznej nie zawiera tych form.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "speed over ground",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Prędkość odbiornika względem powierzchni Ziemi (SOG) z komunikatu RMC/VTG.",
+  "propozycja_pl": "prędkość względem ziemi (SOG); w kontekście morskim także „prędkość nad dnem”",
+  "alternatywy": "prędkość nad dnem (nawigacja morska), prędkość naziemna (obecne)",
+  "obecnie_w_qgis": "„Speed over ground” → „prędkość naziemna” (1); jednocześnie „Ground Speed” → „prędkość względem Ziemi” (2 teksty).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Praktyka QGIS dla Ground Speed to „prędkość względem Ziemi”; „prędkość naziemna” jest niespójna z nią. W nawigacji morskiej SOG = „prędkość nad dnem”. Brak polskiego źródła rozstrzygającego. Do poprawy 1 tekst. WERYFIKACJA 12.2026: Zmiana to wielka litera. „Ground” oznacza podłoże, nie planetę, więc pisownia małą literą jest poprawna (jak w lotnictwie „prędkość względem ziemi”); wielka „Ziemia” to planeta. W nawigacji morskiej polskie instrukcje używają „prędkość nad dnem” (SOG; zdanie VTG „kurs i prędkość nad dnem”), ale to instrukcje urządzeń, nie norma.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono otwartego dozwolonego źródła rozstrzygającego między „prędkość względem ziemi” a „prędkość nad dnem”; polskie instrukcje urządzeń nawigacyjnych pominięto jako źródła komercyjnych dostawców. Rozstrzygnięcie wymaga podręcznika nawigacji.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "standard distance",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Miara rozproszenia punktów wokół średniego środka (odpowiednik odchylenia standardowego w 2D); wynik często jako okrąg.",
+  "propozycja_pl": "odległość standardowa",
+  "alternatywy": "standardowa odległość, promień standardowy",
+  "obecnie_w_qgis": "Brak w QGIS core (0).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "niska",
+  "status": "do decyzji",
+  "uwagi": "Termin centrografii (standard distance), odpowiednik „odchylenia standardowego” punktów wokół średniego środka. Zachowano propozycję; brak polskiego źródła niekomercyjnego (znaleziono tylko materiały angielskie). brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Spis treści polskiego podręcznika statystyki przestrzennej (Suchecka 2014) zawiera podrozdział „Odległość standardowa”, ale tylko z wyniku wyszukiwania, bez otwarcia i cytatu; nie pozwala uznać potwierdzenia.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Suchecka J. (red.), Statystyka przestrzenna, C.H. Beck 2014 (fragment onepress.pl, znany tylko z wyników wyszukiwania; spis treści zawiera „Odległość standardowa”)",
+     "url": "https://onepress.pl/pobierz-fragment/e_3ek0/pdf",
+     "otwarte": false,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ]
+  }
+ },
+ {
+  "en": "temporal range",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Przedział czasu (początek–koniec) przypisany obiektowi, warstwie lub bieżącej klatce panelu sterowania czasem.",
+  "propozycja_pl": "zakres czasowy",
+  "alternatywy": "zakres czasu",
+  "obecnie_w_qgis": "„Zakres czasowy” (2 samodzielne), „Początek/Koniec zakresu czasu (data/czas)” (2), „Ustaw/Przełącz zakres czasowy”; w sumie ok. 13 tekstów.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Ujednolicić: „Początek zakresu czasowego”. brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono otwartego polskiego źródła z „zakres czasowy” w znaczeniu przedziału czasu warstwy; GUS i IMGW używają „okres”/„krok czasowy”.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "track points / route points",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Punkty składowe śladu (z czasem, wysokością) i trasy w pliku GPX; w OGR osobne warstwy track_points, route_points.",
+  "propozycja_pl": "punkty śladu / punkty trasy",
+  "alternatywy": "wierzchołki śladu",
+  "obecnie_w_qgis": "Brak źródłowych „track points” w .ts (0).",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Nazwy warstw OGR (track_points, route_points) to identyfikatory – nie tłumaczyć. W UI: „punkty śladu”, „punkty trasy”. Usunięto źródło Garmin; podstawą jest sterownik GDAL GPX.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła dla „punkty śladu / punkty trasy”; nazwy warstw OGR to identyfikatory.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "hole",
+  "kategoria": "Dane i geometria",
+  "definicja": "Pusty obszar wewnątrz poligonu, ograniczony pierścieniem wewnętrznym.",
+  "propozycja_pl": "otwór",
+  "alternatywy": "dziura (potocznie), pierścień wewnętrzny (gdy chodzi o samą granicę)",
+  "obecnie_w_qgis": "Mieszanie: „pierścień/pierścienie” (ok. 19: „Usuń pierścień”, „Poligon z pierścieniem”), „dziura/dziury” (ok. 19: „Wypełnij dziury”, „Błędy dziur”), „otwór/otwory” (ok. 6: „usunąć małe otwory”).",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Hole to obszar, ring to jego granica – utożsamianie ich w tłumaczeniu jest nieprecyzyjne. Delete holes = Usuń otwory; Fill holes = Wypełnij otwory. Do decyzji wybór „otwór” vs „dziura”; „otwór” brzmi bardziej fachowo. Nie znaleziono polskiego źródła normatywnego.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego źródła używającego „otwór” ani „dziura” dla hole; wykład opisuje to opisowo („obiekty wewnętrzne”, „obszary wyłączone”). Źródło nie rozstrzyga otwór vs dziura vs pierścień.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Polygon jest obszarem zdefiniowanym przez jeden zewnętrzny obiekt stanowiący granicę oraz wiele obiektów wewnętrznych, które definiują obszary wyłączone (wyspy).”",
+     "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ]
+  }
+ },
+ {
+  "en": "multipart / single part / part",
+  "kategoria": "Dane i geometria",
+  "definicja": "Geometria wieloczęściowa składa się z kilku rozłącznych części (np. wyspy archipelagu) zapisanych jako jeden obiekt; jednoczęściowa ma tylko jedną część.",
+  "propozycja_pl": "wieloczęściowy / jednoczęściowy / część",
+  "alternatywy": "multigeometria (potocznie, tylko w objaśnieniach), typy OGC pozostawić bez tłumaczenia: MultiPolygon, MultiLineString, MultiPoint (ewentualnie „multipoligon”)",
+  "obecnie_w_qgis": "„wieloczęściowy” (ok. 74), „jednoczęściowy” (17), „część” dla part. Pozostaje błąd „Single parts → Warstwa z wyodrębnionymi obiektami”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Multipart feature = obiekt wieloczęściowy; multipart geometry = geometria wieloczęściowa; Multipart to singleparts = Z wieloczęściowych na jednoczęściowe / Rozbij geometrie wieloczęściowe; Promote to multipart = Przekształć w wieloczęściowe; Collect geometries = Zbierz geometrie; add part / delete part = dodaj część / usuń część. Nie mylić z „geometria złożona” – w pliku QGIS „geometry collection” tłumaczone jako „geometria złożona”, co koliduje z compound curve (krzywa złożona); dla geometry collection przyjęto już w nowym pliku „kolekcja geometrii”. Nie znaleziono polskiego źródła normatywnego – pewność średnia. Brak zewnętrznego źródła; decyzja oparta na praktyce w pliku. Brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Wykład opisuje pojęcie wielokrotne (Multi*) opisowo; nie znaleziono otwartego fachowego źródła z formą „wieloczęściowy/jednoczęściowy”. Kursy QGIS używające tej formy powtarzają interfejs i nie są liczone. Dotyka otwartej decyzji multi- / wielo-.",
+   "zrodla_nieotwarte_lub_pomocnicze": [
+    {
+     "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.”",
+     "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ]
+  }
+ },
+ {
+  "en": "NoData / no data",
+  "kategoria": "Dane i geometria",
+  "definicja": "Wartość piksela rastra (lub komórki) oznaczająca brak informacji w danym miejscu.",
+  "propozycja_pl": "brak danych; NoData value = wartość braku danych",
+  "alternatywy": "NoData (jako nazwa techniczna, np. „wartość NoData”)",
+  "obecnie_w_qgis": "Mieszanie: „brak danych” (ok. 13 w etykietach wielowyrazowych: „Wartość braku danych”, „Wypełnij brak danych”) i „NoData” (ok. 25: „Wypełnij komórki NoData”, „Marker NODATA”, „wartość NoData”); placeholdery bez zmian.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Obecna praktyka jest poprawna i zrozumiała; do decyzji, czy w etykietach technicznych dopuścić „wartość NoData” (zwięźlejsza, zgodna z GDAL). Ważne rozróżnienie: NoData (raster) ≠ NULL (atrybut) – nie mieszać tłumaczeń. „Count of non-NoData pixels” = liczba pikseli z danymi (obecne – poprawne). Brak źródła fachowego. Brak źródła po usunięciu źródeł komercyjnych.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Wyszukiwania dały tylko dokumentację Esri (zakaz) i polskie dokumenty QGIS (nieautorytatywne); nie znaleziono otwartego dozwolonego źródła z formą „brak danych” lub „NoData” dla wartości rastra.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "attribute field",
+  "kategoria": "Dane i geometria",
+  "definicja": "Pole (kolumna) zawierające wartości atrybutu obiektu; używane w opisach parametrów algorytmów.",
+  "propozycja_pl": "pole atrybutu",
+  "alternatywy": "pole atrybutowe, pole wartości",
+  "obecnie_w_qgis": "„pole atrybutu” (4), „pole atrybutów” (3), „pole atrybutowe” (1), błędnie „Pole wartości” (1) dla etykiety „Attribute field”.",
+  "rozbieznosc_z_qgis": true,
+  "pewnosc": "średnia",
+  "status": "do decyzji",
+  "uwagi": "Rozróżnić „attribute” (atrybut) i „field” (pole); w opisach parametrów często wystarczy „pole”. Wariant „Pole wartości” to błąd tłumaczenia.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono otwartego fachowego źródła z kolokacją „pole atrybutu/atrybutowe”; źródła używają osobno „atrybut” i „pole”.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "closest point / shortest line",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Funkcje: najbliższy punkt jednej geometrii względem drugiej; najkrótszy odcinek łączący dwie geometrie.",
+  "propozycja_pl": "najbliższy punkt; najkrótsza linia",
+  "alternatywy": "najkrótszy odcinek",
+  "obecnie_w_qgis": "Spójnie: „najbliższy punkt” (4), „najkrótsza linia” (6), np. „Najkrótsze linie”, „długość najkrótszej linii”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "wysoka",
+  "status": "ustalone",
+  "uwagi": "Bez zmian. Wynikiem shortest_line jest zawsze odcinek (dwa wierzchołki), więc w opisach można pisać „najkrótszy odcinek”, ale nazwę „najkrótsza linia” warto zachować dla spójności z nazwą funkcji.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego fachowego źródła dla tych nazw funkcji.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ },
+ {
+  "en": "point on surface",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Punkt gwarantowanie leżący na powierzchni (wewnątrz) geometrii, w odróżnieniu od centroidu, który może leżeć poza nią.",
+  "propozycja_pl": "punkt na powierzchni",
+  "alternatywy": "punkt wewnętrzny",
+  "obecnie_w_qgis": "„punkt na powierzchni” (4 teksty), spójnie; „Utwórz punkt na każdej z części obiektu”.",
+  "rozbieznosc_z_qgis": false,
+  "pewnosc": "średnia",
+  "status": "ustalone",
+  "uwagi": "Dosłowne, ale zrozumiałe i zgodne z nazwą funkcji OGC ST_PointOnSurface. Brak polskiego źródła fachowego innego niż QGIS.",
+  "pierwsza_tura": {
+   "typ": "termin fachowy",
+   "uzasadnienie": "Nie znaleziono polskiego fachowego źródła dla nazwy funkcji ST_PointOnSurface.",
+   "zrodla_nieotwarte_lub_pomocnicze": []
+  }
+ }
+]

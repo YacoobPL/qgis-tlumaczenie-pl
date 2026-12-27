@@ -1,0 +1,628 @@
+﻿decyzja;kontekst;plik_zrodlowy;tekst_EN;tlumaczenie_PL;co_jest_zamiast
+constraint = ograniczenie;QgsMetadataWidget;../src/gui/qgsmetadatawidget.cpp;Constraint;Relacja;relacja
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;Constraints;Relacje;relacje
+constraint = ograniczenie;QgsFieldMappingModel;../src/gui/qgsfieldmappingmodel.cpp;Constraints;Relacje;relacje
+constraint = ograniczenie;QgsLayerMetadataFormatter;../src/core/metadata/qgslayermetadataformatter.cpp;Constraints;Relacje;relacje
+constraint = ograniczenie;QgsMetadataWidgetBase;../src/ui/qgsmetadatawidget.ui;Constraints;Relacje;relacje
+constraint = ograniczenie;QgsSmartGroupEditorDialog;../src/gui/symbology/qgssmartgroupeditordialog.cpp;ALL the constraints;WSZYSTKIE warunki;warunki
+constraint = ograniczenie;QgsExpression;;constraints,hard,soft;constraints,hard,soft;
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;Enforce unique constraint;Wymuś unikalną relację;relację
+constraint = ograniczenie;QgsSmartGroupEditorDialog;../src/gui/symbology/qgssmartgroupeditordialog.cpp;any ONE of the constraints;JEDEN z warunków;warunków
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;Enforce not null constraint;Wymuś niepustą relację;relację
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;Enforce expression constraint;Wymuś wyrażenie relacji;relacji
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;Optional descriptive name for expression constraint;Opcjonalny szerszy opis wyrażenia relacji;relacji
+constraint = ograniczenie;QgsPostgresProvider;../src/providers/postgres/qgspostgresprovider.cpp;Unique column '%1' doesn't have a NOT NULL constraint.;Unikalna kolumna '%1' nie posiada warunku NOT NULL.;warunku
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;<p>Enforcing the unique constraint prevents committing features which do not meet the constraint.</p><p>Unenforced constraints display a warning to users, but do not prevent committing the feature.</p>;<p>Wymuszanie unikalnych relacji zapobiega zatwierdzaniu obiektów, które nie spełniają relacji.</p><p>Niewymuszane relacje wyświetlają użytkownikom ostrzeżenie, ale nie zapobiegają zatwierdzaniu obiektu.</p>;relacje, relacji
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;<p>Enforcing the not null constraint prevents committing features which do not meet the constraint.</p><p>Unenforced constraints display a warning to users, but do not prevent committing the feature.</p>;<p>Wymuszanie niepustych relacji zapobiega zatwierdzaniu obiektów, które nie spełniają relacji.</p><p>Niewymuszane relacje wyświetlają użytkownikom ostrzeżenie, ale nie zapobiegają zatwierdzaniu obiektu.</p>;relacje, relacji
+constraint = ograniczenie;QgsAttributeTypeDialog;../src/ui/attributeformconfig/qgsattributetypeedit.ui;<p>Enforcing the expression constraint prevents committing features which do not meet the constraint.</p><p>Unenforced constraints display a warning to users, but do not prevent committing the feature.</p>;<p>Wymuszanie wyrażenia relacji zapobiega zatwierdzaniu obiektów, które nie spełniają relacji.</p><p>Niewymuszane relacje wyświetlają użytkownikom ostrzeżenie, ale nie zapobiegają zatwierdzaniu obiektu.</p>;relacje, relacji
+constraint = ograniczenie;QObject;../src/analysis/processing/qgsalgorithmtpsinterpolation.cpp;"This algorithm calculates a single global Thin Plate Spline surface passing through all input points simultaneously.
+
+Thin Plate Splines minimize the integral of the squared second derivatives, creating a smooth surface resembling a bent thin metal plate. Regularisation allows softening the exact fitting constraint to smooth out noise.
+
+A global Thin Plate Spline interpolation constructs and solves a single linear system across all control points up front. It guarantees a continuous surface without spatial windowing boundaries, but requires high memory and computation time for datasets with large point counts.
+
+This algorithm is a port of the SAGA 'Thin Plate Spline' tool.";"Ten algorytm oblicza jedną globalną powierzchnię splajnu cienkopłytowego, przechodzącą jednocześnie przez wszystkie punkty wejściowe.
+
+Splajny cienkopłytowe minimalizują całkę z kwadratów drugich pochodnych, tworząc gładką powierzchnię przypominającą wygiętą cienką płytę metalową. Regularyzacja pozwala złagodzić warunek dokładnego dopasowania w celu wygładzenia szumu.
+
+Globalna interpolacja splajnem cienkopłytowym na początku tworzy i rozwiązuje jeden układ równań liniowych obejmujący wszystkie punkty kontrolne. Gwarantuje ciągłą powierzchnię bez granic wynikających z podziału przestrzeni na okna, ale wymaga dużej ilości pamięci i długiego czasu obliczeń dla zestawów danych z dużą liczbą punktów.
+
+Ten algorytm jest przeniesioną implementacją narzędzia SAGA 'Thin Plate Spline'.";warunek
+datum = układ odniesienia;QgsProjectPropertiesBase;../src/ui/qgsprojectpropertiesbase.ui;Datum Transformations;Transformacje współrzędnych;
+datum = układ odniesienia;QgsCoordinateOperationWidgetBase;../src/ui/qgscoordinateoperationwidgetbase.ui;Select Datum Transformations;Wybór transformacji współrzędnych;
+datum = układ odniesienia;QgsDatumTransformDialogBase;../src/ui/qgsdatumtransformdialogbase.ui;Select Datum Transformations;Wybór transformacji współrzędnych;
+datum = układ odniesienia;QgsOptionsBase;../src/ui/qgsoptionsbase.ui;Default Datum Transformations;Domyślne transformacje współrzędnych;
+datum = układ odniesienia;QgsOptionsBase;../src/ui/qgsoptionsbase.ui;Ask for datum transformation if several are available;Pytaj o wybór transformacji współrzędnych, jeśli dostępnych jest kilka;
+datum = układ odniesienia;QgsProjectPropertiesBase;../src/ui/qgsprojectpropertiesbase.ui;Ask for datum transformation if several are available (defined in global setting);Pytaj o wybór transformacji współrzędnych, jeśli dostępnych jest kilka (ustawienie globalne);
+datum = układ odniesienia;QgsOptionsBase;../src/ui/qgsoptionsbase.ui;Enter default datum transformations which will be used in any newly created project;Ustaw domyślne transformacje współrzędnych używane w nowo tworzonych projektach.;
+feature = obiekt;QgsVectorLayerPropertiesBase;../src/ui/qgsvectorlayerpropertiesbase.ui;Features;Funkcje;funkcje
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrygap.cpp;Gap features;Luki;
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Feature Action;Akcja;
+feature = obiekt;QgsNewHttpConnection;../src/gui/qgsnewhttpconnection.cpp;Simple Features;proste geometrie (simple features);geometrie
+feature = obiekt;QgisApp;../src/app/qgisapp.cpp;Add Line Feature;Rysuj linię;
+feature = obiekt;QgsNewHttpConnection;../src/gui/qgsnewhttpconnection.cpp;Complex Features;złożone geometrie (complex features);geometrie
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Simplify Feature;Uprość geometrię;geometrię
+feature = obiekt;QgisApp;../src/app/qgisapp.cpp;Add Point Feature;Rysuj punkt;
+feature = obiekt;QgsIdentifyResultsDialog;../src/app/qgsidentifyresultsdialog.cpp;Edit feature form;Edytuj w formularzu;
+feature = obiekt;QgsIdentifyResultsDialog;../src/app/qgsidentifyresultsdialog.cpp;View feature form;Wyświetl w formularzu;
+feature = obiekt;QgsIdentifyResultsDialog;../src/app/qgsidentifyresultsdialog.cpp;Edit Feature Form…;Edytuj w formularzu…;
+feature = obiekt;QgsNewHttpConnection;../src/gui/qgsnewhttpconnection.cpp;OGC API - Features;OGC API - Features;
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Run Feature Action;Uruchom akcję;
+feature = obiekt;QgsIdentifyResultsDialog;../src/app/qgsidentifyresultsdialog.cpp;View Feature Form…;Wyświetl w formularzu…;
+feature = obiekt;QgisApp;../src/app/qgisapp.cpp;Add Polygon Feature;Rysuj poligon;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrydangle.cpp;Dangle-end features;Wiszące linie;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmfixgeometrydeletefeatures.cpp;fix,delete,features;fix,delete,features;
+feature = obiekt;QgsExpression;;geometry( @feature );geometry( @feature );
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrylineintersection.cpp;Intersecting feature;Przecinające się linie;
+feature = obiekt;QgsMapToolSplitFeatures;../src/app/qgsmaptoolsplitfeatures.cpp;No feature split done;Nie dokonano podziału;
+feature = obiekt;QgsExpression;;feature_id( @feature );feature_id( @feature );
+feature = obiekt;QgsMapToolSplitFeatures;../src/app/qgsmaptoolsplitfeatures.cpp;No features were split;Nie dokonano podziału;
+feature = obiekt;QgsExpression;;One 'feature' parameter;Jeden parametr 'feature';
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrysegmentlength.cpp;Short segments features;Krótkie odcinki;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrysliverpolygon.cpp;Sliver polygon features;Poligony szczątkowe;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometryarea.cpp;Small polygons features;Małe poligony;
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Invert Feature Selection;Odwróć zaznaczenie;
+feature = obiekt;QObject;../src/providers/wfs/qgswfsdataitems.cpp;WFS / OGC API - Features;WFS / OGC API - Features;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrymissingvertex.cpp;Missing vertices features;Brakujące wierzchołki;
+feature = obiekt;QgsOapifProvider;../src/providers/wfs/oapif/qgsoapifprovider.cpp;OGC API - Features filter;Filtr OGC API - Features;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometryangle.cpp;Unique feature identifier;Unikalny identyfikator;
+feature = obiekt;QgsElevationProfileWidget;../src/app/elevation/qgselevationprofilewidget.cpp;Capture Curve From Feature;Użyj krzywej z warstwy;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrymultipart.cpp;One-part geometry features;Jednoczęściowe geometrie;geometrie
+feature = obiekt;Qgs3DRendererRulePropsWidget;../src/ui/3d/qgs3drendererrulepropswidget.ui;Catch-all for other features;We wszystkich pozostałych przypadkach;
+feature = obiekt;QgsLabelingRulePropsWidget;../src/ui/labeling/qgslabelingrulepropswidget.ui;Catch-all for other features;We wszystkich pozostałych przypadkach;
+feature = obiekt;QgsRendererRulePropsWidget;../src/ui/qgsrendererrulepropsdialogbase.ui;Catch-all for other features;We wszystkich pozostałych przypadkach;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrydegeneratepolygon.cpp;Degenerate polygons features;Niepoprawne poligony;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometryduplicatenodes.cpp;Duplicated vertices features;Zduplikowane wierzchołki;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometryfollowboundaries.cpp;Features exceeding boundaries;Poligony wykraczające poza granice;
+feature = obiekt;QgsNewHttpConnectionBase;../src/ui/qgsnewhttpconnectionbase.ui;Only used for OGC-API Features;wykorzystywane tylko dla OGC-API Features;
+feature = obiekt;QgsProjectPropertiesBase;../src/ui/qgsprojectpropertiesbase.ui;Segmentize feature info geometry;Podziel geometrię zwracaną przez GetFeatureInfo na segmenty;geometrię
+feature = obiekt;QgsExpression;;aggregate,features,matching,count;aggregate,features,matching,count;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmtruncatetable.cpp;empty,delete,layer,clear,features;empty,delete,layer,clear,features;
+feature = obiekt;QObject;../src/providers/wfs/qgswfsnewconnection.cpp;GML 3.2, Simple Features 0 profile;GML 3.2, profil Simple Features 0;
+feature = obiekt;QObject;../src/providers/wfs/qgswfsnewconnection.cpp;GML 3.2, Simple Features 2 profile;GML 3.2, profil Simple Features 2;
+feature = obiekt;QgsExpression;;current,retrieves,feature,coordinate;current,retrieves,feature,coordinate;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmcheckgeometrylinelayerintersection.cpp;Line intersecting other layer features;Linie przecinające inne warstwy;
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Modify Attributes of Selected Features;Edytuj atrybuty zaznaczonych;
+feature = obiekt;QObject;../src/core/qgsvectorfilewriter.cpp;Name for the feature identifier column;Nazwa kolumny identyfikatora;
+feature = obiekt;QgsExpression;;maptip('a_layer_id', @feature, 'False');maptip('a_layer_id', @feature, 'False');
+feature = obiekt;QgsExpression;;evaluated,selected,works,default,features;evaluated,selected,works,default,features;
+feature = obiekt;QgsExpression;;child,matching,aggregate,features,relation;child,matching,aggregate,features,relation;
+feature = obiekt;QgsOracleProvider;../src/providers/oracle/qgsoracleprovider.cpp;Could not prepare get feature id statement;Nie można przygotować instrukcji Get Feature ID;
+feature = obiekt;QgsAttributeActionDialog;../src/gui/vector/qgsattributeactiondialog.cpp;Clicked coordinates (Run feature actions tool);Wskazane współrzędne (uruchom narzędzie akcji);
+feature = obiekt;QgsGPXProvider;../src/providers/gpx/qgsgpxprovider.cpp;Bad URI - you need to specify the feature type.;Błąd URI - musisz określić typ danych.;
+feature = obiekt;QgsAttributeActionDialog;../src/gui/vector/qgsattributeactiondialog.cpp;Selected field's value (Identify features tool);Wartości wybranych pól (narzędzie identyfikacji);
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmaggregate.cpp;Group by expression (NULL to group all features);Grupuj wyrażeniem (NULL - grupuj wszystkie);
+feature = obiekt;QgsExpression;;distance,near,close,current,target,array,features;distance,near,close,current,target,array,features;
+feature = obiekt;QgsExpression;;display_expression('a_layer_id', @feature, 'False');display_expression('a_layer_id', @feature, 'False');
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmpointsalonggeometry.cpp;Creates regularly spaced points along line features.;Tworzy punkty wzdłuż linii w regularnych odstępach.;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmdrape.cpp;drape,vertex,vertices,sample,dem,update,feature,measure;drape,vertex,vertices,sample,dem,update,feature,measure;
+feature = obiekt;GrassAlgorithm;;Generate images with textural features from a raster map.;Generuje obrazy cech tekstury na podstawie mapy rastrowej.;cech
+feature = obiekt;Ogr2OgrToPostGisList;;Validate geometries based on Simple Features specification;Sprawdź poprawność geometrii zgodnie ze specyfikacją Simple Features;geometrii
+feature = obiekt;OgrToPostGis;;Validate geometries based on Simple Features specification;Sprawdź poprawność geometrii zgodnie ze specyfikacją Simple Features;geometrii
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmdrape.cpp;3d,vertex,vertices,elevation,height,sample,dem,update,feature;3d,vertex,vertices,elevation,height,sample,dem,update,feature;
+feature = obiekt;MainWindow;../src/ui/qgisapp.ui;Modify the Attributes of all Selected Features Simultaneously;Edytuj atrybuty równocześnie dla wszystkich zaznaczonych;
+feature = obiekt;QgisApp;../src/app/qgisapp.cpp;To deselect all features, choose a vector layer in the legend;Aby odznaczyć wszystkie elementy, wybierz warstwę wektorową w legendzie;elementy
+feature = obiekt;QgsWmsProvider;../src/providers/wms/qgswmsprovider.cpp;"Get feature info request error (Title: %1; Error: %2; URL: %3)";"Błąd pobierania GetFeatureInfo (Tytuł: %1; Błąd: %2; URL: %3)";
+feature = obiekt;QgsExpression;;predicate,current,contain,target,array,geos,underlying,features;predicate,current,contain,target,array,geos,underlying,features;
+feature = obiekt;QgsVectorRenderingOptionsWidgetBase;../src/ui/qgsvectorrenderingoptionsbase.ui;Enable feature si&mplification by default for newly added layers;Do&myślnie włącz upraszczanie dla nowo dodawanych warstw;
+feature = obiekt;QgsMergeAttributesDialog;../src/app/qgsmergeattributesdialog.cpp;Take all attributes from the Polygon feature with the largest area;Wykorzystaj atrybuty Poligonu o największej powierzchni;
+feature = obiekt;QgsExpression;;Returns TRUE if a specific feature attribute meets all constraints.;Zwraca wartość TRUE, jeśli dany atrybut funkcji spełnia wszystkie ograniczenia.;funkcji
+feature = obiekt;QgsExpression;;predicate,touches,current,target,array,geos,touched,st_touches,features;predicate,touches,current,target,array,geos,touched,st_touches,features;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmarrayoffsetlines.cpp;offset,parallel,duplicate,create,spaced,copy,features,objects,step,repeat;offset,parallel,duplicate,create,spaced,copy,features,objects,step,repeat;
+feature = obiekt;grasslabels;;Create raster with textural features from raster (second series of indices);Utwórz raster z cechami tekstury na podstawie rastra (druga seria wskaźników);cechami
+feature = obiekt;QObject;../src/analysis/processing/pdal/qgsalgorithmpdalcreatecopc.cpp;This algorithm requires a QGIS installation with Qt process feature enabled;Ten algorytm wymaga instalacji QGIS z włączoną obsługą procesów Qt;
+feature = obiekt;QgsExpression;;predicate,st_disjoint,disjoint,current,target,array,geos,underlying,features;predicate,st_disjoint,disjoint,current,target,array,geos,underlying,features;
+feature = obiekt;grasslabels;;Create raster images with textural features from raster (first series of indices);Utwórz obrazy rastrowe z cechami tekstury na podstawie rastra (pierwsza seria wskaźników);cechami
+feature = obiekt;QgsExpression;;predicate,current,equals,equal,target,array,exactly,described,underlying,features;predicate,current,equals,equal,target,array,exactly,described,underlying,features;
+feature = obiekt;QgsExpression;;predicate,st_crosses,crosses,current,target,array,geos,underlying,features,crossed;predicate,st_crosses,crosses,current,target,array,geos,underlying,features,crossed;
+feature = obiekt;QgsExpression;;table,field,actual,unsaved,current,differ,edited,row,attribute,form,added,features;table,field,actual,unsaved,current,differ,edited,row,attribute,form,added,features;
+feature = obiekt;QgsExpression;;predicate,contained,target,contains,array,geos,st_contains,postgis,underlying,features;predicate,contained,target,contains,array,geos,st_contains,postgis,underlying,features;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmdetectdatasetchanges.cpp;added,dropped,new,deleted,features,geometries,difference,delta,revised,original,version;added,dropped,new,deleted,features,geometries,difference,delta,revised,original,version;geometries
+feature = obiekt;QgsExpression;;array of the id field from all matching child features using the 'my_relation' relation;tablica pól ID ze wszystkich pasujących elementów potomnych przy użyciu relacji 'my_relation';elementów
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmarraytranslatedfeatures.cpp;translate,parallel,offset,duplicate,grid,spaced,moved,copy,features,objects,step,repeat;translate,parallel,offset,duplicate,grid,spaced,moved,copy,features,objects,step,repeat;
+feature = obiekt;QgsFeatureFilterWidget;../src/ui/qgsfeaturefilterwidget.ui;Filters the visible features according to the current filter selection and filter string.;Filtruje widoczne elementy zgodnie z bieżącym wyborem filtra i wyrażeniem filtrującym.;elementy
+feature = obiekt;QgsDelimitedTextSourceSelectBase;../src/ui/qgsdelimitedtextsourceselectbase.ui;Use a spatial index to improve performance of displaying and spatially selecting features;Wykorzystaj indeks przestrzenny, aby poprawić wydajność wyświetlania i zapytań przestrzennych;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmtruncatetable.cpp;Warning — this algorithm modifies the layer in place, and deleted features cannot be restored!;Ostrzeżenie - ten algorytm modyfikuje warstwę wejściową w źródle, a usuniętych elementów nie można przywrócić!;elementów
+feature = obiekt;QgsSnappingWidget;../src/app/qgssnappingwidget.cpp;When avoid overlap is enabled, digitized features will be clipped to not overlapped existing ones.;Kiedy unikanie nakładania jest włączone, nowo tworzona  geometria zostanie przycięta do istniejącej aby się nie nakładały.;geometria
+feature = obiekt;QgsVectorLayerPropertiesBase;../src/ui/qgsvectorlayerpropertiesbase.ui;<b>Note:</b> Feature simplification may speed up rendering but can result in rendering inconsistencies;<b>Uwaga:</b> Upraszczanie może przyspieszyć renderowanie, lecz równocześnie powodować niespójności w podglądzie;
+feature = obiekt;QgsVectorRenderingOptionsWidgetBase;../src/ui/qgsvectorrenderingoptionsbase.ui;<b>Note:</b> Feature simplification may speed up rendering but can result in rendering inconsistencies;<b>Uwaga:</b> Upraszczanie może przyspieszyć renderowanie, lecz równocześnie powodować niespójności w podglądzie;
+feature = obiekt;QgsExpression;;intersected,predicate,current,target,array,geos,postgis,described,st_intersects,intersects,underlying,features;intersected,predicate,current,target,array,geos,postgis,described,st_intersects,intersects,underlying,features;
+feature = obiekt;QgsTextFormatWidget;../src/gui/qgstextformatwidget.cpp;Arranges candidates following the curvature of a line feature. Placements which fall over straighter portions of the line are preferred.;Rozmieszcza propozycje etykiet zgodnie z krzywizną elementu liniowego. Preferowane są miejsca, które przechodzą przez prostsze odcinki linii.;elementu
+feature = obiekt;QgsExpression;;field,actual,unsaved,wrapped,retrieve,widget,current,relation,differ,edited,embedded,coalesce,attribute,form,filter,added,features,parent,context,usable;field,actual,unsaved,wrapped,retrieve,widget,current,relation,differ,edited,embedded,coalesce,attribute,form,filter,added,features,parent,context,usable;
+feature = obiekt;QgsExpression;;aggregate,combine,features,calculated,merge,concatenate,sum,mean,median,count,quartile,minimum,maximum,minority,majority,standard,deviation,length,unique;aggregate,combine,features,calculated,merge,concatenate,sum,mean,median,count,quartile,minimum,maximum,minority,majority,standard,deviation,length,unique;
+feature = obiekt;QgsCreateRelationDialog;../src/app/qgsrelationadddlg.cpp;"When composition is selected the child features will be duplicated too.
+Duplications are made by the feature duplication action.
+The default actions are activated in the Action section of the layer properties.";"Po wybraniu kompozycji funkcje podrzędne również zostaną zduplikowane.
+Duplikacje są wykonywane przez akcję duplikacji elementu.
+Domyślne akcje są aktywowane w sekcji Akcje we właściwościach warstwy.";elementu, funkcje
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmsplitvectorlayer.cpp;Each of the layers created in the output folder contains all features from the input layer with the same value for the specified attribute. The number of files generated is equal to the number of different values found for the specified attribute.;Każda z warstw utworzonych w katalogu wyjściowym zawiera wszystkie elementy z warstwy wejściowej o tej samej wartości dla określonego atrybutu. Liczba wygenerowanych plików jest równa liczbie różnych wartości znalezionych dla określonego atrybutu.;elementy
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmsplitlinesbylength.cpp;"This algorithm takes a line (or curve) layer and splits each feature into multiple parts, where each part is of a specified maximum length.
+
+Z and M values at the start and end of the new line substrings are linearly interpolated from existing values.";"Algorytm przekształca warstwę (lub krzywą) dzieląc każdą z nich na wiele części, gdzie każda część ma określoną maksymalną długość.
+
+Wartości Z i M na początku i końcu nowych podciągów liniowych są liniowo interpolowane z istniejących wartości.";
+feature = obiekt;QgsExpression;;property,matching,metadata,layer name,layer id,title,abstract,keywords,data url,attribution,attribution url,layer source,minimum scale,min scale,maximum scale,max scale,is editable,crs,crs definition,crs description,crs ellipsoid,layer extent,distance units,layer type,storage type,geometry type,feature count,file path;property,matching,metadata,layer name,layer id,title,abstract,keywords,data url,attribution,attribution url,layer source,minimum scale,min scale,maximum scale,max scale,is editable,crs,crs definition,crs description,crs ellipsoid,layer extent,distance units,layer type,storage type,geometry type,feature count,file path;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmsumlinelength.cpp;"This algorithm takes a polygon layer and a line layer and measures the total length of lines and the total number of them that cross each polygon.
+
+The resulting layer has the same features as the input polygon layer, but with two additional attributes containing the length and count of the lines across each polygon. The names of these two fields can be configured in the algorithm parameters.";"Algorytm na podanych warstwach poligonowej i liniowej mierzy całkowitą długość linii przecinających każdy poligon oraz całkowitą ich liczbę.
+
+Wynikowa warstwa ma te same właściwości co wejściowa warstwa poligonowa, ale ma dwa dodatkowe atrybuty zawierające długość i liczbę linii w każdym poligonie. Nazwy tych dwóch pól można skonfigurować w parametrach algorytmu.";
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmjoinbylocation.cpp;"This algorithm takes an input vector layer and creates a new vector layer that is an extended version of the input one, with additional attributes in its attribute table.
+
+The additional attributes and their values are taken from a second vector layer. A spatial criteria is applied to select the values from the second layer that are added to each feature from the first layer in the resulting one.";"Algorytm przyjmuje wejściową warstwę wektorową i tworzy nową warstwę wektorową, która jest rozszerzoną wersją warstwy wejściowej, z dodatkowymi atrybutami w tabeli atrybutów.
+
+Dodatkowe atrybuty i ich wartości pobierane są z drugiej warstwy wektorowej. Kryteria przestrzenne są stosowane w celu wybrania wartości z drugiej warstwy, które są dodawane do każdego elementu z pierwszej warstwy w wynikowej.";elementu
+feature = obiekt;QgsAttributesFormProperties;../src/gui/vector/qgsattributesformproperties.cpp;"# -*- coding: utf-8 -*-
+""""""
+QGIS forms can have a Python function that is called when the form is
+opened.
+
+Use this function to add extra logic to your forms.
+
+Enter the name of the function in the ""Python Init function""
+field.
+An example follows:
+""""""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+    geom = feature.geometry()
+    control = dialog.findChild(QWidget, ""MyLineEdit"")
+";"# -*- coding: utf-8 -*-
+""""""
+Formularze QGIS mogą zawierać funkcje Pythona, które będą wywołane przy otwieraniu
+formularza.
+
+Można z nich skorzystać, aby rozbudować formularz.
+
+Wpisz nazwę funkcji w polu
+""Python Init function"".
+Przykład:
+""""""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+    geom = feature.geometry()
+    control = dialog.findChild(QWidget, ""MyLineEdit"")
+";funkcje, funkcji
+feature = obiekt;QgsAttributesFormInitCode;../src/ui/qgsattributesforminitcode.ui;"The function code of the function can be loaded from the source code entered 
+in this dialog, from an external python file or from the environment (for example 
+from a plugin or from startup.py).
+
+An example is:
+
+          from qgis.PyQt.QtWidgets import QWidget
+
+          def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget,""MyLineEdit"")
+
+Reference in function name: my_form_open
+
+";"Kod funkcji może być wczytany z kodu źródłowego wpisanego w tym
+oknie, z zewnętrznego pliku Pythona lub ze środowiska programu 
+(np. z wtyczki lub z pliku startup.py).
+
+Przykład:
+
+          from qgis.PyQt.QtWidgets import QWidget
+
+          def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget,""MyLineEdit"")
+
+Referencja w nazwie funkcji: my_form_open
+
+";funkcji
+feature = obiekt;QgsAttributesFormInitCode;../src/ui/qgsattributesforminitcode.ui;"The function code of the function can be loaded from the source code entered 
+in this dialog,  from an external python file or from the environment (for example 
+from a plugin or from startup.py).
+
+An example is:
+
+          from qgis.PyQt.QtWidgets import QWidget
+
+          def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget,""MyLineEdit"")
+
+Reference in function name: my_form_open
+
+";"Kod funkcji może być wczytany z kodu źródłowego wpisanego w tym
+oknie, z zewnętrznego pliku Pythona lub ze środowiska programu 
+(np. z wtyczki lub z pliku startup.py).
+
+Przykład:
+
+          from qgis.PyQt.QtWidgets import QWidget
+
+          def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget,""MyLineEdit"")
+
+Referencja w nazwie funkcji: my_form_open
+
+";funkcji
+feature = obiekt;QgsOWSSourceSelectBase;../src/ui/qgsowssourceselectbase.ui;"Cache preference
+
+Always cache: load from cache, even if it expired
+
+Prefer cache: load from cache if available, otherwise load from network. Note that this can return possibly stale (but not expired) items from cache
+
+Prefer network: default value; load from the network if the cached entry is older than the network entry
+
+Always network: always load from network and do not check if the cache has a valid entry (similar to the ""Reload"" feature in browsers)
+";"Ustawienia pamięci
+Zawsze z pamięci: wczytaj z pamięci, nawet jeśli ich okres wygał.
+Preferuj pamięć: wczytaj z pamięci jeśli to możliwe, w innym przypadku z sieci. Dane mogą być nieaktualne, lecz nie wygasł ich okres.
+Preferuj sieć (domyślne): wczytaj z sieci jeśli wpis w pamięci jest starszy niż wpis z sieci.
+Zawsze z sieci: zawsze wczytuj z sieci, bez sprawdzania.";
+feature = obiekt;QgsCrashDialog;../src/crashhandler/qgscrashdialog.cpp;"Are you keen to help us fix bugs? QGIS relies on donations to pay developers to do funded bug fixing to improve the stability of the software. We also have a team of enthusiastic volunteers who are all working hard to improve the quality of QGIS. To do that, we need your help. <a href=""https://qgis.org/resources/support/bug-reporting/#bugs-features-and-issues"">Find out how to help our developers</a>.<br><br>Send us a helpful bug report by using the 'Copy Report' button below, <br>then open a ticket on the <a href=""https://github.com/qgis/QGIS/issues"">QGIS Issue Tracker</a>.";"Chcesz pomóc nam naprawiać błędy? QGIS korzysta z darowizn, aby opłacać pracę programistów nad naprawianiem błędów i poprawiać stabilność oprogramowania. Mamy również zespół zaangażowanych wolontariuszy, którzy pracują nad poprawą jakości QGIS. Do tego potrzebujemy Twojej pomocy. <a href=""https://qgis.org/resources/support/bug-reporting/#bugs-features-and-issues"">Dowiedz się, jak pomóc naszym programistom</a>.<br><br>Prześlij nam przydatny raport o błędzie, korzystając z przycisku 'Kopiuj raport' poniżej, <br>a następnie utwórz zgłoszenie w <a href=""https://github.com/qgis/QGIS/issues"">systemie zgłaszania błędów QGIS</a>.";
+feature = obiekt;QgsExpression;;attributes,children,applied,uncommitted,works,relations,prefetched,intended,creating,several,auto_increment,form,databases,transaction,parents,filter_value,mode,open,primary,evaluate,sidenote,add,require,impossible,default_values,table,insert,nice,formats,current,adding,get,target,work,specified,usage,columns,retrieved,autoincrementing,new,limitation,gpkg,parallel,database,additional,makes,postgres,modifies,sequence,cached,manage,key,same,id_field,acquire,filtered,default,filter_attribute,parent,option,unsafe,sqlite,separate,parameter,map,row,configurations,lifetime,processes,incremented,able,features,purpose;attributes,children,applied,uncommitted,works,relations,prefetched,intended,creating,several,auto_increment,form,databases,transaction,parents,filter_value,mode,open,primary,evaluate,sidenote,add,require,impossible,default_values,table,insert,nice,formats,current,adding,get,target,work,specified,usage,columns,retrieved,autoincrementing,new,limitation,gpkg,parallel,database,additional,makes,postgres,modifies,sequence,cached,manage,key,same,id_field,acquire,filtered,default,filter_attribute,parent,option,unsafe,sqlite,separate,parameter,map,row,configurations,lifetime,processes,incremented,able,features,purpose;
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmrasterstackposition.cpp;"This algorithm evaluates on a cell-by-cell basis the position of the raster with the lowest value in a stack of rasters. Position counts start with 1 and range to the total number of input rasters. The order of the input rasters is relevant for the algorithm. If multiple rasters feature the lowest value, the first raster will be used for the position value.
+ If multiband rasters are used in the data raster stack, the algorithm will always perform the analysis on the first band of the rasters - use GDAL to use other bands in the analysis. Any NoData cells in the raster layer stack will result in a NoData cell in the output raster unless the ""ignore NoData"" parameter is checked. The output NoData value can be set manually. The output rasters extent and resolution is defined by a reference raster layer and is always of int32 type.";"Algorytm wyznacza dla każdej komórki pozycję rastra o najniższej wartości w stosie rastrów. Pozycje są numerowane od 1 do łącznej liczby rastrów wejściowych. Kolejność rastrów wejściowych ma znaczenie dla algorytmu. Jeśli kilka rastrów ma najniższą wartość, jako wartość pozycji zostanie przyjęta pozycja pierwszego z nich.
+ Jeśli w stosie rastrów z danymi używane są rastry wielokanałowe, algorytm zawsze wykonuje analizę na pierwszym kanale rastrów - użyj GDAL, aby wykorzystać w analizie inne kanały. Każda komórka NoData w stosie warstw rastrowych spowoduje powstanie komórki NoData w rastrze wynikowym, chyba że zaznaczono parametr ""ignoruj NoData"". Wynikową wartość NoData można ustawić ręcznie. Zasięg i rozdzielczość rastra wynikowego określa referencyjna warstwa rastrowa, a raster wynikowy jest zawsze typu int32.";
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmrasterstackposition.cpp;"This algorithm evaluates on a cell-by-cell basis the position of the raster with the highest value in a stack of rasters. Position counts start with 1 and range to the total number of input rasters. The order of the input rasters is relevant for the algorithm. If multiple rasters feature the highest value, the first raster will be used for the position value.
+ If multiband rasters are used in the data raster stack, the algorithm will always perform the analysis on the first band of the rasters - use GDAL to use other bands in the analysis. Any NoData cells in the raster layer stack will result in a NoData cell in the output raster unless the ""ignore NoData"" parameter is checked. The output NoData value can be set manually. The output rasters extent and resolution is defined by a reference raster layer and is always of int32 type.";"Algorytm wyznacza dla każdej komórki pozycję rastra o najwyższej wartości w stosie rastrów. Pozycje są numerowane od 1 do łącznej liczby rastrów wejściowych. Kolejność rastrów wejściowych ma znaczenie dla algorytmu. Jeśli kilka rastrów ma najwyższą wartość, jako wartość pozycji zostanie przyjęta pozycja pierwszego z nich.
+ Jeśli w stosie rastrów z danymi używane są rastry wielokanałowe, algorytm zawsze wykonuje analizę na pierwszym kanale rastrów - użyj GDAL, aby wykorzystać w analizie inne kanały. Każda komórka NoData w stosie warstw rastrowych spowoduje powstanie komórki NoData w rastrze wynikowym, chyba że zaznaczono parametr ""ignoruj NoData"". Wynikową wartość NoData można ustawić ręcznie. Zasięg i rozdzielczość rastra wynikowego określa referencyjna warstwa rastrowa, a raster wynikowy jest zawsze typu int32.";
+feature = obiekt;QObject;../src/analysis/processing/qgsalgorithmupslopearea.cpp;"This algorithm calculates the upslope contributing area (catchment) for a single target coordinate point on a Digital Elevation Model (DEM).
+
+Each output raster cell value represents the percentage (0% to 100%) of surface flow originating at that cell that drains to or passes through the target point.
+
+Supported flow routing methods are:
+
+• Deterministic 8: Single-flow direction algorithm, routing 100% of flow to the steepest downslope neighbor (O'Callaghan & Mark 1984).
+• Deterministic Infinity: Continuous single-facet flow direction algorithm, routing flow along triangular facets using a 3×3 finite-difference aspect calculation (Tarboton 1997).
+• Multiple Flow Direction: Divergent flow distribution to all lower-elevation neighbors, weighted by slope and a configurable convergence exponent (Freeman 1991, Quinn et al. 1991).
+• Multiple Triangular Flow Direction: Advanced divergent routing utilizing 3D vector normal cross-products across triangular facets to distribute flow smoothly across complex terrain (Seibert & McGlynn 2007).
+• Multiple Maximum Downslope Gradient: Adaptive MFD variant scaling exponent weights dynamically based on the local maximum gradient (Qin et al. 2011).
+
+An optional sink routes raster layer can be provided to explicitly override topographic flow and direct water through karst features, culverts, or artificial depressions.
+
+This algorithm is a port of the SAGA 'Upslope Area' tool.";"Algorytm oblicza obszar zasilania (zlewnię) dla pojedynczego punktu docelowego o określonych współrzędnych na podstawie numerycznego modelu terenu (NMT).
+
+Wartość każdej komórki rastra wynikowego reprezentuje procentowy udział (od 0% do 100%) spływu powierzchniowego pochodzącego z tej komórki, który dociera do punktu docelowego lub przez niego przepływa.
+
+Obsługiwane metody wyznaczania kierunku spływu:
+
+• Deterministic 8: Algorytm pojedynczego kierunku spływu, kierujący 100% spływu do sąsiedniej komórki w kierunku największego spadku terenu (O'Callaghan i Mark 1984).
+• Deterministic Infinity: Algorytm wyznaczający ciągły kierunek spływu w obrębie pojedynczej powierzchni trójkątnej, wykorzystujący metodę różnic skończonych w oknie 3×3 do obliczenia kierunku nachylenia terenu (Tarboton 1997).
+• Multiple Flow Direction: Algorytm wielokierunkowego spływu, rozdzielający spływ pomiędzy wszystkie niżej położone komórki sąsiednie, z uwzględnieniem wag zależnych od nachylenia terenu oraz konfigurowalnego wykładnika konwergencji (Freeman 1991, Quinn i in. 1991).
+• Multiple Triangular Flow Direction: Zaawansowany algorytm wielokierunkowego spływu, wykorzystujący iloczyny wektorowe wektorów normalnych powierzchni trójkątnych w przestrzeni trójwymiarowej w celu płynnego rozdzielania spływu na obszarach o złożonej rzeźbie terenu (Seibert i McGlynn 2007).
+• Multiple Maximum Downslope Gradient: Adaptacyjny wariant metody MFD, dynamicznie dostosowujący wykładnik funkcji wagowej na podstawie lokalnego maksymalnego spadku terenu (Qin i in. 2011).
+
+Opcjonalnie można wskazać warstwę rastrową ścieżek odpływu z zagłębień bezodpływowych, umożliwiającą wymuszenie kierunków spływu niezależnie od topografii terenu oraz skierowanie wody przez formy krasowe, przepusty lub sztuczne zagłębienia.
+
+Algorytm jest adaptacją narzędzia „Upslope Area” z oprogramowania SAGA.";funkcji
+item = element;QgsLayoutModel;../src/core/layout/qgslayoutmodel.cpp;Item;Obiekt;obiekt
+item = element;QgsProviderSublayerModel;../src/core/providers/qgsprovidersublayermodel.cpp;Item;Obiekt;obiekt
+item = element;QgsAnnotationLayer;../src/core/annotations/qgsannotationlayer.cpp;Items;Obiekty;obiekty
+item = element;QgsLayerMetadataFormatter;../src/core/metadata/qgslayermetadataformatter.cpp;Items;Obiekty;obiekty
+item = element;QgsLayoutDesignerDialog;../src/app/layout/qgslayoutdesignerdialog.cpp;Items;Obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;&Items;&Obiekty;obiekty
+item = element;QgsLayoutItemWidgetBase;../src/ui/layout/qgslayoutitemwidgetbase.ui;Item ID;ID;
+item = element;QgsLayoutViewToolAddItem;../src/gui/layout/qgslayoutviewtooladditem.cpp;Add item;Dodaj symbol;
+item = element;QgsLayoutViewToolAddNodeItem;../src/gui/layout/qgslayoutviewtooladdnodeitem.cpp;Add item;Dodaj symbol;
+item = element;QgsProcessingEnumModelerWidgetBase;../src/ui/processing/qgsprocessingenummodelerwidgetbase.ui;Add item;Dodaj symbol;
+item = element;QgsStyleManagerDialogBase;../src/ui/qgsstylemanagerdialogbase.ui;Add item;Dodaj symbol;
+item = element;QObject;../src/analysis/processing/qgsalgorithmextractlayoutmapextent.cpp;Map item;Mapa;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;&Add Item;&Dodaj obiekt;obiekt
+item = element;QgsLayoutItemsListView;../src/gui/layout/qgslayoutitemslistview.cpp;Copy Item;Kopiuj;
+item = element;QgsStyleManagerDialog;../src/gui/symbology/qgsstylemanagerdialog.cpp;Copy Item;Kopiuj;
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Cut Items;Wytnij obiekty;obiekty
+item = element;QgsStyleManagerDialogBase;../src/ui/qgsstylemanagerdialogbase.ui;Edit item;Edytuj symbol;
+item = element;QgsLayoutItemPropertiesWidget;../src/gui/layout/qgslayoutitemwidget.cpp;Move Item;Przesuń obiekt;obiekt
+item = element;QgsLayoutPageCollection;../src/core/layout/qgslayoutpagecollection.cpp;Move Item;Przesuń obiekt;obiekt
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Move Item;Przesuń obiekt;obiekt
+item = element;QObject;../src/gui/layout/qgslayoutguiutils.cpp;Node Item;Obiekt węzłowy;obiekt
+item = element;QgsAnnotationLayer;../src/core/annotations/qgsannotationlayer.cpp;Item count;Liczba obiektów;obiektów
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Lock Items;Zablokuj obiekty;obiekty
+item = element;QgsLayout;../src/core/layout/qgslayout.cpp;Delete Item;Usuń;
+item = element;QgsLayoutItemsListView;../src/gui/layout/qgslayoutitemslistview.cpp;Delete Item;Usuń;
+item = element;QgsLayout;../src/core/layout/qgslayout.cpp;Group Items;Grupuj obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Group items;Grupuj obiekty;obiekty
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Paste Items;Wklej obiekty;obiekty
+item = element;QgsStyleManagerDialog;../src/gui/symbology/qgsstylemanagerdialog.cpp;Paste Item…;Wklej obiekt…;obiekt
+item = element;QgsProcessingEnumModelerWidgetBase;../src/ui/processing/qgsprocessingenummodelerwidgetbase.ui;Remove item;Usuń symbol;
+item = element;QgsStyleManagerDialogBase;../src/ui/qgsstylemanagerdialogbase.ui;Remove item;Usuń symbol;
+item = element;QgsGrassMapcalc;../src/plugins/grass/qgsgrassmapcalc.cpp;Select item;Zaznacz obiekt;obiekt
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;&Align Items;&Wyrównaj obiekty;obiekty
+item = element;QgsLayout;../src/core/layout/qgslayout.cpp;Delete Items;Usuń obiekty;obiekty
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Delete Items;Usuń obiekty;obiekty
+item = element;QgsLayoutMapWidget;../src/gui/layout/qgslayoutmapwidget.cpp;Map Item CRS;Układ współrzędnych obiektu mapy;obiektu
+item = element;QgsGraphicsViewMouseHandles;../src/gui/qgsgraphicsviewmousehandles.cpp;Resize Items;Zmień rozmiar obiektów;obiektów
+item = element;QgsLayoutView;../src/gui/layout/qgslayoutview.cpp;Unlock Items;Odblokuj obiekty;obiekty
+item = element;QgsLayoutViewToolEditNodes;../src/gui/layout/qgslayoutviewtooleditnodes.cpp;Add Item Node;Dodaj węzeł obiektu;obiektu
+item = element;QgsLayout;../src/core/layout/qgslayout.cpp;Ungroup Items;Rozgrupuj obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Ungroup items;Rozgrupuj obiekty;obiekty
+item = element;QgsLayoutItemPropertiesWidget;../src/gui/layout/qgslayoutitemwidget.cpp;Change Item ID;Zmień ID;
+item = element;QgsLayoutViewToolEditNodes;../src/gui/layout/qgslayoutviewtooleditnodes.cpp;Move Item Node;Przesuń węzeł obiektu;obiektu
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Edit Nodes Item;Edytuj obiekt węzłowy;obiekt
+item = element;QgsLayoutMapWidget;../src/gui/layout/qgslayoutmapwidget.cpp;Toggle Map Item;Przełącz rysowanie dekoracji z okna mapy;
+item = element;QgsLayoutAppMenuProvider;../src/app/layout/qgslayoutappmenuprovider.cpp;Item Properties…;Właściwości obiektu…;obiektu
+item = element;QgsLayoutViewToolEditNodes;../src/gui/layout/qgslayoutviewtooleditnodes.cpp;Remove Item Node;Usuń węzeł obiektu;obiektu
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Select all items;Zaznacz wszystkie obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Select/Move Item;Zaznacz/przesuń obiekt;obiekt
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Select/Move item;Zaznacz/przesuń obiekt;obiekt
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Unlock All Items;Odblokuj wszystkie obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;&Distribute Items;&Rozmieść obiekty;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Move item content;Przesuń zawartość obiektu;obiektu
+item = element;QgsLayoutViewToolMoveItemContent;../src/gui/layout/qgslayoutviewtoolmoveitemcontent.cpp;Move Item Content;Przesuń zawartość obiektu;obiektu
+item = element;QgsAnnotationItemPropertiesWidget;../src/app/annotations/qgsannotationitempropertieswidget.cpp;No item selected.;Nie zaznaczono obiektu.;obiektu
+item = element;QgsLayoutViewToolMoveItemContent;../src/gui/layout/qgslayoutviewtoolmoveitemcontent.cpp;Zoom Item Content;Powiększ zawartość obiektu;obiektu
+item = element;QgsLayoutLegendWidget;../src/gui/layout/qgslayoutlegendwidget.cpp;Add Legend Item(s);Dodaj obiekt(y) legendy;obiekt
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Top;Wyrównaj obiekty do góry;obiekty
+item = element;QgsLayoutLegendWidget;../src/gui/layout/qgslayoutlegendwidget.cpp;Remove Legend Item;Usuń obiekt legendy;obiekt
+item = element;QgsGraphicsViewMouseHandles;../src/gui/qgsgraphicsviewmousehandles.cpp;%n item(s) selected;Zaznaczono %n obiekt;obiekt
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Left;Wyrównaj obiekty do lewej;obiekty
+item = element;QgsLayoutLegendWidget;../src/gui/layout/qgslayoutlegendwidget.cpp;Move Legend Item Up;Przesuń obiekt legendy w górę;obiekt
+item = element;QgsLayoutNewItemPropertiesDialog;../src/ui/layout/qgslayoutnewitemproperties.ui;New Item Properties;Właściwości nowego obiektu;obiektu
+item = element;QgsLayoutPagePropertiesWidget;../src/ui/layout/qgslayoutpagepropertieswidget.ui;New Item Properties;Właściwości nowego obiektu;obiektu
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Right;Wyrównaj obiekty do prawej;obiekty
+item = element;QgsLayout;../src/core/layout/qgslayout.cpp;Change Item Stacking;Zmień kolejność obiektów;obiektów
+item = element;QgsGrassMapcalc;../src/plugins/grass/qgsgrassmapcalc.cpp;Delete selected item;Usuń zaznaczony obiekt;obiekt
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Loc&k Selected Items;Zab&lokuj zaznaczone;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Lower selected items;Wybrane niżej;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Raise selected items;Zaznaczone wyżej;
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Bottom;Wyrównaj obiekty do dołu;obiekty
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Center;Wyrównaj obiekty do środka w poziomie;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Delete selected items;Usuń zaznaczone obiekty;obiekty
+item = element;QgsLayoutMapWidgetBase;../src/ui/layout/qgslayoutmapwidgetbase.ui;Draw map canvas items;Rysuj dekoracje z okna mapy;
+item = element;QgsLayoutLegendNodeWidget;../src/gui/layout/qgslayoutlegendwidget.cpp;Legend Item Properties;Właściwości obiektu legendy;obiektu
+item = element;QgsOapifSingleItemRequest;../src/providers/wfs/oapif/qgsoapifsingleitemrequest.cpp;Loading of item failed;Nie powiodło się wczytanie obiektu;obiektu
+item = element;QgsLayoutLegendWidget;../src/gui/layout/qgslayoutlegendwidget.cpp;Moved Legend Item Down;Przesuń obiekt legendy w dół;obiekt
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Resize Items to Square;Dopasuj rozmiar obiektów do kwadratu;obiektów
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Resize Items to Widest;Zmień rozmiar obiektów według najszerszego;obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Add items from template;Dodaj obiekty z szablonu;obiekty
+item = element;QgsIdentifyResultsDialog;../src/app/qgsidentifyresultsdialog.cpp;Cannot print this item.;Nie można wydrukować tego obiektu.;obiektu
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Top;Wyrównaj odległości górnych krawędzi;
+item = element;QgsOapifItemsRequest;../src/providers/wfs/oapif/qgsoapifitemsrequest.cpp;Loading of items failed;Nie powiodło się wczytanie obiektów;obiektów
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Resize Items to Tallest;Zmień rozmiar obiektów według najwyższego;obiektów
+item = element;QgsLayoutMapClippingWidget;../src/gui/layout/qgslayoutmapwidget.cpp;Change Map Clipping Item;Zmień sposób przycinania obiektów map;obiektów
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Left;Wyrównaj odległości lewych krawędzi;
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Resize Items to Shortest;Zmień rozmiar obiektów według najniższego;obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Resizes items to squares;Dopasowuje rozmiary obiektów do kwadratu;obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;&Add Items from Template…;Dodaj obiekty z szablonu…;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Align selected items left;Wyrównaj zaznaczone obiekty do lewej;obiekty
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Right;Wyrównaj odległości prawych krawędzi;
+item = element;QObject;../src/core/layout/qgscompositionconverter.cpp;Exclude item from exports;Pomiń obiekt przy eksporcie;obiekt
+item = element;QgsLayoutItemWidgetBase;../src/ui/layout/qgslayoutitemwidgetbase.ui;Exclude item from exports;Pomiń obiekt przy eksporcie;obiekt
+item = element;QgsGrassModuleStandardOptions;../src/plugins/grass/qgsgrassmoduleoptions.cpp;Item with id %1 not found;Obiekt o id %1 nie został znaleziony;obiekt
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Resize Items to Narrowest;Zmień rozmiar obiektów według najwęższego;obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Align selected items right;Wyrównaj zaznaczone obiekty do prawej;obiekty
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Bottom;Wyrównaj odległości dolnych krawędzi;
+item = element;QgsGrassModuleStandardOptions;../src/plugins/grass/qgsgrassmoduleoptions.cpp;Item with key %1 not found;Obiekt o kluczu %1 nie został znaleziony;obiekt
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Move selected items to top;Zaznaczone obiekty na wierzch;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Align selected items bottom;Wyrównaj zaznaczone obiekty do dołu;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Align selected items to top;Wyrównaj zaznaczone obiekty do góry;obiekty
+item = element;QgsExpression;;array,items,limit,evaluates;array,items,limit,evaluates;
+item = element;QgsOapifSingleItemRequest;../src/providers/wfs/oapif/qgsoapifsingleitemrequest.cpp;Download of item failed: %1;Pobieranie obiektu nie powiodło się: %1;obiektu
+item = element;QgsOapifItemsRequest;../src/providers/wfs/oapif/qgsoapifitemsrequest.cpp;Download of items failed: %1;Pobieranie obiektów nie powiodło się: %1;obiektów
+item = element;QgsExpression;;evaluated,array,iterate,item;evaluated,array,iterate,item;
+item = element;QObject;../src/core/processing/qgsprocessingparametertypeimpl.h;str: id of print layout item;str: id układu wydruku;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Move selected items to bottom;Zaznaczone obiekty na spód;obiekty
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Align Items to Vertical Center;Wyrównaj obiekty do środka w pionie;obiekty
+item = element;QObject;../src/core/processing/qgsprocessingparametertypeimpl.h;str: UUID of print layout item;str: UUID układu wydruku;
+item = element;QObject;../src/core/processing/qgsprocessingparametertypeimpl.h;UUID or item id of layout item;UUID lub id układu wydruku;
+item = element;QgsExpression;;layout,item,variables,print,map;layout,item,variables,print,map;
+item = element;QgsLayerItemGuiProvider;../src/app/browser/qgsinbuiltdataitemproviders.cpp;Item Layer %1 cannot be deleted.;Warstwa %1 nie może zostać usunięta.;
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Vertical Center;Wyrównaj pionowe odległości środków;
+item = element;QObject;../src/core/layout/qgslayoutaligner.cpp;Distribute Items by Horizontal Center;Wyrównaj poziome odległości środków;
+item = element;QgsLayoutMapLabelingWidgetBase;../src/ui/layout/qgslayoutmaplabelingwidgetbase.ui;Avoid placing labels under these items;Unikaj umieszczania etykiet pod następującymi obiektami:;obiektami
+item = element;QObject;../src/analysis/processing/qgsalgorithmextractlayoutmapextent.cpp;Cannot find matching map item with ID %1;Nie można odnaleźć pasującej mapy z ID %1;
+item = element;QgsStyleManagerDialog;../src/gui/symbology/qgsstylemanagerdialog.cpp;Do you really want to remove %n item(s)?;Czy na pewno chcesz usunąć %n obiekt?;obiekt
+item = element;QgsOptionsBase;../src/ui/qgsoptionsbase.ui;Scan for valid items in the browser dock;Przeszukując dysk w panelu przeglądarki;
+item = element;QgsProcessingLayoutItemWidgetWrapper;../src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp;UUID or ID of an existing print layout item;UUID lub ID istniejącego układu wydruku;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes top edges of items equidistantly;Rozmieszcza obiekty tak, aby ich górne krawędzie znalazły się w równych odstępach;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes left edges of items equidistantly;Rozmieszcza obiekty tak, aby ich  lewe krawędzie znalazły się w równych odstępach;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes right edges of items equidistantly;Rozmieszcza obiekty tak, aby ich prawe krawędzie znalazły się w równych odstępach;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes bottom edges of items equidistantly;Rozmieszcza obiekty tak, aby ich dolne krawędzie znalazły się w równych odstępach;obiekty
+item = element;QgsLayoutLegendWidgetBase;../src/ui/layout/qgslayoutlegendwidgetbase.ui;Allow splitting layer items into multiple columns.;Zezwól na dzielenie obiektów warstw na wiele kolumn.;obiektów
+item = element;QgsMeshLayerPropertiesBase;../src/ui/mesh/qgsmeshlayerpropertiesbase.ui;Include automatically in print layout legend items;Automatycznie uwzględniaj w legendach układu wydruku;
+item = element;QgsPointCloudLayerPropertiesBase;../src/ui/qgspointcloudlayerpropertiesbase.ui;Include automatically in print layout legend items;Automatycznie uwzględniaj w legendach układów wydruku;
+item = element;QgsVectorLayerLegendWidget;../src/gui/vector/qgsvectorlayerlegendwidget.cpp;Include automatically in print layout legend items;Automatycznie uwzględniaj w legendach układów wydruku;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes vertical centers of items equidistantly;Rozmieszcza obiekty tak, aby pionowe odległości ich środków były identyczne;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Resizes item width to match the widest selected item;Zmienia rozmiar obiektu by pasował do najszerszego z wybranych obiektów;obiektu, obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes horizontal centers of items equidistantly;Rozmieszcza obiekty tak, aby  poziome odległości ich środków były identyczne;obiekty
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Resizes item height to match the tallest selected item;Zmienia rozmiar obiektu by pasował do najwyższego z wybranych obiektów;obiektu, obiektów
+item = element;QgsExpression;;list,rights,layers,layout,item,usage,credit,strings,map;list,rights,layers,layout,item,usage,credit,strings,map;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Resizes item height to match the shortest selected item;Zmienia rozmiar obiektu by pasował do najniższego z wybranych obiektów;obiektu, obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Resizes item width to match the narrowest selected item;Zmienia rozmiar obiektu by pasował do najwęższego z wybranych obiektów;obiektu, obiektów
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes the horizontal spacing equally between all items;Wyrównuje poziome odległości pomiędzy obiektami;obiektami
+item = element;QgsProcessingLayoutItemWidgetWrapper;../src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp;string representing the UUID or ID of an existing print layout item;ciąg znaków reprezentujący UUID lub ID istniejącego układu wydruku;
+item = element;QgsLayoutDesignerBase;../src/ui/layout/qgslayoutdesignerbase.ui;Distributes items equidistantly with respect to their vertical edges;Wyrównuje pionowe odległości pomiędzy obiektami;obiektami
+item = element;QObject;../src/analysis/processing/qgsalgorithmextractlayoutmapextent.cpp;Creates a polygon layer containing the extent of a print layout map item.;Tworzy warstwę poligonową zawierającą zasięg układu wydruku mapy.;
+item = element;QObject;../src/gui/processing/qgsprocessinghistoryprovider.cpp;Double-click on the history item or paste the command below to re-run the algorithm;Kliknij dwukrotnie wpis historii lub wklej poniższe polecenie, aby ponownie uruchomić algorytm;
+item = element;QgsExpression;;comma separated list of layer credits for layers shown in the 'Main Map' layout item, e.g 'CC-BY-NC, CC-BY-SA';oddzielona przecinkami lista informacji o autorstwie warstw wyświetlanych w elemencie mapy 'Main Map' w układzie, np. 'CC-BY-NC, CC-BY-SA';
+item = element;QgsExpression;;Returns a list of credit (usage rights) strings for the layers shown in a layout, or specific layout map item.;Zwraca listę tekstów z informacjami o prawach do użytkowania warstw wyświetlanych w układzie lub w określonym elemencie mapy w układzie.;
+item = element;QgsLayoutWidgetBase;../src/ui/layout/qgslayoutwidgetbase.ui;Specifies the master map for this composition, which is used to georeference composer exports and for scale calculation for item styles.;Określa główną mapę tego wydruku, która będzie używana do georeferencji wydruków oraz obliczania skali dla stylów obiektów.;obiektów
+item = element;QgsExpression;;comma separated list of layer names and their credits for layers shown in the 'Main Map' layout item, e.g. 'Railway lines: CC-BY-NC, Basemap: CC-BY-SA';oddzielona przecinkami lista nazw warstw i informacji o ich autorstwie dla warstw wyświetlanych w elemencie mapy 'Main Map' w układzie, np. 'Linie kolejowe: CC-BY-NC, Podkład mapowy: CC-BY-SA';
+item = element;QgsGrassToolsBase;../src/plugins/grass/qgsgrasstoolsbase.ui;"<html><head/><body><p>No mapset is open. You can open a GRASS mapset from the browser using the mapset item's context menu action <span style="" font-style:italic;"">Open mapset</span>.</p></body></html>";"<html><head/><body><p>Brak otwartego zestawu map. Można otworzyć zestaw map GRASS w przeglądarce, wybierając w menu kontekstowym tego zestawu polecenie <span style="" font-style:italic;"">Otwórz zestaw map</span>.</p></body></html>";
+item = element;QgsAttributeActionDialogBase;../src/ui/qgsattributeactiondialogbase.ui;This list contains all actions that have been defined for the current layer. Add actions by entering the details in the controls below and then pressing the Add to action list button. Actions can be edited here by double clicking on the item.;Lista zawiera wszystkie akcje zdefiniowane dla aktualnej warstwy. Dodaj akcje wpisując poniżej ich szczegóły, a następnie wybierając przycisk Dodaj. Akcje mogą być edytowane w tym miejscu poprzez dwukrotne kliknięcie.;
+item = element;QgsGroupWMSDataDialogBase;../src/ui/qgsgroupwmsdatadialogbase.ui;"<html><head/><body><p>TIME dimension default value on GetMap request. If &quot;All Values&quot; is selected, no filtering is applied, all group children layers are rendered. Any other item selected would filter the rendering on a given time dimension value (minimum or maximum children layers date time , or a reference value)</p></body></html>";"<html><head/><body><p>Domyślna wartość wymiaru TIME w żądaniu GetMap. Jeśli wybrano &quot;Wszystkie wartości&quot;, filtrowanie nie jest stosowane i renderowane są wszystkie warstwy podrzędne grupy. Wybranie dowolnej innej pozycji powoduje filtrowanie renderowania według określonej wartości wymiaru czasu (minimalnej lub maksymalnej daty i czasu warstw podrzędnych albo wartości odniesienia)</p></body></html>";pozycji
+item = element;QgsExternalResourceConfigDlg;../src/ui/editorwidgets/qgsexternalresourceconfigdlg.ui;"<html><head/><body>Way of dealing with attachment file<p>""Select existing file"" allows you to pick an existing file from the file system or set an existing URL external resource.</p><p>Other items allows you to pick a local resource and store it on an external storage system. You cannot use relative path in this mode and you can only pick file and not directory.</p></p></body></html>";Sposób obsługi pliku załącznika. Opcja „Wybierz istniejący plik” umożliwia wybranie istniejącego pliku z systemu plików lub wskazanie adresu URL istniejącego zasobu zewnętrznego. Pozostałe opcje umożliwiają wybranie zasobu lokalnego i zapisanie go w zewnętrznym systemie przechowywania danych. W tym trybie nie można używać ścieżek względnych ani wybierać katalogów, a jedynie pliki.;
+item = element;QObject;../src/analysis/processing/qgsalgorithmextractlayoutmapextent.cpp;"This algorithm creates a polygon layer containing the extent of a print layout map item (or items), with attributes specifying the map size (in layout units), scale and rotation.
+
+If the map item parameter is specified, then only the matching map extent will be exported. If it is not specified, all map extents from the layout will be exported.
+
+Optionally, a specific output CRS can be specified. If it is not specified, the original map item CRS will be used.";"Algorytm tworzy warstwę poligonową zawierającą zasięg mapy (lub map) z układu wydruku, z atrybutami określającymi rozmiar mapy (w jednostkach układu), skalę i obrót.
+
+Jeśli parametr mapy zostanie określony, eksportowany będzie tylko pasujący zasięg mapy. Jeśli nie zostanie określony, wyeksportowane zostaną wszystkie zasięgi map z układu.
+
+Opcjonalnie można określić konkretny wyjściowy układ współrzędnych. Jeśli nie zostanie określony, zostanie użyty oryginalny układ współrzędnych mapy.";
+join = złączenie;QgsJoinDialogBase;../src/ui/qgsjoindialogbase.ui;Join field;Pole tabeli przyłączanej;przyłączanej
+join = złączenie;QgsVectorLayerProperties;../src/gui/vector/qgsvectorlayerproperties.cpp;Join field;Pole tabeli przyłączanej;przyłączanej
+join = złączenie;QgsJoinDialogBase;../src/ui/qgsjoindialogbase.ui;Join layer;Warstwa do przyłączenia;przyłączenia
+join = złączenie;QgsVectorLayerProperties;../src/gui/vector/qgsvectorlayerproperties.cpp;Join layer;Warstwa do przyłączenia;przyłączenia
+join = złączenie;QgsJoinDialogBase;../src/ui/qgsjoindialogbase.ui;&Joined fields;&Dołączone pola;dołączone
+join = złączenie;QgsWFSProvider;../src/providers/wfs/qgswfsprovider.cpp;Supports Joins;Obsługuje JOINy;
+join = złączenie;QgsAttributeForm;../src/gui/qgsattributeform.cpp;No feature joined;Nie dołączono żadnego obiektu;dołączono
+join = złączenie;QgsVectorLayerProperties;../src/gui/vector/qgsvectorlayerproperties.cpp;Editable join layer;Edytowalna warstwa przyłączana;przyłączana
+join = złączenie;QgsJoinDialogBase;../src/ui/qgsjoindialogbase.ui;Edi&table join layer;&Edytowalna warstwa przyłączana;przyłączana
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmmergelines.cpp;line,merge,join,parts;line,merge,join,parts;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmflattenrelationships.cpp;join,export,single,table;join,export,single,table;
+join = złączenie;QgsAbout;../src/ui/qgsabout.ui;Join our User Mailing List;Dołącz do listy mailingowej użytkowników;dołącz
+join = złączenie;QgsVectorLayerProperties;../src/gui/vector/qgsvectorlayerproperties.cpp;Cache join layer in virtual memory;Tabela przyłączana w pamięci podręcznej;przyłączana
+join = złączenie;QgsExpression;;concatenates,delimiter,join,aggregate;concatenates,delimiter,join,aggregate;
+join = złączenie;QgsWFSProvider;../src/providers/wfs/qgswfsprovider.cpp;JOINs are not supported by this server;Serwer nie obsługuje JOINów;
+join = złączenie;QgsExpression;;offset_curve(@geometry, 10.5, join:=3);offset_curve(@geometry, 10.5, join:=3);
+join = złączenie;QgsExpression;;aggregated,field,joined,delimiter,strings;aggregated,field,joined,delimiter,strings;
+join = złączenie;QgsExpression;;start,resultant,joining,end,shortest,line;start,resultant,joining,end,shortest,line;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbyattribute.cpp;join,connect,attributes,values,fields,tables;join,connect,attributes,values,fields,tables;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmpointstopaths.cpp;create,lines,points,connect,convert,join,path;create,lines,points,connect,convert,join,path;
+join = złączenie;QgsExpression;;single_sided_buffer(@geometry, 10.5, join:=3);single_sided_buffer(@geometry, 10.5, join:=3);
+join = złączenie;QgsExpression;;aggregated,unique,field,joined,delimiter,strings;aggregated,unique,field,joined,delimiter,strings;
+join = złączenie;QgsExpression;;offset_curve(@geometry, 10.5, segments:=16, join:=1);offset_curve(@geometry, 10.5, segments:=16, join:=1);
+join = złączenie;QgsExpression;;behavior,different,see,concat,null,joins,result,values;behavior,different,see,concat,null,joins,result,values;
+join = złączenie;QgsWFSProvider;../src/providers/wfs/qgswfsprovider.cpp;FROM or JOIN clause should contain the table name '%1';Klauzula FROM lub JOIN powinna zawierać nazwę tabeli '%1';
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinwithlines.cpp;join,connect,lines,points,hub,spoke,geodesic,great,circle;join,connect,lines,points,hub,spoke,geodesic,great,circle;
+join = złączenie;QgsExpression;;single_sided_buffer(@geometry, 10.5, segments:=16, join:=1);single_sided_buffer(@geometry, 10.5, segments:=16, join:=1);
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbylocation.cpp;Joins attributes from one vector layer to another by location.;Dołącza atrybuty z jednej warstwy wektorowej do drugiej na podstawie położenia.;dołącza
+join = złączenie;QgsNewAuxiliaryLayerDialogBase;../src/ui/qgsnewauxiliarylayerdialogbase.ui;Select the primary key to use for joining with internal data storage;Wybierz klucz główny, który będzie używany do łączenia z wewnętrzną pamięcią danych;łączenia
+join = złączenie;QgsSQLStatement;../src/core/qgssqlstatement.cpp;Table %1 is referenced by column %2, but not selected in FROM / JOIN.;Tabela %1 jest wywoływana przez kolumnę %2, ale nie wybrana w  FROM / JOIN.;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinwithlines.cpp;Creates lines joining two point layers, based on a common attribute value.;Tworzy linie łączące dwie warstwy punktowe w oparciu o wspólną wartość atrybutu.;łączące
+join = złączenie;QgsExpression;;Returns all unique strings from a field or expression joined by a delimiter.;Zwraca wszystkie unikalne ciągi znaków z pola lub wyrażenia połączone separatorem.;połączone
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbylocation.cpp;No spatial index exists for join layer, performance will be severely degraded;Nie istnieje indeks przestrzenny dla warstwy przyłączanej, wydajność zostanie poważnie obniżona;przyłączanej
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbylocation.cpp;join,intersects,intersecting,touching,within,contains,overlaps,relation,spatial;join,intersects,intersecting,touching,within,contains,overlaps,relation,spatial;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbynearest.cpp;Joins a layer to another layer, using the closest features (nearest neighbors).;Łączy warstwę z inną warstwą, używając najbliższych obiektów (najbliższych sąsiadów).;łączy
+join = złączenie;QgsExpression;;Returns all aggregated strings from a field or expression joined by a delimiter.;Zwraca wszystkie zagregowane ciągi znaków z pola lub wyrażenia połączone separatorem.;połączone
+join = złączenie;QgsProcessingTileExtentMaxZoomWidgetWrapper;../src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp;string of the format 'zoom:xmin,ymin,xmax,ymax [crs]', joined by a '::|::' delimiter;tekst w formacie 'zoom:xmin,ymin,xmax,ymax [crs]', łączony separatorem '::|::';łączony
+join = złączenie;QgsExpression;;empty,converted,numbers,concatenates,null,strings,several,other,values,separator,join;pusty,przekształcone,liczby,łączy,NULL,teksty,kilka,inne,wartości,separator,połącz;połącz, łączy
+join = złączenie;QgsExpression;;distance,equal,spatial,reference,calculations,system,points,segments,miter,join,cap,round;distance,equal,spatial,reference,calculations,system,points,segments,miter,join,cap,round;
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmmergelines.cpp;Joins all connected parts of MultiLineString geometries into single LineString geometries.;Łączy wszystkie połączone części wielolinii w pojedyncze linie.;połączone, łączy
+join = złączenie;QgsProcessingReliefColorsWidgetWrapper;../src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp;"string of the format 'min,max,red,green,blue' for each relief color, joined by a ; delimiter";"tekst z wpisami w formacie 'min,max,red,green,blue' dla każdego koloru rzeźby terenu, połączonymi separatorem ;";połączonymi
+join = złączenie;QgsJoinDialog;../src/gui/vector/qgsjoindialog.cpp;This option allows values of the joined layers to be editable if they're themselves editable;Ta opcja pozwala na edytowanie wartości przyłączonych warstw jeśli te warstwy są edytowalne;przyłączonych
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbynearest.cpp;join,connect,attributes,values,fields,tables,proximity,closest,neighbour,neighbor,n-nearest,distance;join,connect,attributes,values,fields,tables,proximity,closest,neighbour,neighbor,n-nearest,distance;
+join = złączenie;HubDistanceLines;;Creates lines that join each feature from an input vector to the nearest feature in a destination layer.;Tworzy linie łączące każdy obiekt wejściowej warstwy wektorowej z najbliższym obiektem w warstwie docelowej.;łączące
+join = złączenie;QgsJoinDialog;../src/gui/vector/qgsjoindialog.cpp;Automatically adds a matching row to the joined table, but if one already exists then update that matching row instead;Automatycznie dodaje pasujący wiersz do przyłączonej tabeli, ale jeśli taki już istnieje, to jest wówczas aktualizowany;przyłączonej
+join = złączenie;QgsExpression;;Joins two values together into a string.<br><br>If one of the values is NULL the result will be NULL. See the <b>concat</b> function for an alternative concatenation behavior.;Łączy dwie wartości w jeden tekst.<br><br>Jeśli jedna z wartości jest NULL, wynikiem będzie NULL. Inne zachowanie przy łączeniu tekstu opisano dla funkcji <b>concat</b>.;łączeniu, łączy
+join = złączenie;QgsExpression;;optional filter expression to limit the features used for calculating the aggregate. Fields and geometry are from the features on the joined layer. The source feature can be accessed with the variable @parent.;"opcjonalne wyrażenie filtra do limitowania obiektów używanych do obliczania agregacji; pola i geometrie są z obiektów warstwy przyłączonej; obiekt warstwy źródłowej można wywołać przez zmienną @parent";przyłączonej
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbylocationsummary.cpp;summary,aggregate,join,intersects,intersecting,touching,within,contains,overlaps,relation,spatial,stats,statistics,sum,maximum,minimum,mean,average,standard,deviation,count,distinct,unique,variance,median,quartile,range,majority,minority,histogram,distinct;summary,aggregate,join,intersects,intersecting,touching,within,contains,overlaps,relation,spatial,stats,statistics,sum,maximum,minimum,mean,average,standard,deviation,count,distinct,unique,variance,median,quartile,range,majority,minority,histogram,distinct;
+join = złączenie;QgsPdfExportOptionsDialog;../src/ui/layout/qgspdfexportoptions.ui;Uncheck layers to avoid exporting vector feature information for those layers, and optionally set the group name to allow multiple layers to be joined into a single logical PDF group. Layers can be dragged and dropped to rearrange their order in the generated Geospatial PDF table of contents.;Odznacz warstwy, aby nie eksportować informacji o ich obiektach wektorowych, i opcjonalnie ustaw nazwę grupy, aby umożliwić połączenie wielu warstw w jedną logiczną grupę PDF. Warstwy można przeciągać i upuszczać, aby zmienić ich kolejność w drzewie warstw wygenerowanego geoprzestrzennego pliku PDF.;połączenie
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmmergelines.cpp;"This algorithm joins all connected parts of MultiLineString geometries into single LineString geometries.
+
+If any parts of the input MultiLineString geometries are not connected, the resultant geometry will be a MultiLineString containing any lines which could be merged and any non-connected line parts.";"Algorytm łączy wszystkie połączone części geometrii wielolinii w jedną geometrię linii.
+
+Jeśli dowolne części wejściowych geometrii wielolinii nie są połączone, uzyskaną geometrią będzie geometria wielolinii zawierająca wszystkie linie, które mogą zostać połączone oraz wszystkie niepołączone części linii.";połączone, łączy
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbyattribute.cpp;"This algorithm takes an input vector layer and creates a new vector layer that is an extended version of the input one, with additional attributes in its attribute table.
+
+The additional attributes and their values are taken from a second vector layer. An attribute is selected in each of them to define the join criteria.";"Algorytm przetwarza wejściową warstwę wektorową w nową warstwę wektorową, będącą rozszerzoną o dodatkowe atrybuty pochodzące z warstwy wejściowej.
+
+Dodatkowe atrybuty i ich wartości pochodzą z drugiej warstwy wektorowej. Jeden atrybut musi zostać wybrany w każdej z warstw, aby zdefiniować kryterium połączenia warstw.";połączenia
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmjoinbynearest.cpp;"This algorithm takes an input vector layer and creates a new vector layer that is an extended version of the input one, with additional attributes in its attribute table.
+
+The additional attributes and their values are taken from a second vector layer, where features are joined by finding the closest features from each layer. By default only the single nearest feature is joined,but optionally the join can use the n-nearest neighboring features instead. If multiple features are found with identical distances these will all be returned (even if the total number of features exceeds the specified maximum feature count).
+
+If a maximum distance is specified, then only features which are closer than this distance will be matched.
+
+The output features will contain the selected attributes from the nearest feature, along with new attributes for the distance to the near feature, the index of the feature, and the coordinates of the closest point on the input feature (feature_x, feature_y) to the matched nearest feature, and the coordinates of the closet point on the matched feature (nearest_x, nearest_y).
+
+This algorithm uses purely Cartesian calculations for distance, and does not consider geodetic or ellipsoid properties when determining feature proximity.";"Algorytm przetwarza wejściową warstwę wektorową w nową warstwę wektorową, będącą rozszerzoną o dodatkowe atrybuty pochodzące z warstwy wejściowej.
+
+Dodatkowe atrybuty i ich wartości są przyjmowane z drugiej warstwy wektorowej, w której obiekty są łączone poprzez znalezienie najbliższych obiektów z każdej warstwy. Domyślnie łączony jest tylko jeden najbliższy obiekt, ale opcjonalnie łączenie może wykorzystywać n najbliższych sąsiednich obiektów. Jeśli znalezionych zostanie wiele obiektów o identycznych odległościach, wszystkie one zostaną zwrócone (nawet jeśli całkowita liczba obiektów przekroczy określoną maksymalną liczbę).
+
+Jeśli określono maksymalną odległość, dopasowane zostaną tylko te obiekty, które znajdują się bliżej niż ta odległość.
+
+Obiekty wyjściowe będą zawierać wybrane atrybuty z najbliższego obiektu, wraz z nowymi atrybutami dla odległości do najbliższego obiektu, indeksem obiektu i współrzędnymi najbliższego punktu na obiekcie wejściowym (feature_x, feature_y) do dopasowanego najbliższego obiektu oraz współrzędnymi najbliższego punktu na dopasowanym obiekcie (nearest_x, nearest_y).
+
+Algorytm ten wykorzystuje czysto kartezjańskie obliczenia odległości i nie uwzględnia własności geodezyjnych ani elipsoidalnych podczas określania bliskości obiektu.";łączenie, łączone, łączony
+join = złączenie;QObject;../src/analysis/processing/qgsalgorithmvalidatenetwork.cpp;"This algorithm analyzes a network vector layer to identify data and topology errors that may affect network analysis tools (like shortest path).
+
+Optional checks include:
+
+1. Validating the 'Direction' field to ensure all direction field values in the input layer match the configured forward/backward/both values. Errors will be reported if the direction field value is non-null and does not match one of the configured values.
+2. Checking node-to-node separation. This check identifies nodes from the network graph that are closer to other nodes than the specified tolerance distance. This often indicates missed snaps or short segments in the input layer. In the case that a node violates this condition with multiple other nodes, only the closest violation will be reported.
+3. Checking node-to-segment separation: This check identifies nodes that are closer to a line segment (e.g. a graph edge) than the specified tolerance distance, without being connected to it. In the case that a node violates this condition with multiple other edges, only the closest violation will be reported.
+
+Topology checks (node-to-node and node-to-segment) can optionally be restricted to only evaluate nodes that are topological dead-ends (connected to only one other distinct node). This is useful for specifically targeting dangles or undershoots.
+
+Two layers are output by this algorithm:
+1. An output containing features from the original network layer which failed the direction validation checks.
+2. An output representing the problematic node locations with a 'error' field explaining the error. This is a line layer, where the output features join the problematic node to the node or segment which failed the tolerance checks.";"Ten algorytm analizuje wektorową warstwę sieci w celu identyfikacji błędów danych i topologii, które mogą wpływać na narzędzia analizy sieci (takie jak wyznaczanie najkrótszej ścieżki).
+
+Opcjonalne sprawdzenia obejmują:
+
+1. Sprawdzanie poprawności pola 'Kierunek' w celu zapewnienia dopasowania wszystkich wartości pola kierunku w warstwie wejściowej do skonfigurowanych wartości dla kierunków w przód/wstecz/w obu kierunkach. Błędy będą zgłaszane, jeśli wartość pola kierunku nie jest wartością NULL i nie pasuje do żadnej ze skonfigurowanych wartości.
+2. Sprawdzanie odległości między węzłami. To sprawdzenie identyfikuje węzły grafu sieci znajdujące się bliżej innych węzłów niż określona odległość tolerancji. Często wskazuje to na brak przyciągania lub krótkie segmenty w warstwie wejściowej. Jeśli dany węzeł narusza ten warunek względem wielu innych węzłów, zgłoszone zostanie tylko naruszenie dotyczące najbliższego z nich.
+3. Sprawdzanie odległości między węzłami a segmentami: To sprawdzenie identyfikuje węzły znajdujące się bliżej segmentu linii (np. krawędzi grafu) niż określona odległość tolerancji, ale niepołączone z nim. Jeśli dany węzeł narusza ten warunek względem wielu innych krawędzi, zgłoszone zostanie tylko naruszenie dotyczące najbliższej z nich.
+
+Sprawdzanie topologii (odległości między węzłami oraz między węzłami a segmentami) można opcjonalnie ograniczyć do węzłów końcowych w sensie topologicznym (połączonych tylko z jednym innym odrębnym węzłem). Jest to przydatne do wykrywania konkretnie wiszących węzłów lub niedociągnięć.
+
+Algorytm tworzy dwie warstwy wynikowe:
+1. Warstwę wynikową zawierającą obiekty z pierwotnej warstwy sieci, dla których sprawdzenie poprawności kierunku nie powiodło się.
+2. Warstwę wynikową przedstawiającą położenia problematycznych węzłów, z polem 'error' opisującym błąd. Jest to warstwa liniowa, której obiekty łączą problematyczny węzeł z węzłem lub segmentem, dla którego sprawdzenie tolerancji nie powiodło się.";połączone, połączonych, łączą
+projection = odwzorowanie;Map3DConfigWidget;../src/ui/3d/map3dconfigwidget.ui;Projection type;Typ rzutowania;rzutowania
+projection = odwzorowanie;Qgs3DOptionsBase;../src/ui/3d/qgs3doptionsbase.ui;Projection type;Typ rzutowania;rzutowania
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmdefineprojection.cpp;Define projection;Zdefiniuj układ współrzędnych;układ współrzędnych
+projection = odwzorowanie;GrassAlgorithm;;Source projection;Układ współrzędnych źródłowy;układ współrzędnych
+projection = odwzorowanie;QgisApp;../src/app/qgisapp.cpp;Custom Projections;Układy współrzędnych użytkownika;układy współrzędnych
+projection = odwzorowanie;QgsCustomProjectionOptionsWidget;../src/app/options/qgscustomprojectionoptions.cpp;Delete Projections;Usuwanie układów współrzędnych;układów współrzędnych
+projection = odwzorowanie;AssignProjection;;Raster projections;Raster — projekcja;projekcja
+projection = odwzorowanie;ExtractProjection;;Raster projections;Raster — projekcja;projekcja
+projection = odwzorowanie;warp;;Raster projections;Raster — projekcja;projekcja
+projection = odwzorowanie;MainWindow;../src/ui/qgisapp.ui;Custom Projections…;Układy współrzędnych użytkownika…;układy współrzędnych
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmprojectpointcartesian.cpp;Projection distance;Odległość rzutowania;rzutowania
+projection = odwzorowanie;AssignProjection;;Layer with projection;Warstwa z układem współrzędnych;układem współrzędnych
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmdefineprojection.cpp;Layer with projection;Warstwa z układem współrzędnych;układem współrzędnych
+projection = odwzorowanie;Qgs3DMapConfigWidget;../src/app/3d/qgs3dmapconfigwidget.cpp;Orthogonal Projection;rzutowanie równoległe;rzutowanie
+projection = odwzorowanie;Qgs3DOptionsWidget;../src/app/3d/qgs3doptions.cpp;Orthogonal Projection;rzutowanie równoległe;rzutowanie
+projection = odwzorowanie;GrassAlgorithm;;Destination projection;Docelowy układ współrzędnych;układ współrzędnych
+projection = odwzorowanie;Qgs3DMapConfigWidget;../src/app/3d/qgs3dmapconfigwidget.cpp;Perspective Projection;rzutowanie perspektywiczne;rzutowanie
+projection = odwzorowanie;Qgs3DOptionsWidget;../src/app/3d/qgs3doptions.cpp;Perspective Projection;rzutowanie perspektywiczne;rzutowanie
+projection = odwzorowanie;QgsProjectProperties;../src/app/qgsprojectproperties.cpp;Custom Projection Units;jednostki wybranego układu współrzędnych;układu współrzędnych
+projection = odwzorowanie;buildvrt;;Allow projection difference;Dopuść różnice układów;układów
+projection = odwzorowanie;QgsProjectProperties;../src/app/qgsprojectproperties.cpp;Custom Projection Units (%1);jednostki wybranego układu współrzędnych (%1);układu współrzędnych
+projection = odwzorowanie;buildvrt;;Override projection for the output file;Zastąp układ współrzędnych pliku wynikowego;układ współrzędnych
+projection = odwzorowanie;QgsProjectionSelectorBase;../src/ui/qgsprojectionselectorbase.ui;No CRS (or unknown/non-Earth projection);Brak układu współrzędnych (układ nieznany lub niezwiązany z Ziemią);układ, układu współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidget;../src/gui/proj/qgscrsdefinitionwidget.cpp;This WKT projection definition is valid.;Definicja układu współrzędnych w formacie WKT jest poprawna.;układu współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidget;../src/gui/proj/qgscrsdefinitionwidget.cpp;This proj projection definition is valid.;Definicja układu współrzędnych w formacie PROJ jest poprawna.;układu współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidget;../src/gui/proj/qgscrsdefinitionwidget.cpp;This CRS projection definition is not valid.;Definicja układu współrzędnych jest niepoprawna.;układu współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidget;../src/gui/proj/qgscrsdefinitionwidget.cpp;This WKT projection definition is not valid:;Definicja układu współrzędnych w formacie WKT nie jest poprawna:;układu współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidget;../src/gui/proj/qgscrsdefinitionwidget.cpp;This proj projection definition is not valid:;Definicja układu współrzędnych w formacie PROJ nie jest poprawna:;układu współrzędnych
+projection = odwzorowanie;gdaltindex;;Skip files with different projection reference;Pomiń pliki z odmiennym układem współrzędnych;układem współrzędnych
+projection = odwzorowanie;QgsProjectionSelectionWidgetPlugin;../src/customwidgets/qgsprojectionselectionwidgetplugin.cpp;A widget to select a generic projection system.;Widżet do wyboru układu współrzędnych.;układu współrzędnych
+projection = odwzorowanie;QgsCustomProjectionOptionsWidget;../src/app/options/qgscustomprojectionoptions.cpp;Are you sure you want to delete %n projection(s)?;Czy na pewno chcesz usunąć układ współrzędnych?;układ współrzędnych
+projection = odwzorowanie;QgsProjectionSelectionDialog;../src/gui/proj/qgsprojectionselectiondialog.cpp;This layer appears to have no projection specification.;Wygląda na to, że ta warstwa nie ma określonego układu współrzędnych.;układu współrzędnych
+projection = odwzorowanie;GrassAlgorithm;;Conversion factor from units to meters in source projection;Współczynnik przeliczeniowy z jednostek na metry w projekcji źródłowej;projekcji
+projection = odwzorowanie;GrassAlgorithm;;Override projection check (use current location's projection);Pomiń kontrolę układu współrzędnych (użyj układu współrzędnych bieżącej lokalizacji);układu współrzędnych
+projection = odwzorowanie;GrassAlgorithm;;Dry/Wet pixels coordinates are in image projection, not row/col;Współrzędne pikseli suchych/mokrych są podane w układzie współrzędnych obrazu, a nie jako wiersz/kolumna;układzie współrzędnych
+projection = odwzorowanie;grasslabels;;Convert coordinates from one projection to another (cs2cs frontend);Konwertuj współrzędne z jednego układu współrzędnych do drugiego;układu współrzędnych
+projection = odwzorowanie;QgsMeasureDialog;../src/app/qgsmeasuredialog.cpp;No map projection set, so area is calculated using Cartesian calculations.;nie określono układu współrzędnych projektu, dlatego pole powierzchni jest obliczane na płaszczyźnie.;układu współrzędnych
+projection = odwzorowanie;QgsMeasureDialog;../src/app/qgsmeasuredialog.cpp;No map projection set, so distance is calculated using Cartesian calculations.;nie określono układu współrzędnych projektu, dlatego odległość jest obliczana na płaszczyźnie.;układu współrzędnych
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmdefineprojection.cpp;Sets an existing layer's projection to the provided CRS without reprojecting features.;Ustawia dla istniejącej warstwy podany układ współrzędnych bez przeliczania współrzędnych obiektów.;układ współrzędnych
+projection = odwzorowanie;QgsCrsDefinitionWidgetBase;../src/ui/qgscrsdefinitionwidgetbase.ui;Validate the current CRS definition and test whether it is an acceptable projection definition;Sprawdź bieżącą definicję układu współrzędnych i upewnij się, że jest poprawna.;układu współrzędnych
+projection = odwzorowanie;QgsOptions;../src/app/options/qgsoptions.cpp;<h1>Default projection for new projects</h1>Select a projection that should be used for new projects that are created in QGIS.;<h1>Projekcja domyślna dla nowych projektów</h1>Wybierz projekcję, która powinna być używana dla nowych projektów tworzonych w QGIS.;projekcja, projekcję
+projection = odwzorowanie;QgsProjectionSelectionDialog;../src/gui/proj/qgsprojectionselectiondialog.cpp;By default, this layer will now have its projection set to that of the project, but you may override this by selecting a different projection below.;Domyślnie tej warstwie zostanie przypisany układ współrzędnych projektu, ale można to zmienić, wybierając poniżej inny układ współrzędnych.;układ współrzędnych
+projection = odwzorowanie;QObject;../src/analysis/processing/pdal/qgsalgorithmpdalcompare.cpp;The M3C2 algorithm calculates the distance between two point clouds by considering the local orientation of the surface. It estimates surface normals at a user-defined scale and measures the average distance between clouds within a cylindrical projection along those normals.;Algorytm M3C2 oblicza odległość między dwiema chmurami punktów, uwzględniając lokalną orientację powierzchni. Szacuje normalne do powierzchni w skali określonej przez użytkownika i mierzy średnią odległość między chmurami w obrębie cylindrycznego obszaru rzutowania wzdłuż tych normalnych.;rzutowania
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmdefineprojection.cpp;"This algorithm sets an existing layer's projection to the provided CRS without reprojecting features. Contrary to the ""Assign projection"" algorithm, it will not output a new layer.
+
+If the input layer is a shapefile, the .prj file will be overwritten — or created if missing — to match the provided CRS.";"Ten algorytm ustawia dla istniejącej warstwy podany układ współrzędnych bez przeliczania współrzędnych obiektów. W przeciwieństwie do algorytmu ""Przypisz układ współrzędnych"" nie tworzy nowej warstwy.
+
+Jeśli warstwa wejściowa jest w formacie Shapefile, plik .prj zostanie nadpisany lub, jeśli go brakuje, utworzony tak, aby odpowiadał podanemu układowi współrzędnych.";układ współrzędnych, układowi współrzędnych
+projection = odwzorowanie;QgsExpression;;An optional argument to construct the second side of the rectangle. By default this value is 0. Value can be:<ul><li>0 (distance): The length of the second size is equal to the distance between the 2nd and 3rd points.</li><li>1 (projected): The length of the second size is equal to the distance of the perpendicular projection of the 3rd point on the first segment or its extension.</li></ul>The second segment is always drawn on the side covering the third point.;Opcjonalny argument określający sposób konstruowania drugiego boku prostokąta. Domyślnie ma wartość 0. Możliwe wartości:<ul><li>0 (odległość): Długość drugiego boku jest równa odległości między drugim a trzecim punktem.</li><li>1 (rzutowanie): Długość drugiego boku jest równa odległości trzeciego punktu od jego rzutu prostopadłego na pierwszy odcinek lub jego przedłużenie.</li></ul>Drugi odcinek jest zawsze rysowany po stronie, po której znajduje się trzeci punkt.;rzutowanie, rzutu
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmapproximatemedialaxis.cpp;"The Approximate Medial Axis algorithm generates a simplified skeleton of a shape by approximating its medial axis. 
+
+The output is a collection of lines that follow the central structure of the shape. The result is a thin, stable set of curves that capture the main topology while ignoring noise.
+
+This algorithm ignores the Z dimensions. If the geometry is 3D, the approximate medial axis will be calculated from its 2D projection.
+
+The option ""Extend end points to the polygon boundary"" extends the medial axis so that its endpoints reach the boundary of the input polygon. This option is only available with SFCGAL version 2.3 or higher.";"Algorytm przybliżonej osi medialnej generuje uproszczony szkielet kształtu poprzez przybliżenie jego osi medialnej. 
+
+Wynikiem jest zbiór linii odzwierciedlających centralną strukturę kształtu. Powstaje cienki, stabilny układ krzywych, które oddają podstawową topologię z pominięciem szumu.
+
+Ten algorytm ignoruje wymiar Z. Jeśli geometria jest trójwymiarowa, przybliżona oś medialna zostanie obliczona na podstawie jej rzutu 2D.
+
+Opcja ""Przedłuż punkty końcowe do granicy poligonu"" przedłuża oś medialną tak, aby jej punkty końcowe sięgały granicy poligonu wejściowego. Ta opcja jest dostępna tylko w wersji SFCGAL 2.3 lub nowszej.";rzutu, układ
+projection = odwzorowanie;QObject;../src/analysis/processing/qgsalgorithmsplitlineantimeridian.cpp;"This algorithm splits a line into multiple geodesic segments, whenever the line crosses the antimeridian (±180 degrees longitude).
+
+Splitting at the antimeridian helps the visual display of the lines in some projections. The returned geometry will always be a multi-part geometry.
+
+Whenever line segments in the input geometry cross the antimeridian, they will be split into two segments, with the latitude of the breakpoint being determined using a geodesic line connecting the points either side of this segment. The current project ellipsoid setting will be used when calculating this breakpoint.
+
+If the input geometry contains M or Z values, these will be linearly interpolated for the new vertices created at the antimeridian.";"Algorytm dzieli linię na wiele odcinków linii geodezyjnych za każdym razem, gdy linia przecina linię zmiany daty (±180 stopni długości geograficznej).
+
+Podział na linii zmiany daty pomaga w wizualnym wyświetlaniu linii w niektórych rzutach. Zwrócona geometria będzie zawsze geometrią wieloczęściową.
+
+Ilekroć odcinki linii w geometrii wejściowej przecinają linię zmiany daty, zostaną one podzielone na dwa odcinki, a szerokość geograficzna punktu załamania zostanie określona przy użyciu linii geodezyjnej łączącej punkty po obu stronach tego odcinka. Podczas obliczania punktu załamania zostanie użyte bieżące ustawienie elipsoidy projektu.
+
+Jeśli geometria wejściowa zawiera wartości M lub Z, będą one interpolowane liniowo dla nowych wierzchołków tworzonych na linii zmiany daty.";rzutach

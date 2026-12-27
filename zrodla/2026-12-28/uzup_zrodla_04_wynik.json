@@ -1,0 +1,372 @@
+[
+ {
+  "en": "annotation",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W przeszukanych polskich materiałach kartograficznych nie znaleziono definicji ani użycia „adnotacji” jako elementu mapy; wyniki to teksty popularne, nieotwarte lub nieistotne. Propozycja nie ma ani potwierdzenia, ani zaprzeczenia w literaturze."
+ },
+ {
+  "en": "buffer (label/text)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego nazywającego obwódkę tekstu etykiety (ani „obwódka”, ani „bufor”, ani „halo”). Wyszukiwanie zwróciło głównie źródła komercyjne (pominięte) lub anglojęzyczne."
+ },
+ {
+  "en": "categorized",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Sygnatury są to stosowane na mapie znaki, które symbolizują poszczególne obiekty, ich grupy, bądź kategorie.”"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu symbolizacji istnieje w QGIS; GUS opisuje metodę sygnaturową i chorochromatyczną jako przedstawianie „obiektów, ich grup lub kategorii”, więc składnik „kategoria” ma oparcie, ale przymiotnika „kategoryzowany” źródła nie używają."
+ },
+ {
+  "en": "draw effects / paint effects",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa funkcji QGIS (efekty graficzne symbolu); nie wyszukiwano literatury dla składników poza ogólnym brakiem wyników. Brak źródła fachowego dla „efekty rysowania”."
+ },
+ {
+  "en": "equal interval",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+   },
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Metoda równych rozpiętości wartości w klasach polega na wyznaczeniu największej i najmniejszej wartości danego zbioru”"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Portal Geostatystyczny GUS używa dokładnie nazwy „równe przedziały” jako metody klasyfikacji; podręcznik GUS opisuje tę samą metodę jako „metodę równych rozpiętości wartości w klasach” (wariant opisowy). Brak użycia „interwałów”."
+ },
+ {
+  "en": "halo",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono otwartego polskiego źródła fachowego używającego „halo” ani alternatyw w znaczeniu obwódki tekstu. Znalezione teksty o halo pochodziły z materiałów komercyjnych lub anglojęzycznych."
+ },
+ {
+  "en": "inverted polygons",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa typu symbolizacji QGIS; nie znaleziono polskiej literatury ani dla „odwróconych poligonów”, ani dla „dopełnienia poligonów”."
+ },
+ {
+  "en": "layout manager",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Okno specyficzne dla QGIS; literatura nie zna „menedżera układów wydruku”. Rozstrzygnięcie zależy od decyzji przekrojowej dla Manager."
+ },
+ {
+  "en": "map canvas",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Element interfejsu QGIS (widżet mapy); nie znaleziono polskiego źródła fachowego dla „obszar mapy” jako tego widżetu."
+ },
+ {
+  "en": "map theme",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Funkcja specyficzna dla QGIS; nie znaleziono polskiej literatury dla „motywu mapy” w tym znaczeniu."
+ },
+ {
+  "en": "map view",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Element interfejsu QGIS; nie znaleziono polskiej literatury dla „widoku mapy” w tym znaczeniu."
+ },
+ {
+  "en": "multiframe",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa elementu układu wydruku istniejąca tylko w QGIS; literatura nie zna „elementu wieloramkowego”."
+ },
+ {
+  "en": "natural breaks (Jenks)",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "przedziały naturalne (metoda Jenksa)",
+  "zrodla": [
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Często stosowaną metodą jest metoda przedziałów naturalnych (zwana także metodą Jenksa lub metodą optymalizacyjną)”"
+   },
+   {
+    "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dwa otwarte źródła GUS używają nazwy „przedziały naturalne” / „metoda przedziałów naturalnych (zwana także metodą Jenksa)”, nie „naturalne przerwy”; nie znaleziono żadnego źródła z „naturalnym podziałem”. Wybór formy należy do grupy."
+ },
+ {
+  "en": "paletted / unique values",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Tryb wyświetlania rastra w QGIS; nie znaleziono polskiego źródła dla „paletowy” ani „wartości unikalne” w tym znaczeniu."
+ },
+ {
+  "en": "point cluster",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "klastrowanie punktów (mapa skupisk)",
+  "zrodla": [
+   {
+    "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Mapa skupisk – dostępna tylko dla punktów forma prezentacji, związana bezpośrednio z tzw. klastrowaniem punktów”"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne otwarte źródło (pomoc Portalu Geostatystycznego GUS) mówi o „klastrowaniu punktów” i „mapie skupisk”, a nie o „grupowaniu punktów”; jedno źródło, więc pewność niska."
+ },
+ {
+  "en": "point displacement",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Jeżeli występuje duże zagęszczenie diagramów, to stosuje się także niewielkie ich rozsunięcia.”"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "GUS używa „rozsunięć” w sąsiednim kontekście (nakładające się diagramy), co wspiera rdzeń „rozsunięcie”; nazwy typu symbolizacji punktów jako takiej literatura nie zna."
+ },
+ {
+  "en": "quantile",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Metoda kwantylowa (równych liczebności) polega na podziale uporządkowanych danych dla poszczególnych pól odniesienia na klasy o równej liczbie pól odniesienia”"
+   },
+   {
+    "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+   },
+   {
+    "opis": "Słownik języka polskiego PWN, hasło kwantyl: „w statystyce: parametr służący do syntetycznego opisu danej populacji lub rozkładu prawdopodobieństwa”",
+    "url": "https://sjp.pwn.pl/sjp/kwantyl;2565345.html",
+    "otwarte": true,
+    "rodzaj": "słownik"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "GUS opisuje „metodę kwantylową (równych liczebności)”, a portal GUS wymienia „kwantyle” jako metodę klasyfikacji; „kwantyl” potwierdza słownik PWN. Dokładnego zapisu „Kwantyle (równa liczebność)” źródła nie mają (jest „równych liczebności”)."
+ },
+ {
+  "en": "renderer",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "„Renderer” to komponent QGIS; polska literatura kartograficzna nie zna tego terminu, a użycie „typ symbolizacji” nie ma źródła. Pokrewne „rendering” w słowniku PWN (patrz hasło rendering)."
+ },
+ {
+  "en": "rendering",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Słownik języka polskiego PWN, hasło rendering: „tworzenie realistycznych obrazów komputerowych”",
+    "url": "https://sjp.pwn.pl/sjp/rendering;2573911.html",
+    "otwarte": true,
+    "rodzaj": "słownik"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Słownik PWN notuje „rendering” (i „renderować”) w znaczeniu tworzenia obrazów komputerowych; „renderowanie” jako forma gerundialna nie jest wprost podane, ale należy do tej samej rodziny. Zapożyczenie – decyzja przekrojowa grupy."
+ },
+ {
+  "en": "report",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie szukano wyróżniającego źródła dla „raportu” jako funkcji układów QGIS; nie znaleziono źródła w ramach limitu wyszukiwań."
+ },
+ {
+  "en": "rule-based",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Typ symbolizacji i etykietowania QGIS; literatura kartograficzna go nie zna. Nie znaleziono źródła dla „oparty na regułach” w tym znaczeniu."
+ },
+ {
+  "en": "scale-dependent visibility",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego używającego frazy „widoczność zależna od skali” ani bliskiej."
+ },
+ {
+  "en": "single symbol",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Typ symbolizacji QGIS; GUS zna „sygnaturę” jako znak kartograficzny, lecz nie „pojedynczy symbol” jako nazwę typu."
+ },
+ {
+  "en": "singleband gray",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "AGH, Zarys teledetekcji (materiały dydaktyczne): „Zróżnicowanie promieniowania zwizualizować możemy w takim przypadku przy użyciu skali szarości.”",
+    "url": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Tryb wyświetlania rastra QGIS; składnik „skala szarości” ma oparcie w polskim materiale dydaktycznym z teledetekcji AGH, ale nazwy trybu nie."
+ },
+ {
+  "en": "singleband pseudocolor",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "R. Kasztelanic (UW, Wydział Fizyki), skrypt Teledetekcja, 2.1.1: „Technika ta nosi nazwę pseudokolorowania i stosuje się ją, gdy bardziej interesuje nas rozróżnienie pikseli o odmiennych natężeniach niż globalny rozkład natężenia w obrazie.”",
+    "url": "https://www.igf.fuw.edu.pl/~kasztel/PDF/Tel.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Tryb wyświetlania rastra QGIS; skrypt UW z teledetekcji używa „pseudokolorowania” (technika przypisania kolorów wartościom natężenia), co wspiera rdzeń „pseudokolor”, lecz nie całą nazwę."
+ },
+ {
+  "en": "standard deviation",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Analogicznie postępuje się w przypadku metody odchylenia standardowego”"
+   },
+   {
+    "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+    "otwarte": true,
+    "rodzaj": "GUS/urząd",
+    "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "GUS opisuje „metodę odchylenia standardowego” w klasyfikacji kartogramu, a portal GUS wymienia „odchylenie standardowe” wśród metod klasyfikacji; to ustalony termin statystyczny."
+ },
+ {
+  "en": "style",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono źródła dla „stylu” w znaczeniu zapisanego zestawu ustawień wyglądu warstwy."
+ }
+]

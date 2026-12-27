@@ -1,0 +1,442 @@
+[
+ {
+  "en": "cost distance / cumulative cost raster",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Z innych rozwiązań można wspomnieć funkcję kosztów, która wiąże obliczanie odległości z mapą szorstkości. Odległość opisuje tutaj bardziej pracę, jaka musi być wykonana na przemieszczenie się z jednego punktu do drugiego.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Przegląd Geograficzny 91(2), 2019, Dostępność rolnicza Beskidów (wynik wyszukiwania; PDF z rcin.org.pl nie pobrał się, dokument nieotwarty; opis wyniku wskazuje użycie narzędzia cost distance i rastra skumulowanego kosztu)",
+    "url": "https://rcin.org.pl/igipz/Content/76542/WA51_98522_r2019-t91-z2_Przeg-Geogr-Jabs.pdf",
+    "otwarte": false,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik opisuje tylko ogólnie „funkcję kosztów” i „mapę szorstkości” (opór); ani „odległości kosztowej”, ani „rastra skumulowanego kosztu” nie potwierdza. Zapytania: odległość kosztowa/skumulowany koszt/mapa kosztów/powierzchnia kosztów z allowed_domains (bibliotekanauki, edu.pl, rcin, pan.pl) i bez; wyniki w większości Esri lub angielskie; artykuł z Przeglądu Geograficznego niedostępny technicznie."
+ },
+ {
+  "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "typ danych; liczba jedno bajtowa (ośmio bitowa) albo liczba typu integer",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „mogą być one mierzone w zakresie 0-255 jako liczba jedno bajtowa (ośmio bitowa) albo jako liczba typu integer o znacznie większym zakresie”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik potwierdza zapis wartości pikseli jako liczby ośmiobitowej (zapis cyfrowy) oraz „integer”, ale nie używa zwrotu „typ danych rastra”. Nazwy typów GDAL to identyfikatory. Nie znaleziono polskiej dokumentacji GDAL ani otwartego tekstu o typach danych rastra (zapytania o typ danych/głębię bitową/liczbę zmiennoprzecinkową w domenach edu.pl, gov.pl zwróciły głównie materiały programistyczne)."
+ },
+ {
+  "en": "extract by mask / clip raster by mask layer / mask layer",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "maska (ląd-woda; maska obszarów zalanych) – jako raster/warstwa wartości 0/1",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Korzystając z tej możliwości utworzono maskę ląd-woda.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Materiały szkoleniowe Analizy przestrzenne w QGIS (ekoportal.gov.pl; wynik wyszukiwania, nieotwarte, opisują interfejs QGIS „Przytnij raster do maski”)",
+    "url": "https://www.ekoportal.gov.pl/fileadmin/user_upload/Analizy_przestrzenne_w_QGIS.pdf",
+    "otwarte": false,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "„Maska” jako pojęcie analizy rastrowej jest używana w otwartym podręczniku, lecz nie ma tam „warstwy maski” ani operacji „przytnij do maski”. Szukano: przycinanie/wycinanie rastra do maski, warstwa maski, maska raster NMT (edu.pl, gov.pl, bibliotekanauki); wyniki to kursy QGIS powtarzające interfejs."
+ },
+ {
+  "en": "least cost path",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "AGH, materiały kursu GIS o analizie ścieżki najmniejszego kosztu w QGIS (wynik wyszukiwania, nieotwarte; opis nie jest cytatem)",
+    "url": "https://home.agh.edu.pl/~galia/dyda_2020/DSS_GIS1.html",
+    "otwarte": false,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania o „ścieżka najmniejszego kosztu”, „najmniejszego kosztu” raster, least-cost path w domenach edu.pl/gov.pl/bibliotekanauki oraz bez ograniczeń (bez Esri) nie dały otwartego polskiego źródła fachowego; materiał AGH widziany tylko na liście wyników."
+ },
+ {
+  "en": "merge (rasters)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "mozaikowanie / łączenie ortoobrazów; w tytule artykułu o NMT: scalanie arkuszy",
+  "zrodla": [
+   {
+    "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”",
+    "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "P. Gilewski i in., Analiza metod scalania arkuszy numerycznego modelu terenu na przykładzie zlewni rzek Kamiennej i Iłżanki, Przegląd Naukowy IiKŚ 25(2), 2016 (tylko tytuł z listy wyników; PDF na yadda.icm.edu.pl niedostępny)",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-83919f0e-1e4a-4f6d-aa74-a57bdfa2c706/c/8-gilewski_sinicyn_analiza_2_2016.pdf",
+    "otwarte": false,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarte źródło używa „łączenia” w opisie mozaikowania (wariant „połącz”); „scalanie” występuje w tytule artykułu o arkuszach NMT, ale dokument nie został otwarty, więc nie liczy się jako potwierdzenie. Literatura nie rozstrzyga między „scal” a „połącz” dla operacji na plikach rastrowych."
+ },
+ {
+  "en": "min / max",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "min., maks. (z kropką)",
+  "zrodla": [
+   {
+    "opis": "PWN Poradnia Językowa, hasło „minimum i maksimum”: „Słownik skrótów i skrótowców J. Podrackiego podaje skróty min., maks. i max. – wszystkie z kropką”",
+    "url": "https://sjp.pwn.pl/poradnia/haslo/minimum-i-maksimum;7421.html",
+    "otwarte": true,
+    "rodzaj": "słownik"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Słownik PWN potwierdza skróty „min.” i „maks.” z kropką (dopuszcza też „max.”). Status „do decyzji”, bo rozbieżność z praktyką QGIS (Min/Max bez kropki) jest odnotowana w danych wejściowych."
+ },
+ {
+  "en": "raster attribute table (RAT)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "UJK, Systemy Informacji Geograficznej, laboratorium 2, Podstawowe modele danych GIS: „Modele rastrowe nie posiadają tabeli atrybutów.”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab2.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "Wykłady z przedmiotu SIT 31, W. Izdebski (wynik wyszukiwania; wzmianka o atrybutach elementu rastra w tablicy, dokument nieotwarty)",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_03.pdf",
+    "otwarte": false,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarte źródło mówi tylko, że klasyczny model rastrowy nie ma tabeli atrybutów; nie potwierdza „tabeli atrybutów rastra”. Zapytania o „tabela/tablica atrybutów rastra” w kilku wariantach; trafiały głównie dokumenty ArcGIS (pominięte) i kursy QGIS."
+ },
+ {
+  "en": "raster calculator (virtual) i pokrewne",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa narzędzia, nie termin literatury; składniki („raster”, „kalkulator”) są ogólnie znane. Wyszukiwanie „kalkulator rastra/rastrów” w domenach edu.pl i gov.pl dało wyłącznie kursy QGIS i dokumentację komercyjną. Odmiana (rastra/rastrów) pozostaje decyzją grupy."
+ },
+ {
+  "en": "roughness",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "szorstkość (mikrorelief, wg Wysockiego) obok chropowatości (małe formy terenu); w nazwie TRI: chropowatość",
+  "zrodla": [
+   {
+    "opis": "Ł. Kulesza, Porównanie metod estymacji przestrzennego rozkładu błędu numerycznych modeli terenu, rozprawa doktorska AGH, 2013: „Wprowadza się pojęcia chropowatości i szorstkości powierzchni, które różnie mogą być rozumiane przez specjalistów z różnych dziedzin.”",
+    "url": "https://winntbg.bg.agh.edu.pl/rozprawy2/10750/full10750.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "tamże: „Drugim terminem definiowanym przez Wysockiego jest szorstkość, którą opisuje jako mikrorelief, czyli drobne zmiany w powierzchni terenu”",
+    "url": "https://winntbg.bg.agh.edu.pl/rozprawy2/10750/full10750.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "P. Cybul i in., Struktura pozioma i pionowa krajobrazu Pienin i Pienińskiego PN, Pieniny – Przyroda i Człowiek 15, 2018: „wskaźnik chropowatości topograficznej (ang. topographical ruggedness index – TRI)”",
+    "url": "https://piepn.gov.pl/pliki-do-pobrania/otworz/f1360e56-d54a-4195-b8ef-d53686c35ca3.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin „szorstkość” istnieje w polskiej literaturze NMT, ale w znaczeniu mikroreliefu (±0,05 m), a nie największej różnicy wysokości względem 8 sąsiadów (GDAL). „Chropowatość” bywa używana dla pokrewnych wskaźników TRI, więc polska literatura nie ustala jednoznacznie, który z dwóch terminów odpowiada GDAL roughness."
+ },
+ {
+  "en": "sieve",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania: „filtr sitowy”, „filtr sieve”, eliminacja małych obszarów/skupisk pikseli po klasyfikacji, generalizacja rastra (teledetekcja, edu.pl, bibliotekanauki). Literatura omawia filtry (mediany, modalny) i klasyfikację, ale nie operację GDAL sieve; nie znaleziono polskiego odpowiednika."
+ },
+ {
+  "en": "translate (convert format)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu gdal_translate; w polskich kursach QGIS występuje tylko w opisach przepływu (ekoportal, nieotwarte). Nie znaleziono otwartego źródła ogólnoinformatycznego ani fachowego dla „konwertuj format” jako nazwy tej operacji; „konwersja formatu” jest zwrotem ogólnym."
+ },
+ {
+  "en": "virtual raster (VRT)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Materiały szkoleniowe Zaawansowany QGIS (ekoportal.gov.pl; wynik wyszukiwania, nieotwarte; wzmianka o wirtualnym rastrze i gdalbuildvrt)",
+    "url": "https://www.ekoportal.gov.pl/fileadmin/Ekoportal/materialy_szkoleniowe_2021/Materialy_szkoleniowe_Zaawansowany_QGIS.pdf",
+    "otwarte": false,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania: „raster wirtualny”, „wirtualny raster”, „plik VRT” w edu.pl/gov.pl/bibliotekanauki oraz bez ograniczeń (bez Esri). Jedyne polskie wzmianki to kursy QGIS powtarzające interfejs; brak źródła fachowego dla szyku wyrazów."
+ },
+ {
+  "en": "warp (reproject)",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "rektyfikacja (rastra); transformacja do nowego odwzorowania",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „należy przeprowadzić operację rektyfikacji”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „dane są transformowane do nowego odwzorowania w dwóch etapach”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik opisuje przeliczenie rastra do nowej geometrii jako rektyfikację, a zmianę układu jako „transformację do nowego odwzorowania”; żadne źródło nie używa „warp/warping”. Rektyfikacja nie obejmuje samej zmiany układu współrzędnych, więc to tylko wskazówka, że literatura używa innej formy; decyzja grupy (z zachowaniem spójności z reproject)."
+ },
+ {
+  "en": "densify",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania: zagęszczanie wierzchołków/punktów linii, zagęszczanie linii generalizacja, Chaikin (kartografia, edu.pl, bibliotekanauki). Literatura omawia upraszczanie (Douglas–Peucker) i wygładzanie, lecz nie „zagęszczanie wierzchołków” jako operacji; nie znaleziono otwartego źródła."
+ },
+ {
+  "en": "IDW (inverse distance weighting)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "metoda odwrotnych odległości; algorytm ważonych odwrotnych odległości (wariant: średnia ważona odległością)",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Podstawową deterministyczną metodą interpolacji danych ilościowych jest metoda odwrotnych odległości (Inverse Distance Weighted – IDW).”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "M. Ogryzek, K. Kurowska, Ceny gruntów rolnych z wykorzystaniem interpolacji metodą IDW, Studia i Prace WNEiZ US nr 45/2, 2016: „IDW (Inverse Distance Weighted – metoda odwrotnych odległości).”",
+    "url": "https://wnus.usz.edu.pl/sip/file/article/download/1910.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "M. Wieczorek, W. Żyszkowska, Geomorfometria – parametry morfometryczne w charakterystyce rzeźby terenu, Polski Przegląd Kartograficzny 43(2), 2011: „algorytmy ważonych odwrotnych odległości (ang. inverse distance weight), kriging, funkcje sklejane (spline)”",
+    "url": "https://bibliotekanauki.pl/articles/204516.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "J. Nowosad, Geostatystyka w R, rozdz. 5 Metody interpolacji: „Metoda średniej ważonej odległością (IDW) wylicza wartość dla każdej komórki”",
+    "url": "https://jakubnowosad.com/geostat_book/metody-interpolacji.html",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Trzy otwarte źródła (podręcznik, dwa artykuły) używają „metody odwrotnych odległości”, co potwierdza propozycję; Nowosad używa wariantu „średnia ważona odległością”. Pełna forma „interpolacja ważona odwrotnością odległości” nie została znaleziona jako nazwa; status „do decyzji” z powodu wariantów."
+ },
+ {
+  "en": "reclassify",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "reklasyfikacja (rzeczownik)",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Reklasyfikacja polega na przypisaniu komórkom mapy rastrowej nowych wartości (na nowej mapie).”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "UJK, SIG laboratorium 10 (kurs QGIS powtarzający nazwę narzędzia „Reklasyfikacja (wg tabeli)”; nie liczy się jako potwierdzenie)",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+    "otwarte": true,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik potwierdza rzeczownik „reklasyfikacja” w znaczeniu przypisania nowych wartości komórkom rastra (tekst opisuje funkcje m.in. ArcGIS, ale termin jest ogólny). Tryb rozkazujący „Reklasyfikuj” to decyzja o formie nazw algorytmów, której źródła nie rozstrzygają."
+ },
+ {
+  "en": "ruggedness index (TRI)",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "wskaźnik chropowatości topograficznej (TRI); także: wskaźnik zróżnicowania/urozmaicenia rzeźby",
+  "zrodla": [
+   {
+    "opis": "P. Cybul i in., Struktura pozioma i pionowa krajobrazu Pienin i Pienińskiego PN, Pieniny – Przyroda i Człowiek 15, 2018: „wskaźnik chropowatości topograficznej (ang. topographical ruggedness index – TRI). Jest to współczynnik opracowany przez Rileya i in. (1999)”",
+    "url": "https://piepn.gov.pl/pliki-do-pobrania/otworz/f1360e56-d54a-4195-b8ef-d53686c35ca3.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Biuletyn Informacyjny Lasów Państwowych 6/2012 (wynik wyszukiwania, nieotwarty; opis wyniku: „indeks szorstkości (chropowatości) terenu” oraz „wskaźnik zróżnicowania terenu”)",
+    "url": "https://www.lasy.gov.pl/pl/pro/publikacje/biuletyn-informacyjny-lasow-panstwowych/2012/bilp-6-2012",
+    "otwarte": false,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne otwarte źródło nazywa TRI „wskaźnikiem chropowatości topograficznej” (również w skali opisowej: „zróżnicowanie rzeźby terenu”); „urozmaicenie terenu” z propozycji nie zostało potwierdzone w otwartym dokumencie. Nie rozstrzyga kolizji z roughness; decyzja grupy."
+ },
+ {
+  "en": "smooth",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "wygładzanie (operator generalizacji; filtracja niskoczęstotliwościowa rastra)",
+  "zrodla": [
+   {
+    "opis": "P. Cichociński, Wybrane operatory generalizacyjne i ich implementacja w systemie informacji przestrzennej ARC/INFO, Archiwum Fotogrametrii, Kartografii i Teledetekcji 11, 2001: „wygładzanie - eliminacja nieważnych szczegółów obiektów”",
+    "url": "https://ptfit.sgp.geodezja.org.pl/wydawnictwa/vol11_2001_krakow/arch_v11_2001_s4_67_cichicinski.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Przeprowadzanie filtracji map (wygładzanie mapy — filtracja niskoczęstotliwościowa”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Rzeczownik „wygładzanie” jest ustalonym terminem generalizacji kartograficznej i filtracji rastra, lecz w źródłach oznacza usuwanie szczegółów, nie dodawanie wierzchołków metodą Chaikina (jak w algorytmie QGIS). Tryb rozkazujący „Wygładź” to osobna decyzja o formie nazw algorytmów."
+ },
+ {
+  "en": "temporal",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "czasowy (skala/rozdzielczość czasowa; czasowo-przestrzenny)",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „dobór odpowiedniej rozdzielczości (skali) przestrzennej i czasowej danych, jak również zakresu prowadzenia analizy.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Przymiotnik „czasowy” jest potwierdzony w otwartym podręczniku (także „czasowo-przestrzenne”); nazwy panelu („Sterowanie czasem” / „Kontroler czasu”) i zakładki „Czas” literatura nie dotyczy. Nie znaleziono użycia „temporalny” w otwartych źródłach, ale to nie jest dowód wykluczający."
+ },
+ {
+  "en": "clump",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "grupa komórek (region); grupowanie",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Grupę komórek (region) można zdefiniować jako podzbiór komórek, które posiadają taką samą wartość i tworzą wspólną całość (są ze sobą połączone).”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik nazywa spójne skupienia komórek o tej samej wartości „grupą komórek (region)” i operację „grupowaniem” (nazwa tej funkcji pochodzi z interfejsu ArcGIS, więc waga słaba). „Skupisko” z propozycji nie występuje w tym znaczeniu; w teledetekcji (Osińska-Skotak) „skupiska” oznaczają klastry spektralne, co jest innym pojęciem."
+ },
+ {
+  "en": "map units",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "układ o jednostkach metrycznych; jednostki układu współrzędnych",
+  "zrodla": [
+   {
+    "opis": "UJK, Systemy informacji geograficznej, laboratorium 5: „układ współrzędnych prostokątnych płaskich, o jednostkach metrycznych, jednolity dla obszaru całej Polski.”",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab5.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło używa „jednostek” układu współrzędnych (metrycznych), ale nie zwrotu „jednostki mapy”. Zapytania z „jednostki mapy” w cudzysłowie w kontekście GIS/układ współrzędnych (edu.pl, gov.pl, bez ograniczeń) nie dały dokumentu fachowego."
+ },
+ {
+  "en": "north arrow",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "strzałka północna (wariant przymiotnikowy); kierunek północy",
+  "zrodla": [
+   {
+    "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Posiadany przez nas plan oprócz strzałki północnej nie ma żadnego odniesienia przestrzennego.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Mapa i plan - definicja, elementy i rodzaje (serwis edukacyjny; wynik wyszukiwania, nieotwarty; wzmianka o strzałce lub róży wiatrów obrazującej kierunek północy)",
+    "url": "https://gozych.edu.pl/geografia/kartografia/mapa-i-plan/",
+    "otwarte": false,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarty podręcznik używa formy „strzałka północna”; „strzałka północy” nie została znaleziona w otwartym dokumencie fachowym. Strona zpe.gov.pl o elementach mapy nie wymienia tego elementu. Normowego terminu nie znaleziono."
+ },
+ {
+  "en": "world file",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania: world file, plik georeferencji, plik .tfw/.jgw, plik wpasowania, współczynniki transformacji afinicznej (edu.pl, gov.pl, bibliotekanauki, rcin) – polskie źródła omawiają georeferencję i transformację afiniczną, ale nie nazywają pliku; wyniki o world file są angielskie lub od dostawców komercyjnych (pominięte)."
+ }
+]

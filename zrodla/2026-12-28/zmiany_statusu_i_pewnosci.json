@@ -1,0 +1,343 @@
+{
+ "status": [
+  [
+   "record / row",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "generalization",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "equal interval",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "standard deviation",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "credentials",
+   "ustalone",
+   "do decyzji"
+  ],
+  [
+   "expiration period (cache / capabilities)",
+   "ustalone",
+   "do decyzji"
+  ],
+  [
+   "server",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "color table",
+   "ustalone",
+   "do decyzji"
+  ],
+  [
+   "animation",
+   "do decyzji",
+   "ustalone"
+  ],
+  [
+   "time step",
+   "do decyzji",
+   "ustalone"
+  ]
+ ],
+ "pewnosc": [
+  [
+   "data source",
+   "średnia",
+   "niska"
+  ],
+  [
+   "join",
+   "średnia",
+   "niska"
+  ],
+  [
+   "record / row",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "map units",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "north arrow",
+   "średnia",
+   "niska"
+  ],
+  [
+   "generalization",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "IDW (inverse distance weighting)",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "raster calculator / map algebra",
+   "niska",
+   "średnia"
+  ],
+  [
+   "ruggedness index (TRI)",
+   "niska",
+   "średnia"
+  ],
+  [
+   "categorized",
+   "średnia",
+   "niska"
+  ],
+  [
+   "halo",
+   "niska",
+   "średnia"
+  ],
+  [
+   "natural breaks (Jenks)",
+   "niska",
+   "średnia"
+  ],
+  [
+   "point displacement",
+   "średnia",
+   "niska"
+  ],
+  [
+   "rendering",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "scale-dependent visibility",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "standard deviation",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "feature ID",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "oriented minimum bounding box",
+   "średnia",
+   "niska"
+  ],
+  [
+   "credentials",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "export / import",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "master password",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "save edits / unsaved changes",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "temporary scratch layer / memory layer",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "color table",
+   "średnia",
+   "niska"
+  ],
+  [
+   "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "extract by mask / clip raster by mask layer / mask layer",
+   "średnia",
+   "niska"
+  ],
+  [
+   "fishnet",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "gamma",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "merge (rasters)",
+   "średnia",
+   "niska"
+  ],
+  [
+   "min / max",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "random points",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "vector grid: rectangle / hexagon / diamond grid",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "virtual point cloud (VPC)",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "zonal histogram",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "cost / travel cost",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "date format",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "frame rate",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "isoline (cost isoline)",
+   "niska",
+   "średnia"
+  ],
+  [
+   "rate of change",
+   "niska",
+   "średnia"
+  ],
+  [
+   "temporal range",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "export (as image / PDF / SVG)",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "interval (grid interval)",
+   "wysoka",
+   "średnia"
+  ],
+  [
+   "priority (label priority)",
+   "wysoka",
+   "niska"
+  ],
+  [
+   "mode (statystyka)",
+   "średnia",
+   "wysoka"
+  ],
+  [
+   "invalid geometry / valid geometry",
+   "średnia",
+   "niska"
+  ],
+  [
+   "unique value",
+   "średnia",
+   "niska"
+  ],
+  [
+   "easting / northing",
+   "niska",
+   "wysoka"
+  ],
+  [
+   "spatial reference system (SRS)",
+   "niska",
+   "średnia"
+  ]
+ ],
+ "inna_forma": [
+  [
+   "ruggedness index (TRI)",
+   "wskaźnik urozmaicenia terenu (TRI)",
+   "wskaźnik chropowatości topograficznej (TRI); także: wskaźnik zróżnicowania/urozmaicenia rzeźby"
+  ],
+  [
+   "credentials",
+   "dane uwierzytelniające",
+   "poświadczenia (poświadczenie)"
+  ],
+  [
+   "expiration period (cache / capabilities)",
+   "okres ważności",
+   "czas wygaśnięcia / okres wygaśnięcia"
+  ],
+  [
+   "field domain",
+   "domena pola",
+   "dziedzina (atrybutu) – teoria modelu relacyjnego"
+  ],
+  [
+   "truncate (table)",
+   "opróżnij tabelę",
+   "obcinanie tabeli, obciąć tabelę (TRUNCATE TABLE)"
+  ],
+  [
+   "natural breaks (Jenks)",
+   "Naturalne przerwy (Jenks)",
+   "przedziały naturalne (metoda Jenksa)"
+  ],
+  [
+   "point cluster",
+   "Grupowanie punktów",
+   "klastrowanie punktów (mapa skupisk)"
+  ],
+  [
+   "color table",
+   "tabela kolorów",
+   "paleta kolorów"
+  ],
+  [
+   "rate of change",
+   "tempo zmian",
+   "zmiany wiekowe (bieg wiekowy); roczna zmiana deklinacji magnetycznej"
+  ]
+ ]
+}

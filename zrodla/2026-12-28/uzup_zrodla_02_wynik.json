@@ -1,0 +1,273 @@
+[
+ {
+  "en": "animation",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "animacja",
+  "zrodla": [
+   {
+    "opis": "Jakub Kuna, Proste animacje 4D w GIS, Acta Universitatis Lodziensis, Folia Geographica Socio-Oeconomica 22, 2015: „metody dynamicznej prezentacji zmian przestrzenno-czasowych (Knowles 2002), w tym mapy animowane i animacje kartograficzne”",
+    "url": "https://czasopisma.uni.lodz.pl/fgsoe/article/download/20829/20419/48905",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Polski artykuł naukowy z kartografii/GIS używa „animacja” (animacje kartograficzne, animacje przestrzenno-czasowe). Nie rozstrzyga tłumaczenia „animated temporal navigation”."
+ },
+ {
+  "en": "cost / travel cost",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "koszt (przemieszczania), koszt przejazdu; także opór (impedance)",
+  "zrodla": [
+   {
+    "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, Studia Informatica 33(2B), 2012: „pewna miara określająca koszt (albo opór) ruchu wzdłuż odcinków sieci”",
+    "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Jadwiga Brzuchowska, Propozycje analiz zjawisk transportowych opartych na mapach rastrowych i narzędziach GIS (Politechnika Krakowska): „budowy mapy zakumulowanego kosztu przemieszczania uwzględniającego koszt przejazdu przez poszczególne komórki rastra”",
+    "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/32874/file/suwFiles/BrzuchowskaJ_PropozycjeAnaliz.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dwa niezależne źródła fachowe używają „koszt” w analizie sieciowej i rastrowej, w tym „koszt przejazdu”; Cichociński podaje też „opór” jako synonim. Nie rozstrzygają wyboru między „koszt podróży” a „koszt przejazdu”."
+ },
+ {
+  "en": "count points in polygon",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu QGIS; literatura jej nie zna. Składnik „poligon” i czynność zliczania są zgodne z glosariuszem, ale nie szukano osobnego źródła dla formy „Policz punkty w poligonie”."
+ },
+ {
+  "en": "cumulative cost",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "zakumulowany koszt (przemieszczania)",
+  "zrodla": [
+   {
+    "opis": "Jadwiga Brzuchowska, Propozycje analiz zjawisk transportowych opartych na mapach rastrowych i narzędziach GIS (Politechnika Krakowska): „budowy mapy zakumulowanego kosztu przemieszczania uwzględniającego koszt przejazdu przez poszczególne komórki rastra”",
+    "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/32874/file/suwFiles/BrzuchowskaJ_PropozycjeAnaliz.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne otwarte źródło używa pokrewnego wariantu „zakumulowany koszt przemieszczania”, nie „skumulowany”. Nie rozstrzyga wyboru skumulowany / zakumulowany."
+ },
+ {
+  "en": "cumulative range",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Szymon Winiewski, Dostępność czasowa Szadku w ujęciu transportu indywidualnego, Biuletyn Szadkowski 15, 2015: „prostych obliczeń dotyczących określania udziałów i skumulowanych wartości procentowych”",
+    "url": "https://czasopisma.uni.lodz.pl/biuletynszadkowski/article/download/13725/13260/33462",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin własny QGIS (tryb animacji). Składnik „skumulowany” ma oparcie w literaturze (Winiewski: „skumulowanych wartości procentowych”, „dostępność kumulatywna”), ale zestawienia „zakres skumulowany” ani „zakres narastający” literatura nie zna."
+ },
+ {
+  "en": "date format",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "ciąg formatu daty i godziny",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Niestandardowe ciągi formatu daty i godziny – .NET: „Ciąg formatu daty i godziny definiuje tekstową reprezentację DateTime wartości lub DateTimeOffset, która wynika z operacji formatowania.”",
+    "url": "https://learn.microsoft.com/pl-pl/dotnet/standard/base-types/custom-date-and-time-format-strings",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Microsoft używa „format daty i godziny” (ciąg formatu); samodzielne „format daty” w otwartym źródle nie wystąpiło w cytowanym fragmencie. Forma pokrewna, nie sprzeczna z propozycją."
+ },
+ {
+  "en": "direction field",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, 2012 (kontekst, nie potwierdza): „jaka kolumna informuje o przejezdności w kierunku zgodnym”",
+    "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło opisuje to samo pojęcie (kolumna z kierunkiem przejezdności odcinków), ale nazywa je „kolumna”, nie „pole kierunku”; wyrażenia „pole kierunku” nie znaleziono."
+ },
+ {
+  "en": "distance matrix",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "macierz odległości",
+  "zrodla": [
+   {
+    "opis": "Marek Walesiak, Wybór grup metod normalizacji wartości zmiennych w skalowaniu wielowymiarowym, Przegląd Statystyczny LXIII (1), 2016: „Punktem wyjścia skalowania wielowymiarowego jest macierz odległości (niepodobieństw) między obiektami”",
+    "url": "https://ps.stat.gov.pl/PS/2016/1/ps_1_2016__04_MAREK%20WALESIAK%20WYB%C3%93R%20GRUP%20METOD%20NORMALIZACJI%20WARTO%C5%9ACI%20ZMIENNYCH%20W%20SKALOWANIU%20WIELOWYMIAROW.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "K. Kopczewska (red.), Przestrzenne metody ilościowe w R, Warszawa 2020, spis treści (fragment): „4.2.6. Macierz odwrotnej odległości”",
+    "url": "https://www.biblos.pk.edu.pl/ST/2021/01/100000329777/100000329777_Kopczewska_PrzestrzenneMetody.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Statystyczny artykuł wprost używa „macierz odległości”; podręcznik statystyki przestrzennej ma pokrewne „macierz odwrotnej odległości”. Nie rozstrzyga wariantów liniowa/standardowa/podsumowująca."
+ },
+ {
+  "en": "distance to nearest hub",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "hub (hub-and-spoke); centralny koncentrator",
+  "zrodla": [
+   {
+    "opis": "Ewa Kowalska-Napora, Hub-and-spoke: Centralny port lotniczy, 2018: „szprych łączących odległe punkty z centralnym koncentratorem”",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-c2f370d7-b196-4396-bcc3-d3ee48663287/c/1094_Kowalska_Hub.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu to termin QGIS; literatura transportowa używa „hub” (hub-and-spoke) oraz „centralny koncentrator”, co potwierdza tylko człon „hub”. Zależne od decyzji w haśle „hub”."
+ },
+ {
+  "en": "fixed range",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin własny QGIS (tryb sterowania czasem); nie znaleziono literatury z tym zestawieniem. Człony „zakres czasu” i „stały” są zwykłymi słowami polskimi, bez osobnego źródła fachowego."
+ },
+ {
+  "en": "frame rate",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "W dozwolonych źródłach nie otworzono dokumentu definiującego „liczba klatek na sekundę”; wyszukiwanie dało tylko strony komercyjne/sprzętowe, niedozwolone. Nie ma podstaw do potwierdzenia ani zaprzeczenia."
+ },
+ {
+  "en": "hub / hub lines / join by lines (hub lines)",
+  "typ": "termin własny QGIS",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "hub (hub-and-spoke), szprychy, centralny koncentrator",
+  "zrodla": [
+   {
+    "opis": "Ewa Kowalska-Napora, Hub-and-spoke: Centralny port lotniczy, 2018: „szprych łączących odległe punkty z centralnym koncentratorem”",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-c2f370d7-b196-4396-bcc3-d3ee48663287/c/1094_Kowalska_Hub.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polski artykuł transportowy używa „hub-and-spoke”, „szprychy” i „centralny koncentrator”; nie znaleziono „piasty” ani „linii gwiaździstych”. Nazwa algorytmu to termin QGIS; wybór hub vs centrum należy do grupy."
+ },
+ {
+  "en": "interpolate point on line",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu QGIS; nie znaleziono literatury dla całego zwrotu."
+ },
+ {
+  "en": "isoline (cost isoline)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "izolinia (czasu przemieszczania), izochrona",
+  "zrodla": [
+   {
+    "opis": "Szymon Winiewski, Dostępność czasowa Szadku w ujęciu transportu indywidualnego, Biuletyn Szadkowski 15, 2015: „Dostępność kumulatywna opiera się w bezpośredni sposób na konstruowaniu izolinii jednakowego czasu przemieszczania się”",
+    "url": "https://czasopisma.uni.lodz.pl/biuletynszadkowski/article/download/13725/13260/33462",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Jan Burdziej, Analiza dostępności przestrzennej za pomocą technologii GIS na przykładzie obiektów użyteczności publicznej w Toruniu, Prace Komisji Geografii Komunikacji PTG 19(1), 2016: „termin izochrony, czyli linii łączącej punkty o jednakowej odległości czasowej”",
+    "url": "https://ejournals.eu/en/journal_article_files/full_text/018eced8-4c84-702b-82e6-8313ee5248b0/download",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dwa artykuły o dostępności używają „izolinia” (jednakowego czasu przemieszczania) oraz „izochrona” dla linii jednakowego czasu; „izolinia kosztu” jako zestawienie nie wystąpiła."
+ },
+ {
+  "en": "k-nearest neighbours",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "k najbliższych sąsiadów",
+  "zrodla": [
+   {
+    "opis": "Adrian Horzyk (AGH), Metody inżynierii wiedzy, wykład: „Metoda k Najbliższych Sąsiadów (k-Nearest Neighbors) wyznacza k sąsiadów”",
+    "url": "https://home.agh.edu.pl/~horzyk/lectures/miw/MIW-KNN.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "K. Kopczewska (red.), Przestrzenne metody ilościowe w R, Warszawa 2020, spis treści: „4.2.4. Macierz k najbliższych sąsiadów (k nearest neighbours, knn)”",
+    "url": "https://www.biblos.pk.edu.pl/ST/2021/01/100000329777/100000329777_Kopczewska_PrzestrzenneMetody.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Dwa niezależne polskie źródła (wykład AGH, podręcznik statystyki przestrzennej) używają dokładnie „k najbliższych sąsiadów”, bez łącznika po „k”."
+ },
+ {
+  "en": "line intersections",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa algorytmu QGIS; nie szukano osobnego źródła, składnik „przecięcie” jest zwykłym terminem geometrycznym."
+ },
+ {
+  "en": "lines to points / points to path",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwy algorytmów QGIS; nie znaleziono literatury dla zwrotów „linie na punkty” ani „punkty na ścieżkę”."
+ }
+]

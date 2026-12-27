@@ -1,0 +1,420 @@
+{
+ "kolumny": [
+  "Tekst źródłowy",
+  "Tłumaczenie (stan 11.2026)",
+  "Proponowana poprawka",
+  "Uwagi",
+  "Stan w Transifex 7.12.2026",
+  "Poprawione w Transifex?"
+ ],
+ "wiersze": [
+  {
+   "Tekst źródłowy": "Constraint(s) / Add constraint",
+   "Tłumaczenie (stan 11.2026)": "Relacje / Dodaj relację",
+   "Proponowana poprawka": "Ograniczenia / Dodaj ograniczenie",
+   "Uwagi": "ok. 19 tekstów",
+   "Stan w Transifex 7.12.2026": "Nadal: „Constraints” = „Relacje” (4×), „Constraint” = „Relacja”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Vector overlay",
+   "Tłumaczenie (stan 11.2026)": "Wektor — algebra mapowa",
+   "Proponowana poprawka": "Nakładanie warstw wektorowych",
+   "Uwagi": "algebra mapowa = operacje rastrowe",
+   "Stan w Transifex 7.12.2026": "Nadal błędnie.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Viewshed",
+   "Tłumaczenie (stan 11.2026)": "Pole widzenia",
+   "Proponowana poprawka": "Obszar widoczności / Analiza widoczności",
+   "Uwagi": "pole widzenia = field of view",
+   "Stan w Transifex 7.12.2026": "Nadal błędnie.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Blending mode / Blend mode",
+   "Tłumaczenie (stan 11.2026)": "Tryb / Tryb renderowania",
+   "Proponowana poprawka": "Tryb mieszania",
+   "Uwagi": "ok. 30 tekstów",
+   "Stan w Transifex 7.12.2026": "Nadal: „Tryb” (ok. 21×), „Tryb renderowania” (2×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Print layout",
+   "Tłumaczenie (stan 11.2026)": "Drukuj",
+   "Proponowana poprawka": "Układ wydruku",
+   "Uwagi": "pojedyncze wystąpienia",
+   "Stan w Transifex 7.12.2026": "Częściowo: „Układ wydruku” (4×), ale „Drukuj” (2×) zostało.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Model (Model Designer)",
+   "Tłumaczenie (stan 11.2026)": "Projekt modelu",
+   "Proponowana poprawka": "Edytor modeli",
+   "Uwagi": "„projekt” to plik .qgz",
+   "Stan w Transifex 7.12.2026": "Do sprawdzenia ręcznie (samo „Model” poprawne).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Static/Dynamic (plate-fixed)",
+   "Tłumaczenie (stan 11.2026)": "ustalony na płaszczyźnie",
+   "Proponowana poprawka": "związany z płytą tektoniczną",
+   "Uwagi": "błąd merytoryczny",
+   "Stan w Transifex 7.12.2026": "Częściowo: jedna para poprawiona („związany na stałe z płytą tektoniczną”), druga nadal „ustalony na płaszczyźnie”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Missing datum transforms",
+   "Tłumaczenie (stan 11.2026)": "Brakuje układów odniesienia",
+   "Proponowana poprawka": "Brak transformacji między układami odniesienia",
+   "Uwagi": "błąd merytoryczny",
+   "Stan w Transifex 7.12.2026": "Nadal błędnie.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Create graticule",
+   "Tłumaczenie (stan 11.2026)": "Utwórz siatkę",
+   "Proponowana poprawka": "Utwórz siatkę kartograficzną",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Utwórz siatkę”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Ruggedness / Roughness",
+   "Tłumaczenie (stan 11.2026)": "oba „Szorstkość”",
+   "Proponowana poprawka": "Ruggedness: wskaźnik urozmaicenia terenu (TRI); Roughness: szorstkość",
+   "Uwagi": "dwa różne wskaźniki",
+   "Stan w Transifex 7.12.2026": "Nadal oba „Szorstkość”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Auxiliary storage",
+   "Tłumaczenie (stan 11.2026)": "Creating auxiliary storage → Tworzenie pamięci dyskowej",
+   "Proponowana poprawka": "magazyn danych pomocniczych",
+   "Uwagi": "+ 3 inne warianty",
+   "Stan w Transifex 7.12.2026": "Zmienione na „Dane pomocnicze” – do oceny.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Symbology",
+   "Tłumaczenie (stan 11.2026)": "Styl",
+   "Proponowana poprawka": "Symbolizacja",
+   "Uwagi": "kolizja ze „style”",
+   "Stan w Transifex 7.12.2026": "Nadal przeważnie „Styl” (10×), „Symbolizacja” (1×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Feature (część trafień)",
+   "Tłumaczenie (stan 11.2026)": "element / funkcja",
+   "Proponowana poprawka": "obiekt",
+   "Uwagi": "uwaga: „this feature is experimental” = funkcja — poprawne",
+   "Stan w Transifex 7.12.2026": "Samodzielne „Feature” = „Obiekt” (7×) – poprawne; reszta do sprawdzenia.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Item (ok. 100 trafień)",
+   "Tłumaczenie (stan 11.2026)": "obiekt",
+   "Proponowana poprawka": "element",
+   "Uwagi": "np. „No item selected”",
+   "Stan w Transifex 7.12.2026": "Nadal „Item” = „Obiekt” (2× w samodzielnych tekstach).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Extent (ok. 39 trafień)",
+   "Tłumaczenie (stan 11.2026)": "zakres",
+   "Proponowana poprawka": "zasięg",
+   "Uwagi": "zakres = range",
+   "Stan w Transifex 7.12.2026": "Samodzielne „Extent” = „Zasięg” (23×) – poprawione w etykietach.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Resampling: cubic",
+   "Tłumaczenie (stan 11.2026)": "sześcienny / sześcienny krzywą B-sklejaną",
+   "Proponowana poprawka": "sześcienna / sześcienna B-sklejana",
+   "Uwagi": "zgodność rodzaju z „dwuliniowa”",
+   "Stan w Transifex 7.12.2026": "Nadal „sześcienny (jądro 4x4)” (8×), „sześcienny krzywą B-sklejaną” (7×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Watershed subbasins",
+   "Tłumaczenie (stan 11.2026)": "zlewania cząstkowego",
+   "Proponowana poprawka": "zlewni cząstkowych",
+   "Uwagi": "literówka",
+   "Stan w Transifex 7.12.2026": "Nadal „zlewania cząstkowego” (1×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Add to canvas layer",
+   "Tłumaczenie (stan 11.2026)": "Dodaj od obszaru mapy",
+   "Proponowana poprawka": "Dodaj do obszaru mapy",
+   "Uwagi": "literówka",
+   "Stan w Transifex 7.12.2026": "Nadal „Dodaj od obszaru mapy”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Move Grid Down",
+   "Tłumaczenie (stan 11.2026)": "Przesuń siatkę w górę",
+   "Proponowana poprawka": "Przesuń siatkę w dół",
+   "Uwagi": "odwrócone znaczenie",
+   "Stan w Transifex 7.12.2026": "Nadal odwrócone („w górę”).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "WMS Info",
+   "Tłumaczenie (stan 11.2026)": "WKS Info",
+   "Proponowana poprawka": "Informacje WMS",
+   "Uwagi": "literówka",
+   "Stan w Transifex 7.12.2026": "Nadal „WKS Info”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Unsaved Changes?",
+   "Tłumaczenie (stan 11.2026)": "Nie zapisuj zmian?",
+   "Proponowana poprawka": "Niezapisane zmiany",
+   "Uwagi": "odwrócony sens",
+   "Stan w Transifex 7.12.2026": "POPRAWIONE: „Niezapisane zmiany”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Import Item(s)",
+   "Tłumaczenie (stan 11.2026)": "Eksportuj element(y)",
+   "Proponowana poprawka": "Importuj element(y)",
+   "Uwagi": "odwrócony sens",
+   "Stan w Transifex 7.12.2026": "Częściowo: „Importuj element(y)…” jest, ale jeden tekst nadal „Eksportuj element(y)”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Commit errors",
+   "Tłumaczenie (stan 11.2026)": "Błędy przesyłania",
+   "Proponowana poprawka": "Błędy zatwierdzania",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Błędy przesyłania” (4×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Could not store default trust policy",
+   "Tłumaczenie (stan 11.2026)": "…zasady uwierzytelniania",
+   "Proponowana poprawka": "…domyślnych zasad zaufania",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „zasady uwierzytelniania”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Unable to create cache directory",
+   "Tłumaczenie (stan 11.2026)": "…odczytać…",
+   "Proponowana poprawka": "Nie można utworzyć katalogu pamięci podręcznej",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Nie można odczytać katalogu pamięci podręcznej”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Capabilities (ok. 45 komunikatów)",
+   "Tłumaczenie (stan 11.2026)": "nieprzetłumaczone, raz „Capabilitities”",
+   "Proponowana poprawka": "do decyzji (zob. glosariusz)",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Częściowo: „Capabilities” zostawione w zdaniach (np. „Dokument Capabilities…”); literówka „Capabilitities” nadal 1×.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Mean coordinates",
+   "Tłumaczenie (stan 11.2026)": "Środek ciężkości",
+   "Proponowana poprawka": "Średnie współrzędne",
+   "Uwagi": "inny algorytm",
+   "Stan w Transifex 7.12.2026": "Nadal „Środek ciężkości”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Returns the minimum m…",
+   "Tłumaczenie (stan 11.2026)": "Zwraca maksymalną…",
+   "Proponowana poprawka": "Zwraca minimalną…",
+   "Uwagi": "odwrócony sens",
+   "Stan w Transifex 7.12.2026": "Nadal „Zwraca maksymalną wartość m”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Frame rate",
+   "Tłumaczenie (stan 11.2026)": "Liczba klatek",
+   "Proponowana poprawka": "Liczba klatek na sekundę",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Liczba klatek” (2×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Service area (boundary nodes)",
+   "Tłumaczenie (stan 11.2026)": "wierzchołki graniczne",
+   "Proponowana poprawka": "węzły graniczne",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „wierzchołki graniczne”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Low Point (Noise)",
+   "Tłumaczenie (stan 11.2026)": "Niski punkt (hałas)",
+   "Proponowana poprawka": "Punkt niski (szum)",
+   "Uwagi": "klasy LAS wg GUGiK",
+   "Stan w Transifex 7.12.2026": "Nadal „Niski punkt (hałas)”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Profile curvature",
+   "Tłumaczenie (stan 11.2026)": "Krzywa profilu",
+   "Proponowana poprawka": "Krzywizna profilowa",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Krzywa profilu”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "By lightness",
+   "Tłumaczenie (stan 11.2026)": "przez nasycenie",
+   "Proponowana poprawka": "według jasności",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Częściowo: „Przez jasność” (1×), ale „przez nasycenie” (2×) zostało.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Label mask",
+   "Tłumaczenie (stan 11.2026)": "Warstwa etykiet",
+   "Proponowana poprawka": "Maska etykiet",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Warstwa etykiet”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Sieve",
+   "Tłumaczenie (stan 11.2026)": "Generalizuj raster / „Zgenerowalizowany”",
+   "Proponowana poprawka": "do decyzji (sito / usuwanie małych obszarów)",
+   "Uwagi": "literówka + sens",
+   "Stan w Transifex 7.12.2026": "Nadal „Generalizuj raster”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Thinning (point cloud)",
+   "Tłumaczenie (stan 11.2026)": "Uprość",
+   "Proponowana poprawka": "Przerzedzanie",
+   "Uwagi": "kolizja z simplify",
+   "Stan w Transifex 7.12.2026": "Nadal „Uprość…” / „Uproszczona chmura punktów”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Additional creation options (ok. 45×)",
+   "Tłumaczenie (stan 11.2026)": "Dodatkowe parametry / opcje generowania",
+   "Proponowana poprawka": "Dodatkowe opcje tworzenia",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Dodatkowe parametry” (39×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Message log truncated",
+   "Tłumaczenie (stan 11.2026)": "wyczyszczony",
+   "Proponowana poprawka": "obcięty",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Częściowo: „został skrócony” (1×), „wyczyszczony” (2×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Reload",
+   "Tłumaczenie (stan 11.2026)": "Ponów",
+   "Proponowana poprawka": "Wczytaj ponownie",
+   "Uwagi": "„Ponów” = Redo",
+   "Stan w Transifex 7.12.2026": "Nadal „Ponów”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "about:blank",
+   "Tłumaczenie (stan 11.2026)": "informacja:brak",
+   "Proponowana poprawka": "about:blank",
+   "Uwagi": "adres techniczny – nie tłumaczyć",
+   "Stan w Transifex 7.12.2026": "Nadal „informacja:brak”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Manage and Install Plugins…",
+   "Tłumaczenie (stan 11.2026)": "Zarządzanie wtyczkami…",
+   "Proponowana poprawka": "Zarządzaj wtyczkami i instaluj je…",
+   "Uwagi": "zgubione „instaluj”",
+   "Stan w Transifex 7.12.2026": "Nadal „Zarządzanie wtyczkami…”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "CircularString",
+   "Tłumaczenie (stan 11.2026)": "Krzywa",
+   "Proponowana poprawka": "Łuk kołowy",
+   "Uwagi": "nierozróżnialne od Curve",
+   "Stan w Transifex 7.12.2026": "Nadal „Krzywa (CircularString)”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Interior is disconnected",
+   "Tłumaczenie (stan 11.2026)": "nie jest ciągłe",
+   "Proponowana poprawka": "wnętrze jest niespójne",
+   "Uwagi": "termin topologiczny",
+   "Stan w Transifex 7.12.2026": "Nadal „nie jest ciągłe”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Hashed Line",
+   "Tłumaczenie (stan 11.2026)": "linia hash",
+   "Proponowana poprawka": "do decyzji (linia kreskowana)",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „linia hash”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Shapeburst fill",
+   "Tłumaczenie (stan 11.2026)": "wypełnienie rozbłyskiem",
+   "Proponowana poprawka": "do decyzji",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „wypełnienie rozbłyskiem”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Miter limit",
+   "Tłumaczenie (stan 11.2026)": "Limit fazy (uciosu)",
+   "Proponowana poprawka": "Limit zaostrzenia",
+   "Uwagi": "faza = bevel",
+   "Stan w Transifex 7.12.2026": "Nadal „Limit fazy (uciosu)” (4×).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Drop Shadow",
+   "Tłumaczenie (stan 11.2026)": "Rysuj cień",
+   "Proponowana poprawka": "Cień zewnętrzny",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Rysuj cień”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Shadow blend mode",
+   "Tłumaczenie (stan 11.2026)": "Tryb renderowania",
+   "Proponowana poprawka": "Tryb mieszania cienia",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Nadal „Tryb renderowania”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "ICC profile (wszystkie komunikaty)",
+   "Tłumaczenie (stan 11.2026)": "nieprzetłumaczone",
+   "Proponowana poprawka": "Profil ICC",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "POPRAWIONE: „Profil ICC”.",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Literówki różne",
+   "Tłumaczenie (stan 11.2026)": "Pytona, List rozwijana, Wszystke, folerze, drivera, schmatu, połaczenie, WIelopoligon, mulitgeometrię, Krycie cienka, Ostęp, Twórz punktu",
+   "Proponowana poprawka": "do poprawy",
+   "Uwagi": "",
+   "Stan w Transifex 7.12.2026": "Częściowo: „połaczenie” poprawione; nadal: Pytona (3), List rozwijana (2), WIelopoligon (3), Ostęp (2), Wszystke, folerze, drivera, schmatu, mulitgeometri, Krycie cienka, Twórz punktu (po 1).",
+   "Poprawione w Transifex?": ""
+  },
+  {
+   "Tekst źródłowy": "Convert tracing to curve",
+   "Tłumaczenie (stan 11.2026)": "(swobodna digitalizacja)",
+   "Proponowana poprawka": "Konwertuj śledzenie na krzywą",
+   "Uwagi": "błąd merytoryczny",
+   "Stan w Transifex 7.12.2026": "Nadal „swobodną digitalizację” zamiast „śledzenie”.",
+   "Poprawione w Transifex?": ""
+  }
+ ]
+}

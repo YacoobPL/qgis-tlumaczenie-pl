@@ -1,0 +1,326 @@
+[
+ {
+  "en": "palette",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "paleta",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Kolory lub odcienie szarości są wybierane z dostępnych lub utworzonych zestawów kolorów zwanych paletami.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik używa „paleta” dla zestawu kolorów (tablica LUT). Nie rozstrzyga sporu paleta / skala barw dla color ramp, który hasło zawiera w uwagach."
+ },
+ {
+  "en": "PDAL",
+  "typ": "nazwa własna lub skrót",
+  "werdykt": "nie wymaga źródła",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Nazwa własna biblioteki, nie jest tłumaczona."
+ },
+ {
+  "en": "random points",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "punkty losowe",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Punkty losowe mogą być także wyznaczane na transektach.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Istnieją trzy podstawowe metody wyboru punktów: regularna, losowa i losowa-stratyfikowana.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Literatura (jedno źródło) używa szyku „punkty losowe”, a nie „losowe punkty”. Szyk jest wariantem wymienionym w alternatywach."
+ },
+ {
+  "en": "raster attribute table (RAT)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "UJK, Systemy Informacji Geograficznej, laboratorium 2 (otwarte; wspomina tylko, że modele rastrowe nie mają tabeli atrybutów), url poniżej",
+    "url": "https://zhig.ujk.edu.pl/sig/SIG_lab2.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znalazłem polskiego źródła fachowego używającego „tabela atrybutów rastra”; wyniki o RAT to dokumentacja GDAL po angielsku lub dokumentacja komercyjna. Skrypt UJK stwierdza jedynie, że klasyczne modele rastrowe nie mają tabeli atrybutów."
+ },
+ {
+  "en": "raster calculator (virtual) i pokrewne",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „kalkulator rastrów / rastra” ani dla wariantu wirtualnego; to nazwa narzędzia, nie termin literatury."
+ },
+ {
+  "en": "rasterize",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "rasteryzacja",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Dowolna warstwa rastrowa może być zamieniona na wektorową w procesie zwanym wektoryzacją, działanie odwrotne nosi nazwę rasteryzacji”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik potwierdza rzeczownik „rasteryzacja” (odwrotność wektoryzacji). Forma nazw algorytmów (rzeczownik czy tryb rozkazujący) pozostaje otwartą decyzją przekrojową."
+ },
+ {
+  "en": "reclassify by table / reclassify by layer",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "reklasyfikacja",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Reklasyfikacja polega na przypisaniu komórkom mapy rastrowej nowych wartości (na nowej mapie).”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "IMGW-PIB, Dane satelitarne dla administracji publicznej, scenariusz warsztatowy 3 (instrukcja QGIS): „w panelu Algorytmy Processingu znajdź narzędzie Reklasyfikacja (wg tabeli)”",
+    "url": "https://sat4envi.imgw.pl/elearning/pluginfile.php/2337/mod_resource/content/1/MD_2_3_%5BOZ_1%5D_KLASYFIKACJA%20POKRYCIA%20TERENU.pdf",
+    "otwarte": true,
+    "rodzaj": "kurs QGIS (powtarza interfejs)"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin „reklasyfikacja” jest utrwalony w podręczniku. Źródło IMGW to instrukcja QGIS powtarzająca interfejs i nie liczy się jako potwierdzenie. Formy „według tabeli / według warstwy” oraz tryb rozkazujący nie mają oparcia w literaturze."
+ },
+ {
+  "en": "regular points",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "regularnie rozmieszczone punkty; metoda regularna",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Rys. 3.15 Modelowanie pól za pomocą modelu wektorowego: a – nieregularnie rozmieszczone punkty; b – regularnie rozmieszczone punkty”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „W metodzie regularnej (Rysunek 3.21a) na obszarze badań generuje się siatkę punktów o stałym odstępie wzdłuż osi x i y.”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik używa „regularnie rozmieszczone punkty” i „metoda regularna”, czyli wariantu opisowego z alternatyw; dokładnej formy „punkty regularne” nie znalazłem."
+ },
+ {
+  "en": "RGB",
+  "typ": "nazwa własna lub skrót",
+  "werdykt": "nie wymaga źródła",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Osińska-Skotak K., Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt, PW): „System RGB, wykorzystywany do tworzenia kompozycji barwnych, bazuje na teorii addytywnej tworzenia barw”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Skrót nie jest tłumaczony. Preskrypt potwierdza też „kompozycja barwna” dla złożenia trzech kanałów w RGB."
+ },
+ {
+  "en": "roughness",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "AGH, materiały dydaktyczne T. Pirowskiego (laboratorium ILWIS, opis z wyszukiwarki: indeks chropowatości terenu / szorstkość); strona zwróciła 403 przy pobieraniu",
+    "url": "https://fotogrametria.agh.edu.pl/~tpirowsk/Zaaw_zast_GIS_GIFT/laboratoria/Temat_12_Pokrywa_sniezna/12_ILWIS_Pokr_sniezna_op_sasiedztwa.pdf",
+    "otwarte": false,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie otworzyłem żadnego źródła z „szorstkością terenu” jako wskaźnikiem; w wynikach wyszukiwania literatura PL używa zarówno „szorstkość”, jak i „chropowatość”. Podręcznik Urbańskiego używa „mapa szorstkości” tylko w innym znaczeniu (powierzchnia kosztów)."
+ },
+ {
+  "en": "sample raster values / sampling",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "próbkowanie; przepróbkowanie (resampling)",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „właściwy dla danego projektu schemat próbkowania, czyli sposób rozmieszczenia w przestrzeni punktów pomiarowych”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „nosi nazwę resamplingu (w polskiej literaturze używa się terminu przepróbkowania)”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik potwierdza rozróżnienie próbkowanie (sampling) i przepróbkowanie (resampling), zgodne z glosariuszem. Brak źródła dla formy „Próbkuj wartości rastra”."
+ },
+ {
+  "en": "sieve",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła dla „filtr sitowy” ani innego tłumaczenia GDAL sieve; literatura mówi ogólnie o filtrach (np. filtr mediany, filtr modalny) i generalizacji."
+ },
+ {
+  "en": "TPI (topographic position index)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "Topograficzny Indeks Pozycji (TPI); wskaźnik TPI",
+  "zrodla": [
+   {
+    "opis": "Lach S., Kozioł K., Implementacja algorytmów analiz przestrzennych dla dużych zbiorów danych na przykładzie topograficznego indeksu pozycji w środowisku MATLAB, Archiwum Fotogrametrii, Kartografii i Teledetekcji, vol. 20, 2009: „Topograﬁczny Indeks Pozycji (TPI – ang. Topographic Position Index) został przedstawiony po raz pierwszy przez Weissa”",
+    "url": "http://ptfit.sgp.geodezja.org.pl/wydawnictwa/krakow2009/22_Lach%20Koziol.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Lach S., Kozioł K., Implementacja algorytmów analiz przestrzennych dla dużych zbiorów danych na przykładzie topograficznego indeksu pozycji w środowisku MATLAB, Archiwum Fotogrametrii, Kartografii i Teledetekcji, vol. 20, 2009: „W przypadku wybrania do obliczeń wskaźnika TPI, funkcja powoduje wyświetlenie”",
+    "url": "http://ptfit.sgp.geodezja.org.pl/wydawnictwa/krakow2009/22_Lach%20Koziol.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyny otwarty artykuł polski używa „Topograficzny Indeks Pozycji” (tak jak obecny QGIS) oraz „wskaźnik TPI”; formy „wskaźnik pozycji topograficznej” nie znalazłem. Jedno źródło, decyzja należy do grupy."
+ },
+ {
+  "en": "translate (convert format)",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie szukałem źródła poza ogólnym wyszukiwaniem; nie znaleziono polskiego źródła dla „Konwertuj format” jako nazwy gdal_translate."
+ },
+ {
+  "en": "vector grid: rectangle / hexagon / diamond grid",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "siatka wektorowa",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Rys. 3.15 Modelowanie pól za pomocą modelu wektorowego: a – nieregularnie rozmieszczone punkty; b – regularnie rozmieszczone punkty; c – poligony Thiessena; d – siatka wektorowa”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Podręcznik potwierdza „siatka wektorowa”. Przymiotników prostokątna / sześciokątna / rombowa nie potwierdziłem w otwartym źródle."
+ },
+ {
+  "en": "virtual point cloud (VPC)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "chmura punktów",
+  "zrodla": [
+   {
+    "opis": "UJK, Modelowanie przestrzeni geograficznej, ćwiczenie 3: Lotniczy skaning laserowy (LIDAR) – chmura punktów: „pozwala ona na zapis powierzchni terenu w postaci chmury punktów stanowiącej cyfrową reprezentację terenu”",
+    "url": "https://zhig.ujk.edu.pl/mpg/3_LIDAR.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło potwierdza „chmura punktów”; wirtualna chmura punktów (format VPC) jest nowym terminem i nie znalazłem dla niego literatury polskiej."
+ },
+ {
+  "en": "virtual raster (VRT)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła fachowego dla „raster wirtualny” ani „wirtualny raster”; znalezione strony o VRT to dokumentacja GDAL po angielsku."
+ },
+ {
+  "en": "warp (reproject)",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "rektyfikacja; korekcja geometryczna",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „należy przeprowadzić operację rektyfikacji”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Literatura nazywa przeliczenie rastra do nowej geometrii „rektyfikacją” lub „korekcją geometryczną”; nie potwierdza formy „Zmień układ współrzędnych (warp)” ani „warping”."
+ },
+ {
+  "en": "zonal histogram",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "funkcje strefowe; statystyka stref",
+  "zrodla": [
+   {
+    "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Funkcje te wymagają istnienia mapy stref, którą jest mapa rastrowa zawierająca wartości całkowite (numery poszczególnych stref).”",
+    "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Osińska-Skotak K., Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt, PW): „Histogram jednowymiarowy jest to funkcja (wykres lub tablica) przedstawiający częstość”",
+    "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Potwierdzone są składniki: „funkcje strefowe” (strefa) i „histogram” (częstość). Całego terminu „histogram strefowy” w otwartych źródłach nie znalazłem."
+ }
+]

@@ -1,0 +1,479 @@
+[
+ {
+  "en": "data provider / provider",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Typy danych datetime (Transact-SQL), pl-pl: „obsługiwaną przez dostawcę Microsoft OLE DB dla SQL Server”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/datetime-transact-sql",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Pojęcie provider jako modułu odczytu danych jest specyficzne dla architektury QGIS; literatura fachowa go nie zna. Jedynie ogólnoinformatycznie Microsoft oddaje provider (OLE DB) jako „dostawca”, co wspiera sam składnik, nie termin QGIS."
+ },
+ {
+  "en": "data source",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "źródło danych (geometrycznych)",
+  "zrodla": [
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „podstawowego źródła danych geometrycznych VMap”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedno otwarte źródło używa połączenia „źródło danych (geometrycznych)” w ogólnym znaczeniu; brak definicji terminu w sensie źródła warstwy. Nie rozstrzyga kwestii Menedżer/Zarządzanie."
+ },
+ {
+  "en": "geometry collection",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "kolekcja geometrii",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „GeometryCollection - kolekcja geometrii.”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wykład opisujący standard Simple Feature Access (ISO 19125) podaje dokładnie „kolekcja geometrii” jako polski odpowiednik GeometryCollection. Jedno źródło dydaktyczne; temat typów multi-/wielo- pozostaje otwarty w grupie."
+ },
+ {
+  "en": "hole",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Polygon jest obszarem zdefiniowanym przez jeden zewnętrzny obiekt stanowiący granicę oraz wiele obiektów wewnętrznych, które definiują obszary wyłączone (wyspy).”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego źródła używającego „otwór” ani „dziura” dla hole; wykład opisuje to opisowo („obiekty wewnętrzne”, „obszary wyłączone”). Źródło nie rozstrzyga otwór vs dziura vs pierścień."
+ },
+ {
+  "en": "join",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "sprzężenie (Microsoft), obok złączenie",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Program SQL Server używa sprzężeń do pobierania danych z wielu tabel na podstawie relacji logicznych między nimi.”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "Ta sama strona Microsoft: „Lewe, prawe i pełne złączenia zewnętrzne”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska dokumentacja Microsoft używa dominująco „sprzężenie”, ale na tej samej stronie występuje też „złączenie”; tłumaczenie jest maszynowe i niespójne. Nie przesądza o decyzji złączenie vs przyłączanie; „połączenie” nie jest używane dla join w sensie SQL."
+ },
+ {
+  "en": "multipart / single part / part",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wykład opisuje pojęcie wielokrotne (Multi*) opisowo; nie znaleziono otwartego fachowego źródła z formą „wieloczęściowy/jednoczęściowy”. Kursy QGIS używające tej formy powtarzają interfejs i nie są liczone. Dotyka otwartej decyzji multi- / wielo-."
+ },
+ {
+  "en": "NoData / no data",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wyszukiwania dały tylko dokumentację Esri (zakaz) i polskie dokumenty QGIS (nieautorytatywne); nie znaleziono otwartego dozwolonego źródła z formą „brak danych” lub „NoData” dla wartości rastra."
+ },
+ {
+  "en": "record / row",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "rekord / wiersz",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Pętla zewnętrzna przetwarza zewnętrzną tabelę wejściową wiersz po wierszu.”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „usunąć z nich powtarzające się rekordy.”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   },
+   {
+    "opis": "Wikipedia PL, Rekord (informatyka): „jeden wiersz w tabeli, czyli jedna krotka w relacji”",
+    "url": "https://pl.wikipedia.org/wiki/Rekord_(informatyka)",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Dwa niezależne źródła używają „wiersz” (wiersz tabeli) i „rekord” w znaczeniu zgodnym z propozycją. Pomocniczo polska Wikipedia (Rekord (informatyka)) identyfikuje rekord z wierszem tabeli."
+ },
+ {
+  "en": "segment",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "odcinek",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „LineString jest linią łamaną (Curve) w którym każda para współrzędnych definiuje odcinek linii prostej.”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "Wikipedia PL, Odcinek: „Odcinek – część prostej zawarta pomiędzy dwoma jej punktami z tymi punktami włącznie.”",
+    "url": "https://pl.wikipedia.org/wiki/Odcinek",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "„Odcinek” jest używany dla prostego fragmentu linii łamanej; źródła nie omawiają segmentów łukowych, więc nie rozstrzygają odcinek vs segment dla łuków."
+ },
+ {
+  "en": "virtual field",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "kolumna wirtualna (obliczona)",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Określanie obliczonych kolumn w tabeli, pl-pl: „Obliczona kolumna to kolumna wirtualna, która nie jest fizycznie przechowywana w tabeli”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/specify-computed-columns-in-a-table",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska dokumentacja baz danych używa „kolumna wirtualna” w identycznym znaczeniu; człon „wirtualny” jest potwierdzony, rzeczownik „pole” w miejsce „kolumna” wynika z terminologii obiektowej QGIS."
+ },
+ {
+  "en": "invalid geometry / valid geometry",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "poprawność / prawidłowość geometrii (obie)",
+  "zrodla": [
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „do kontroli poprawności geometrycznej obiektów lub kontroli spójności dziedziny”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   },
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty) (wykaz kontroli): „Kontrole prawidłowości geometrii i topologii”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Ten sam dokument GUGiK używa równolegle „poprawność geometrii” i „prawidłowość geometrii”; literatura nie rozstrzyga prawidłowa vs poprawna."
+ },
+ {
+  "en": "empty geometry / null geometry",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "nie posiada geometrii (IsEmpty)",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „IsEmpty( ):Integer – zwraca wartość 1, jeśli obiekt nie posiada geometrii”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wykład oddaje IsEmpty opisowo („nie posiada geometrii”); nie znaleziono źródła z formą „pusta geometria” ani rozróżnienia empty/null."
+ },
+ {
+  "en": "duplicate",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "zduplikowany",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Unikatowe ograniczenia i sprawdzanie ograniczeń, pl-pl: „Jeśli ograniczenie UNIQUE zostanie dodane do kolumny zawierającej zduplikowane wartości, aparat bazy danych zwraca błąd”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „usunąć z nich powtarzające się rekordy.”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Microsoft konsekwentnie używa „zduplikowany”; GUGiK ma wariant „powtarzający się”. Wariant „zdublowany” nie wystąpił. Rozbieżność z praktyką QGIS pozostaje do decyzji grupy."
+ },
+ {
+  "en": "unique value",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "unikatowy i unikalny (obie formy)",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Unikatowe ograniczenia i sprawdzanie ograniczeń, pl-pl: „Mimo że zarówno ograniczenie UNIQUE, jak i ograniczenie PRIMARY KEY wymuszają unikatowość”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "Ta sama strona Microsoft (spis sekcji): „Unikalne ograniczenia”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „należy pamiętać o unikalności identyfikatorów (lokalny id) obiektów na warstwach geometrycznych”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Obie formy występują w polskiej literaturze (Microsoft: unikatowy i unikalny w jednym artykule, GUGiK: unikalność). Otwarta decyzja unikalny/unikatowy nie jest rozstrzygana."
+ },
+ {
+  "en": "parent / child (relacje i hierarchia)",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "nadrzędny / podrzędny, potomny",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Ograniczenia klucza podstawowego i obcego, pl-pl: „akcja usuwania lub aktualizacji w wierszu tabeli nadrzędnej jest cofana”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/primary-and-foreign-key-constraints",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "Microsoft Learn, Określanie obliczonych kolumn w tabeli, pl-pl: „W podrzędnej właściwości (Formuła) wprowadź wyrażenie tej kolumny”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/specify-computed-columns-in-a-table",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Parent = „nadrzędny” potwierdzone w kontekście tabel. Dla child ta sama dokumentacja Microsoft ma „podrzędny” (a w innym miejscu „potomny”), więc para nadrzędny/podrzędny ma oparcie, ale nie jest rozstrzygnięta."
+ },
+ {
+  "en": "attribute field",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono otwartego fachowego źródła z kolokacją „pole atrybutu/atrybutowe”; źródła używają osobno „atrybut” i „pole”."
+ },
+ {
+  "en": "alias",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "alias",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Czytelność jeszcze bardziej się poprawia, jeśli używane są aliasy tabel”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "Polska dokumentacja baz danych używa „alias” (aliasy tabel i kolumn) w tym samym znaczeniu."
+ },
+ {
+  "en": "circle",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "okrąg (brzeg) / koło (z wnętrzem)",
+  "zrodla": [
+   {
+    "opis": "Wikipedia PL, Okrąg: „sam okrąg ma puste wnętrze, a więc i zerową powierzchnię”",
+    "url": "https://pl.wikipedia.org/wiki/Okr%C4%85g",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne źródło (pomocnicze) potwierdza rozróżnienie: okrąg to brzeg, koło obejmuje wnętrze, zgodnie z propozycją. Samo Wikipedia nie wystarcza do pełnego potwierdzenia."
+ },
+ {
+  "en": "closest point / shortest line",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego fachowego źródła dla tych nazw funkcji."
+ },
+ {
+  "en": "date / datetime / time",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "data/godzina, data, godzina",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn, datetime (Transact-SQL), pl-pl: „Definiuje datę, która jest połączona z godziną dnia z ułamkami sekund”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/datetime-transact-sql",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dokumentacja Microsoft oddaje datetime jako „data/godzina”, a time jako „godzina” (tłumaczenie maszynowe, miejscami błędne, np. tytuł); nie rozstrzyga data i godzina vs data/czas."
+ },
+ {
+  "en": "display expression",
+  "typ": "termin własny QGIS",
+  "werdykt": "termin własny QGIS – brak literatury",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Termin własny QGIS. Człony: „wyrażenie” i „wyświetlanie” mają oparcie ogólnoinformatyczne, ale nie znaleziono źródła dla konstrukcji „wyrażenie wyświetlania”."
+ },
+ {
+  "en": "eval",
+  "typ": "nazwa własna lub skrót",
+  "werdykt": "nie wymaga źródła",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nazwa funkcji bez tłumaczenia; nie wymaga źródła. Tłumaczenie komunikatu błędu („błąd obliczania wyrażenia”) pozostaje decyzją redakcyjną, a rozbieżność z QGIS jest odnotowana w wejściu."
+ },
+ {
+  "en": "feature ID",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "identyfikator obiektów",
+  "zrodla": [
+   {
+    "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „identyfikatorów (lokalny id) obiektów na warstwach geometrycznych”",
+    "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+    "otwarte": true,
+    "rodzaj": "GUGiK/urząd"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dokument GUGiK używa „identyfikator obiektu” / „lokalny id” w tym znaczeniu; nie ma źródła dla samego „ID obiektu” jako nazwy pola ani dla $id."
+ },
+ {
+  "en": "oriented minimum bounding box",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "minimalny prostokąt ograniczający",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Envelope( ):Geometry – zwraca minimalny prostokąt ograniczający geometrię”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Wykład potwierdza „minimalny prostokąt ograniczający”; przymiotnika „zorientowany” (obrócony) źródło nie zawiera, a Envelope w OGC jest prostokątem osiowym."
+ },
+ {
+  "en": "point on surface",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono polskiego fachowego źródła dla nazwy funkcji ST_PointOnSurface."
+ },
+ {
+  "en": "radians / degrees",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "radiany / stopnie",
+  "zrodla": [
+   {
+    "opis": "Wikipedia PL, Radian: „Aby zamienić stopnie na radiany, wystarczy pomnożyć wartość kąta w stopniach przez π/180.”",
+    "url": "https://pl.wikipedia.org/wiki/Radian",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Terminy „radian” i „stopień” są powszechne w polskiej matematyce i geodezji; w tej turze potwierdzone tylko źródłem pomocniczym, bez źródła fachowego."
+ },
+ {
+  "en": "rectangle",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "prostokąt",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Envelope( ):Geometry – zwraca minimalny prostokąt ograniczający geometrię”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "Wikipedia PL, Prostokąt: „Prostokąt – czworokąt, który ma wszystkie wewnętrzne kąty proste (stąd również jego nazwa).”",
+    "url": "https://pl.wikipedia.org/wiki/Prostok%C4%85t",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "ustalone",
+  "uzasadnienie": "„Prostokąt” jest terminem matematycznym i geometrycznym w GIS (prostokąt ograniczający)."
+ }
+]

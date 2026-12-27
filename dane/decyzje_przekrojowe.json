@@ -1,0 +1,144 @@
+{
+ "kolumny": [
+  "Zagadnienie",
+  "Opis problemu",
+  "Warianty",
+  "Uwagi",
+  "Decyzja grupy"
+ ],
+ "wiersze": [
+  {
+   "Zagadnienie": "Forma nazw algorytmów Processing",
+   "Opis problemu": "Obecnie i w propozycjach mieszają się rzeczowniki (Bufor, Iloczyn, Suma, Różnica) i czasowniki (Przytnij, Agreguj, Uprość, Wygładź).",
+   "Warianty": "A) rzeczowniki wszędzie (Bufor, Przycięcie, Agregacja); B) tryb rozkazujący wszędzie (Buforuj, Przytnij, Agreguj); C) mieszanie, ale stała, zamknięta lista nazw",
+   "Uwagi": "Najwięcej wpływu na spójność Processing; dotyczy kilkuset nazw.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "feature vs item",
+   "Opis problemu": "feature = obiekt (warstwy), item = element (wydruku, legendy, listy). Dziś ok. 100 „item” przetłumaczono jako „obiekt”.",
+   "Warianty": "Przyjąć regułę bez wyjątków",
+   "Uwagi": "Rekomendacja zgodna od dwóch agentów.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "select vs choose",
+   "Opis problemu": "Zaznacz/zaznaczenie dla obiektów, wierszy i elementów; wybierz/wybór dla plików, opcji, warstw, układów.",
+   "Warianty": "Przyjąć regułę (zgodna z przewodnikiem stylu Microsoft)",
+   "Uwagi": "Ok. 249 wystąpień do przejrzenia.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Manager",
+   "Opis problemu": "Dziś „Zarządzanie …” (Zarządzanie wtyczkami, Zarządzanie źródłami danych). Propozycje: „Menedżer …”.",
+   "Warianty": "A) Menedżer …; B) Zarządzanie …",
+   "Uwagi": "Dotyczy wielu okien; decyzja dla wszystkich naraz.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "mesh vs grid",
+   "Opis problemu": "Oba tłumaczone jako „siatka”.",
+   "Warianty": "A) mesh = siatka, grid = siatka (współrzędnych/kilometrowa/kartograficzna) z doprecyzowaniem; B) mesh = siatka nieregularna / siatka obliczeniowa",
+   "Uwagi": "Kolizja widoczna w Processing i we właściwościach warstw.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Zoom",
+   "Opis problemu": "Mieszają się powiększ/pomniejsz i przybliż/oddal.",
+   "Warianty": "Ujednolicić na Powiększ/Pomniejsz",
+   "Uwagi": "Rekomendacja agenta: powiększ/pomniejsz.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Remove vs Delete",
+   "Opis problemu": "Oba „Usuń”, a Delete Layer kasuje dane w źródle.",
+   "Warianty": "Doprecyzować: „Usuń z projektu” vs „Usuń trwale / ze źródła danych”",
+   "Uwagi": "Ryzyko utraty danych przez użytkownika.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "CRS",
+   "Opis problemu": "„Układ współrzędnych” w UI vs ściśle wg rozporządzenia 2012: „system odniesienia” (CRS) i „układ odniesienia” (datum).",
+   "Warianty": "A) zostawić „układ współrzędnych”; B) „system odniesienia przestrzennego”",
+   "Uwagi": "Nigdy „układ odniesienia” dla CRS — to datum.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Wielkie litery",
+   "Opis problemu": "Etykiety UI: wielka litera tylko na początku. W glosariuszu terminy pisane małą literą, chyba że to nazwa własna/skrót.",
+   "Warianty": "Przyjąć regułę",
+   "Uwagi": "W arkuszu część propozycji ma wielką literę (forma etykiety) — do ujednolicenia.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Zapożyczenia",
+   "Opis problemu": "renderer, resampling, Georeferencer, Halo, Atlas.",
+   "Warianty": "Ustalić, które zapożyczenia zostają",
+   "Uwagi": "Propozycje: resampling → przepróbkowanie; renderer → typ symbolizacji w UI.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Typy multi",
+   "Opis problemu": "Akty prawne (BDOT500, GESUT) i standard LP: multipunkt / multilinia / multipoligon; QGIS: wielopunkt / wielolinia / wielopoligon.",
+   "Warianty": "A) multi- (zgodnie z prawem); B) wielo- (obecny stan QGIS)",
+   "Uwagi": "Decyzja dla całej rodziny typów naraz.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "tab vs bookmark",
+   "Opis problemu": "tab = karta (LibreOffice, Mozilla, GTK, Qt); bookmark = zakładka. Dziś tab to w QGIS 19× „zakładka”.",
+   "Warianty": "Przyjąć: tab = karta",
+   "Uwagi": "Rozwiązuje kolizję z zakładkami przestrzennymi.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Dissolve vs Aggregate",
+   "Opis problemu": "Oba algorytmy istnieją w Processing; Dissolve = „Agreguj”, Aggregate = „Agregacja”.",
+   "Warianty": "A) Dissolve = Scal według atrybutu / Rozpuść granice; B) Aggregate = Agreguj obiekty, Dissolve zostaje",
+   "Uwagi": "Kolizja nazw zgłoszona przez dwóch agentów.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "color ramp: skala barw vs paleta",
+   "Opis problemu": "Glosariusz: skala barw; QGIS: ok. 70× „paleta kolorów”, a „paleta” to też raster paletowy.",
+   "Warianty": "A) skala barw; B) gradient kolorów; C) zostawić paletę kolorów",
+   "Uwagi": "Duża liczba tekstów do zmiany.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "Raster calculator",
+   "Opis problemu": "„Kalkulator rastra” (QGIS) vs „Kalkulator rastrów” (glosariusz).",
+   "Warianty": "Wybrać jedną formę",
+   "Uwagi": "Drobne, ale widoczne.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "data-defined",
+   "Opis problemu": "Obecnie „oparte na danych”; alternatywa „definiowany danymi”.",
+   "Warianty": "Wybrać jedną formę dla setek przycisków nadpisania",
+   "Uwagi": "Dotyczy przycisku data-defined override w całej aplikacji.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "precision",
+   "Opis problemu": "„precyzja” vs „dokładność” (accuracy).",
+   "Warianty": "precision = precyzja; accuracy = dokładność",
+   "Uwagi": "Sprawa także dla pól i współrzędnych.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "unikalny vs unikatowy",
+   "Opis problemu": "Oba w użyciu (unique values, unique constraint).",
+   "Warianty": "Wybrać jedną formę",
+   "Uwagi": "Słowniki dopuszczają oba; chodzi o spójność.",
+   "Decyzja grupy": ""
+  },
+  {
+   "Zagadnienie": "commit / rollback",
+   "Opis problemu": "commit = zatwierdź, rollback = wycofaj (Undo = cofnij).",
+   "Warianty": "Przyjąć regułę",
+   "Uwagi": "Kolizja z Cofnij.",
+   "Decyzja grupy": ""
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+[
+ {"en": "singleband gray", "url": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf", "werdykt": "potwierdzony", "uwaga": "Cytat jest w dokumencie; warstwa tekstowa PDF gubi polskie znaki („przy u yciu skali szaro ci”), dlatego kontrola automatyczna go nie odnalazła."},
+ {"en": "singleband pseudocolor", "url": "https://www.igf.fuw.edu.pl/~kasztel/PDF/Tel.pdf", "werdykt": "potwierdzony", "uwaga": "Cytat jest w dokumencie; warstwa tekstowa PDF gubi polskie znaki („Technika ta nosi nazw pseudokolorowania”)."},
+ {"en": "radians / degrees", "url": "https://pl.wikipedia.org/wiki/Radian", "werdykt": "niepotwierdzony", "uwaga": "Zdania z cytatu nie ma na stronie (sprawdzono pobrany tekst strony); prawdopodobnie parafraza z podsumowania narzędzia."}
+]

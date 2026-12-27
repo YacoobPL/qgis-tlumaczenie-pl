@@ -1,0 +1,97 @@
+[
+ {
+  "a": "Glosariusz terminów interfejsu QGIS – wersja robocza do dyskusji w grupie",
+  "b": "",
+  "styl": "tytul"
+ },
+ {
+  "a": "Stan na: 2026-12-07. Obecne tłumaczenia z pliku Transifex (for_translation_QGIS_qgis-application_pl.ts, 7.12.2026, 36 479 z 36 480 tekstów przetłumaczonych). Poprzednia wersja glosariusza: 2026-11-04 (i18n/qgis_pl.ts z repozytorium QGIS). Uzupełnienie źródeł: 2026-12-28 (203 haseł, które po usunięciu Esri nie miały źródła – arkusz „Uzupełnienie źródeł”).",
+  "b": "",
+  "styl": ""
+ },
+ {
+  "a": "ZASADA ŹRÓDEŁ",
+  "b": "Nie korzystamy z tekstów Esri, ArcGIS ani innych dostawców komercyjnego oprogramowania GIS – nie są one standardem dla grupy. Dozwolone: akty prawne, GUGiK, normy PN-EN ISO 19xxx, INSPIRE (PL), literatura naukowa i podręczniki, materiały uczelni, słowniki, Microsoft Terminology (terminy ogólnoinformatyczne). Wszystkie wcześniejsze odwołania do Esri usunięto.",
+  "styl": "czerwony"
+ },
+ {
+  "a": "",
+  "b": "",
+  "styl": ""
+ },
+ {
+  "a": "Kolumna",
+  "b": "Znaczenie",
+  "styl": "naglowek"
+ },
+ {
+  "a": "Termin EN",
+  "b": "Termin źródłowy w interfejsie QGIS",
+  "styl": ""
+ },
+ {
+  "a": "Propozycja PL",
+  "b": "Rekomendowane tłumaczenie po weryfikacji źródeł",
+  "styl": ""
+ },
+ {
+  "a": "Alternatywy",
+  "b": "Inne tłumaczenia spotykane w literaturze lub w QGIS",
+  "styl": ""
+ },
+ {
+  "a": "Obecnie w QGIS",
+  "b": "Jak termin jest tłumaczony w aktualnym pliku z Transifex (liczby = liczba tekstów, szacunkowo)",
+  "styl": ""
+ },
+ {
+  "a": "Zmiana względem 11.2026",
+  "b": "Co zmieniło się w tłumaczeniu QGIS od poprzedniej wersji glosariusza",
+  "styl": ""
+ },
+ {
+  "a": "Rozbieżność z QGIS",
+  "b": "TAK = propozycja glosariusza różni się od dominującej praktyki w Transifex; kolumna obok – szacunkowa liczba tekstów do poprawy",
+  "styl": ""
+ },
+ {
+  "a": "Pewność",
+  "b": "wysoka / średnia / niska – siła potwierdzenia w źródłach fachowych (kolor wiersza)",
+  "styl": ""
+ },
+ {
+  "a": "Status",
+  "b": "ustalone = zgodność źródeł i praktyki; do decyzji = brak pewności, wieloznaczność, brak źródła po usunięciu Esri",
+  "styl": ""
+ },
+ {
+  "a": "Decyzja grupy / Uwagi grupy",
+  "b": "DO UZUPEŁNIENIA przez grupę roboczą (żółte kolumny)",
+  "styl": ""
+ },
+ {
+  "a": "Źródła",
+  "b": "Strony faktycznie sprawdzone podczas weryfikacji (bez Esri/ArcGIS). Oznaczenia: [otwarto i sprawdzono cytat …] = cytat odnaleziony w dokumencie; [NIEZWERYFIKOWANE: …] = źródło nieotwarte albo cytatu nie odnaleziono, nie liczy się jako potwierdzenie; [źródło pomocnicze] = np. Wikipedia.",
+  "styl": ""
+ },
+ {
+  "a": "",
+  "b": "",
+  "styl": ""
+ },
+ {
+  "a": "Liczby",
+  "b": "{LICZBY}",
+  "styl": ""
+ },
+ {
+  "a": "Jak pracować",
+  "b": "Dyskutujcie arkusz „Do decyzji”, wpisujcie decyzję w kolumnie „Decyzja grupy”, po zatwierdzeniu zmieńcie status na „ustalone”. Arkusz „Rozbieżności” to lista tekstów do poprawy w Transifex.",
+  "styl": ""
+ },
+ {
+  "a": "Arkusz „Uzupełnienie źródeł”",
+  "b": "Wynik poszukiwania źródeł (28.12.2026) dla 203 haseł bez źródła. Werdykt: potwierdza propozycję / potwierdza częściowo / literatura wskazuje inną formę (propozycji NIE zmieniano – decyzja grupy) / termin własny QGIS / nie wymaga źródła / nie znaleziono. Status zmieniano tylko według reguły z legendy: „do decyzji” → „ustalone”, gdy sprawdzone źródło potwierdza propozycję i nie ma rozbieżności z QGIS; „ustalone” → „do decyzji”, gdy literatura wskazuje inną formę.",
+  "styl": ""
+ }
+]

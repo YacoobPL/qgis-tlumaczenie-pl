@@ -1,0 +1,1964 @@
+[
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "alpha",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „32 bit - 8bit R x 8bit G x 8bit B x kanał alfa”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "cell-by-cell evaluation (local operations)",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Instytut Geografii i Nauk o Środowisku UJK, Systemy informacji geograficznej, laboratorium – algebra map: „Operacje lokalne działają na poszczególnych komórkach rastrowych lub pikselach.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "clip to min/max",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „najmniejsza wartość przesunięta do wartości 0 / największa wartość przesunięta do wartości 255”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "color table",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „Paleta kolorów”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "color table",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „8 bit - paleta - 256 zdefiniowanych kolorów”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "compression",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „opcjonalna, bezstratna: RLE / Huffman 1D (palety), RLE (24bpp)”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "compression",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „bezstratna, deflate (LZ77+Huffman), poprzedzona filtrami”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "contrast",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „W celu maksymalnego podniesienia kontrastu, a co za tym idzie polepszenia czytelności obrazu, należy rozciągnąć zakres odcieni na obrazie źródłowym do zakresu 256 poziomów szarości.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "contrast",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „Normalizacja (rozciągnięcie histogramu)”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "cumulative count cut",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Histogram skumulowany określa częstość występowania pikseli o wartości radiometrycznej mniejszej bądź równej danej wartości.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Dane satelitarne najczęściej rejestrowane są w postaci 8-bitowej.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "fishnet",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GIS w badaniach przyrodniczych (podręcznik, kzzl.urk.edu.pl): „Kolejnym możliwym rozwiązaniem jest siatka wektorowa (vector grid lub pseudogrid), tworzona jako mozaika poligonów w formie kwadratów”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "gamma",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „Korekcja gamma”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "gamma",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „korekcja gamma”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "grayscale",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_1_Formaty_obrazow_cyfrowych.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Formaty obrazów cyfrowych (wykład 1): „RGB - konwersja do skali szarości”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "grayscale",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „stosowany jest również zapis 11-bitowy, który pozwala na zapisanie 2048 odcieni szarości”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "histogram",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony w przybliżeniu",
+  "zgodnosc": 0.75,
+  "opis": "K. Osińska-Skotak (red.), Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt PW, Gospodarka Przestrzenna): „Histogram jednowymiarowy jest to funkcja (wykres lub tablica) przedstawiająca częstość występowania w zbiorze obrazu pikseli o określonej wartości radiometrycznej.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "histogram",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/PPOC/PPOC_w_3_Klasyczne_metody_przetwarzania_obrazow.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "A. Piórkowski (AGH), Podstawy przetwarzania obrazów cyfrowych – Klasyczne metody przetwarzania obrazów (wykład 3): „histogram to informacja statystyczna prezentująca rozkład liczby pikseli o danej jasności”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "merge (rasters)",
+  "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”"
+ },
+ {
+  "plik": "uzup_zrodla_00_wynik.json",
+  "en": "mosaic",
+  "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "palette",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Kolory lub odcienie szarości są wybierane z dostępnych lub utworzonych zestawów kolorów zwanych paletami.”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "random points",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Punkty losowe mogą być także wyznaczane na transektach.”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "random points",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Istnieją trzy podstawowe metody wyboru punktów: regularna, losowa i losowa-stratyfikowana.”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "raster attribute table (RAT)",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab2.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "brak cytatu w opisie",
+  "zgodnosc": 0.0,
+  "opis": "UJK, Systemy Informacji Geograficznej, laboratorium 2 (otwarte; wspomina tylko, że modele rastrowe nie mają tabeli atrybutów), url poniżej"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "rasterize",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Dowolna warstwa rastrowa może być zamieniona na wektorową w procesie zwanym wektoryzacją, działanie odwrotne nosi nazwę rasteryzacji”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "reclassify by table / reclassify by layer",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Reklasyfikacja polega na przypisaniu komórkom mapy rastrowej nowych wartości (na nowej mapie).”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "reclassify by table / reclassify by layer",
+  "url": "https://sat4envi.imgw.pl/elearning/pluginfile.php/2337/mod_resource/content/1/MD_2_3_%5BOZ_1%5D_KLASYFIKACJA%20POKRYCIA%20TERENU.pdf",
+  "rodzaj": "kurs QGIS (powtarza interfejs)",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "IMGW-PIB, Dane satelitarne dla administracji publicznej, scenariusz warsztatowy 3 (instrukcja QGIS): „w panelu Algorytmy Processingu znajdź narzędzie Reklasyfikacja (wg tabeli)”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "regular points",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Rys. 3.15 Modelowanie pól za pomocą modelu wektorowego: a – nieregularnie rozmieszczone punkty; b – regularnie rozmieszczone punkty”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "regular points",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „W metodzie regularnej (Rysunek 3.21a) na obszarze badań generuje się siatkę punktów o stałym odstępie wzdłuż osi x i y.”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "RGB",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Osińska-Skotak K., Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt, PW): „System RGB, wykorzystywany do tworzenia kompozycji barwnych, bazuje na teorii addytywnej tworzenia barw”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "sample raster values / sampling",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „właściwy dla danego projektu schemat próbkowania, czyli sposób rozmieszczenia w przestrzeni punktów pomiarowych”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "sample raster values / sampling",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „nosi nazwę resamplingu (w polskiej literaturze używa się terminu przepróbkowania)”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "TPI (topographic position index)",
+  "url": "http://ptfit.sgp.geodezja.org.pl/wydawnictwa/krakow2009/22_Lach%20Koziol.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Lach S., Kozioł K., Implementacja algorytmów analiz przestrzennych dla dużych zbiorów danych na przykładzie topograficznego indeksu pozycji w środowisku MATLAB, Archiwum Fotogrametrii, Kartografii i Teledetekcji, vol. 20, 2009: „Topograﬁczny Indeks Pozycji (TPI – ang. Topographic Position Index) został przedstawiony po raz pierwszy przez Weissa”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "TPI (topographic position index)",
+  "url": "http://ptfit.sgp.geodezja.org.pl/wydawnictwa/krakow2009/22_Lach%20Koziol.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Lach S., Kozioł K., Implementacja algorytmów analiz przestrzennych dla dużych zbiorów danych na przykładzie topograficznego indeksu pozycji w środowisku MATLAB, Archiwum Fotogrametrii, Kartografii i Teledetekcji, vol. 20, 2009: „W przypadku wybrania do obliczeń wskaźnika TPI, funkcja powoduje wyświetlenie”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "vector grid: rectangle / hexagon / diamond grid",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Rys. 3.15 Modelowanie pól za pomocą modelu wektorowego: a – nieregularnie rozmieszczone punkty; b – regularnie rozmieszczone punkty; c – poligony Thiessena; d – siatka wektorowa”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "virtual point cloud (VPC)",
+  "url": "https://zhig.ujk.edu.pl/mpg/3_LIDAR.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, Modelowanie przestrzeni geograficznej, ćwiczenie 3: Lotniczy skaning laserowy (LIDAR) – chmura punktów: „pozwala ona na zapis powierzchni terenu w postaci chmury punktów stanowiącej cyfrową reprezentację terenu”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "warp (reproject)",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „należy przeprowadzić operację rektyfikacji”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "zonal histogram",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Funkcje te wymagają istnienia mapy stref, którą jest mapa rastrowa zawierająca wartości całkowite (numery poszczególnych stref).”"
+ },
+ {
+  "plik": "uzup_zrodla_01_wynik.json",
+  "en": "zonal histogram",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Osińska-Skotak K., Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt, PW): „Histogram jednowymiarowy jest to funkcja (wykres lub tablica) przedstawiający częstość”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "animation",
+  "url": "https://czasopisma.uni.lodz.pl/fgsoe/article/download/20829/20419/48905",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jakub Kuna, Proste animacje 4D w GIS, Acta Universitatis Lodziensis, Folia Geographica Socio-Oeconomica 22, 2015: „metody dynamicznej prezentacji zmian przestrzenno-czasowych (Knowles 2002), w tym mapy animowane i animacje kartograficzne”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "cost / travel cost",
+  "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, Studia Informatica 33(2B), 2012: „pewna miara określająca koszt (albo opór) ruchu wzdłuż odcinków sieci”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "cost / travel cost",
+  "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/32874/file/suwFiles/BrzuchowskaJ_PropozycjeAnaliz.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jadwiga Brzuchowska, Propozycje analiz zjawisk transportowych opartych na mapach rastrowych i narzędziach GIS (Politechnika Krakowska): „budowy mapy zakumulowanego kosztu przemieszczania uwzględniającego koszt przejazdu przez poszczególne komórki rastra”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "cumulative cost",
+  "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/32874/file/suwFiles/BrzuchowskaJ_PropozycjeAnaliz.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jadwiga Brzuchowska, Propozycje analiz zjawisk transportowych opartych na mapach rastrowych i narzędziach GIS (Politechnika Krakowska): „budowy mapy zakumulowanego kosztu przemieszczania uwzględniającego koszt przejazdu przez poszczególne komórki rastra”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "cumulative range",
+  "url": "https://czasopisma.uni.lodz.pl/biuletynszadkowski/article/download/13725/13260/33462",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Szymon Winiewski, Dostępność czasowa Szadku w ujęciu transportu indywidualnego, Biuletyn Szadkowski 15, 2015: „prostych obliczeń dotyczących określania udziałów i skumulowanych wartości procentowych”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "date format",
+  "url": "https://learn.microsoft.com/pl-pl/dotnet/standard/base-types/custom-date-and-time-format-strings",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Niestandardowe ciągi formatu daty i godziny – .NET: „Ciąg formatu daty i godziny definiuje tekstową reprezentację DateTime wartości lub DateTimeOffset, która wynika z operacji formatowania.”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "direction field",
+  "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, 2012 (kontekst, nie potwierdza): „jaka kolumna informuje o przejezdności w kierunku zgodnym”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "distance matrix",
+  "url": "https://ps.stat.gov.pl/PS/2016/1/ps_1_2016__04_MAREK%20WALESIAK%20WYB%C3%93R%20GRUP%20METOD%20NORMALIZACJI%20WARTO%C5%9ACI%20ZMIENNYCH%20W%20SKALOWANIU%20WIELOWYMIAROW.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Marek Walesiak, Wybór grup metod normalizacji wartości zmiennych w skalowaniu wielowymiarowym, Przegląd Statystyczny LXIII (1), 2016: „Punktem wyjścia skalowania wielowymiarowego jest macierz odległości (niepodobieństw) między obiektami”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "distance matrix",
+  "url": "https://www.biblos.pk.edu.pl/ST/2021/01/100000329777/100000329777_Kopczewska_PrzestrzenneMetody.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Kopczewska (red.), Przestrzenne metody ilościowe w R, Warszawa 2020, spis treści (fragment): „4.2.6. Macierz odwrotnej odległości”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "distance to nearest hub",
+  "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-c2f370d7-b196-4396-bcc3-d3ee48663287/c/1094_Kowalska_Hub.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "nie udało się pobrać (HTTP 403)",
+  "zgodnosc": null,
+  "opis": "Ewa Kowalska-Napora, Hub-and-spoke: Centralny port lotniczy, 2018: „szprych łączących odległe punkty z centralnym koncentratorem”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "hub / hub lines / join by lines (hub lines)",
+  "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-c2f370d7-b196-4396-bcc3-d3ee48663287/c/1094_Kowalska_Hub.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "nie udało się pobrać (HTTP 403)",
+  "zgodnosc": null,
+  "opis": "Ewa Kowalska-Napora, Hub-and-spoke: Centralny port lotniczy, 2018: „szprych łączących odległe punkty z centralnym koncentratorem”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "isoline (cost isoline)",
+  "url": "https://czasopisma.uni.lodz.pl/biuletynszadkowski/article/download/13725/13260/33462",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony w przybliżeniu",
+  "zgodnosc": 0.8181818181818182,
+  "opis": "Szymon Winiewski, Dostępność czasowa Szadku w ujęciu transportu indywidualnego, Biuletyn Szadkowski 15, 2015: „Dostępność kumulatywna opiera się w bezpośredni sposób na konstruowaniu izolinii jednakowego czasu przemieszczania się”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "isoline (cost isoline)",
+  "url": "https://ejournals.eu/en/journal_article_files/full_text/018eced8-4c84-702b-82e6-8313ee5248b0/download",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jan Burdziej, Analiza dostępności przestrzennej za pomocą technologii GIS na przykładzie obiektów użyteczności publicznej w Toruniu, Prace Komisji Geografii Komunikacji PTG 19(1), 2016: „termin izochrony, czyli linii łączącej punkty o jednakowej odległości czasowej”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "k-nearest neighbours",
+  "url": "https://home.agh.edu.pl/~horzyk/lectures/miw/MIW-KNN.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Adrian Horzyk (AGH), Metody inżynierii wiedzy, wykład: „Metoda k Najbliższych Sąsiadów (k-Nearest Neighbors) wyznacza k sąsiadów”"
+ },
+ {
+  "plik": "uzup_zrodla_02_wynik.json",
+  "en": "k-nearest neighbours",
+  "url": "https://www.biblos.pk.edu.pl/ST/2021/01/100000329777/100000329777_Kopczewska_PrzestrzenneMetody.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Kopczewska (red.), Przestrzenne metody ilościowe w R, Warszawa 2020, spis treści: „4.2.4. Macierz k najbliższych sąsiadów (k nearest neighbours, knn)”"
+ },
+ {
+  "plik": "uzup_zrodla_03_wynik.json",
+  "en": "time series",
+  "url": "https://stat.gov.pl/metainformacje/szeregi-czasowe-4712/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Metainformacje: szeregi czasowe (stat.gov.pl): „Szereg czasowy to ciąg obserwacji pokazujący kształtowanie się badanego zjawiska w kolejnych okresach”"
+ },
+ {
+  "plik": "uzup_zrodla_03_wynik.json",
+  "en": "time series",
+  "url": "https://pl.wikipedia.org/wiki/Szereg_czasowy",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Szereg czasowy: „ciąg uporządkowanych danych pochodzących z obserwacji lub eksperymentów dokonywanych w określonych jednostkach czasu”"
+ },
+ {
+  "plik": "uzup_zrodla_03_wynik.json",
+  "en": "time step",
+  "url": "https://modele.imgw.pl/cmm/wp-content/uploads/2023/03/Wiarygodnosc-numerycznych-modeli-pogody.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "IMGW-PIB (CMM), Wiarygodność numerycznych modeli pogody, 2023: „Aby model był stabilny, krok czasowy obliczeń jest znacząco mniejszy od 1 godziny, a tym bardziej od 3 godzin.”"
+ },
+ {
+  "plik": "uzup_zrodla_03_wynik.json",
+  "en": "time zone",
+  "url": "https://pl.wikipedia.org/wiki/Strefa_czasowa",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Strefa czasowa: „Strefa czasowa – wytyczony obszar powierzchni Ziemi o szerokości średnio 15° (360°/24) długości geograficznej”"
+ },
+ {
+  "plik": "uzup_zrodla_03_wynik.json",
+  "en": "track / route / waypoint",
+  "url": "https://pl.wikipedia.org/wiki/Waypoint",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Waypoint: „W nawigacji GPS istnieje pojęcie trasy, która zwykle definiowana jest jako seria dwóch lub więcej waypointów.”; we wstępie wśród odpowiedników „punkt orientacyjny, punkt nawigacyjny, punkt odniesienia” (brak terminu „ślad” w artykule)"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "categorized",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Sygnatury są to stosowane na mapie znaki, które symbolizują poszczególne obiekty, ich grupy, bądź kategorie.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "equal interval",
+  "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "equal interval",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Metoda równych rozpiętości wartości w klasach polega na wyznaczeniu największej i najmniejszej wartości danego zbioru”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "natural breaks (Jenks)",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Często stosowaną metodą jest metoda przedziałów naturalnych (zwana także metodą Jenksa lub metodą optymalizacyjną)”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "natural breaks (Jenks)",
+  "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "point cluster",
+  "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Mapa skupisk – dostępna tylko dla punktów forma prezentacji, związana bezpośrednio z tzw. klastrowaniem punktów”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "point displacement",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Jeżeli występuje duże zagęszczenie diagramów, to stosuje się także niewielkie ich rozsunięcia.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "quantile",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Metoda kwantylowa (równych liczebności) polega na podziale uporządkowanych danych dla poszczególnych pól odniesienia na klasy o równej liczbie pól odniesienia”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "quantile",
+  "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "quantile",
+  "url": "https://sjp.pwn.pl/sjp/kwantyl;2565345.html",
+  "rodzaj": "słownik",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Słownik języka polskiego PWN, hasło kwantyl: „w statystyce: parametr służący do syntetycznego opisu danej populacji lub rozkładu prawdopodobieństwa”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "rendering",
+  "url": "https://sjp.pwn.pl/sjp/rendering;2573911.html",
+  "rodzaj": "słownik",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Słownik języka polskiego PWN, hasło rendering: „tworzenie realistycznych obrazów komputerowych”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "singleband gray",
+  "url": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytatu nie znaleziono",
+  "zgodnosc": 0.125,
+  "opis": "AGH, Zarys teledetekcji (materiały dydaktyczne): „Zróżnicowanie promieniowania zwizualizować możemy w takim przypadku przy użyciu skali szarości.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "singleband pseudocolor",
+  "url": "https://www.igf.fuw.edu.pl/~kasztel/PDF/Tel.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytatu nie znaleziono",
+  "zgodnosc": 0.047619047619047616,
+  "opis": "R. Kasztelanic (UW, Wydział Fizyki), skrypt Teledetekcja, 2.1.1: „Technika ta nosi nazwę pseudokolorowania i stosuje się ją, gdy bardziej interesuje nas rozróżnienie pikseli o odmiennych natężeniach niż globalny rozkład natężenia w obrazie.”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "standard deviation",
+  "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5798/3/1/1/graficzna_prezentacja_danych_stat.pdf",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Graficzna prezentacja danych statystycznych (rozdz. 4, kartogram): „Analogicznie postępuje się w przypadku metody odchylenia standardowego”"
+ },
+ {
+  "plik": "uzup_zrodla_04_wynik.json",
+  "en": "standard deviation",
+  "url": "https://geo.stat.gov.pl/pomoc/aplikacja/portal-mapowy/symbolizacja.html",
+  "rodzaj": "GUS/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Portal Geostatystyczny, pomoc: Symbolizacja: „Następnie wybiera metodę Klasyfikacji (równe przedziały, przedziały naturalne, kwantyle, własne przedziały, odchylenie standardowe) oraz liczbę klas.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "append",
+  "url": "https://support.microsoft.com/pl-pl/access/insert-into-statement",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Instrukcja INSERT INTO (Access), pomoc techniczna: „Pozwala na dodanie jednego lub wielu rekordów do tabeli. Jest to nazywane zapytaniem dołączającym.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "column",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/tables",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Tabele (SQL Server): „W tabelach dane są logicznie zorganizowane w formacie wierszy i kolumn podobnych do arkusza kalkulacyjnego. Każdy wiersz reprezentuje unikatowy rekord, a każda kolumna reprezentuje pole w rekordzie.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "credentials",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/security/authentication-access/credentials-database-engine",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Poświadczenia (silnik bazy danych) – SQL Server: „Poświadczenie to rekord zawierający informacje o uwierzytelnianiu (poświadczenia) wymagane do nawiązania połączenia z zasobem poza programem SQL Server.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "driver",
+  "url": "https://support.microsoft.com/pl-pl/access/administer-odbc-data-sources",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Administrowanie źródłami danych ODBC: „Najpierw uzyskaj i zainstaluj sterownik ODBC odpowiedni dla źródła danych, z którym ma zostać nawiązane połączenie.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "driver",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/security/networking/tds-8?view=sql-server-ver17",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, TDS 8.0 – SQL Server: „sterownik ODBC dla programu SQL Server w wersji 18.1.2.1 lub nowszej”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "embedded layers",
+  "url": "https://support.microsoft.com/pl-pl/word/embed-or-link-to-a-file-in-word",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Osadzanie pliku lub tworzenie linku do niego w programie Word: „możesz go osadzić lub utworzyć do niego link.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "encoding",
+  "url": "https://learn.microsoft.com/pl-pl/dotnet/standard/base-types/character-encoding-introduction",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wprowadzenie do kodowania znaków na platformie .NET: „Ten artykuł zawiera wprowadzenie do systemów kodowania znaków używanych przez platformę .NET.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "encoding",
+  "url": "https://support.microsoft.com/pl-pl/office/wybieranie-kodowania-tekstu-przy-otwieraniu-i-zapisywaniu-plik%C3%B3w-60d59c21-88b5-4006-831c-d536d42fd861",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Wybieranie kodowania tekstu przy otwieraniu i zapisywaniu plików: „Standardy kodowania pomagają firmie Microsoft Word i innym programom w określaniu sposobu reprezentowania tekstu”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "execute SQL",
+  "url": "https://learn.microsoft.com/pl-pl/ssms/f1-help/database-engine-query-editor-sql-server-management-studio",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Edytor zapytań programu SSMS: „W menu kontekstowym są widoczne te same opcje jak Połącz i Wykonaj, ale są również dostępne inne opcje”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "export / import",
+  "url": "https://support.microsoft.com/pl-pl/excel/get-started/import-or-export-text-txt-or-csv-files",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Importowanie lub eksportowanie plików tekstowych (txt lub csv): „Istnieją dwa sposoby importowania danych z pliku tekstowego za pomocą programu Excel”; „Można zaimportować lub wyeksportować maksymalnie 1 048 576 wierszy i 16 384 kolumn.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "field domain",
+  "url": "https://home.agh.edu.pl/~pioro/dyd/BDIM/BDIM_w1_RDB.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "AGH, Bazy danych (wykład, relacyjne bazy danych) BDIM_w1_RDB: „dziedzina = atrybut = zbiór elementów danego rodzaju”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "field length / precision",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/decimal-and-numeric-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, dziesiętne i liczbowe (Transact-SQL): „p (precyzja) Maksymalna całkowita liczba cyfr dziesiętnych do przechowywania.”; „s (skala) Liczba cyfr dziesiętnych przechowywanych po prawej stronie przecinka dziesiętnego.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "offline editing",
+  "url": "https://support.microsoft.com/pl-pl/word/can-i-work-offline",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Czy można pracować w trybie offline?: „Czy można pracować w trybie offline?”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "overwrite",
+  "url": "https://learn.microsoft.com/pl-pl/windows-server/administration/windows-commands/copy",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, copy (Windows Server): „/y Pomija monit o potwierdzenie, że chcesz zastąpić istniejący plik docelowy.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "plain text",
+  "url": "https://support.microsoft.com/pl-pl/office/wybieranie-kodowania-tekstu-przy-otwieraniu-i-zapisywaniu-plik%C3%B3w-60d59c21-88b5-4006-831c-d536d42fd861",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Wybieranie kodowania tekstu przy otwieraniu i zapisywaniu plików: „W polu Zapisz jako typ wybierz pozycję Zwykły tekst.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "save edits / unsaved changes",
+  "url": "https://learn.microsoft.com/pl-pl/ssms/menu-help/save-changes",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Zapisz zmiany (SSMS): „Czy zapisać zmiany w następujących elementach?”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "server",
+  "url": "https://learn.microsoft.com/pl-pl/ssms/f1-help/database-engine-query-editor-sql-server-management-studio",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Edytor zapytań programu SSMS: „Otwiera okno dialogowe Łączenie z serwerem. Użyj tego okna dialogowego, aby nawiązać połączenie z serwerem.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "SSL / TLS",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/security/networking/tds-8?view=sql-server-ver17",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, TDS 8.0 – SQL Server: „program SQL Server używa protokołu TDS 7.x z szyfrowaniem TLS/SSL dla wszystkich danych wysyłanych między klientem a serwerem”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "temporary scratch layer / memory layer",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/tables",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Tabele (SQL Server): „Tabele tymczasowe są przechowywane w pliku tempdb.”"
+ },
+ {
+  "plik": "uzup_zrodla_05_wynik.json",
+  "en": "truncate (table)",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/statements/truncate-table-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, TRUNCATE TABLE (Transact-SQL): „Usuwa wszystkie wiersze z tabeli lub określonych partycji tabeli bez rejestrowania pojedynczych operacji usuwania wierszy.”; nagłówek „A. Obcinanie tabeli”"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "ellipse marker",
+  "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "export (as image / PDF / SVG)",
+  "url": "https://help.collaboraoffice.com/22.05/pl/text/shared/01/ref_pdf_export.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Collabora Office (pochodna LibreOffice), pomoc w wersji polskiej, strona „Eksportuj jako PDF” (nagłówek strony: „Eksportuj jako PDF”)"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "legend symbol",
+  "url": "https://zpe.gov.pl/a/elementy-mapy-i-siatki-kartograficzne/DaANpfdsX",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna, „Elementy mapy i siatki kartograficzne”: „dawniej określane jako legenda mapy; zawierają spis symboli występujących na mapie i informacje o jej wykonaniu”"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "legend symbol",
+  "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "marker line",
+  "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”"
+ },
+ {
+  "plik": "uzup_zrodla_06_wynik.json",
+  "en": "shapeburst fill",
+  "url": "https://zpe.gov.pl/a/praca-z-mapa/D1BRf2dcF",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), materiał „Praca z mapą”: „Wyróżnia się znaki punktowe, powierzchniowe i liniowe.” oraz „Znaki punktowe na mapach są małymi graficznymi symbolami”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "data provider / provider",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/datetime-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Typy danych datetime (Transact-SQL), pl-pl: „obsługiwaną przez dostawcę Microsoft OLE DB dla SQL Server”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "data source",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „podstawowego źródła danych geometrycznych VMap”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "geometry collection",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „GeometryCollection - kolekcja geometrii.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "hole",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Polygon jest obszarem zdefiniowanym przez jeden zewnętrzny obiekt stanowiący granicę oraz wiele obiektów wewnętrznych, które definiują obszary wyłączone (wyspy).”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "join",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Program SQL Server używa sprzężeń do pobierania danych z wielu tabel na podstawie relacji logicznych między nimi.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "join",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Ta sama strona Microsoft: „Lewe, prawe i pełne złączenia zewnętrzne”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "multipart / single part / part",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "record / row",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Pętla zewnętrzna przetwarza zewnętrzną tabelę wejściową wiersz po wierszu.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "record / row",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „usunąć z nich powtarzające się rekordy.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "record / row",
+  "url": "https://pl.wikipedia.org/wiki/Rekord_(informatyka)",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Rekord (informatyka): „jeden wiersz w tabeli, czyli jedna krotka w relacji”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "segment",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „LineString jest linią łamaną (Curve) w którym każda para współrzędnych definiuje odcinek linii prostej.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "segment",
+  "url": "https://pl.wikipedia.org/wiki/Odcinek",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony w przybliżeniu",
+  "zgodnosc": 0.6666666666666666,
+  "opis": "Wikipedia PL, Odcinek: „Odcinek – część prostej zawarta pomiędzy dwoma jej punktami z tymi punktami włącznie.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "virtual field",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/specify-computed-columns-in-a-table",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Określanie obliczonych kolumn w tabeli, pl-pl: „Obliczona kolumna to kolumna wirtualna, która nie jest fizycznie przechowywana w tabeli”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "invalid geometry / valid geometry",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „do kontroli poprawności geometrycznej obiektów lub kontroli spójności dziedziny”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "invalid geometry / valid geometry",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty) (wykaz kontroli): „Kontrole prawidłowości geometrii i topologii”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "empty geometry / null geometry",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „IsEmpty( ):Integer – zwraca wartość 1, jeśli obiekt nie posiada geometrii”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "duplicate",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Unikatowe ograniczenia i sprawdzanie ograniczeń, pl-pl: „Jeśli ograniczenie UNIQUE zostanie dodane do kolumny zawierającej zduplikowane wartości, aparat bazy danych zwraca błąd”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "duplicate",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „usunąć z nich powtarzające się rekordy.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "unique value",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Unikatowe ograniczenia i sprawdzanie ograniczeń, pl-pl: „Mimo że zarówno ograniczenie UNIQUE, jak i ograniczenie PRIMARY KEY wymuszają unikatowość”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "unique value",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/unique-constraints-and-check-constraints",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Ta sama strona Microsoft (spis sekcji): „Unikalne ograniczenia”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "unique value",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „należy pamiętać o unikalności identyfikatorów (lokalny id) obiektów na warstwach geometrycznych”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "parent / child (relacje i hierarchia)",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/primary-and-foreign-key-constraints",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Ograniczenia klucza podstawowego i obcego, pl-pl: „akcja usuwania lub aktualizacji w wierszu tabeli nadrzędnej jest cofana”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "parent / child (relacje i hierarchia)",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/specify-computed-columns-in-a-table",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Określanie obliczonych kolumn w tabeli, pl-pl: „W podrzędnej właściwości (Formuła) wprowadź wyrażenie tej kolumny”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "alias",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Czytelność jeszcze bardziej się poprawia, jeśli używane są aliasy tabel”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "circle",
+  "url": "https://pl.wikipedia.org/wiki/Okr%C4%85g",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Okrąg: „sam okrąg ma puste wnętrze, a więc i zerową powierzchnię”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "date / datetime / time",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/datetime-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, datetime (Transact-SQL), pl-pl: „Definiuje datę, która jest połączona z godziną dnia z ułamkami sekund”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "feature ID",
+  "url": "http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „identyfikatorów (lokalny id) obiektów na warstwach geometrycznych”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "oriented minimum bounding box",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Envelope( ):Geometry – zwraca minimalny prostokąt ograniczający geometrię”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "radians / degrees",
+  "url": "https://pl.wikipedia.org/wiki/Radian",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytatu nie znaleziono",
+  "zgodnosc": 0.0,
+  "opis": "Wikipedia PL, Radian: „Aby zamienić stopnie na radiany, wystarczy pomnożyć wartość kąta w stopniach przez π/180.”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "rectangle",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „Envelope( ):Geometry – zwraca minimalny prostokąt ograniczający geometrię”"
+ },
+ {
+  "plik": "uzup_zrodla_07_wynik.json",
+  "en": "rectangle",
+  "url": "https://pl.wikipedia.org/wiki/Prostok%C4%85t",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony w przybliżeniu",
+  "zgodnosc": 0.6666666666666666,
+  "opis": "Wikipedia PL, Prostokąt: „Prostokąt – czworokąt, który ma wszystkie wewnętrzne kąty proste (stąd również jego nazwa).”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "cell size / resolution",
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „stosuje się kod komórki, który zawiera wielkość komórki”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "cell size / resolution",
+  "url": "https://czasopisma.pan.pl/Content/82752",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Artykuł w czasopiśmie PAN o wykorzystaniu danych teledetekcyjnych (czasopisma.pan.pl/Content/82752): „najmniejszą wielkością zobrazowanej powierzchni, czyli wielkością piksela”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "cell size / resolution",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Osińska-Skotak K., preskrypt „Przetwarzanie i interpretacja zdjęć satelitarnych”, UJK: „wielkość obrazu, format zapisu, wielkość piksela”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "convex hull",
+  "url": "https://duch.mimuw.edu.pl/~kowaluk/GEO/wyklad01-25.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wykład „Geometria obliczeniowa, Wykład 1” (MIMUW, duch.mimuw.edu.pl/~kowaluk): „Otoczka wypukla jest wyznaczona jednoznacznie.” (uwaga: warstwa tekstowa PDF nie zawiera polskich znaków; definicja w wykładzie: najmniejszy wielokąt wypukły zawierający zbiór S)"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "generalization",
+  "url": "https://zpe.gov.pl/a/przeczytaj/DNsS2b5dt",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "ZPE, „Generalizacja kartograficzna”: „Proces wyboru i uogólnienia przedstawianych zjawisk na mapie nazywamy generalizacją kartograficzną lub inaczej uogólnieniem mapy”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "generalization",
+  "url": "https://pressto.amu.edu.pl/index.php/bfg/article/download/24444/22663/50257",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Cybulski P., Badania Fizjograficzne R. IX A, 2018, s. 35–44 (UAM): „PORÓWNANIE WYNIKÓW ZASTOSOWANIA ALGORYTMÓW GENERALIZACJI KARTOGRAFICZNEJ DO UPROSZCZENIA LINII BRZEGOWEJ WYBRANYCH WÓD POWIERZCHNIOWYCH Z BAZY BDOT10K”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "generalization",
+  "url": "https://journals.pan.pl//Content/105915/PDF/art4.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Chrobak T. (AGH), „Rola minimalnych wymiarów rysunku w generalizacji obiektów georeferencyjnych baz danych przestrzennych”, Polish Cartographical Review: „Rola minimalnych wymiarów rysunku w generalizacji obiektów georeferencyjnych baz danych przestrzennych”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "raster calculator / map algebra",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, Systemy informacji geograficznej, laboratorium 9/10 (zhig.ujk.edu.pl/sig/SIG_lab10.pdf): „Algebra map (ang. Map algebra) jest algebrą opartą na zbiorach danych, która służy do manipulowania danymi geograficznymi.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "reclassify",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+  "rodzaj": "kurs QGIS (powtarza interfejs)",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, SIG lab. 10: „Dokonaj reklasyfikacji wygenerowanej w ćw. 2. mapy nachylenia” (instrukcja QGIS, powtarza nazwę narzędzia „Reklasyfikacja (wg tabeli)”)"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "simplify",
+  "url": "https://pressto.amu.edu.pl/index.php/bfg/article/download/24444/22663/50257",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Cybulski P., Badania Fizjograficzne R. IX A, 2018: „Algorytmem generalizacji, używając którego, otrzymuje się najlepsze wyniki w przypadku upraszczania linii brzegowej w skalach 1 : 50 000 oraz 1 : 100 000, jest algorytm Zhou–Jonesa.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "TIN (triangulated irregular network)",
+  "url": "https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "geoportal.gov.pl (GUGiK), „Numeryczny model terenu”: „GRID – model w postaci regularnej siatki kwadratów, TIN – model w postaci nieregularnej siatki trójkątów.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "TIN (triangulated irregular network)",
+  "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/34339/file/suwFiles/BojarowskiK_GenerowanieNumerycznego.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Bojarowski K., „Generowanie numerycznego modelu terenu…”, repozytorium PK: „Tworzenie siatki typu TIN realizowane jest na podstawie pomierzonych punktów”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "mode (statystyka)",
+  "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/2868,pojecie.html",
+  "rodzaj": "słownik",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GUS, Słownik pojęć stosowanych w statystyce publicznej, hasło Dominanta (źródło definicji: Zeliaś A., Metody statystyczne, PWE 2000): „Wartość cechy, która występuje najczęściej w badanej zbiorowości statystycznej.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "azimuth",
+  "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Azymut kierunku to kąt poziomy, liczony od kierunku północy w prawo, zawarty między północą a danym kierunkiem.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "azimuth",
+  "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Kąt utworzony między kierunkiem równoległym do południka osiowego obszaru odwzorowywanego i danym kierunkiem nazywa się azymutem”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "bearing",
+  "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Azymut kierunku to kąt poziomy, liczony od kierunku północy w prawo, zawarty między północą a danym kierunkiem.”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "geodesic / geodesic line",
+  "url": "https://ects.pg.edu.pl/pl/subjects/364886/card.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Politechnika Gdańska, karta przedmiotu Geodezja wyższa (ects.pg.edu.pl/pl/subjects/364886): „linia geodezyjna na powierzchni elipsoidy obrotowej”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "geodesic / geodesic line",
+  "url": "https://pl.wikipedia.org/wiki/Linia_geodezyjna",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, „Linia geodezyjna”: „stanowiąca najkrótszą drogę pomiędzy dwoma punktami dostatecznie bliskimi”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "north: true north / grid north",
+  "url": "https://zpe.gov.pl/pdf/P8uRYWHUs",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Kąt utworzony między kierunkiem równoległym do południka osiowego obszaru odwzorowywanego i danym kierunkiem nazywa się azymutem”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "on-the-fly reprojection",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab5.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, Systemy informacji geograficznej, laboratorium 5 (zhig.ujk.edu.pl/sig/SIG_lab5.pdf): „można używać opcji reprojekcji w locie. Polega ona na tym, iż dane nie zostają fizycznie zmienione”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "world file",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab4.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony w przybliżeniu",
+  "zgodnosc": 0.7272727272727273,
+  "opis": "UJK, SIG laboratorium 4 (zhig.ujk.edu.pl/sig/SIG_lab4.pdf): „georeferencja jest jednym z ważniejszych etapów podczas gromadzenia danych (np. z zeskanowanych map rastrowych)”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "antimeridian",
+  "url": "https://zpe.gov.pl/a/D1HUPG6yD",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "ZPE, „Która godzina?” (zpe.gov.pl/a/D1HUPG6yD): „Południk ten miejscami przecina jednak zamieszkane tereny, więc przebieg linii zmiany daty poprzesuwano miejscami”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "easting / northing",
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Osie układów współrzędnych płaskich prostokątnych ... oznacza się literami: oś północną - literą x, a oś wschodnią - literą y”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "easting / northing",
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „x i oznacza współrzędną północną dowolnego punktu z pasa południkowego”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "spatial reference system (SRS)",
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Układ współrzędnych płaskich prostokątnych PL-1992 jest utworzony na podstawie matematycznie jednoznacznego przyporządkowania punktów na elipsoidzie odniesienia GRS80”"
+ },
+ {
+  "plik": "uzup_zrodla_08_wynik.json",
+  "en": "spatial reference system (SRS)",
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „w sprawie państwowego systemu odniesień przestrzennych”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "cost distance / cumulative cost raster",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Z innych rozwiązań można wspomnieć funkcję kosztów, która wiąże obliczanie odległości z mapą szorstkości. Odległość opisuje tutaj bardziej pracę, jaka musi być wykonana na przemieszczenie się z jednego punktu do drugiego.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „mogą być one mierzone w zakresie 0-255 jako liczba jedno bajtowa (ośmio bitowa) albo jako liczba typu integer o znacznie większym zakresie”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "extract by mask / clip raster by mask layer / mask layer",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Korzystając z tej możliwości utworzono maskę ląd-woda.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "merge (rasters)",
+  "url": "https://bibliotekanauki.pl/articles/209901.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "K. Pyka, K. Osińska-Skotak, Wykorzystanie transformacji falkowej do oceny spadku jakości radiometrycznej w procesie mozaikowania ortofotomapy, Biuletyn WAT 2011: „Mozaikowanie ortofotomapy polega na łączeniu ortoobrazów uzyskanych z ortorektyfikacji sąsiednich zdjęć w większe segmenty obszarowe.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "min / max",
+  "url": "https://sjp.pwn.pl/poradnia/haslo/minimum-i-maksimum;7421.html",
+  "rodzaj": "słownik",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "PWN Poradnia Językowa, hasło „minimum i maksimum”: „Słownik skrótów i skrótowców J. Podrackiego podaje skróty min., maks. i max. – wszystkie z kropką”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "raster attribute table (RAT)",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab2.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, Systemy Informacji Geograficznej, laboratorium 2, Podstawowe modele danych GIS: „Modele rastrowe nie posiadają tabeli atrybutów.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "roughness",
+  "url": "https://winntbg.bg.agh.edu.pl/rozprawy2/10750/full10750.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Ł. Kulesza, Porównanie metod estymacji przestrzennego rozkładu błędu numerycznych modeli terenu, rozprawa doktorska AGH, 2013: „Wprowadza się pojęcia chropowatości i szorstkości powierzchni, które różnie mogą być rozumiane przez specjalistów z różnych dziedzin.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "roughness",
+  "url": "https://winntbg.bg.agh.edu.pl/rozprawy2/10750/full10750.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "tamże: „Drugim terminem definiowanym przez Wysockiego jest szorstkość, którą opisuje jako mikrorelief, czyli drobne zmiany w powierzchni terenu”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "roughness",
+  "url": "https://piepn.gov.pl/pliki-do-pobrania/otworz/f1360e56-d54a-4195-b8ef-d53686c35ca3.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "P. Cybul i in., Struktura pozioma i pionowa krajobrazu Pienin i Pienińskiego PN, Pieniny – Przyroda i Człowiek 15, 2018: „wskaźnik chropowatości topograficznej (ang. topographical ruggedness index – TRI)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "warp (reproject)",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „należy przeprowadzić operację rektyfikacji”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "warp (reproject)",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „dane są transformowane do nowego odwzorowania w dwóch etapach”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "IDW (inverse distance weighting)",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Podstawową deterministyczną metodą interpolacji danych ilościowych jest metoda odwrotnych odległości (Inverse Distance Weighted – IDW).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "IDW (inverse distance weighting)",
+  "url": "https://wnus.usz.edu.pl/sip/file/article/download/1910.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "M. Ogryzek, K. Kurowska, Ceny gruntów rolnych z wykorzystaniem interpolacji metodą IDW, Studia i Prace WNEiZ US nr 45/2, 2016: „IDW (Inverse Distance Weighted – metoda odwrotnych odległości).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "IDW (inverse distance weighting)",
+  "url": "https://bibliotekanauki.pl/articles/204516.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "M. Wieczorek, W. Żyszkowska, Geomorfometria – parametry morfometryczne w charakterystyce rzeźby terenu, Polski Przegląd Kartograficzny 43(2), 2011: „algorytmy ważonych odwrotnych odległości (ang. inverse distance weight), kriging, funkcje sklejane (spline)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "IDW (inverse distance weighting)",
+  "url": "https://jakubnowosad.com/geostat_book/metody-interpolacji.html",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Nowosad, Geostatystyka w R, rozdz. 5 Metody interpolacji: „Metoda średniej ważonej odległością (IDW) wylicza wartość dla każdej komórki”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "reclassify",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Reklasyfikacja polega na przypisaniu komórkom mapy rastrowej nowych wartości (na nowej mapie).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "reclassify",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab10.pdf",
+  "rodzaj": "kurs QGIS (powtarza interfejs)",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, SIG laboratorium 10 (kurs QGIS powtarzający nazwę narzędzia „Reklasyfikacja (wg tabeli)”; nie liczy się jako potwierdzenie)"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "ruggedness index (TRI)",
+  "url": "https://piepn.gov.pl/pliki-do-pobrania/otworz/f1360e56-d54a-4195-b8ef-d53686c35ca3.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "P. Cybul i in., Struktura pozioma i pionowa krajobrazu Pienin i Pienińskiego PN, Pieniny – Przyroda i Człowiek 15, 2018: „wskaźnik chropowatości topograficznej (ang. topographical ruggedness index – TRI). Jest to współczynnik opracowany przez Rileya i in. (1999)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "smooth",
+  "url": "https://ptfit.sgp.geodezja.org.pl/wydawnictwa/vol11_2001_krakow/arch_v11_2001_s4_67_cichicinski.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "P. Cichociński, Wybrane operatory generalizacyjne i ich implementacja w systemie informacji przestrzennej ARC/INFO, Archiwum Fotogrametrii, Kartografii i Teledetekcji 11, 2001: „wygładzanie - eliminacja nieważnych szczegółów obiektów”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "smooth",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Przeprowadzanie filtracji map (wygładzanie mapy — filtracja niskoczęstotliwościowa”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "temporal",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „dobór odpowiedniej rozdzielczości (skali) przestrzennej i czasowej danych, jak również zakresu prowadzenia analizy.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "clump",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Grupę komórek (region) można zdefiniować jako podzbiór komórek, które posiadają taką samą wartość i tworzą wspólną całość (są ze sobą połączone).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "map units",
+  "url": "https://zhig.ujk.edu.pl/sig/SIG_lab5.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "UJK, Systemy informacji geograficznej, laboratorium 5: „układ współrzędnych prostokątnych płaskich, o jednostkach metrycznych, jednolity dla obszaru całej Polski.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_0_wynik.json",
+  "en": "north arrow",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Posiadany przez nas plan oprócz strzałki północnej nie ma żadnego odniesienia przestrzennego.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "direction field",
+  "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, 2012 (kontekst, nie potwierdza): „jaka kolumna informuje o przejezdności w kierunku zgodnym (od węzła początkowego dla danej linii do końcowego)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "frame rate",
+  "url": "https://learn.microsoft.com/pl-pl/troubleshoot/windows-server/remote/frame-rate-limited-to-30-fps",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn (pl-pl), Szybkość klatek na sekundę jest ograniczona do 30 FPS w sesjach zdalnych: „nie obsługują szybkości klatek większa niż 30 klatek na sekundę (FPS)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "mean coordinates",
+  "url": "http://download.pqstat.pl/DokumentacjaGeo.pdf",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "PQStat, Dokumentacja analizy przestrzennej (producent oprogramowania statystycznego, nie GIS; źródło pomocnicze): „Centrum rozkładu punktów: średnia wsółrzędnych osi X i osi Y (x, y)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "measure (M value) / Z value",
+  "url": "https://zeszyty-naukowe.wwsi.edu.pl/zeszyty/zeszyt4/Dane_Przestrzenne_W_Bazach_Sanych_Systemu_Microsoft_SQL_Server_2008_R2_-_Wprowadzenie.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Paweł Potasiński (WWSI), Dane przestrzenne w bazach danych MS SQL Server 2008 R2 – wprowadzenie, Zeszyty Naukowe WWSI: „POINT – punkt w przestrzeni określony współrzędnymi X i Y (opcjonalnie Z i M).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "measure (M value) / Z value",
+  "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL, tekst skonsolidowany), pkt 1.7.3: „wartości właściwości ukształtowania terenu uwzględnia się jedynie w ramach trzeciej współrzędnej (Z) tych geometrii”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "rate of change",
+  "url": "http://bc.igik.edu.pl/Content/367/Seria_Monograficzna_nr_17.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Elżbieta Welker (IGiK), Sposoby pozyskiwania informacji o elementach pola magnetycznego, Seria Monograficzna nr 17: „Zmiany wiekowe – zwane także biegiem wiekowym – zmiany wartości średnich rocznych składowych pola magnetycznego Ziemi”; „Liczona jest także wartość rocznej zmiany deklinacji magnetycznej w miejscu pomiaru”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "speed over ground",
+  "url": "https://pbc.gda.pl/Content/65927/Felski_Pomiar_predkosci_okretu.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Andrzej Felski (Akademia Marynarki Wojennej), Pomiar prędkości okrętu – metody i urządzenia: „Prędkość nad dnem Vd (speed over the ground - SOG) może być obliczona jako stosunek drogi - mierzonej względem stałych punktów związanych z Ziemią - do czasu.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "speed over ground",
+  "url": "http://www.irm.am.szczecin.pl/images/instrukcje/GPS/2015/2015_Cwiczenie_1.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Akademia Morska w Szczecinie, Instytut Inżynierii Ruchu Morskiego, Ćwiczenie nr 1 (instrukcja laboratoryjna GPS, 2015): „wyświetlenie prędkości i kursu nad dnem oraz wybór”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "standard distance",
+  "url": "http://download.pqstat.pl/DokumentacjaGeo.pdf",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "PQStat, Dokumentacja analizy przestrzennej (producent oprogramowania statystycznego, nie GIS; źródło pomocnicze): „Promień okręgu to sdd –standardowa odległość od centrum (ang. standard distance deviation)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "temporal range",
+  "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL, tekst skonsolidowany): „podając element metadanych „Odniesienie czasowe”, wymagany rozporządzeniem (WE) nr 1205/2008 jako zakres czasowy”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "temporal range",
+  "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL): „aggregationTimePeriod Zakres czasowy wyliczenia danej statystycznej, np. dzień, godzina.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "track points / route points",
+  "url": "http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „rejestracja śladu (ang. track) - pamiętanie kolejnych pozycji odbiornika GPS i wyświetlanie przebytej trasy”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "track points / route points",
+  "url": "http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „Trasa (route) jest ciągiem charakterystycznych punktów w terenie (np. skrzyżowań).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "hole",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/polygon?view=sql-server-ver17",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn (pl-pl), Polygon – SQL Server: „Wielokąt to dwuwymiarowa powierzchnia przechowywana jako sekwencja punktów definiująca zewnętrzny pierścień granic i zero lub więcej pierścieni wewnętrznych.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "hole",
+  "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/polygon?view=sql-server-ver17",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn (pl-pl), Polygon – SQL Server, Przykład A: „Poniższy przykład tworzy proste `geometry Polygon` wystąpienie z luką i SRID 10.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "hole",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4 (bez daty): „Polygon jest obszarem zdefiniowanym przez jeden zewnętrzny obiekt stanowiący granicę oraz wiele obiektów wewnętrznych, które definiują obszary wyłączone (wyspy).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "multipart / single part / part",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4: „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "NoData / no data",
+  "url": "https://dkpsk.tu.kielce.pl/wp-content/materialy-dydaktyczne/Geoprzestrzenne%20bazy%20danych%20GIS.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Politechnika Świętokrzyska, Geoprzestrzenne bazy danych GIS (materiały dydaktyczne): „Wartości te mogą być całkowitymi, zmiennoprzecinkowymi lub inną wartością reprezentującą brak danych (no data).”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "NoData / no data",
+  "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL): „Obszar wyłączony (VoidArea) Obszar powierzchni Ziemi, dla którego model ukształtowania terenu jest nieznany ze względu na brak danych wejściowych.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_1_wynik.json",
+  "en": "point on surface",
+  "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4: „PointOnSurface( ):Point – zwraca punkt z gwarancja, że jest położony wewnątrz obszaru obiektu.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "annotation",
+  "url": "https://learn.microsoft.com/pl-pl/ssms/visual-db-tools/add-text-annotations-to-diagrams-visual-database-tools",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Dodawanie adnotacji tekstowych do diagramów (SSMS): „Aby tworzyć notatki lub komentarze na diagramie, możesz dodać adnotacje tekstowe.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "buffer (label/text)",
+  "url": "http://bc.igik.edu.pl/Content/576/PDF/SM+nr+19_8.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Brzezińska-Klusek M., Mirończuk A., Drachal J., Kartograficzna prezentacja zabytkowych nazw Pojezierza Wałeckiego (IGiK, Seria Monograficzna nr 19, rozdz. 6): „w przypadku wielu wydzieleń zastosowano tzw. halo (białą otoczkę wokół każdej litery)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "buffer (label/text)",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020200.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Efekty czcionki: „Wyświetla kontury zaznaczonych znaków.” (efekt „Kontur”, inne znaczenie – obrys liter, nie otoczka)"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "halo",
+  "url": "http://bc.igik.edu.pl/Content/576/PDF/SM+nr+19_8.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Brzezińska-Klusek M., Mirończuk A., Drachal J., Kartograficzna prezentacja zabytkowych nazw Pojezierza Wałeckiego (IGiK, Seria Monograficzna nr 19, rozdz. 6): „w przypadku wielu wydzieleń zastosowano tzw. halo (białą otoczkę wokół każdej litery)”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "report",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/guide/data_reports.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Praca z raportami: „Raport jest dokumentem tekstowym prezentującym sformatowane dane w sposób zorganizowany.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "scale-dependent visibility",
+  "url": "https://inspire.gios.gov.pl/portal/e-learning/uzytkownik/aplikacja-mapowa/narzedzia-paska-menu-glownego/widok/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "GIOŚ, e-learning INSPIRE, aplikacja mapowa, Widok: „Użytkownik może określić minimalny i maksymalny przedział skalowy, w którym będą wyświetlane obiekty.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "style",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/01/styles.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Style: „Obszar Style w panelu bocznym umożliwia stosowanie, tworzenie, edycję, dodawanie i usuwanie stylów formatowania.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "style",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020100.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Czcionka: „Następujące przyciski pojawiają się tylko dla stylu akapitu i stylu znaku.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "editable",
+  "url": "https://learn.microsoft.com/pl-pl/windows/apps/develop/ui/controls/combo-box",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Pole kombi i lista wyboru (Windows apps): „Aby to umożliwić, można uczynić pole kombi edytowalnym.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "expiration period (cache / capabilities)",
+  "url": "https://learn.microsoft.com/pl-pl/aspnet/core/performance/caching/memory?view=aspnetcore-10.0",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Pamięć podręczna w pamięci w ASP.NET Core: „wpis pamięci podręcznej jest skonfigurowany z okresem przesuwanego wygaśnięcia wynoszącym 3 sekundy.” oraz „skonfigurowany z ustawionym względnym czasem wygaśnięcia na jeden dzień”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "master password",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/01/password_main.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Ustaw hasło główne: „Przypisz hasło główne, aby chronić dostęp do zapisanego hasła.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "master password",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/optionen/01030300.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Bezpieczeństwo: „Otwiera okno dialogowe Wprowadź hasło główne.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "project file",
+  "url": "https://learn.microsoft.com/pl-pl/visualstudio/ide/solutions-and-projects-in-visual-studio?view=vs-2022",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Co to są rozwiązania i projekty programu Visual Studio?: „Plik projektu jest dokumentem XML zawierającym wszystkie informacje i instrukcje, których program MSBuild potrzebuje do zbudowania projektu.”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "geospatial PDF / GeoPDF (georeferenced PDF)",
+  "url": "http://bc.igik.edu.pl/Content/879/PDF/Mapa%20rastrowa%20z%20georeferencj%C4%85.pdf",
+  "rodzaj": "artykuł naukowy",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Bauer R. W., Mapa rastrowa z georeferencją, Kwartalnik Bellona 2009 (IGiK): „Mapy rastrowe z georeferencją – zgodnie z dokumentem MIL–C–89038 – są zapisane w formacie RPF/CADRG”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "interval (grid interval)",
+  "url": "https://geopoz.poznan.pl/download.php?s=118&id=3925",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych, załącznik nr 4 (Dz.U. 2012 poz. 1247): „Tabela. Rozdzielczość siatki kilometrowej w zależności od skali mapy … Odstępy linii siatki”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "priority (label priority)",
+  "url": "https://learn.microsoft.com/pl-pl/aspnet/core/performance/caching/memory?view=aspnetcore-10.0",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Pamięć podręczna w pamięci w ASP.NET Core: „Elementy według priorytetu, w których elementy o najniższym priorytecie są najpierw usuwane”"
+ },
+ {
+  "plik": "uzup_zrodla_r2_2_wynik.json",
+  "en": "text format",
+  "url": "https://help.libreoffice.org/latest/pl/text/shared/01/05020100.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "LibreOffice Pomoc, Czcionka: „Określ formatowanie i czcionkę, którą chcesz zastosować.”"
+ }
+]

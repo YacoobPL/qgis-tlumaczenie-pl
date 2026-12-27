@@ -1,0 +1,295 @@
+[
+ {
+  "en": "direction field",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, 2012 (kontekst, nie potwierdza): „jaka kolumna informuje o przejezdności w kierunku zgodnym (od węzła początkowego dla danej linii do końcowego)”",
+    "url": "https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Ponownie otwarto Cichocińskiego: to samo pojęcie nazwane „kolumna ... o przejezdności w kierunku”, bez formy „pole kierunku”. Zapytania o „pole kierunku”, „kierunkowość odcinka”, „ulice jednokierunkowe” w repozytoriach uczelni i wykładach SIT nie dały nic więcej."
+ },
+ {
+  "en": "frame rate",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "klatek na sekundę (FPS); w Microsoft także „szybkość klatek”",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn (pl-pl), Szybkość klatek na sekundę jest ograniczona do 30 FPS w sesjach zdalnych: „nie obsługują szybkości klatek większa niż 30 klatek na sekundę (FPS)”",
+    "url": "https://learn.microsoft.com/pl-pl/troubleshoot/windows-server/remote/frame-rate-limited-to-30-fps",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Microsoft używa „klatek na sekundę (FPS)” jako jednostki, a nazwy parametru „szybkość klatek”, nie „liczba klatek na sekundę”. Potwierdza człon „na sekundę” i brak „liczby klatek” w znaczeniu częstotliwości; dokładnej formy propozycji nie ma. Przy rozbieżności z QGIS zostaje do decyzji."
+ },
+ {
+  "en": "mean coordinates",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "centrum rozkładu punktów = średnia współrzędnych X i Y",
+  "zrodla": [
+   {
+    "opis": "PQStat, Dokumentacja analizy przestrzennej (producent oprogramowania statystycznego, nie GIS; źródło pomocnicze): „Centrum rozkładu punktów: średnia wsółrzędnych osi X i osi Y (x, y)”",
+    "url": "http://download.pqstat.pl/DokumentacjaGeo.pdf",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Pojęcie (uśrednienie współrzędnych X i Y) potwierdzone, ale nazywane tu „centrum rozkładu punktów”, a miara jest opisana jako „miara centrograficzna”; frazy „średnie współrzędne” ani „średni środek” nie otwarto w żadnym polskim źródle. Podręcznik Sucheckiej tylko jako skan bez tekstu. Zapytania: średni środek, centrografia, środek ciężkości vs średnia, elipsa odchylenia (bibliotekanauki, edu.pl, rcin)."
+ },
+ {
+  "en": "measure (M value) / Z value",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "współrzędna Z / współrzędna M (opcjonalnie Z i M); „wartość M (miara)” nie znaleziono",
+  "zrodla": [
+   {
+    "opis": "Paweł Potasiński (WWSI), Dane przestrzenne w bazach danych MS SQL Server 2008 R2 – wprowadzenie, Zeszyty Naukowe WWSI: „POINT – punkt w przestrzeni określony współrzędnymi X i Y (opcjonalnie Z i M).”",
+    "url": "https://zeszyty-naukowe.wwsi.edu.pl/zeszyty/zeszyt4/Dane_Przestrzenne_W_Bazach_Sanych_Systemu_Microsoft_SQL_Server_2008_R2_-_Wprowadzenie.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL, tekst skonsolidowany), pkt 1.7.3: „wartości właściwości ukształtowania terenu uwzględnia się jedynie w ramach trzeciej współrzędnej (Z) tych geometrii”",
+    "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska literatura mówi o „współrzędnej Z” (INSPIRE) i „Z i M” jako współrzędnych punktu (Potasiński); nazwy „miara” dla M ani „wartość M” w otwartym polskim źródle nie znaleziono. Proponowane „wartość Z” różni się więc od „współrzędna Z”."
+ },
+ {
+  "en": "playback / loop",
+  "typ": "termin ogólnoinformatyczny",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Sprawdzono Microsoft Learn/Support pl-pl (pokaz slajdów PowerPoint: strona o autoodtwarzaniu nie zawiera słów „pętli/zapętl”), zapytania o „powtarzaj w pętli”, „zapętl”, „odtwarzanie w pętli” w domenach Microsoft, LibreOffice, Mozilla. Brak otwartego dokumentu z tymi formami."
+ },
+ {
+  "en": "rate of change",
+  "typ": "termin fachowy",
+  "werdykt": "literatura wskazuje inną formę",
+  "forma_w_literaturze": "zmiany wiekowe (bieg wiekowy); roczna zmiana deklinacji magnetycznej",
+  "zrodla": [
+   {
+    "opis": "Elżbieta Welker (IGiK), Sposoby pozyskiwania informacji o elementach pola magnetycznego, Seria Monograficzna nr 17: „Zmiany wiekowe – zwane także biegiem wiekowym – zmiany wartości średnich rocznych składowych pola magnetycznego Ziemi”; „Liczona jest także wartość rocznej zmiany deklinacji magnetycznej w miejscu pomiaru”",
+    "url": "http://bc.igik.edu.pl/Content/367/Seria_Monograficzna_nr_17.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polska monografia IGiK w kontekście deklinacji używa „zmiany wiekowe” i „wartość rocznej zmiany deklinacji magnetycznej”; „tempo zmian” nie występuje. Ogólna fraza „tempo zmian” nie jest wykluczona dla opisu funkcji, ale fachowo bliższa jest „roczna zmiana”."
+ },
+ {
+  "en": "speed over ground",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "prędkość nad dnem (SOG)",
+  "zrodla": [
+   {
+    "opis": "Andrzej Felski (Akademia Marynarki Wojennej), Pomiar prędkości okrętu – metody i urządzenia: „Prędkość nad dnem Vd (speed over the ground - SOG) może być obliczona jako stosunek drogi - mierzonej względem stałych punktów związanych z Ziemią - do czasu.”",
+    "url": "https://pbc.gda.pl/Content/65927/Felski_Pomiar_predkosci_okretu.pdf",
+    "otwarte": true,
+    "rodzaj": "podręcznik/skrypt"
+   },
+   {
+    "opis": "Akademia Morska w Szczecinie, Instytut Inżynierii Ruchu Morskiego, Ćwiczenie nr 1 (instrukcja laboratoryjna GPS, 2015): „wyświetlenie prędkości i kursu nad dnem oraz wybór”",
+    "url": "http://www.irm.am.szczecin.pl/images/instrukcje/GPS/2015/2015_Cwiczenie_1.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Dwa otwarte źródła Akademii Morskich/Marynarki Wojennej konsekwentnie podają „prędkość nad dnem (SOG)”; Felski definiuje ją też jako ruch „względem Ziemi”, ale samej formy „prędkość względem ziemi” jako terminu nie używają. Rozstrzygnięcie ziemi/dnia i „naziemna” zostaje grupie."
+ },
+ {
+  "en": "standard distance",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "standardowa odległość (od centrum)",
+  "zrodla": [
+   {
+    "opis": "PQStat, Dokumentacja analizy przestrzennej (producent oprogramowania statystycznego, nie GIS; źródło pomocnicze): „Promień okręgu to sdd –standardowa odległość od centrum (ang. standard distance deviation)”",
+    "url": "http://download.pqstat.pl/DokumentacjaGeo.pdf",
+    "otwarte": true,
+    "rodzaj": "pomocnicze"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Jedyne otwarte polskie źródło (dokumentacja PQStat, pomocnicze) używa wariantu „standardowa odległość”, nie „odległość standardowa”. Spis treści Sucheckiej (Statystyka przestrzenna) z „Odległość standardowa” znany tylko z wyszukiwarki, tekstu nie udało się otworzyć (skan)."
+ },
+ {
+  "en": "temporal range",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "zakres czasowy",
+  "zrodla": [
+   {
+    "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL, tekst skonsolidowany): „podając element metadanych „Odniesienie czasowe”, wymagany rozporządzeniem (WE) nr 1205/2008 jako zakres czasowy”",
+    "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   },
+   {
+    "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL): „aggregationTimePeriod Zakres czasowy wyliczenia danej statystycznej, np. dzień, godzina.”",
+    "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "wysoka",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Oficjalna polska wersja aktu INSPIRE używa dokładnie „zakres czasowy” w znaczeniu przedziału/odniesienia czasowego. Status zostaje „do decyzji” z powodu rozbieżności z QGIS (spójność „zakres czasu” vs „czasowy”)."
+ },
+ {
+  "en": "track points / route points",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "rejestracja śladu (track); trasa (route) = ciąg punktów; „punkty trasy” użyte tam dla waypoint",
+  "zrodla": [
+   {
+    "opis": "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „rejestracja śladu (ang. track) - pamiętanie kolejnych pozycji odbiornika GPS i wyświetlanie przebytej trasy”",
+    "url": "http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   },
+   {
+    "opis": "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „Trasa (route) jest ciągiem charakterystycznych punktów w terenie (np. skrzyżowań).”",
+    "url": "http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf",
+    "otwarte": true,
+    "rodzaj": "artykuł naukowy"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Źródło potwierdza „ślad” (track) i „trasa” (route), ale „punkty trasy” oznaczają tam waypoint („punkty trasy (ang. waypoint)”), co grozi kolizją z route points; „punkty śladu” nie występuje. Grupa powinna rozważyć rozróżnienie waypoints / punkty trasy."
+ },
+ {
+  "en": "hole",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [
+   {
+    "opis": "Microsoft Learn (pl-pl), Polygon – SQL Server: „Wielokąt to dwuwymiarowa powierzchnia przechowywana jako sekwencja punktów definiująca zewnętrzny pierścień granic i zero lub więcej pierścieni wewnętrznych.”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/polygon?view=sql-server-ver17",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "Microsoft Learn (pl-pl), Polygon – SQL Server, Przykład A: „Poniższy przykład tworzy proste `geometry Polygon` wystąpienie z luką i SRID 10.”",
+    "url": "https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/polygon?view=sql-server-ver17",
+    "otwarte": true,
+    "rodzaj": "Microsoft"
+   },
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4 (bez daty): „Polygon jest obszarem zdefiniowanym przez jeden zewnętrzny obiekt stanowiący granicę oraz wiele obiektów wewnętrznych, które definiują obszary wyłączone (wyspy).”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Otwarte polskie źródła nie używają „otwór” dla hole: Microsoft mówi „pierścień wewnętrzny” (granica) i „luka” (w przykładzie), Izdebski „obszary wyłączone (wyspy)”. Nie rozstrzygają otwór/dziura; potwierdzają jedynie rozróżnienie pierścień (granica) a obszar."
+ },
+ {
+  "en": "multipart / single part / part",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "MultiPolygon itd. opisywane jako klasy „złożone z wielu” elementów",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4: „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Nie znaleziono „wieloczęściowy/jednoczęściowy” w otwartym polskim źródle; literatura używa „wiele/ wielo-” opisowo i „wielopowierzchniowy” (INSPIRE), co dotyczy otwartej decyzji multi-/wielo-. Zapytania o multipoligon, geometria wieloczęściowa, obiekty wieloczęściowe nie dały dokumentów fachowych."
+ },
+ {
+  "en": "NoData / no data",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza propozycję",
+  "forma_w_literaturze": "brak danych (no data)",
+  "zrodla": [
+   {
+    "opis": "Politechnika Świętokrzyska, Geoprzestrzenne bazy danych GIS (materiały dydaktyczne): „Wartości te mogą być całkowitymi, zmiennoprzecinkowymi lub inną wartością reprezentującą brak danych (no data).”",
+    "url": "https://dkpsk.tu.kielce.pl/wp-content/materialy-dydaktyczne/Geoprzestrzenne%20bazy%20danych%20GIS.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   },
+   {
+    "opis": "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL): „Obszar wyłączony (VoidArea) Obszar powierzchni Ziemi, dla którego model ukształtowania terenu jest nieznany ze względu na brak danych wejściowych.”",
+    "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231",
+    "otwarte": true,
+    "rodzaj": "akt prawny"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Skrypt uczelni używa „brak danych (no data)” dla wartości komórki rastra; INSPIRE „brak danych wejściowych”. Potwierdza „brak danych”, ale nie rozstrzyga wariantu „NoData” w etykietach technicznych."
+ },
+ {
+  "en": "attribute field",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "kolumna / pole (osobno atrybut i pole)",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Szukano „pole atrybutu/atrybutów/atrybutowe” w skryptach uczelni (Kielce, Wrocław, UJK, ekoportal); trafienia to kursy QGIS powtarzające interfejs (nieliczone) albo „kolumna”. Brak otwartego źródła fachowego z kolokacją."
+ },
+ {
+  "en": "closest point / shortest line",
+  "typ": "termin fachowy",
+  "werdykt": "nie znaleziono",
+  "forma_w_literaturze": "",
+  "zrodla": [],
+  "proponowana_pewnosc": "niska",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Zapytania o „najbliższy punkt”, „najkrótsza linia/odcinek”, ST_ClosestPoint i ST_ShortestLine po polsku dały wyłącznie dokumentację PostGIS w innych językach; nie ma polskiej wersji. Brak otwartego polskiego źródła."
+ },
+ {
+  "en": "point on surface",
+  "typ": "termin fachowy",
+  "werdykt": "potwierdza częściowo",
+  "forma_w_literaturze": "PointOnSurface() – punkt z gwarancją położony wewnątrz obszaru",
+  "zrodla": [
+   {
+    "opis": "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4: „PointOnSurface( ):Point – zwraca punkt z gwarancja, że jest położony wewnątrz obszaru obiektu.”",
+    "url": "https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf",
+    "otwarte": true,
+    "rodzaj": "dydaktyka uczelni"
+   }
+  ],
+  "proponowana_pewnosc": "średnia",
+  "proponowany_status": "do decyzji",
+  "uzasadnienie": "Polski wykład opisuje funkcję znaczeniowo zgodnie z propozycją (w odróżnieniu od Centroid), ale nazwy nie tłumaczy; „punkt na powierzchni” jako termin nie występuje."
+ }
+]
