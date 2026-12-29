@@ -1,0 +1,20 @@
+# geospatial PDF / GeoPDF (georeferenced PDF) → PDF z georeferencją (Geospatial PDF)
+
+Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. None tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **10** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bgeospatial[\s\-]*PDF(?:s|es|ed|d|ing)?\b|\bGeoPDF(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Geospatial PDF | Geospatial PDF | kod programu (bez przypisanej klasy) | [qgsogrproviderutils.cpp](https://github.com/qgis/QGIS/blob/master/src/core/providers/ogr/qgsogrproviderutils.cpp#L556) |
+| Geospatial PDF group | Grupa geoprzestrzennego pliku PDF | okno „Opcje” → grupa „Renderowanie” | [qgslayoutitemwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutitemwidgetbase.ui) |
+| Create Geospatial PDF | Utwórz geoprzestrzenny PDF | okno „Zapisz mapę jako obraz” | [qgsmapsavedialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsmapsavedialog.ui) |
+| Create Geospatial PDF | Utwórz geoprzestrzenny PDF | okno „Opcje eksportu PDF” | [qgspdfexportoptions.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgspdfexportoptions.ui) |
+| Could not create geospatial PDF composition file | Nie udało się utworzyć pliku kompozycji geoprzestrzennego PDF | kod programu (bez przypisanej klasy) | [qgsabstractgeopdfexporter.cpp](https://github.com/qgis/QGIS/blob/master/src/core/qgsabstractgeopdfexporter.cpp#L116) |
+| One or more map items are rotated. This is not supported for geospatial PDF export. | Jeden lub więcej elementów mapy jest obróconych. Nie jest to obsługiwane przy eksporcie do geoprzestrzennego PDF. | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4457) |
+| Geospatial PDF export is not available when exporting an atlas to a single PDF file. | Eksport do geoprzestrzennego PDF nie jest dostępny podczas eksportowania atlasu do pojedynczego pliku PDF. | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L3277) |
+| One or more map items do not have a valid CRS set. This is required for geospatial PDF export. | Jeden lub więcej elementów mapy nie ma ustawionego prawidłowego układu współrzędnych. Jest on wymagany do eksportu do geoprzestrzennego PDF. | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4448) |
+| GDAL PDF driver was not built with PDF read support. A build with PDF read support is required for geospatial PDF creation. | Sterownik PDF biblioteki GDAL został skompilowany bez obsługi odczytu PDF. Do tworzenia geoprzestrzennych plików PDF wymagana jest kompilacja z obsługą odczytu PDF. | kod programu (bez przypisanej klasy) | [qgsabstractgeopdfexporter.cpp](https://github.com/qgis/QGIS/blob/master/src/core/qgsabstractgeopdfexporter.cpp#L77) |
+| Uncheck layers to avoid exporting vector feature information for those layers, and optionally set the group name to allow multiple layers to be joined into a single logical PDF group. Layers can be dragged and dropped to rearrange their order in the generated… | Odznacz warstwy, aby nie eksportować informacji o ich obiektach wektorowych, i opcjonalnie ustaw nazwę grupy, aby umożliwić połączenie wielu warstw w jedną logiczną grupę PDF. Warstwy można przeciągać i upuszczać, aby zmienić ich kolejność w drzewie warstw wyg… | okno „Opcje eksportu PDF” → grupa „Utwórz geoprzestrzenny PDF” → grupa „Struktura warstw” | [qgspdfexportoptions.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgspdfexportoptions.ui) |

@@ -1,0 +1,61 @@
+# light (point light / directional light) → światło; światło punktowe; światło kierunkowe
+
+Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **51** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blight(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Lights | Światła | okno „Konfiguruj renderowanie mapy 3D” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Add Light | Dodaj światło | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L282) |
+| Sun Light | Światło słoneczne | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L73) |
+| Hard Light | ostre światło | kod: klasa `QgsBlendModeComboBox` | [qgsblendmodecombobox.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsblendmodecombobox.cpp#L58) |
+| Soft Light | łagodne światło | kod: klasa `QgsBlendModeComboBox` | [qgsblendmodecombobox.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsblendmodecombobox.cpp#L57) |
+| Point Light | Światło punktowe | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L65) |
+| Light source | Źródło światła | panel `ShadowRenderingSettingsWidget` | [shadowrenderingsettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/shadowrenderingsettingswidget.ui) |
+| Sun light %1 | Światło słoneczne %1 | kod: klasa `QgsLightsModel` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L463) |
+| Add Sun Light | Dodaj światło słoneczne | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L396) |
+| Point light %1 | Światło punktowe %1 | kod: klasa `QgsLightsModel` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L457) |
+| Light Direction | Kierunek światła | panel `QgsLightsWidget` | [qgslightswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/qgslightswidget.ui) |
+| Lights settings | Ustawienia świateł | okno „Konfiguruj renderowanie mapy 3D” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Directional Light | Światło kierunkowe | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L69) |
+| Eye-Dome Lighting | Cieniowanie głębokości | panel `QgsElevationShadingRendererSettingsWidget` → grupa „Globalne cienowanie mapy” | [qgselevationshadingrenderersettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgselevationshadingrenderersettingswidget.ui) |
+| Eye-Dome Lighting | Eye-Dome Lighting | okno „Ustawienia renderowania” | [qgspointcloudrendererpropsdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/pointcloud/qgspointcloudrendererpropsdialogbase.ui) |
+| Lighting distance | Odległość świateł | okno „Konfiguruj renderowanie mapy 3D” → grupa „Pokaż cieniowanie głębokości” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Lighting strength | Siła oświetlenia | okno „Konfiguruj renderowanie mapy 3D” → grupa „Pokaż cieniowanie głębokości” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Solarized (Light) | Solarized (jasny) | kod programu (bez przypisanej klasy) | [qgscodeeditorcolorschemeregistry.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/codeeditors/qgscodeeditorcolorschemeregistry.cpp#L65) |
+| Show light sources | Pokaż źródła świateł | panel `Q3DDebugWidget` | [3ddebugwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/3ddebugwidget.ui) |
+| Azimuth of the light | Azymut światła [stopnie] (0-N, 90-E) | kod: klasa `hillshade` | — |
+| Directional light %1 | Światło kierunkowe %1 | kod: klasa `QgsLightsModel` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L460) |
+| Add Directional Light | Dodaj światło kierunkowe | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L302) |
+| Altitude of the light | Wysokość światła nad horyzontem [stopnie] | kod: klasa `hillshade` | — |
+| Show Eye Dome Lighting | Pokaż cieniowanie głębokości | okno „Konfiguruj renderowanie mapy 3D” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Show Eye Dome Lighting | Pokaż cieniowanie głębokości | kod: klasa `Qgs3DMapCanvasWidget` | [qgs3dmapcanvaswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgs3dmapcanvaswidget.cpp#L421) |
+| Show Bloom Lighting Effect | Pokaż efekt poświaty | okno „Konfiguruj renderowanie mapy 3D” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Show Bloom Lighting Effect | Pokaż efekt poświaty | kod: klasa `Qgs3DMapCanvasWidget` | [qgs3dmapcanvaswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgs3dmapcanvaswidget.cpp#L437) |
+| Use multidirectional lights | Użyj oświetlenia wielokierunkowego | panel `QgsElevationShadingRendererSettingsWidget` → grupa „Globalne cienowanie mapy” → grupa „Cieniowanie” | [qgselevationshadingrenderersettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgselevationshadingrenderersettingswidget.ui) |
+| Use multidirectional lights | Użyj oświetlenia wielokierunkowego | okno „Ustawienia renderowania” → grupa „Cieniowanie” | [qgspointcloudrendererpropsdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/pointcloud/qgspointcloudrendererpropsdialogbase.ui) |
+| No lights exist in the scene | Brak świateł dla tej sceny | kod: klasa `Qgs3DMapConfigWidget` | [qgs3dmapconfigwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgs3dmapconfigwidget.cpp#L554) |
+| Enable environmental lighting effects | Włącz efekty oświetlenia otoczenia | panel `SkyboxRenderingSettingsWidget` | [skyboxrenderingsettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/skyboxrenderingsettingswidget.ui) |
+| Color of light reflected from rough surfaces. | Kolor światła odbitego od szorstkich powierzchni. | panel `GoochMaterialWidget` | [goochmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/goochmaterialwidget.ui) |
+| Color of light reflected from rough surfaces. | Kolor światła odbitego od szorstkich powierzchni. | panel `PhongMaterialWidget` | [phongmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongmaterialwidget.ui) |
+| Color of light reflecting from smooth surfaces. | Kolor światła odbitego od gładkich powierzchni. | panel `GoochMaterialWidget` | [goochmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/goochmaterialwidget.ui) |
+| Color of light reflecting from smooth surfaces. | Kolor światła odbitego od gładkich powierzchni. | panel `PhongMaterialWidget` | [phongmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongmaterialwidget.ui) |
+| Color of light reflecting from smooth surfaces. | Kolor światła odbitego od gładkich powierzchni. | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| Controls the overall size of the bloom lighting effect | Steruje ogólnym rozmiarem efektu poświaty | okno „Konfiguruj renderowanie mapy 3D” → grupa „Pokaż efekt poświaty” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| Name of light use efficiency raster map (UZB:cotton=1.9) | Nazwa mapy rastrowej efektywności wykorzystania światła (UZB:cotton=1.9) | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Color of light that is scattered around the entire scene. | Kolor światła rozproszonego wokół całej sceny. | panel `PhongMaterialWidget` | [phongmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongmaterialwidget.ui) |
+| Color of light that is scattered around the entire scene. | Kolor światła rozproszonego wokół całej sceny. | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| It is not possible to add more than 8 lights to the scene. | Nie można dodać więcej niż 8 świateł do sceny | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L282) |
+| Controls the overall intensity of the bloom lighting effect | Steruje ogólnym natężeniem efektu poświaty | okno „Konfiguruj renderowanie mapy 3D” → grupa „Pokaż efekt poświaty” | [map3dconfigwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dconfigwidget.ui) |
+| It is not currently possible to add sun lights in 3D globes. | Obecnie nie można dodawać świateł słonecznych w globusach 3D. | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L396) |
+| When checked, the scene's lighting will reflect the skybox appearance | Po zaznaczeniu oświetlenie sceny będzie odzwierciedlać wygląd skyboxu | panel `SkyboxRenderingSettingsWidget` → grupa „Włącz efekty oświetlenia otoczenia” | [skyboxrenderingsettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/skyboxrenderingsettingswidget.ui) |
+| It is not possible to add more than 4 directional lights to the scene. | Nie można dodać więcej niż 4 świateł kierunkowych do sceny | kod: klasa `QgsLightsWidget` | [qgslightswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgslightswidget.cpp#L302) |
+| Azimuth is the horizontal angle from the north of the directional light. | Azymut to kąt poziomy między kierunkiem północnym a kierunkiem światła kierunkowego. | panel `QgsDirectionalLightWidget` | [qgsdirectionallightwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdirectionallightwidget.ui) |
+| Use multidirectional lights instead of the specified azimuth for hillshading. | Użyj oświetlenia wielokierunkowego zamiast określonego azymutu dla cieniowania. | panel `QgsElevationShadingRendererSettingsWidget` → grupa „Globalne cienowanie mapy” → grupa „Cieniowanie” | [qgselevationshadingrenderersettingswidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgselevationshadingrenderersettingswidget.ui) |
+| Use multidirectional lights instead of the specified azimuth for hillshading. | Użyj oświetlenia wielokierunkowego zamiast określonego azymutu do cieniowania. | okno „Ustawienia renderowania” → grupa „Cieniowanie” | [qgspointcloudrendererpropsdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/pointcloud/qgspointcloudrendererpropsdialogbase.ui) |
+| [ font style name \| Ignore ], e.g. Bold Condensed or Light Italic | [ nazwy stylów czcionek \| Ignoruj ], np. Bold Condensed lub Light Italic | kod programu (bez przypisanej klasy) | [qgspallabeling.cpp](https://github.com/qgis/QGIS/blob/master/src/core/labeling/qgspallabeling.cpp#L136) |
+| Altitude is the vertical angle from the horizontal plan of the directional light. | Wysokość to kąt pionowy między kierunkiem światła kierunkowego a płaszczyzną poziomą. | panel `QgsDirectionalLightWidget` | [qgsdirectionallightwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdirectionallightwidget.ui) |
+| A texture which defines how much of the ambient light is accessible to a surface point. | Tekstura określająca, ile światła otoczenia dociera do punktu na powierzchni. | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |

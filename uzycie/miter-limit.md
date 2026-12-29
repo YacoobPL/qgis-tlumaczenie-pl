@@ -1,0 +1,17 @@
+# miter limit → limit zaostrzenia
+
+Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **7** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bmiter[\s\-]*limit(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Miter limit | Limit fazy (uciosu) | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmarrayoffsetlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmarrayoffsetlines.cpp#L102) |
+| Miter limit | Limit fazy (uciosu) | panel `QgsOffsetUserInputBase` | [qgsoffsetuserinputwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoffsetuserinputwidget.ui) |
+| Miter limit | Limit fazy (uciosu) | okno „Opcje” → grupa „Narzędzie przesunięcia krzywej” | [qgsoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoptionsbase.ui) |
+| Miter limit | Limit fazy (uciosu) | kod: klasa `VariableDistanceBuffer` | — |
+| This algorithm buffers lines by a specified distance on one side of the line only. The segments parameter controls the number of line segments to use to approximate a quarter circle when creating rounded buffers. The join style parameter specifies whether roun… | Algorytm buforuje linie o określoną odległość tylko po jednej stronie linii. Parametr "Odcinki" określa liczbę odcinków linii używanych do przybliżenia ćwiartki okręgu podczas tworzenia zaokrąglonych buforów. Parametr "Styl połączenia" określa, czy podczas buf… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsinglesidedbuffer.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsinglesidedbuffer.cpp#L55) |
+| This algorithm offsets lines by a specified distance. Positive distances will offset lines to the left, and negative distances will offset to the right of lines. The segments parameter controls the number of line segments to use to approximate a quarter circle… | Algorytm przesuwa linie o określoną odległość. Dodatnie miary przesuną linie w lewo, a ujemne na prawo od linii. Parametr odcinków kontroluje liczbę odcinków linii, których można użyć do generowania ćwiartki koła podczas tworzenia zaokrąglonych przesunięć. Par… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmoffsetlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmoffsetlines.cpp#L60) |
+| This algorithm computes a buffer area for all the features in an input layer, using a fixed or dynamic distance. The segments parameter controls the number of line segments to use to approximate a quarter circle when creating rounded offsets. The end cap style… | Algorytm oblicza obszar bufora dla wszystkich obiektów warstwy wejściowej wykorzystując stałą lub zmienna szerokość bufora. Parametr liczby odcinków określa stopień zaokrąglenia załamań bufora. Parametr stylu zakończenia określa jak będą traktowane zakończenia… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmbuffer.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmbuffer.cpp#L84) |

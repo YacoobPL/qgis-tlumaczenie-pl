@@ -1,0 +1,46 @@
+# texture → tekstura
+
+Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **36** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\btexture(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Textured | Z teksturą | kod programu (bez przypisanej klasy) | [qgstiledscenerendererregistry.cpp](https://github.com/qgis/QGIS/blob/master/src/core/tiledscene/qgstiledscenerendererregistry.cpp#L36) |
+| Texture scale | Skala tekstury | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture scale | Skala tekstury | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| Texture scale | Skala tekstury | kod programu (bez przypisanej klasy) | [qgsabstractmaterialsettings.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsabstractmaterialsettings.cpp#L86) |
+| Texture width | Skok szrafu | panel `WidgetSVGFill` | [widget_svgfill.ui](https://github.com/qgis/QGIS/blob/master/src/ui/symbollayer/widget_svgfill.ui) |
+| Normal texture | Tekstura normalnych | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture offset | Przesunięcie tekstury | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture offset | Przesunięcie tekstury | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| Texture offset | Przesunięcie tekstury | kod programu (bez przypisanej klasy) | [qgsabstractmaterialsettings.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsabstractmaterialsettings.cpp#L88) |
+| Diffuse texture | Rozproszona tekstura | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| Export textures | Eksportuj tekstury | panel `Map3DExportWidget` | [map3dexportwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dexportwidget.ui) |
+| Emission texture | Tekstura emisji | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture rotation | Obrót tekstury | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture rotation | Obrót tekstury | panel `PhongTexturedMaterialWidgetBase` | [phongtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/phongtexturedmaterialwidgetbase.ui) |
+| Texture rotation | Obrót tekstury | kod programu (bez przypisanej klasy) | [qgsabstractmaterialsettings.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsabstractmaterialsettings.cpp#L87) |
+| Embedded Textures | Tekstury osadzone | kod programu (bez przypisanej klasy) | [qgsmaterialregistry.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsmaterialregistry.cpp#L52) |
+| Metalness texture | Tekstura metaliczności | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Roughness texture | Tekstura szorstkości | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Texture filtering | Filtrowanie tekstur | okno „Opcje 3D” → grupa „Jakość renderowania” | [qgs3doptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/qgs3doptionsbase.ui) |
+| Base color texture | Tekstura koloru bazowego | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Use texture colors | Użyj kolorów tekstury | panel `QgsTiledSceneWireframeRendererWidgetBase` | [qgstiledscenewireframerendererwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/tiledscene/qgstiledscenewireframerendererwidgetbase.ui) |
+| Height texture strength | Intensywność tekstury wysokości | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Legacy Textured (Phong) | Starszy z teksturą (Phong) | kod programu (bez przypisanej klasy) | [qgsmaterialregistry.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsmaterialregistry.cpp#L73) |
+| Texture files directory | Katalog plików tekstur | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Ambient occlusion texture | Tekstura okluzji otoczenia | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Terrain texture resolution | Rozdzielczość tekstury terenu | panel `Map3DExportWidget` → grupa „Eksport terenu” | [map3dexportwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/map3dexportwidget.ui) |
+| Height (displacement) texture | Tekstura wysokości (przemieszczeń) | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Physically Based (with textures) | Oparty na fizyce (z teksturami) | kod programu (bez przypisanej klasy) | [qgsmaterialregistry.cpp](https://github.com/qgis/QGIS/blob/master/src/core/3d/materials/qgsmaterialregistry.cpp#L59) |
+| Embedded textures from source model will be used. | Zostaną użyte osadzone tekstury z modelu źródłowego. | panel `NullMaterialWidget` | [nullmaterialwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/nullmaterialwidget.ui) |
+| Fill symbol to use when scene content has no textures available | Symbol wypełnienia używany, gdy zawartość sceny nie ma dostępnych tekstur | panel `QgsTiledSceneTextureRendererWidgetBase` | [qgstiledscenetexturerendererwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/tiledscene/qgstiledscenetexturerendererwidgetbase.ui) |
+| Displacement texture for applying height offsets to the material. | Tekstura przemieszczeń służąca do stosowania przesunięć wysokości w materiale. | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| A texture that defines whether a surface appears to be dielectric or conductor | Tekstura określająca, czy powierzchnia wygląda jak dielektryk, czy jak przewodnik | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Additional diffuse albedo texture which simulates emissive surfaces (eg Neon surfaces) | Dodatkowa tekstura albedo rozproszonego symulująca powierzchnie emitujące światło (np. powierzchnie neonowe) | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| A texture which defines how much of the ambient light is accessible to a surface point. | Tekstura określająca, ile światła otoczenia dociera do punktu na powierzchni. | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| Diffuse albedo texture for non-metallic surfaces, and specular color texture for metallic surfaces | Tekstura albedo rozproszonego dla powierzchni niemetalicznych i tekstura koloru odbicia zwierciadlanego dla powierzchni metalicznych | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |
+| A texture that defines the perceived smoothness or roughness of a surface. Smooth surfaces exhibit sharp reflections. | Tekstura określająca postrzeganą gładkość lub szorstkość powierzchni. Gładkie powierzchnie dają ostre odbicia. | panel `MetalRoughTexturedMaterialWidgetBase` | [metalroughtexturedmaterialwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/metalroughtexturedmaterialwidgetbase.ui) |

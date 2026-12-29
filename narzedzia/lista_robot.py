@@ -18,7 +18,9 @@ REGULY = [
     ('feature = obiekt', r'\bfeatures?\b', r'obiek', r'\b(new|experimental|this|advanced|pro|the following|supported) features?\b|feature (request|freeze)', r'element\w*|cech\w*|funkcj\w*|geometri\w*|rekord\w*|wiersz\w*'),
 ]
 
-root = ET.parse(TS).getroot()
+dane_ts = open(TS, 'rb').read()
+assert b'<!ENTITY' not in dane_ts, 'plik .ts zawiera deklaracje encji'
+root = ET.fromstring(dane_ts)
 wiersze, licz, razem = [], collections.Counter(), collections.Counter()
 for ctx in root.iter('context'):
     name = ctx.findtext('name') or ''

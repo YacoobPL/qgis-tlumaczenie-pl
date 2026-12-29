@@ -1,0 +1,23 @@
+# Layers panel / layer tree → panel Warstwy / drzewo warstw
+
+Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **13** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bLayers[\s\-]*panel(?:s|es|ed|d|ing)?\b|\blayer[\s\-]*tree(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Layer tree | Drzewo warstw | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L1196) |
+| Show Layer Tree | Pokaż panel Warstw | kod: klasa `QgsElevationProfileWidget` | [qgselevationprofilewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/elevation/qgselevationprofilewidget.cpp#L223) |
+| Show Layers Panel | Pokaż panel Warstw | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L4988) |
+| Loading layer tree | Wczytywanie drzewa warstw | kod: klasa `QgsProject` | [qgsproject.cpp](https://github.com/qgis/QGIS/blob/master/src/core/project/qgsproject.cpp#L2444) |
+| Always on top of the layer tree | zawsze na wierzchu drzewa warstw | okno „Opcje” (tekst ustawiany w kodzie) | [qgsoptions.cpp](https://github.com/qgis/QGIS/blob/master/src/app/options/qgsoptions.cpp#L812) |
+| Follow layer tree configuration | Użyj konfiguracji drzewa warstw | okno „Opcje eksportu PDF” → grupa „Utwórz geoprzestrzenny PDF” | [qgspdfexportoptions.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgspdfexportoptions.ui) |
+| Also rename layer in layers panel | Zmień również nazwę warstwy w panelu warstw | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L8457) |
+| Optimal index within current layer tree group | w optymalnej lokalizacji w aktywnej grupie drzewa warstw | okno „Opcje” (tekst ustawiany w kodzie) | [qgsoptions.cpp](https://github.com/qgis/QGIS/blob/master/src/app/options/qgsoptions.cpp#L813) |
+| To select features, choose a vector layer in the layers panel | Aby zaznaczyć obiekty, najpierw wybierz warstwę wektorową w panelu warstw | kod programu (bez przypisanej klasy) | [qgsmaptoolselectutils.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/maptools/qgsmaptoolselectutils.cpp#L80) |
+| Prefer layer tree properties for layer and group names, order, and visibility. | Preferuj właściwości drzewa warstw w zakresie nazw warstw i grup, kolejności oraz widoczności. | okno „Opcje eksportu PDF” → grupa „Utwórz geoprzestrzenny PDF” | [qgspdfexportoptions.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgspdfexportoptions.ui) |
+| There are no raster attribute tables associated with this data source. If the current symbology can be converted to an attribute table you can create a new attribute table using the context menu available in the layer tree or in the layer properties dialog. | Brak tabeli atrybutów rastra przypisanych do tego źródła danych. Jeśli obecny styl może być przekonwertowany na tabelę atrybutów, możesz utworzyć nową tabelę atrybutów poprzez menu kontekstowe dostępne w drzewie warstw lub w oknie właściwości warstwy. | kod: klasa `QgsLayerStylingWidget` | [qgslayerstylingwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgslayerstylingwidget.cpp#L788) |
+| There are no raster attribute tables associated with this data source. If the current symbology can be converted to an attribute table you can create a new attribute table using the context menu available in the layer tree or the button below. You can also imp… | Brak tabeli atrybutów rastra przypisanych do tego źródła danych. Jeśli obecny styl może być przekonwertowany na tabelę atrybutów, możesz utworzyć nową tabelę atrybutów poprzez menu kontekstowe dostępne w drzewie warstw lub poprzez przycisk poniżej. Możesz równ… | okno „Właściwości warstwy rastrowej” | [qgsrasterlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsrasterlayerpropertiesbase.ui) |
+| QGIS Python Console ====================================== The console is a Python interpreter that allows you to execute python commands. Modules from QGIS (analysis, core, gui, 3d) and Qt (QtCore, QtGui, QtNetwork, QtWidgets, QtXml) as well as Python's math,… | Konsola Pythona QGIS ====================================== Konsola jest interpreterem Pythona, który umożliwia wykonywanie poleceń Pythona. Moduły z QGIS (analysis, core, gui, 3d) i Qt (QtCore, QtGui, QtNetwork, QtWidgets, QtXml), a także moduły Pythona: math… | kod: klasa `PythonConsole` | — |

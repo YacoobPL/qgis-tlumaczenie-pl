@@ -40,7 +40,9 @@ POMIARY = {
 }
 
 teksty = []
-for m in ET.parse(TS).getroot().iter('message'):
+dane_ts = open(TS, 'rb').read()
+assert b'<!ENTITY' not in dane_ts, 'plik .ts zawiera deklaracje encji'
+for m in ET.fromstring(dane_ts).iter('message'):
     src = m.findtext('source') or ''
     tr = m.find('translation')
     if tr is None:

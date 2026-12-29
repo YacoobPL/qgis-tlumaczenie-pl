@@ -1,0 +1,18 @@
+# experimental plugin → wtyczka eksperymentalna
+
+Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **8** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bexperimental[\s\-]*plugin(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Install Experimental Plugin | Zainstaluj wtyczkę eksperymentalną | okno „Zarządzanie wtyczkami QGIS” (tekst ustawiany w kodzie) | [qgspluginmanager.cpp](https://github.com/qgis/QGIS/blob/master/src/app/pluginmanager/qgspluginmanager.cpp#L1093) |
+| Upgrade Experimental Plugin | Aktualizuj wtyczkę eksperymentalną | okno „Zarządzanie wtyczkami QGIS” (tekst ustawiany w kodzie) | [qgspluginmanager.cpp](https://github.com/qgis/QGIS/blob/master/src/app/pluginmanager/qgspluginmanager.cpp#L1083) |
+| Downgrade Experimental Plugin | Zainstaluj starszą wersję wtyczki eksperymentalnej | okno „Zarządzanie wtyczkami QGIS” (tekst ustawiany w kodzie) | [qgspluginmanager.cpp](https://github.com/qgis/QGIS/blob/master/src/app/pluginmanager/qgspluginmanager.cpp#L1088) |
+| Reinstall Experimental Plugin | Przeinstaluj wtyczkę eksperymentalną | okno „Zarządzanie wtyczkami QGIS” (tekst ustawiany w kodzie) | [qgspluginmanager.cpp](https://github.com/qgis/QGIS/blob/master/src/app/pluginmanager/qgspluginmanager.cpp#L1099) |
+| Show also Experimental Plugins | Pokazuj również wtyczki eksperymentalne | okno „Zarządzanie wtyczkami QGIS” | [qgspluginmanagerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgspluginmanagerbase.ui) |
+| You can download a more complete set of cpt-city gradients by installing the "Color Ramp Manager" plugin (you must enable Experimental plugins in the plugin manager). | Możesz pobrać więcej gradientów cpt-city instalując wtyczkę "Color Ramp Manager". Musi być aktywna opcja wyświetlania wtyczek eksperymentalnych. | okno „Paleta kolorów cpt-city” (tekst ustawiany w kodzie) | [qgscptcitycolorrampdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/symbology/qgscptcitycolorrampdialog.cpp#L465) |
+| Experimental plugins are generally unsuitable for production use. These plugins are in early stages of development, and should be considered 'incomplete' or 'proof of concept' tools. QGIS does not recommend installing these plugins unless you intend to use the… | Wtyczki eksperymentalne są generalnie nieodpowiednie do użytku profesjonalnego. Wtyczki te są na wczesnym etapie rozwoju i powinny być traktowane jako narzędzia "niekompletne" lub " dowód na słuszność koncepcji". QGIS nie zaleca instalowania tych wtyczek, chyb… | okno „Zarządzanie wtyczkami QGIS” → grupa „Pokazuj również wtyczki eksperymentalne” | [qgspluginmanagerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgspluginmanagerbase.ui) |
+| Error - cpt-city gradient files not found. You have two means of installing them: 1) Install the "Color Ramp Manager" python plugin (you must enable Experimental plugins in the plugin manager) and use it to download latest cpt-city package. You can install the… | Błąd - nie znaleziono plików (cpt-city) z gradientami. Można je doinstalować na dwa sposoby: 1) Zainstaluj wtyczkę "Color Ramp Manager" (należy zaznaczyć pobieranie również wtyczek eksperymentalnych) i wykorzystaj ją do pobrania najnowszego pakietu cpt-city. M… | okno „Paleta kolorów cpt-city” (tekst ustawiany w kodzie) | [qgscptcitycolorrampdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/symbology/qgscptcitycolorrampdialog.cpp#L80) |

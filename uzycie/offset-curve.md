@@ -1,0 +1,17 @@
+# offset curve → Odsuń krzywą
+
+Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **7** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\boffset[\s\-]*curve(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Offset Curve | Przesuń krzywą | Okno główne QGIS → menu „Edycja” → „Edytuj geometrię” (także pasek narzędzi „Zaawansowana digitalizacja”) | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
+| Offset curve | Przesuń krzywą | kod: klasa `OffsetCurve` | — |
+| Offset curve | Przesuń krzywą | kod: klasa `QgsMapToolOffsetCurve` | [qgsmaptooloffsetcurve.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgsmaptooloffsetcurve.cpp#L349) |
+| Map tool offset curve | Narzędzie mapy do odsuwania krzywej | kod: klasa `QgsMapToolOffsetCurve` | [qgsmaptooloffsetcurve.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgsmaptooloffsetcurve.cpp#L48) |
+| Offset Curve Creates an offset or an offset copy of a geometry: Click to select a geometry to offset. 2nd click to specify offset distance. Ctrl+2nd click to offset a copy of the selected geometry. Ctrl+click with snapping to select another layer's geometry to… | Odsuń krzywą Odsuwa geometrię lub tworzy jej odsuniętą kopię: Kliknij, aby wybrać geometrię do odsunięcia. Kliknij drugi raz, aby określić odległość odsunięcia. Ctrl+drugie kliknięcie: odsuń kopię wybranej geometrii. Ctrl+kliknięcie z przyciąganiem: wybierz ge… | Okno główne QGIS → menu „Edycja” → „Edytuj geometrię” (także pasek narzędzi „Zaawansowana digitalizacja”) | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
+| This algorithm offsets lines by a specified distance. Positive distances will offset lines to the left, and negative distances will offset to the right of lines. The segments parameter controls the number of line segments to use to approximate a quarter circle… | Algorytm przesuwa linie o określoną odległość. Dodatnie miary przesuną linie w lewo, a ujemne na prawo od linii. Parametr odcinków kontroluje liczbę odcinków linii, których można użyć do generowania ćwiartki koła podczas tworzenia zaokrąglonych przesunięć. Par… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmoffsetlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmoffsetlines.cpp#L60) |
+| This algorithm computes a buffer area for all the features in an input layer, using a fixed or dynamic distance. The segments parameter controls the number of line segments to use to approximate a quarter circle when creating rounded offsets. The end cap style… | Algorytm oblicza obszar bufora dla wszystkich obiektów warstwy wejściowej wykorzystując stałą lub zmienna szerokość bufora. Parametr liczby odcinków określa stopień zaokrąglenia załamań bufora. Parametr stylu zakończenia określa jak będą traktowane zakończenia… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmbuffer.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmbuffer.cpp#L84) |

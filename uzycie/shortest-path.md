@@ -1,0 +1,22 @@
+# shortest path → najkrótsza ścieżka
+
+Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 6 tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **12** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bshortest[\s\-]*path(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Shortest path | Najkrótsza droga | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathlayertopoint.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathlayertopoint.cpp#L82) |
+| Calculating shortest path… | Obliczanie najkrótszej ścieżki… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathpointtopoint.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathpointtopoint.cpp#L138) |
+| Calculating shortest paths… | Obliczanie najkrótszych ścieżek… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathlayertopoint.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathlayertopoint.cpp#L147) |
+| Shortest path (layer to point) | Najkrótsza droga (warstwa do punktu) | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathlayertopoint.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathlayertopoint.cpp#L36) |
+| Shortest path (point to layer) | Najkrótsza droga (punkt do warstwy) | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathpointtolayer.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathpointtolayer.cpp#L36) |
+| Shortest path (point to point) | Najkrótsza droga (punkt do punktu) | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshortestpathpointtopoint.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshortestpathpointtopoint.cpp#L35) |
+| Find shortest path on vector network | Odszukaj najkrótszą drogę w sieci wektorowej | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Finds shortest path on vector network | Wyznacza najkrótszą drogę w sieci wektorowej | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Finds shortest path using timetables. | Wyznacza najkrótszą ścieżkę z użyciem rozkładów jazdy. | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Computes the shortest path between all pairs of nodes in the network | Oblicza najkrótszą ścieżkę między każdą parą węzłów sieci | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| This algorithm creates hub and spoke diagrams by connecting lines from points on the Spoke layer to matching points in the Hub layer. Determination of which hub goes with each point is based on a match between the Hub ID field on the hub points and the Spoke I… | Algorytm ten tworzy diagramy piasty-szprych, łącząc linie z punktów w warstwie Szprychy do pasujących punktów w warstwie Hub. Określenie, która piasta pasuje do danego punktu, opiera się na dopasowaniu pola "Pole ID huba" w punktach huba i pola "Pole ID szpryc… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmjoinwithlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmjoinwithlines.cpp#L90) |
+| This algorithm analyzes a network vector layer to identify data and topology errors that may affect network analysis tools (like shortest path). Optional checks include: 1. Validating the 'Direction' field to ensure all direction field values in the input laye… | Ten algorytm analizuje wektorową warstwę sieci w celu identyfikacji błędów danych i topologii, które mogą wpływać na narzędzia analizy sieci (takie jak wyznaczanie najkrótszej ścieżki). Opcjonalne sprawdzenia obejmują: 1. Sprawdzanie poprawności pola 'Kierunek… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmvalidatenetwork.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmvalidatenetwork.cpp#L77) |

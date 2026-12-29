@@ -12,6 +12,7 @@ Materiały robocze grupy zajmującej się spójnością i jakością polskiego t
 | `glosariusz_QGIS_PL_transifex.csv` | Ten sam glosariusz w formacie do wczytania w Transifex. Plik generowany. |
 | `dane/` | Źródło prawdy: te same dane jako pliki JSON, żeby każdą zmianę było widać w historii repozytorium. |
 | `decyzje/kolejka_decyzji.md` | Decyzje przekrojowe (np. select/choose, Manager, typy multi-) ułożone według liczby tekstów, których dotyczą, z policzonymi wariantami obecnymi dziś w tłumaczeniu. |
+| `uzycie/` | Dla każdego hasła strona z listą tekstów QGIS, w których występuje termin: dokładny tekst, obecne tłumaczenie, miejsce w interfejsie (menu → okno → karta → grupa, jeśli da się je ustalić) i link do pliku źródłowego. Indeks: `uzycie/README.md`; w arkuszu prowadzi do nich kolumna „Użycia w QGIS”. |
 | `lista_robot/` | Pilotaż listy robót: konkretne teksty z Transifex, które łamią przyjęte już reguły (item = element, constraint = ograniczenie itd.). Kandydaci do przejrzenia, nie wyroki. |
 | `zrodla/` | Dowody: eksport tłumaczenia z Transifex, wyniki poszukiwania źródeł i kontroli cytatów. |
 | `narzedzia/` | Skrypty (Python), którymi to wszystko powstaje; opis w `narzedzia/README.md`. |

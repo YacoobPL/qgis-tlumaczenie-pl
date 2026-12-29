@@ -75,6 +75,11 @@
   "styl": ""
  },
  {
+  "a": "Użycia w QGIS",
+  "b": "Link do strony z listą tekstów QGIS zawierających termin: dokładny tekst angielski, obecne tłumaczenie, miejsce w interfejsie (menu → okno → karta → grupa, jeśli da się je ustalić) i plik źródłowy. Liczba = ile tekstów zawiera termin (wzorzec łapie słowo, nie znaczenie).",
+  "styl": ""
+ },
+ {
   "a": "",
   "b": "",
   "styl": ""

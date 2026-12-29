@@ -1,0 +1,2542 @@
+{
+ "attribute": {
+  "strona": "uzycie/attribute.md",
+  "tekstow": 677
+ },
+ "attribute table": {
+  "strona": "uzycie/attribute-table.md",
+  "tekstow": 164
+ },
+ "bounding box": {
+  "strona": "uzycie/bounding-box.md",
+  "tekstow": 48
+ },
+ "centroid": {
+  "strona": "uzycie/centroid.md",
+  "tekstow": 72
+ },
+ "constraint": {
+  "strona": "uzycie/constraint.md",
+  "tekstow": 52
+ },
+ "data provider / provider": {
+  "strona": "uzycie/data-provider-provider.md",
+  "tekstow": 186
+ },
+ "data source": {
+  "strona": "uzycie/data-source.md",
+  "tekstow": 99
+ },
+ "dataset": {
+  "strona": "uzycie/dataset.md",
+  "tekstow": 231
+ },
+ "default value": {
+  "strona": "uzycie/default-value.md",
+  "tekstow": 58
+ },
+ "edge": {
+  "strona": "uzycie/edge.md",
+  "tekstow": 108
+ },
+ "extent": {
+  "strona": "uzycie/extent.md",
+  "tekstow": 341
+ },
+ "feature": {
+  "strona": "uzycie/feature.md",
+  "tekstow": 1702
+ },
+ "field": {
+  "strona": "uzycie/field.md",
+  "tekstow": 1018
+ },
+ "foreign key": {
+  "strona": "uzycie/foreign-key.md",
+  "tekstow": 3
+ },
+ "geometry": {
+  "strona": "uzycie/geometry.md",
+  "tekstow": 874
+ },
+ "geometry collection": {
+  "strona": "uzycie/geometry-collection.md",
+  "tekstow": 19
+ },
+ "hole": {
+  "strona": "uzycie/hole.md",
+  "tekstow": 45
+ },
+ "item": {
+  "strona": "uzycie/item.md",
+  "tekstow": 321
+ },
+ "join": {
+  "strona": "uzycie/join.md",
+  "tekstow": 126
+ },
+ "layer": {
+  "strona": "uzycie/layer.md",
+  "tekstow": 3048
+ },
+ "multipart / single part / part": {
+  "strona": "uzycie/multipart-single-part-part.md",
+  "tekstow": 238
+ },
+ "NoData / no data": {
+  "strona": "uzycie/nodata-no-data.md",
+  "tekstow": 99
+ },
+ "node": {
+  "strona": "uzycie/node.md",
+  "tekstow": 128
+ },
+ "NULL": {
+  "strona": "uzycie/null.md",
+  "tekstow": 146
+ },
+ "primary key": {
+  "strona": "uzycie/primary-key.md",
+  "tekstow": 42
+ },
+ "record / row": {
+  "strona": "uzycie/record-row.md",
+  "tekstow": 210
+ },
+ "relation / relationship": {
+  "strona": "uzycie/relation-relationship.md",
+  "tekstow": 150
+ },
+ "ring (exterior ring, interior ring)": {
+  "strona": "uzycie/ring-exterior-ring-interior-ring.md",
+  "tekstow": 105
+ },
+ "segment": {
+  "strona": "uzycie/segment.md",
+  "tekstow": 157
+ },
+ "select / selection / selected": {
+  "strona": "uzycie/select-selection-selected.md",
+  "tekstow": 1140
+ },
+ "spatial / spatial data": {
+  "strona": "uzycie/spatial-spatial-data.md",
+  "tekstow": 186
+ },
+ "spatial index": {
+  "strona": "uzycie/spatial-index.md",
+  "tekstow": 58
+ },
+ "topology": {
+  "strona": "uzycie/topology.md",
+  "tekstow": 55
+ },
+ "vertex / vertices": {
+  "strona": "uzycie/vertex-vertices.md",
+  "tekstow": 301
+ },
+ "virtual field": {
+  "strona": "uzycie/virtual-field.md",
+  "tekstow": 5
+ },
+ "azimuth": {
+  "strona": "uzycie/azimuth.md",
+  "tekstow": 39
+ },
+ "bearing": {
+  "strona": "uzycie/bearing.md",
+  "tekstow": 42
+ },
+ "compound CRS": {
+  "strona": "uzycie/compound-crs.md",
+  "tekstow": 5
+ },
+ "coordinate transformation / coordinate operation / coordinate conversion": {
+  "strona": "uzycie/coordinate-transformation-coordinate-operation-coordinate-co.md",
+  "tekstow": 14
+ },
+ "CRS / coordinate reference system": {
+  "strona": "uzycie/crs-coordinate-reference-system.md",
+  "tekstow": 412
+ },
+ "datum / geodetic datum": {
+  "strona": "uzycie/datum-geodetic-datum.md",
+  "tekstow": 16
+ },
+ "datum transformation": {
+  "strona": "uzycie/datum-transformation.md",
+  "tekstow": 7
+ },
+ "dynamic / static CRS (plate-fixed)": {
+  "strona": "uzycie/dynamic-static-crs-plate-fixed.md",
+  "tekstow": 27
+ },
+ "ellipsoid": {
+  "strona": "uzycie/ellipsoid.md",
+  "tekstow": 44
+ },
+ "ellipsoidal distance / ellipsoidal measurement": {
+  "strona": "uzycie/ellipsoidal-distance-ellipsoidal-measurement.md",
+  "tekstow": 3
+ },
+ "GCP / ground control point": {
+  "strona": "uzycie/gcp-ground-control-point.md",
+  "tekstow": 23
+ },
+ "geodesic / geodesic line": {
+  "strona": "uzycie/geodesic-geodesic-line.md",
+  "tekstow": 9
+ },
+ "geographic CRS": {
+  "strona": "uzycie/geographic-crs.md",
+  "tekstow": 1
+ },
+ "geoid / geoidal separation (undulation)": {
+  "strona": "uzycie/geoid-geoidal-separation-undulation.md",
+  "tekstow": 6
+ },
+ "Georeferencer (narzędzie)": {
+  "strona": "uzycie/georeferencer-narz-dzie.md",
+  "tekstow": 17
+ },
+ "georeferencing / georeference": {
+  "strona": "uzycie/georeferencing-georeference.md",
+  "tekstow": 30
+ },
+ "graticule": {
+  "strona": "uzycie/graticule.md",
+  "tekstow": 1
+ },
+ "grid (map grid in layout)": {
+  "strona": "uzycie/grid-map-grid-in-layout.md",
+  "tekstow": 224
+ },
+ "map units": {
+  "strona": "uzycie/map-units.md",
+  "tekstow": 66
+ },
+ "north arrow": {
+  "strona": "uzycie/north-arrow.md",
+  "tekstow": 13
+ },
+ "north: true north / grid north": {
+  "strona": "uzycie/north-true-north-grid-north.md",
+  "tekstow": 72
+ },
+ "on-the-fly reprojection": {
+  "strona": "uzycie/on-the-fly-reprojection.md",
+  "tekstow": 4
+ },
+ "projected CRS": {
+  "strona": "uzycie/projected-crs.md",
+  "tekstow": 1
+ },
+ "projection / map projection": {
+  "strona": "uzycie/projection-map-projection.md",
+  "tekstow": 88
+ },
+ "reproject / reprojection": {
+  "strona": "uzycie/reproject-reprojection.md",
+  "tekstow": 61
+ },
+ "residual": {
+  "strona": "uzycie/residual.md",
+  "tekstow": 5
+ },
+ "RMSE / mean error": {
+  "strona": "uzycie/rmse-mean-error.md",
+  "tekstow": 2
+ },
+ "scale / map scale": {
+  "strona": "uzycie/scale-map-scale.md",
+  "tekstow": 282
+ },
+ "scale bar": {
+  "strona": "uzycie/scale-bar.md",
+  "tekstow": 56
+ },
+ "transformation types (georeferencer): Linear, Helmert, Polynomial 1/2/3, Thin Plate Spline, Projective": {
+  "strona": "uzycie/transformation-types-georeferencer-linear-helmert-polynomial.md",
+  "tekstow": 28
+ },
+ "vertical CRS / vertical datum": {
+  "strona": "uzycie/vertical-crs-vertical-datum.md",
+  "tekstow": 25
+ },
+ "algorithm": {
+  "strona": "uzycie/algorithm.md",
+  "tekstow": 648
+ },
+ "aspect": {
+  "strona": "uzycie/aspect.md",
+  "tekstow": 38
+ },
+ "band": {
+  "strona": "uzycie/band.md",
+  "tekstow": 223
+ },
+ "batch processing": {
+  "strona": "uzycie/batch-processing.md",
+  "tekstow": 4
+ },
+ "bilinear": {
+  "strona": "uzycie/bilinear.md",
+  "tekstow": 13
+ },
+ "buffer": {
+  "strona": "uzycie/buffer.md",
+  "tekstow": 138
+ },
+ "cell size / resolution": {
+  "strona": "uzycie/cell-size-resolution.md",
+  "tekstow": 131
+ },
+ "clip": {
+  "strona": "uzycie/clip.md",
+  "tekstow": 51
+ },
+ "contour": {
+  "strona": "uzycie/contour.md",
+  "tekstow": 44
+ },
+ "convex hull": {
+  "strona": "uzycie/convex-hull.md",
+  "tekstow": 21
+ },
+ "cubic / cubic spline (B-spline)": {
+  "strona": "uzycie/cubic-cubic-spline-b-spline.md",
+  "tekstow": 32
+ },
+ "DEM / DTM / DSM": {
+  "strona": "uzycie/dem-dtm-dsm.md",
+  "tekstow": 60
+ },
+ "densify": {
+  "strona": "uzycie/densify.md",
+  "tekstow": 7
+ },
+ "difference": {
+  "strona": "uzycie/difference.md",
+  "tekstow": 44
+ },
+ "dissolve": {
+  "strona": "uzycie/dissolve.md",
+  "tekstow": 31
+ },
+ "fill sinks / depressions": {
+  "strona": "uzycie/fill-sinks-depressions.md",
+  "tekstow": 8
+ },
+ "flow accumulation": {
+  "strona": "uzycie/flow-accumulation.md",
+  "tekstow": 4
+ },
+ "flow direction": {
+  "strona": "uzycie/flow-direction.md",
+  "tekstow": 27
+ },
+ "generalization": {
+  "strona": "uzycie/generalization.md",
+  "tekstow": 7
+ },
+ "heatmap / kernel density estimation": {
+  "strona": "uzycie/heatmap-kernel-density-estimation.md",
+  "tekstow": 13
+ },
+ "hillshade": {
+  "strona": "uzycie/hillshade.md",
+  "tekstow": 6
+ },
+ "IDW (inverse distance weighting)": {
+  "strona": "uzycie/idw-inverse-distance-weighting.md",
+  "tekstow": 11
+ },
+ "interpolation": {
+  "strona": "uzycie/interpolation.md",
+  "tekstow": 79
+ },
+ "intersection": {
+  "strona": "uzycie/intersection.md",
+  "tekstow": 68
+ },
+ "Lanczos": {
+  "strona": "uzycie/lanczos.md",
+  "tekstow": 9
+ },
+ "model / Graphical Modeler / Model Designer": {
+  "strona": "uzycie/model-graphical-modeler-model-designer.md",
+  "tekstow": 194
+ },
+ "nearest neighbour (resampling)": {
+  "strona": "uzycie/nearest-neighbour-resampling.md",
+  "tekstow": 19
+ },
+ "overlay / vector overlay": {
+  "strona": "uzycie/overlay-vector-overlay.md",
+  "tekstow": 34
+ },
+ "pixel / cell": {
+  "strona": "uzycie/pixel-cell.md",
+  "tekstow": 390
+ },
+ "processing": {
+  "strona": "uzycie/processing.md",
+  "tekstow": 76
+ },
+ "Processing Toolbox": {
+  "strona": "uzycie/processing-toolbox.md",
+  "tekstow": 3
+ },
+ "raster calculator / map algebra": {
+  "strona": "uzycie/raster-calculator-map-algebra.md",
+  "tekstow": 12
+ },
+ "reclassify": {
+  "strona": "uzycie/reclassify.md",
+  "tekstow": 6
+ },
+ "resampling": {
+  "strona": "uzycie/resampling.md",
+  "tekstow": 31
+ },
+ "ruggedness index (TRI)": {
+  "strona": "uzycie/ruggedness-index-tri.md",
+  "tekstow": 3
+ },
+ "simplify": {
+  "strona": "uzycie/simplify.md",
+  "tekstow": 25
+ },
+ "slope": {
+  "strona": "uzycie/slope.md",
+  "tekstow": 41
+ },
+ "smooth": {
+  "strona": "uzycie/smooth.md",
+  "tekstow": 50
+ },
+ "spatial join / join attributes by location": {
+  "strona": "uzycie/spatial-join-join-attributes-by-location.md",
+  "tekstow": 2
+ },
+ "statistics / mean / median / standard deviation": {
+  "strona": "uzycie/statistics-mean-median-standard-deviation.md",
+  "tekstow": 277
+ },
+ "symmetrical difference": {
+  "strona": "uzycie/symmetrical-difference.md",
+  "tekstow": 3
+ },
+ "temporal": {
+  "strona": "uzycie/temporal.md",
+  "tekstow": 99
+ },
+ "TIN (triangulated irregular network)": {
+  "strona": "uzycie/tin-triangulated-irregular-network.md",
+  "tekstow": 11
+ },
+ "union": {
+  "strona": "uzycie/union.md",
+  "tekstow": 21
+ },
+ "viewshed": {
+  "strona": "uzycie/viewshed.md",
+  "tekstow": 2
+ },
+ "watershed / basin / subbasin": {
+  "strona": "uzycie/watershed-basin-subbasin.md",
+  "tekstow": 37
+ },
+ "zonal statistics": {
+  "strona": "uzycie/zonal-statistics.md",
+  "tekstow": 4
+ },
+ "2.5D": {
+  "strona": "uzycie/2-5d.md",
+  "tekstow": 2
+ },
+ "annotation": {
+  "strona": "uzycie/annotation.md",
+  "tekstow": 94
+ },
+ "atlas": {
+  "strona": "uzycie/atlas.md",
+  "tekstow": 117
+ },
+ "blending mode / blend mode": {
+  "strona": "uzycie/blending-mode-blend-mode.md",
+  "tekstow": 34
+ },
+ "buffer (label/text)": {
+  "strona": "uzycie/buffer-label-text.md",
+  "tekstow": 138
+ },
+ "callout": {
+  "strona": "uzycie/callout.md",
+  "tekstow": 35
+ },
+ "categorized": {
+  "strona": "uzycie/categorized.md",
+  "tekstow": 13
+ },
+ "classification mode / method": {
+  "strona": "uzycie/classification-mode-method.md",
+  "tekstow": 163
+ },
+ "color ramp": {
+  "strona": "uzycie/color-ramp.md",
+  "tekstow": 80
+ },
+ "contrast enhancement": {
+  "strona": "uzycie/contrast-enhancement.md",
+  "tekstow": 5
+ },
+ "decorations": {
+  "strona": "uzycie/decorations.md",
+  "tekstow": 5
+ },
+ "diagram": {
+  "strona": "uzycie/diagram.md",
+  "tekstow": 65
+ },
+ "draw effects / paint effects": {
+  "strona": "uzycie/draw-effects-paint-effects.md",
+  "tekstow": 1
+ },
+ "equal interval": {
+  "strona": "uzycie/equal-interval.md",
+  "tekstow": 2
+ },
+ "frame": {
+  "strona": "uzycie/frame.md",
+  "tekstow": 116
+ },
+ "graduated": {
+  "strona": "uzycie/graduated.md",
+  "tekstow": 2
+ },
+ "grid (layout map grid)": {
+  "strona": "uzycie/grid-layout-map-grid.md",
+  "tekstow": 224
+ },
+ "halo": {
+  "strona": "uzycie/halo.md",
+  "tekstow": 4
+ },
+ "heatmap": {
+  "strona": "uzycie/heatmap.md",
+  "tekstow": 13
+ },
+ "hillshade (renderer)": {
+  "strona": "uzycie/hillshade-renderer.md",
+  "tekstow": 6
+ },
+ "inverted polygons": {
+  "strona": "uzycie/inverted-polygons.md",
+  "tekstow": 1
+ },
+ "label": {
+  "strona": "uzycie/label.md",
+  "tekstow": 490
+ },
+ "labeling": {
+  "strona": "uzycie/labeling.md",
+  "tekstow": 38
+ },
+ "layout / print layout": {
+  "strona": "uzycie/layout-print-layout.md",
+  "tekstow": 219
+ },
+ "layout item / map item": {
+  "strona": "uzycie/layout-item-map-item.md",
+  "tekstow": 41
+ },
+ "layout manager": {
+  "strona": "uzycie/layout-manager.md",
+  "tekstow": 8
+ },
+ "legend": {
+  "strona": "uzycie/legend.md",
+  "tekstow": 165
+ },
+ "map canvas": {
+  "strona": "uzycie/map-canvas.md",
+  "tekstow": 51
+ },
+ "map theme": {
+  "strona": "uzycie/map-theme.md",
+  "tekstow": 22
+ },
+ "map view": {
+  "strona": "uzycie/map-view.md",
+  "tekstow": 30
+ },
+ "multiband color": {
+  "strona": "uzycie/multiband-color.md",
+  "tekstow": 1
+ },
+ "multiframe": {
+  "strona": "uzycie/multiframe.md",
+  "tekstow": 3
+ },
+ "natural breaks (Jenks)": {
+  "strona": "uzycie/natural-breaks-jenks.md",
+  "tekstow": 1
+ },
+ "opacity": {
+  "strona": "uzycie/opacity.md",
+  "tekstow": 65
+ },
+ "overview": {
+  "strona": "uzycie/overview.md",
+  "tekstow": 61
+ },
+ "page": {
+  "strona": "uzycie/page.md",
+  "tekstow": 91
+ },
+ "paletted / unique values": {
+  "strona": "uzycie/paletted-unique-values.md",
+  "tekstow": 26
+ },
+ "point cluster": {
+  "strona": "uzycie/point-cluster.md",
+  "tekstow": 2
+ },
+ "point displacement": {
+  "strona": "uzycie/point-displacement.md",
+  "tekstow": 2
+ },
+ "pretty breaks": {
+  "strona": "uzycie/pretty-breaks.md",
+  "tekstow": 1
+ },
+ "quantile": {
+  "strona": "uzycie/quantile.md",
+  "tekstow": 12
+ },
+ "renderer": {
+  "strona": "uzycie/renderer.md",
+  "tekstow": 54
+ },
+ "rendering": {
+  "strona": "uzycie/rendering.md",
+  "tekstow": 103
+ },
+ "report": {
+  "strona": "uzycie/report.md",
+  "tekstow": 157
+ },
+ "rule-based": {
+  "strona": "uzycie/rule-based.md",
+  "tekstow": 7
+ },
+ "scale-dependent visibility": {
+  "strona": "uzycie/scale-dependent-visibility.md",
+  "tekstow": 7
+ },
+ "single symbol": {
+  "strona": "uzycie/single-symbol.md",
+  "tekstow": 4
+ },
+ "singleband gray": {
+  "strona": "uzycie/singleband-gray.md",
+  "tekstow": 1
+ },
+ "singleband pseudocolor": {
+  "strona": "uzycie/singleband-pseudocolor.md",
+  "tekstow": 1
+ },
+ "standard deviation": {
+  "strona": "uzycie/standard-deviation.md",
+  "tekstow": 29
+ },
+ "stretch": {
+  "strona": "uzycie/stretch.md",
+  "tekstow": 34
+ },
+ "style": {
+  "strona": "uzycie/style.md",
+  "tekstow": 517
+ },
+ "symbol": {
+  "strona": "uzycie/symbol.md",
+  "tekstow": 335
+ },
+ "symbol layer": {
+  "strona": "uzycie/symbol-layer.md",
+  "tekstow": 22
+ },
+ "symbology": {
+  "strona": "uzycie/symbology.md",
+  "tekstow": 60
+ },
+ "transparency": {
+  "strona": "uzycie/transparency.md",
+  "tekstow": 24
+ },
+ "3D map view": {
+  "strona": "uzycie/3d-map-view.md",
+  "tekstow": 12
+ },
+ "advanced digitizing": {
+  "strona": "uzycie/advanced-digitizing.md",
+  "tekstow": 8
+ },
+ "apply": {
+  "strona": "uzycie/apply.md",
+  "tekstow": 64
+ },
+ "attribute form / form": {
+  "strona": "uzycie/attribute-form-form.md",
+  "tekstow": 126
+ },
+ "auxiliary storage": {
+  "strona": "uzycie/auxiliary-storage.md",
+  "tekstow": 8
+ },
+ "browse": {
+  "strona": "uzycie/browse.md",
+  "tekstow": 13
+ },
+ "browser panel": {
+  "strona": "uzycie/browser-panel.md",
+  "tekstow": 4
+ },
+ "Data Source Manager": {
+  "strona": "uzycie/data-source-manager.md",
+  "tekstow": 6
+ },
+ "delete part": {
+  "strona": "uzycie/delete-part.md",
+  "tekstow": 3
+ },
+ "digitizing / digitize": {
+  "strona": "uzycie/digitizing-digitize.md",
+  "tekstow": 51
+ },
+ "Drag and Drop Designer": {
+  "strona": "uzycie/drag-and-drop-designer.md",
+  "tekstow": 4
+ },
+ "elevation profile": {
+  "strona": "uzycie/elevation-profile.md",
+  "tekstow": 54
+ },
+ "expression": {
+  "strona": "uzycie/expression.md",
+  "tekstow": 532
+ },
+ "Expression Builder": {
+  "strona": "uzycie/expression-builder.md",
+  "tekstow": 8
+ },
+ "feature (w kontekście edycji)": {
+  "strona": "uzycie/feature-w-kontek-cie-edycji.md",
+  "tekstow": 1702
+ },
+ "Field Calculator": {
+  "strona": "uzycie/field-calculator.md",
+  "tekstow": 11
+ },
+ "fill ring": {
+  "strona": "uzycie/fill-ring.md",
+  "tekstow": 3
+ },
+ "function": {
+  "strona": "uzycie/function.md",
+  "tekstow": 282
+ },
+ "group (layer group)": {
+  "strona": "uzycie/group-layer-group.md",
+  "tekstow": 286
+ },
+ "identify (features)": {
+  "strona": "uzycie/identify-features.md",
+  "tekstow": 59
+ },
+ "Layers panel / layer tree": {
+  "strona": "uzycie/layers-panel-layer-tree.md",
+  "tekstow": 13
+ },
+ "locator (locator bar)": {
+  "strona": "uzycie/locator-locator-bar.md",
+  "tekstow": 9
+ },
+ "map tips": {
+  "strona": "uzycie/map-tips.md",
+  "tekstow": 11
+ },
+ "measure / measure tool": {
+  "strona": "uzycie/measure-measure-tool.md",
+  "tekstow": 63
+ },
+ "merge features": {
+  "strona": "uzycie/merge-features.md",
+  "tekstow": 2
+ },
+ "mesh / mesh layer": {
+  "strona": "uzycie/mesh-mesh-layer.md",
+  "tekstow": 199
+ },
+ "offset curve": {
+  "strona": "uzycie/offset-curve.md",
+  "tekstow": 7
+ },
+ "open / save / save as / export / import": {
+  "strona": "uzycie/open-save-save-as-export-import.md",
+  "tekstow": 1524
+ },
+ "pan / pan map": {
+  "strona": "uzycie/pan-pan-map.md",
+  "tekstow": 31
+ },
+ "plugin / Plugin Manager": {
+  "strona": "uzycie/plugin-plugin-manager.md",
+  "tekstow": 170
+ },
+ "point cloud / point cloud layer": {
+  "strona": "uzycie/point-cloud-point-cloud-layer.md",
+  "tekstow": 130
+ },
+ "properties": {
+  "strona": "uzycie/properties.md",
+  "tekstow": 177
+ },
+ "remove vs delete": {
+  "strona": "uzycie/remove-vs-delete.md",
+  "tekstow": 881
+ },
+ "reshape features": {
+  "strona": "uzycie/reshape-features.md",
+  "tekstow": 2
+ },
+ "rotate feature(s)": {
+  "strona": "uzycie/rotate-feature-s.md",
+  "tekstow": 3
+ },
+ "Settings vs Options": {
+  "strona": "uzycie/settings-vs-options.md",
+  "tekstow": 526
+ },
+ "snapping": {
+  "strona": "uzycie/snapping.md",
+  "tekstow": 65
+ },
+ "snapping tolerance": {
+  "strona": "uzycie/snapping-tolerance.md",
+  "tekstow": 3
+ },
+ "spatial bookmarks / bookmarks": {
+  "strona": "uzycie/spatial-bookmarks-bookmarks.md",
+  "tekstow": 38
+ },
+ "split features": {
+  "strona": "uzycie/split-features.md",
+  "tekstow": 4
+ },
+ "Temporal Controller": {
+  "strona": "uzycie/temporal-controller.md",
+  "tekstow": 4
+ },
+ "terrain": {
+  "strona": "uzycie/terrain.md",
+  "tekstow": 104
+ },
+ "tile": {
+  "strona": "uzycie/tile.md",
+  "tekstow": 226
+ },
+ "toggle": {
+  "strona": "uzycie/toggle.md",
+  "tekstow": 94
+ },
+ "toggle editing": {
+  "strona": "uzycie/toggle-editing.md",
+  "tekstow": 6
+ },
+ "topological editing": {
+  "strona": "uzycie/topological-editing.md",
+  "tekstow": 2
+ },
+ "tracing": {
+  "strona": "uzycie/tracing.md",
+  "tekstow": 11
+ },
+ "undo / redo": {
+  "strona": "uzycie/undo-redo.md",
+  "tekstow": 22
+ },
+ "Value Map (widget)": {
+  "strona": "uzycie/value-map-widget.md",
+  "tekstow": 3
+ },
+ "Value Relation (widget)": {
+  "strona": "uzycie/value-relation-widget.md",
+  "tekstow": 2
+ },
+ "variable": {
+  "strona": "uzycie/variable.md",
+  "tekstow": 117
+ },
+ "vector tiles / vector tile layer": {
+  "strona": "uzycie/vector-tiles-vector-tile-layer.md",
+  "tekstow": 27
+ },
+ "vertex tool": {
+  "strona": "uzycie/vertex-tool.md",
+  "tekstow": 5
+ },
+ "widget (form widget / editor widget)": {
+  "strona": "uzycie/widget-form-widget-editor-widget.md",
+  "tekstow": 73
+ },
+ "zoom full": {
+  "strona": "uzycie/zoom-full.md",
+  "tekstow": 5
+ },
+ "zoom in / zoom out": {
+  "strona": "uzycie/zoom-in-zoom-out.md",
+  "tekstow": 21
+ },
+ "zoom to layer": {
+  "strona": "uzycie/zoom-to-layer.md",
+  "tekstow": 3
+ },
+ "aggregate (funkcja agregująca)": {
+  "strona": "uzycie/aggregate-funkcja-agreguj-ca.md",
+  "tekstow": 90
+ },
+ "alias": {
+  "strona": "uzycie/alias.md",
+  "tekstow": 32
+ },
+ "angle": {
+  "strona": "uzycie/angle.md",
+  "tekstow": 151
+ },
+ "area": {
+  "strona": "uzycie/area.md",
+  "tekstow": 250
+ },
+ "argument": {
+  "strona": "uzycie/argument.md",
+  "tekstow": 86
+ },
+ "array": {
+  "strona": "uzycie/array.md",
+  "tekstow": 293
+ },
+ "boolean": {
+  "strona": "uzycie/boolean.md",
+  "tekstow": 25
+ },
+ "boundary": {
+  "strona": "uzycie/boundary.md",
+  "tekstow": 88
+ },
+ "cartesian / ellipsoidal (calculations)": {
+  "strona": "uzycie/cartesian-ellipsoidal-calculations.md",
+  "tekstow": 54
+ },
+ "circle": {
+  "strona": "uzycie/circle.md",
+  "tekstow": 60
+ },
+ "circular string": {
+  "strona": "uzycie/circular-string.md",
+  "tekstow": 8
+ },
+ "closest point / shortest line": {
+  "strona": "uzycie/closest-point-shortest-line.md",
+  "tekstow": 20
+ },
+ "compound curve": {
+  "strona": "uzycie/compound-curve.md",
+  "tekstow": 2
+ },
+ "concatenation": {
+  "strona": "uzycie/concatenation.md",
+  "tekstow": 9
+ },
+ "concave hull": {
+  "strona": "uzycie/concave-hull.md",
+  "tekstow": 29
+ },
+ "contains": {
+  "strona": "uzycie/contains.md",
+  "tekstow": 159
+ },
+ "crosses": {
+  "strona": "uzycie/crosses.md",
+  "tekstow": 14
+ },
+ "curve": {
+  "strona": "uzycie/curve.md",
+  "tekstow": 106
+ },
+ "curved geometry / curve polygon": {
+  "strona": "uzycie/curved-geometry-curve-polygon.md",
+  "tekstow": 5
+ },
+ "date / datetime / time": {
+  "strona": "uzycie/date-datetime-time.md",
+  "tekstow": 415
+ },
+ "DE-9IM": {
+  "strona": "uzycie/de-9im.md",
+  "tekstow": 4
+ },
+ "decimal / double / float": {
+  "strona": "uzycie/decimal-double-float.md",
+  "tekstow": 199
+ },
+ "decimal places": {
+  "strona": "uzycie/decimal-places.md",
+  "tekstow": 23
+ },
+ "disjoint": {
+  "strona": "uzycie/disjoint.md",
+  "tekstow": 19
+ },
+ "display expression": {
+  "strona": "uzycie/display-expression.md",
+  "tekstow": 9
+ },
+ "distance": {
+  "strona": "uzycie/distance.md",
+  "tekstow": 472
+ },
+ "envelope": {
+  "strona": "uzycie/envelope.md",
+  "tekstow": 9
+ },
+ "equals (exact / fuzzy / topological)": {
+  "strona": "uzycie/equals-exact-fuzzy-topological.md",
+  "tekstow": 18
+ },
+ "eval": {
+  "strona": "uzycie/eval.md",
+  "tekstow": 30
+ },
+ "feature ID": {
+  "strona": "uzycie/feature-id.md",
+  "tekstow": 30
+ },
+ "hash": {
+  "strona": "uzycie/hash.md",
+  "tekstow": 37
+ },
+ "integer": {
+  "strona": "uzycie/integer.md",
+  "tekstow": 119
+ },
+ "interior / exterior": {
+  "strona": "uzycie/interior-exterior.md",
+  "tekstow": 48
+ },
+ "intersects": {
+  "strona": "uzycie/intersects.md",
+  "tekstow": 22
+ },
+ "JSON": {
+  "strona": "uzycie/json.md",
+  "tekstow": 51
+ },
+ "leading zero": {
+  "strona": "uzycie/leading-zero.md",
+  "tekstow": 15
+ },
+ "length": {
+  "strona": "uzycie/length.md",
+  "tekstow": 239
+ },
+ "line / linestring": {
+  "strona": "uzycie/line-linestring.md",
+  "tekstow": 961
+ },
+ "map (typ danych w wyrażeniach)": {
+  "strona": "uzycie/map-typ-danych-w-wyra-eniach.md",
+  "tekstow": 1168
+ },
+ "multicurve / multisurface": {
+  "strona": "uzycie/multicurve-multisurface.md",
+  "tekstow": 2
+ },
+ "multilinestring": {
+  "strona": "uzycie/multilinestring.md",
+  "tekstow": 34
+ },
+ "multipoint": {
+  "strona": "uzycie/multipoint.md",
+  "tekstow": 42
+ },
+ "multipolygon": {
+  "strona": "uzycie/multipolygon.md",
+  "tekstow": 18
+ },
+ "operator": {
+  "strona": "uzycie/operator.md",
+  "tekstow": 51
+ },
+ "oriented minimum bounding box": {
+  "strona": "uzycie/oriented-minimum-bounding-box.md",
+  "tekstow": 1
+ },
+ "overlaps": {
+  "strona": "uzycie/overlaps.md",
+  "tekstow": 41
+ },
+ "perimeter": {
+  "strona": "uzycie/perimeter.md",
+  "tekstow": 24
+ },
+ "point": {
+  "strona": "uzycie/point.md",
+  "tekstow": 1188
+ },
+ "point on surface": {
+  "strona": "uzycie/point-on-surface.md",
+  "tekstow": 7
+ },
+ "pole of inaccessibility": {
+  "strona": "uzycie/pole-of-inaccessibility.md",
+  "tekstow": 7
+ },
+ "polygon": {
+  "strona": "uzycie/polygon.md",
+  "tekstow": 467
+ },
+ "precision": {
+  "strona": "uzycie/precision.md",
+  "tekstow": 52
+ },
+ "radians / degrees": {
+  "strona": "uzycie/radians-degrees.md",
+  "tekstow": 151
+ },
+ "rectangle": {
+  "strona": "uzycie/rectangle.md",
+  "tekstow": 50
+ },
+ "regular expression": {
+  "strona": "uzycie/regular-expression.md",
+  "tekstow": 27
+ },
+ "regular polygon": {
+  "strona": "uzycie/regular-polygon.md",
+  "tekstow": 8
+ },
+ "rounding": {
+  "strona": "uzycie/rounding.md",
+  "tekstow": 6
+ },
+ "string": {
+  "strona": "uzycie/string.md",
+  "tekstow": 417
+ },
+ "substring": {
+  "strona": "uzycie/substring.md",
+  "tekstow": 21
+ },
+ "timezone": {
+  "strona": "uzycie/timezone.md",
+  "tekstow": 22
+ },
+ "touches": {
+  "strona": "uzycie/touches.md",
+  "tekstow": 9
+ },
+ "true / false": {
+  "strona": "uzycie/true-false.md",
+  "tekstow": 171
+ },
+ "unique ID": {
+  "strona": "uzycie/unique-id.md",
+  "tekstow": 17
+ },
+ "wildcard": {
+  "strona": "uzycie/wildcard.md",
+  "tekstow": 6
+ },
+ "within": {
+  "strona": "uzycie/within.md",
+  "tekstow": 160
+ },
+ "WKT / WKB": {
+  "strona": "uzycie/wkt-wkb.md",
+  "tekstow": 51
+ },
+ "append": {
+  "strona": "uzycie/append.md",
+  "tekstow": 27
+ },
+ "ArcGIS REST": {
+  "strona": "uzycie/arcgis-rest.md",
+  "tekstow": 9
+ },
+ "authentication": {
+  "strona": "uzycie/authentication.md",
+  "tekstow": 155
+ },
+ "authentication configuration": {
+  "strona": "uzycie/authentication-configuration.md",
+  "tekstow": 31
+ },
+ "cache": {
+  "strona": "uzycie/cache.md",
+  "tekstow": 68
+ },
+ "capabilities / GetCapabilities": {
+  "strona": "uzycie/capabilities-getcapabilities.md",
+  "tekstow": 65
+ },
+ "certificate": {
+  "strona": "uzycie/certificate.md",
+  "tekstow": 127
+ },
+ "certificate authority (CA)": {
+  "strona": "uzycie/certificate-authority-ca.md",
+  "tekstow": 29
+ },
+ "certificate identity": {
+  "strona": "uzycie/certificate-identity.md",
+  "tekstow": 12
+ },
+ "column": {
+  "strona": "uzycie/column.md",
+  "tekstow": 364
+ },
+ "commit / rollback": {
+  "strona": "uzycie/commit-rollback.md",
+  "tekstow": 26
+ },
+ "connection": {
+  "strona": "uzycie/connection.md",
+  "tekstow": 498
+ },
+ "connection string": {
+  "strona": "uzycie/connection-string.md",
+  "tekstow": 4
+ },
+ "credentials": {
+  "strona": "uzycie/credentials.md",
+  "tekstow": 17
+ },
+ "database": {
+  "strona": "uzycie/database.md",
+  "tekstow": 385
+ },
+ "delimited text / comma separated values (CSV)": {
+  "strona": "uzycie/delimited-text-comma-separated-values-csv.md",
+  "tekstow": 26
+ },
+ "driver": {
+  "strona": "uzycie/driver.md",
+  "tekstow": 56
+ },
+ "editable": {
+  "strona": "uzycie/editable.md",
+  "tekstow": 52
+ },
+ "editing buffer / edit buffer": {
+  "strona": "uzycie/editing-buffer-edit-buffer.md",
+  "tekstow": 3
+ },
+ "embedded layers": {
+  "strona": "uzycie/embedded-layers.md",
+  "tekstow": 4
+ },
+ "encoding": {
+  "strona": "uzycie/encoding.md",
+  "tekstow": 50
+ },
+ "endpoint": {
+  "strona": "uzycie/endpoint.md",
+  "tekstow": 17
+ },
+ "execute SQL": {
+  "strona": "uzycie/execute-sql.md",
+  "tekstow": 13
+ },
+ "expiration period (cache / capabilities)": {
+  "strona": "uzycie/expiration-period-cache-capabilities.md",
+  "tekstow": 2
+ },
+ "export / import": {
+  "strona": "uzycie/export-import.md",
+  "tekstow": 719
+ },
+ "field domain": {
+  "strona": "uzycie/field-domain.md",
+  "tekstow": 44
+ },
+ "field length / precision": {
+  "strona": "uzycie/field-length-precision.md",
+  "tekstow": 62
+ },
+ "GetFeatureInfo": {
+  "strona": "uzycie/getfeatureinfo.md",
+  "tekstow": 17
+ },
+ "header": {
+  "strona": "uzycie/header.md",
+  "tekstow": 65
+ },
+ "layer definition file (.qlr)": {
+  "strona": "uzycie/layer-definition-file-qlr.md",
+  "tekstow": 3
+ },
+ "master password": {
+  "strona": "uzycie/master-password.md",
+  "tekstow": 41
+ },
+ "materialized view": {
+  "strona": "uzycie/materialized-view.md",
+  "tekstow": 9
+ },
+ "network request": {
+  "strona": "uzycie/network-request.md",
+  "tekstow": 21
+ },
+ "network service / spatial data service": {
+  "strona": "uzycie/network-service-spatial-data-service.md",
+  "tekstow": 0
+ },
+ "offline editing": {
+  "strona": "uzycie/offline-editing.md",
+  "tekstow": 5
+ },
+ "OGC API – Features": {
+  "strona": "uzycie/ogc-api-features.md",
+  "tekstow": 33
+ },
+ "overwrite": {
+  "strona": "uzycie/overwrite.md",
+  "tekstow": 92
+ },
+ "plain text": {
+  "strona": "uzycie/plain-text.md",
+  "tekstow": 14
+ },
+ "project file": {
+  "strona": "uzycie/project-file.md",
+  "tekstow": 41
+ },
+ "proxy": {
+  "strona": "uzycie/proxy.md",
+  "tekstow": 11
+ },
+ "read-only": {
+  "strona": "uzycie/read-only.md",
+  "tekstow": 16
+ },
+ "request (HTTP/OGC)": {
+  "strona": "uzycie/request-http-ogc.md",
+  "tekstow": 153
+ },
+ "save edits / unsaved changes": {
+  "strona": "uzycie/save-edits-unsaved-changes.md",
+  "tekstow": 17
+ },
+ "schema": {
+  "strona": "uzycie/schema.md",
+  "tekstow": 137
+ },
+ "separator / delimiter": {
+  "strona": "uzycie/separator-delimiter.md",
+  "tekstow": 76
+ },
+ "server": {
+  "strona": "uzycie/server.md",
+  "tekstow": 137
+ },
+ "SQL query / SQL statement": {
+  "strona": "uzycie/sql-query-sql-statement.md",
+  "tekstow": 30
+ },
+ "SSL / TLS": {
+  "strona": "uzycie/ssl-tls.md",
+  "tekstow": 44
+ },
+ "subset string / provider filter": {
+  "strona": "uzycie/subset-string-provider-filter.md",
+  "tekstow": 5
+ },
+ "table": {
+  "strona": "uzycie/table.md",
+  "tekstow": 677
+ },
+ "temporary scratch layer / memory layer": {
+  "strona": "uzycie/temporary-scratch-layer-memory-layer.md",
+  "tekstow": 16
+ },
+ "timeout": {
+  "strona": "uzycie/timeout.md",
+  "tekstow": 13
+ },
+ "transaction / transaction group": {
+  "strona": "uzycie/transaction-transaction-group.md",
+  "tekstow": 34
+ },
+ "trust policy": {
+  "strona": "uzycie/trust-policy.md",
+  "tekstow": 18
+ },
+ "URI / URL": {
+  "strona": "uzycie/uri-url.md",
+  "tekstow": 178
+ },
+ "view": {
+  "strona": "uzycie/view.md",
+  "tekstow": 175
+ },
+ "WMS / WMTS / WFS / WCS": {
+  "strona": "uzycie/wms-wmts-wfs-wcs.md",
+  "tekstow": 120
+ },
+ "alpha": {
+  "strona": "uzycie/alpha.md",
+  "tekstow": 43
+ },
+ "brightness": {
+  "strona": "uzycie/brightness.md",
+  "tekstow": 11
+ },
+ "building (point class 6)": {
+  "strona": "uzycie/building-point-class-6.md",
+  "tekstow": 26
+ },
+ "cell-by-cell evaluation (local operations)": {
+  "strona": "uzycie/cell-by-cell-evaluation-local-operations.md",
+  "tekstow": 41
+ },
+ "classification (point cloud)": {
+  "strona": "uzycie/classification-point-cloud.md",
+  "tekstow": 36
+ },
+ "clip to min/max": {
+  "strona": "uzycie/clip-to-min-max.md",
+  "tekstow": 98
+ },
+ "color table": {
+  "strona": "uzycie/color-table.md",
+  "tekstow": 22
+ },
+ "colorize": {
+  "strona": "uzycie/colorize.md",
+  "tekstow": 3
+ },
+ "compression": {
+  "strona": "uzycie/compression.md",
+  "tekstow": 16
+ },
+ "contrast": {
+  "strona": "uzycie/contrast.md",
+  "tekstow": 13
+ },
+ "COPC": {
+  "strona": "uzycie/copc.md",
+  "tekstow": 18
+ },
+ "cost distance / cumulative cost raster": {
+  "strona": "uzycie/cost-distance-cumulative-cost-raster.md",
+  "tekstow": 15
+ },
+ "cumulative count cut": {
+  "strona": "uzycie/cumulative-count-cut.md",
+  "tekstow": 6
+ },
+ "curvature": {
+  "strona": "uzycie/curvature.md",
+  "tekstow": 17
+ },
+ "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)": {
+  "strona": "uzycie/data-type-byte-int8-int16-uint16-int32-uint32-float32-float6.md",
+  "tekstow": 81
+ },
+ "Delaunay triangulation": {
+  "strona": "uzycie/delaunay-triangulation.md",
+  "tekstow": 15
+ },
+ "density (point cloud)": {
+  "strona": "uzycie/density-point-cloud.md",
+  "tekstow": 44
+ },
+ "extract by mask / clip raster by mask layer / mask layer": {
+  "strona": "uzycie/extract-by-mask-clip-raster-by-mask-layer-mask-layer.md",
+  "tekstow": 6
+ },
+ "fishnet": {
+  "strona": "uzycie/fishnet.md",
+  "tekstow": 1
+ },
+ "fuzzy logic / fuzzify": {
+  "strona": "uzycie/fuzzy-logic-fuzzify.md",
+  "tekstow": 14
+ },
+ "gamma": {
+  "strona": "uzycie/gamma.md",
+  "tekstow": 9
+ },
+ "grayscale": {
+  "strona": "uzycie/grayscale.md",
+  "tekstow": 7
+ },
+ "ground (point class 2)": {
+  "strona": "uzycie/ground-point-class-2.md",
+  "tekstow": 41
+ },
+ "histogram": {
+  "strona": "uzycie/histogram.md",
+  "tekstow": 39
+ },
+ "hue": {
+  "strona": "uzycie/hue.md",
+  "tekstow": 30
+ },
+ "intensity": {
+  "strona": "uzycie/intensity.md",
+  "tekstow": 17
+ },
+ "least cost path": {
+  "strona": "uzycie/least-cost-path.md",
+  "tekstow": 3
+ },
+ "LiDAR": {
+  "strona": "uzycie/lidar.md",
+  "tekstow": 37
+ },
+ "lightness / luminosity": {
+  "strona": "uzycie/lightness-luminosity.md",
+  "tekstow": 19
+ },
+ "low / medium / high vegetation (point classes 3–5)": {
+  "strona": "uzycie/low-medium-high-vegetation-point-classes-3-5.md",
+  "tekstow": 28
+ },
+ "membership function": {
+  "strona": "uzycie/membership-function.md",
+  "tekstow": 10
+ },
+ "merge (rasters)": {
+  "strona": "uzycie/merge-rasters.md",
+  "tekstow": 71
+ },
+ "min / max": {
+  "strona": "uzycie/min-max.md",
+  "tekstow": 150
+ },
+ "mosaic": {
+  "strona": "uzycie/mosaic.md",
+  "tekstow": 3
+ },
+ "NDVI / vegetation index / spectral index": {
+  "strona": "uzycie/ndvi-vegetation-index-spectral-index.md",
+  "tekstow": 11
+ },
+ "noise: low point (noise) / high noise (point classes 7, 18)": {
+  "strona": "uzycie/noise-low-point-noise-high-noise-point-classes-7-18.md",
+  "tekstow": 25
+ },
+ "other ASPRS classes: rail, road surface, wire – guard (shield), wire – conductor (phase), transmission tower, wire-structure connector (insulator), bridge deck, overlap, model key-point, reserved": {
+  "strona": "uzycie/other-asprs-classes-rail-road-surface-wire-guard-shield-wire.md",
+  "tekstow": 6
+ },
+ "palette": {
+  "strona": "uzycie/palette.md",
+  "tekstow": 35
+ },
+ "PDAL": {
+  "strona": "uzycie/pdal.md",
+  "tekstow": 12
+ },
+ "plan curvature": {
+  "strona": "uzycie/plan-curvature.md",
+  "tekstow": 16
+ },
+ "polygonize": {
+  "strona": "uzycie/polygonize.md",
+  "tekstow": 6
+ },
+ "profile curvature": {
+  "strona": "uzycie/profile-curvature.md",
+  "tekstow": 2
+ },
+ "proximity (raster distance)": {
+  "strona": "uzycie/proximity-raster-distance.md",
+  "tekstow": 7
+ },
+ "random points": {
+  "strona": "uzycie/random-points.md",
+  "tekstow": 23
+ },
+ "raster attribute table (RAT)": {
+  "strona": "uzycie/raster-attribute-table-rat.md",
+  "tekstow": 55
+ },
+ "raster calculator (virtual) i pokrewne": {
+  "strona": "uzycie/raster-calculator-virtual-i-pokrewne.md",
+  "tekstow": 10
+ },
+ "rasterize": {
+  "strona": "uzycie/rasterize.md",
+  "tekstow": 20
+ },
+ "reclassify by table / reclassify by layer": {
+  "strona": "uzycie/reclassify-by-table-reclassify-by-layer.md",
+  "tekstow": 3
+ },
+ "regular points": {
+  "strona": "uzycie/regular-points.md",
+  "tekstow": 3
+ },
+ "return number / number of returns": {
+  "strona": "uzycie/return-number-number-of-returns.md",
+  "tekstow": 6
+ },
+ "RGB": {
+  "strona": "uzycie/rgb.md",
+  "tekstow": 29
+ },
+ "roughness": {
+  "strona": "uzycie/roughness.md",
+  "tekstow": 7
+ },
+ "sample raster values / sampling": {
+  "strona": "uzycie/sample-raster-values-sampling.md",
+  "tekstow": 35
+ },
+ "saturation": {
+  "strona": "uzycie/saturation.md",
+  "tekstow": 31
+ },
+ "sieve": {
+  "strona": "uzycie/sieve.md",
+  "tekstow": 2
+ },
+ "supervised / unsupervised classification": {
+  "strona": "uzycie/supervised-unsupervised-classification.md",
+  "tekstow": 1
+ },
+ "thinning (point cloud) / decimation": {
+  "strona": "uzycie/thinning-point-cloud-decimation.md",
+  "tekstow": 4
+ },
+ "TPI (topographic position index)": {
+  "strona": "uzycie/tpi-topographic-position-index.md",
+  "tekstow": 2
+ },
+ "translate (convert format)": {
+  "strona": "uzycie/translate-convert-format.md",
+  "tekstow": 25
+ },
+ "unclassified / created, never classified (point classes 1, 0)": {
+  "strona": "uzycie/unclassified-created-never-classified-point-classes-1-0.md",
+  "tekstow": 2
+ },
+ "vector grid: rectangle / hexagon / diamond grid": {
+  "strona": "uzycie/vector-grid-rectangle-hexagon-diamond-grid.md",
+  "tekstow": 53
+ },
+ "virtual point cloud (VPC)": {
+  "strona": "uzycie/virtual-point-cloud-vpc.md",
+  "tekstow": 26
+ },
+ "virtual raster (VRT)": {
+  "strona": "uzycie/virtual-raster-vrt.md",
+  "tekstow": 8
+ },
+ "Voronoi polygons / Voronoi diagram": {
+  "strona": "uzycie/voronoi-polygons-voronoi-diagram.md",
+  "tekstow": 9
+ },
+ "warp (reproject)": {
+  "strona": "uzycie/warp-reproject.md",
+  "tekstow": 9
+ },
+ "water (point class 9)": {
+  "strona": "uzycie/water-point-class-9.md",
+  "tekstow": 17
+ },
+ "zonal histogram": {
+  "strona": "uzycie/zonal-histogram.md",
+  "tekstow": 2
+ },
+ "animation": {
+  "strona": "uzycie/animation.md",
+  "tekstow": 36
+ },
+ "cluster / clustering": {
+  "strona": "uzycie/cluster-clustering.md",
+  "tekstow": 42
+ },
+ "cost / travel cost": {
+  "strona": "uzycie/cost-travel-cost.md",
+  "tekstow": 45
+ },
+ "count points in polygon": {
+  "strona": "uzycie/count-points-in-polygon.md",
+  "tekstow": 1
+ },
+ "cumulative cost": {
+  "strona": "uzycie/cumulative-cost.md",
+  "tekstow": 12
+ },
+ "cumulative range": {
+  "strona": "uzycie/cumulative-range.md",
+  "tekstow": 2
+ },
+ "date format": {
+  "strona": "uzycie/date-format.md",
+  "tekstow": 3
+ },
+ "DBSCAN / K-means clustering": {
+  "strona": "uzycie/dbscan-k-means-clustering.md",
+  "tekstow": 6
+ },
+ "direction field": {
+  "strona": "uzycie/direction-field.md",
+  "tekstow": 5
+ },
+ "distance matrix": {
+  "strona": "uzycie/distance-matrix.md",
+  "tekstow": 5
+ },
+ "distance to nearest hub": {
+  "strona": "uzycie/distance-to-nearest-hub.md",
+  "tekstow": 3
+ },
+ "event layer / event": {
+  "strona": "uzycie/event-layer-event.md",
+  "tekstow": 13
+ },
+ "fix / position fix / fix quality": {
+  "strona": "uzycie/fix-position-fix-fix-quality.md",
+  "tekstow": 160
+ },
+ "fixed range": {
+  "strona": "uzycie/fixed-range.md",
+  "tekstow": 1
+ },
+ "frame rate": {
+  "strona": "uzycie/frame-rate.md",
+  "tekstow": 4
+ },
+ "GNSS precision (PDOP, HDOP, VDOP)": {
+  "strona": "uzycie/gnss-precision-pdop-hdop-vdop.md",
+  "tekstow": 9
+ },
+ "GPS / GNSS": {
+  "strona": "uzycie/gps-gnss.md",
+  "tekstow": 70
+ },
+ "GPS device / GPS receiver": {
+  "strona": "uzycie/gps-device-gps-receiver.md",
+  "tekstow": 13
+ },
+ "GPX": {
+  "strona": "uzycie/gpx.md",
+  "tekstow": 26
+ },
+ "hub / hub lines / join by lines (hub lines)": {
+  "strona": "uzycie/hub-hub-lines-join-by-lines-hub-lines.md",
+  "tekstow": 25
+ },
+ "interpolate point on line": {
+  "strona": "uzycie/interpolate-point-on-line.md",
+  "tekstow": 1
+ },
+ "isochrone": {
+  "strona": "uzycie/isochrone.md",
+  "tekstow": 5
+ },
+ "isoline (cost isoline)": {
+  "strona": "uzycie/isoline-cost-isoline.md",
+  "tekstow": 5
+ },
+ "k-nearest neighbours": {
+  "strona": "uzycie/k-nearest-neighbours.md",
+  "tekstow": 36
+ },
+ "line intersections": {
+  "strona": "uzycie/line-intersections.md",
+  "tekstow": 1
+ },
+ "linear referencing": {
+  "strona": "uzycie/linear-referencing.md",
+  "tekstow": 1
+ },
+ "lines to points / points to path": {
+  "strona": "uzycie/lines-to-points-points-to-path.md",
+  "tekstow": 1
+ },
+ "mean coordinates": {
+  "strona": "uzycie/mean-coordinates.md",
+  "tekstow": 1
+ },
+ "measure (M value) / Z value": {
+  "strona": "uzycie/measure-m-value-z-value.md",
+  "tekstow": 137
+ },
+ "nearest neighbour analysis": {
+  "strona": "uzycie/nearest-neighbour-analysis.md",
+  "tekstow": 1
+ },
+ "network analysis": {
+  "strona": "uzycie/network-analysis.md",
+  "tekstow": 4
+ },
+ "network layer": {
+  "strona": "uzycie/network-layer.md",
+  "tekstow": 14
+ },
+ "NMEA (NMEA sentence)": {
+  "strona": "uzycie/nmea-nmea-sentence.md",
+  "tekstow": 3
+ },
+ "one-way / forward direction / backward direction / both directions": {
+  "strona": "uzycie/one-way-forward-direction-backward-direction-both-directions.md",
+  "tekstow": 10
+ },
+ "path type (shortest / fastest)": {
+  "strona": "uzycie/path-type-shortest-fastest.md",
+  "tekstow": 1
+ },
+ "playback / loop": {
+  "strona": "uzycie/playback-loop.md",
+  "tekstow": 20
+ },
+ "points along geometry": {
+  "strona": "uzycie/points-along-geometry.md",
+  "tekstow": 1
+ },
+ "rate of change": {
+  "strona": "uzycie/rate-of-change.md",
+  "tekstow": 6
+ },
+ "real-time GPS tracking": {
+  "strona": "uzycie/real-time-gps-tracking.md",
+  "tekstow": 76
+ },
+ "satellites used / satellites in view": {
+  "strona": "uzycie/satellites-used-satellites-in-view.md",
+  "tekstow": 2
+ },
+ "service area": {
+  "strona": "uzycie/service-area.md",
+  "tekstow": 6
+ },
+ "shortest path": {
+  "strona": "uzycie/shortest-path.md",
+  "tekstow": 12
+ },
+ "shortest path (point to point / point to layer / layer to point)": {
+  "strona": "uzycie/shortest-path-point-to-point-point-to-layer-layer-to-point.md",
+  "tekstow": 12
+ },
+ "snap geometries to layer": {
+  "strona": "uzycie/snap-geometries-to-layer.md",
+  "tekstow": 1
+ },
+ "space-time dataset (GRASS STRDS / STVDS / STR3DS)": {
+  "strona": "uzycie/space-time-dataset-grass-strds-stvds-str3ds.md",
+  "tekstow": 15
+ },
+ "spatial autocorrelation": {
+  "strona": "uzycie/spatial-autocorrelation.md",
+  "tekstow": 0
+ },
+ "speed field": {
+  "strona": "uzycie/speed-field.md",
+  "tekstow": 1
+ },
+ "speed over ground": {
+  "strona": "uzycie/speed-over-ground.md",
+  "tekstow": 1
+ },
+ "standard distance": {
+  "strona": "uzycie/standard-distance.md",
+  "tekstow": 0
+ },
+ "temporal range": {
+  "strona": "uzycie/temporal-range.md",
+  "tekstow": 27
+ },
+ "time series": {
+  "strona": "uzycie/time-series.md",
+  "tekstow": 7
+ },
+ "time step": {
+  "strona": "uzycie/time-step.md",
+  "tekstow": 11
+ },
+ "time zone": {
+  "strona": "uzycie/time-zone.md",
+  "tekstow": 32
+ },
+ "topology tolerance": {
+  "strona": "uzycie/topology-tolerance.md",
+  "tekstow": 1
+ },
+ "track / route / waypoint": {
+  "strona": "uzycie/track-route-waypoint.md",
+  "tekstow": 73
+ },
+ "track points / route points": {
+  "strona": "uzycie/track-points-route-points.md",
+  "tekstow": 0
+ },
+ "ambient occlusion (SSAO)": {
+  "strona": "uzycie/ambient-occlusion-ssao.md",
+  "tekstow": 3
+ },
+ "anchor point": {
+  "strona": "uzycie/anchor-point.md",
+  "tekstow": 23
+ },
+ "around point / offset from point": {
+  "strona": "uzycie/around-point-offset-from-point.md",
+  "tekstow": 4
+ },
+ "arrow (symbol layer)": {
+  "strona": "uzycie/arrow-symbol-layer.md",
+  "tekstow": 46
+ },
+ "atlas: coverage layer / page name / export atlas": {
+  "strona": "uzycie/atlas-coverage-layer-page-name-export-atlas.md",
+  "tekstow": 123
+ },
+ "attribute table item": {
+  "strona": "uzycie/attribute-table-item.md",
+  "tekstow": 164
+ },
+ "background shape (label background)": {
+  "strona": "uzycie/background-shape-label-background.md",
+  "tekstow": 4
+ },
+ "camera": {
+  "strona": "uzycie/camera.md",
+  "tekstow": 20
+ },
+ "cap style (flat / square / round)": {
+  "strona": "uzycie/cap-style-flat-square-round.md",
+  "tekstow": 13
+ },
+ "CMYK": {
+  "strona": "uzycie/cmyk.md",
+  "tekstow": 12
+ },
+ "dash pattern / custom dash pattern": {
+  "strona": "uzycie/dash-pattern-custom-dash-pattern.md",
+  "tekstow": 12
+ },
+ "data-defined override": {
+  "strona": "uzycie/data-defined-override.md",
+  "tekstow": 3
+ },
+ "ellipse marker": {
+  "strona": "uzycie/ellipse-marker.md",
+  "tekstow": 1
+ },
+ "export (as image / PDF / SVG)": {
+  "strona": "uzycie/export-as-image-pdf-svg.md",
+  "tekstow": 489
+ },
+ "extrusion": {
+  "strona": "uzycie/extrusion.md",
+  "tekstow": 14
+ },
+ "eye dome lighting (EDL)": {
+  "strona": "uzycie/eye-dome-lighting-edl.md",
+  "tekstow": 4
+ },
+ "fill": {
+  "strona": "uzycie/fill.md",
+  "tekstow": 202
+ },
+ "font / font family": {
+  "strona": "uzycie/font-font-family.md",
+  "tekstow": 203
+ },
+ "font marker": {
+  "strona": "uzycie/font-marker.md",
+  "tekstow": 1
+ },
+ "free (angled) / horizontal (polygon label placement)": {
+  "strona": "uzycie/free-angled-horizontal-polygon-label-placement.md",
+  "tekstow": 90
+ },
+ "geometry generator": {
+  "strona": "uzycie/geometry-generator.md",
+  "tekstow": 2
+ },
+ "geospatial PDF / GeoPDF (georeferenced PDF)": {
+  "strona": "uzycie/geospatial-pdf-geopdf-georeferenced-pdf.md",
+  "tekstow": 10
+ },
+ "gradient fill": {
+  "strona": "uzycie/gradient-fill.md",
+  "tekstow": 1
+ },
+ "grid annotation": {
+  "strona": "uzycie/grid-annotation.md",
+  "tekstow": 9
+ },
+ "guides / snap to guides": {
+  "strona": "uzycie/guides-snap-to-guides.md",
+  "tekstow": 30
+ },
+ "hashed line": {
+  "strona": "uzycie/hashed-line.md",
+  "tekstow": 4
+ },
+ "hatching": {
+  "strona": "uzycie/hatching.md",
+  "tekstow": 2
+ },
+ "HTML frame": {
+  "strona": "uzycie/html-frame.md",
+  "tekstow": 3
+ },
+ "ICC profile": {
+  "strona": "uzycie/icc-profile.md",
+  "tekstow": 12
+ },
+ "interval (grid interval)": {
+  "strona": "uzycie/interval-grid-interval.md",
+  "tekstow": 133
+ },
+ "join style (bevel / miter / round)": {
+  "strona": "uzycie/join-style-bevel-miter-round.md",
+  "tekstow": 28
+ },
+ "label candidates": {
+  "strona": "uzycie/label-candidates.md",
+  "tekstow": 12
+ },
+ "legend patch / legend patch shape": {
+  "strona": "uzycie/legend-patch-legend-patch-shape.md",
+  "tekstow": 27
+ },
+ "legend symbol": {
+  "strona": "uzycie/legend-symbol.md",
+  "tekstow": 3
+ },
+ "letter spacing": {
+  "strona": "uzycie/letter-spacing.md",
+  "tekstow": 2
+ },
+ "light (point light / directional light)": {
+  "strona": "uzycie/light-point-light-directional-light.md",
+  "tekstow": 51
+ },
+ "line height": {
+  "strona": "uzycie/line-height.md",
+  "tekstow": 3
+ },
+ "line pattern fill": {
+  "strona": "uzycie/line-pattern-fill.md",
+  "tekstow": 1
+ },
+ "lock aspect ratio": {
+  "strona": "uzycie/lock-aspect-ratio.md",
+  "tekstow": 11
+ },
+ "map extent / map scale lock (layout map item)": {
+  "strona": "uzycie/map-extent-map-scale-lock-layout-map-item.md",
+  "tekstow": 25
+ },
+ "map frame / frame": {
+  "strona": "uzycie/map-frame-frame.md",
+  "tekstow": 116
+ },
+ "margin": {
+  "strona": "uzycie/margin.md",
+  "tekstow": 85
+ },
+ "marker": {
+  "strona": "uzycie/marker.md",
+  "tekstow": 97
+ },
+ "marker line": {
+  "strona": "uzycie/marker-line.md",
+  "tekstow": 4
+ },
+ "miter limit": {
+  "strona": "uzycie/miter-limit.md",
+  "tekstow": 7
+ },
+ "obstacle": {
+  "strona": "uzycie/obstacle.md",
+  "tekstow": 13
+ },
+ "outer glow / inner glow": {
+  "strona": "uzycie/outer-glow-inner-glow.md",
+  "tekstow": 2
+ },
+ "page size / orientation (portrait / landscape)": {
+  "strona": "uzycie/page-size-orientation-portrait-landscape.md",
+  "tekstow": 37
+ },
+ "parallel / curved / horizontal (line label placement)": {
+  "strona": "uzycie/parallel-curved-horizontal-line-label-placement.md",
+  "tekstow": 144
+ },
+ "picture item": {
+  "strona": "uzycie/picture-item.md",
+  "tekstow": 22
+ },
+ "placement (label placement)": {
+  "strona": "uzycie/placement-label-placement.md",
+  "tekstow": 87
+ },
+ "point pattern fill": {
+  "strona": "uzycie/point-pattern-fill.md",
+  "tekstow": 3
+ },
+ "priority (label priority)": {
+  "strona": "uzycie/priority-label-priority.md",
+  "tekstow": 19
+ },
+ "raster image fill": {
+  "strona": "uzycie/raster-image-fill.md",
+  "tekstow": 1
+ },
+ "raster image marker": {
+  "strona": "uzycie/raster-image-marker.md",
+  "tekstow": 1
+ },
+ "resolution (DPI) / export resolution": {
+  "strona": "uzycie/resolution-dpi-export-resolution.md",
+  "tekstow": 101
+ },
+ "scene (3D scene)": {
+  "strona": "uzycie/scene-3d-scene.md",
+  "tekstow": 48
+ },
+ "shading": {
+  "strona": "uzycie/shading.md",
+  "tekstow": 16
+ },
+ "shadow (drop shadow / inner shadow)": {
+  "strona": "uzycie/shadow-drop-shadow-inner-shadow.md",
+  "tekstow": 33
+ },
+ "shapeburst fill": {
+  "strona": "uzycie/shapeburst-fill.md",
+  "tekstow": 3
+ },
+ "show all labels / overlapping labels / allow overlaps": {
+  "strona": "uzycie/show-all-labels-overlapping-labels-allow-overlaps.md",
+  "tekstow": 6
+ },
+ "simple fill": {
+  "strona": "uzycie/simple-fill.md",
+  "tekstow": 1
+ },
+ "simple marker": {
+  "strona": "uzycie/simple-marker.md",
+  "tekstow": 1
+ },
+ "stroke": {
+  "strona": "uzycie/stroke.md",
+  "tekstow": 81
+ },
+ "stroke color": {
+  "strona": "uzycie/stroke-color.md",
+  "tekstow": 28
+ },
+ "stroke style / pen style": {
+  "strona": "uzycie/stroke-style-pen-style.md",
+  "tekstow": 6
+ },
+ "stroke width": {
+  "strona": "uzycie/stroke-width.md",
+  "tekstow": 26
+ },
+ "SVG marker": {
+  "strona": "uzycie/svg-marker.md",
+  "tekstow": 2
+ },
+ "terrain shading": {
+  "strona": "uzycie/terrain-shading.md",
+  "tekstow": 1
+ },
+ "text format": {
+  "strona": "uzycie/text-format.md",
+  "tekstow": 44
+ },
+ "texture": {
+  "strona": "uzycie/texture.md",
+  "tekstow": 36
+ },
+ "ticks (grid frame)": {
+  "strona": "uzycie/ticks-grid-frame.md",
+  "tekstow": 11
+ },
+ "word spacing": {
+  "strona": "uzycie/word-spacing.md",
+  "tekstow": 3
+ },
+ "word wrap / wrap text": {
+  "strona": "uzycie/word-wrap-wrap-text.md",
+  "tekstow": 8
+ },
+ "zebra frame / grid frame style": {
+  "strona": "uzycie/zebra-frame-grid-frame-style.md",
+  "tekstow": 16
+ },
+ "about / credits / contributors": {
+  "strona": "uzycie/about-credits-contributors.md",
+  "tekstow": 41
+ },
+ "action types": {
+  "strona": "uzycie/action-types.md",
+  "tekstow": 0
+ },
+ "actions (layer actions)": {
+  "strona": "uzycie/actions-layer-actions.md",
+  "tekstow": 31
+ },
+ "auto-save": {
+  "strona": "uzycie/auto-save.md",
+  "tekstow": 1
+ },
+ "backup": {
+  "strona": "uzycie/backup.md",
+  "tekstow": 8
+ },
+ "cancel / abort": {
+  "strona": "uzycie/cancel-abort.md",
+  "tekstow": 74
+ },
+ "check box": {
+  "strona": "uzycie/check-box.md",
+  "tekstow": 8
+ },
+ "combo box": {
+  "strona": "uzycie/combo-box.md",
+  "tekstow": 15
+ },
+ "conditional formatting / conditional styling": {
+  "strona": "uzycie/conditional-formatting-conditional-styling.md",
+  "tekstow": 4
+ },
+ "crash / crash report": {
+  "strona": "uzycie/crash-crash-report.md",
+  "tekstow": 17
+ },
+ "creation options": {
+  "strona": "uzycie/creation-options.md",
+  "tekstow": 50
+ },
+ "decimal separator": {
+  "strona": "uzycie/decimal-separator.md",
+  "tekstow": 6
+ },
+ "deprecated": {
+  "strona": "uzycie/deprecated.md",
+  "tekstow": 15
+ },
+ "dialog": {
+  "strona": "uzycie/dialog.md",
+  "tekstow": 34
+ },
+ "dock / docked / undock": {
+  "strona": "uzycie/dock-docked-undock.md",
+  "tekstow": 24
+ },
+ "drag and drop designer (attribute form)": {
+  "strona": "uzycie/drag-and-drop-designer-attribute-form.md",
+  "tekstow": 4
+ },
+ "embedded form / relation editor": {
+  "strona": "uzycie/embedded-form-relation-editor.md",
+  "tekstow": 7
+ },
+ "environment variables": {
+  "strona": "uzycie/environment-variables.md",
+  "tekstow": 3
+ },
+ "experimental plugin": {
+  "strona": "uzycie/experimental-plugin.md",
+  "tekstow": 8
+ },
+ "favorites": {
+  "strona": "uzycie/favorites.md",
+  "tekstow": 14
+ },
+ "GDAL/OGR options (dataset options / layer options)": {
+  "strona": "uzycie/gdal-ogr-options-dataset-options-layer-options.md",
+  "tekstow": 107
+ },
+ "global settings / master password": {
+  "strona": "uzycie/global-settings-master-password.md",
+  "tekstow": 43
+ },
+ "group box": {
+  "strona": "uzycie/group-box.md",
+  "tekstow": 14
+ },
+ "help / user manual": {
+  "strona": "uzycie/help-user-manual.md",
+  "tekstow": 52
+ },
+ "hidden (widget)": {
+  "strona": "uzycie/hidden-widget.md",
+  "tekstow": 14
+ },
+ "history": {
+  "strona": "uzycie/history.md",
+  "tekstow": 40
+ },
+ "import / export styles": {
+  "strona": "uzycie/import-export-styles.md",
+  "tekstow": 240
+ },
+ "install / uninstall (plugin)": {
+  "strona": "uzycie/install-uninstall-plugin.md",
+  "tekstow": 98
+ },
+ "interface customization": {
+  "strona": "uzycie/interface-customization.md",
+  "tekstow": 3
+ },
+ "keyboard shortcuts": {
+  "strona": "uzycie/keyboard-shortcuts.md",
+  "tekstow": 4
+ },
+ "layer notes": {
+  "strona": "uzycie/layer-notes.md",
+  "tekstow": 5
+ },
+ "layer order / render order": {
+  "strona": "uzycie/layer-order-render-order.md",
+  "tekstow": 4
+ },
+ "layer visibility": {
+  "strona": "uzycie/layer-visibility.md",
+  "tekstow": 2
+ },
+ "legend filter": {
+  "strona": "uzycie/legend-filter.md",
+  "tekstow": 2
+ },
+ "locale / override system locale": {
+  "strona": "uzycie/locale-override-system-locale.md",
+  "tekstow": 33
+ },
+ "Manager (w nazwach okien)": {
+  "strona": "uzycie/manager-w-nazwach-okien.md",
+  "tekstow": 47
+ },
+ "map units vs layer units (measuring units)": {
+  "strona": "uzycie/map-units-vs-layer-units-measuring-units.md",
+  "tekstow": 80
+ },
+ "message bar": {
+  "strona": "uzycie/message-bar.md",
+  "tekstow": 2
+ },
+ "message log / log messages": {
+  "strona": "uzycie/message-log-log-messages.md",
+  "tekstow": 17
+ },
+ "open options": {
+  "strona": "uzycie/open-options.md",
+  "tekstow": 9
+ },
+ "panel (dock widget)": {
+  "strona": "uzycie/panel-dock-widget.md",
+  "tekstow": 45
+ },
+ "plugin repository": {
+  "strona": "uzycie/plugin-repository.md",
+  "tekstow": 4
+ },
+ "preview": {
+  "strona": "uzycie/preview.md",
+  "tekstow": 34
+ },
+ "project file / .qgz / .qgs": {
+  "strona": "uzycie/project-file-qgz-qgs.md",
+  "tekstow": 46
+ },
+ "project home": {
+  "strona": "uzycie/project-home.md",
+  "tekstow": 8
+ },
+ "project template": {
+  "strona": "uzycie/project-template.md",
+  "tekstow": 1
+ },
+ "Python console": {
+  "strona": "uzycie/python-console.md",
+  "tekstow": 9
+ },
+ "quick access": {
+  "strona": "uzycie/quick-access.md",
+  "tekstow": 17
+ },
+ "read-only field": {
+  "strona": "uzycie/read-only-field.md",
+  "tekstow": 1
+ },
+ "recent projects / open recent": {
+  "strona": "uzycie/recent-projects-open-recent.md",
+  "tekstow": 2
+ },
+ "refresh / reload": {
+  "strona": "uzycie/refresh-reload.md",
+  "tekstow": 73
+ },
+ "revert (project)": {
+  "strona": "uzycie/revert-project.md",
+  "tekstow": 4
+ },
+ "script / script editor": {
+  "strona": "uzycie/script-script-editor.md",
+  "tekstow": 102
+ },
+ "session (restore session / remember windows between sessions)": {
+  "strona": "uzycie/session-restore-session-remember-windows-between-sessions.md",
+  "tekstow": 16
+ },
+ "smart group (Style Manager)": {
+  "strona": "uzycie/smart-group-style-manager.md",
+  "tekstow": 15
+ },
+ "spin box": {
+  "strona": "uzycie/spin-box.md",
+  "tekstow": 3
+ },
+ "status bar": {
+  "strona": "uzycie/status-bar.md",
+  "tekstow": 4
+ },
+ "style categories (map layer style categories)": {
+  "strona": "uzycie/style-categories-map-layer-style-categories.md",
+  "tekstow": 2
+ },
+ "style library / style database": {
+  "strona": "uzycie/style-library-style-database.md",
+  "tekstow": 29
+ },
+ "style manager": {
+  "strona": "uzycie/style-manager.md",
+  "tekstow": 6
+ },
+ "tab (karta w oknie / formularzu)": {
+  "strona": "uzycie/tab-karta-w-oknie-formularzu.md",
+  "tekstow": 55
+ },
+ "tab / group / container (form layout)": {
+  "strona": "uzycie/tab-group-container-form-layout.md",
+  "tekstow": 350
+ },
+ "tags": {
+  "strona": "uzycie/tags.md",
+  "tekstow": 12
+ },
+ "task manager / background task": {
+  "strona": "uzycie/task-manager-background-task.md",
+  "tekstow": 1
+ },
+ "toolbar": {
+  "strona": "uzycie/toolbar.md",
+  "tekstow": 45
+ },
+ "tooltip": {
+  "strona": "uzycie/tooltip.md",
+  "tekstow": 3
+ },
+ "UI theme": {
+  "strona": "uzycie/ui-theme.md",
+  "tekstow": 1
+ },
+ "units: metric / imperial / nautical": {
+  "strona": "uzycie/units-metric-imperial-nautical.md",
+  "tekstow": 214
+ },
+ "upgrade / reinstall / downgrade (plugin)": {
+  "strona": "uzycie/upgrade-reinstall-downgrade-plugin.md",
+  "tekstow": 27
+ },
+ "user profile": {
+  "strona": "uzycie/user-profile.md",
+  "tekstow": 18
+ },
+ "mode (statystyka)": {
+  "strona": "uzycie/mode-statystyka.md",
+  "tekstow": 200
+ },
+ "majority / minority": {
+  "strona": "uzycie/majority-minority.md",
+  "tekstow": 28
+ },
+ "clump": {
+  "strona": "uzycie/clump.md",
+  "tekstow": 9
+ },
+ "truncate (table)": {
+  "strona": "uzycie/truncate-table.md",
+  "tekstow": 48
+ },
+ "invalid geometry / valid geometry": {
+  "strona": "uzycie/invalid-geometry-valid-geometry.md",
+  "tekstow": 20
+ },
+ "empty geometry / null geometry": {
+  "strona": "uzycie/empty-geometry-null-geometry.md",
+  "tekstow": 9
+ },
+ "duplicate": {
+  "strona": "uzycie/duplicate.md",
+  "tekstow": 137
+ },
+ "unique value": {
+  "strona": "uzycie/unique-value.md",
+  "tekstow": 35
+ },
+ "parent / child (relacje i hierarchia)": {
+  "strona": "uzycie/parent-child-relacje-i-hierarchia.md",
+  "tekstow": 92
+ },
+ "attribute field": {
+  "strona": "uzycie/attribute-field.md",
+  "tekstow": 11
+ },
+ "rubber band": {
+  "strona": "uzycie/rubber-band.md",
+  "tekstow": 3
+ },
+ "pin / unpin": {
+  "strona": "uzycie/pin-unpin.md",
+  "tekstow": 8
+ },
+ "notification": {
+  "strona": "uzycie/notification.md",
+  "tekstow": 9
+ },
+ "welcome page / welcome screen": {
+  "strona": "uzycie/welcome-page-welcome-screen.md",
+  "tekstow": 4
+ },
+ "world file": {
+  "strona": "uzycie/world-file.md",
+  "tekstow": 12
+ },
+ "antimeridian": {
+  "strona": "uzycie/antimeridian.md",
+  "tekstow": 5
+ },
+ "easting / northing": {
+  "strona": "uzycie/easting-northing.md",
+  "tekstow": 12
+ },
+ "spatial reference system (SRS)": {
+  "strona": "uzycie/spatial-reference-system-srs.md",
+  "tekstow": 30
+ }
+}

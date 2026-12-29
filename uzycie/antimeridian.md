@@ -1,0 +1,15 @@
+# antimeridian → antypołudnik (południk 180°)
+
+Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **5** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bantimeridian(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Geodesic line split at antimeridian | Podział linii geodezyjnej w linii zmiany daty | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsplitlineantimeridian.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsplitlineantimeridian.cpp#L39) |
+| Split lines at antimeridian (±180 degrees longitude) | Dziel linie w linii zmiany daty (±180 stopni długości geograficznej) | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmjoinwithlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmjoinwithlines.cpp#L81) |
+| Splits lines into multiple geodesic segments when the line crosses the antimeridian (±180 degrees longitude). | Dzieli linie na wiele odcinków linii geodezyjnych, gdy linia przecina linię zmiany daty (±180 stopni długości geograficznej). | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsplitlineantimeridian.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsplitlineantimeridian.cpp#L59) |
+| This algorithm splits a line into multiple geodesic segments, whenever the line crosses the antimeridian (±180 degrees longitude). Splitting at the antimeridian helps the visual display of the lines in some projections. The returned geometry will always be a m… | Algorytm dzieli linię na wiele odcinków linii geodezyjnych za każdym razem, gdy linia przecina linię zmiany daty (±180 stopni długości geograficznej). Podział na linii zmiany daty pomaga w wizualnym wyświetlaniu linii w niektórych rzutach. Zwrócona geometria b… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsplitlineantimeridian.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsplitlineantimeridian.cpp#L64) |
+| This algorithm creates hub and spoke diagrams by connecting lines from points on the Spoke layer to matching points in the Hub layer. Determination of which hub goes with each point is based on a match between the Hub ID field on the hub points and the Spoke I… | Algorytm ten tworzy diagramy piasty-szprych, łącząc linie z punktów w warstwie Szprychy do pasujących punktów w warstwie Hub. Określenie, która piasta pasuje do danego punktu, opiera się na dopasowaniu pola "Pole ID huba" w punktach huba i pola "Pole ID szpryc… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmjoinwithlines.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmjoinwithlines.cpp#L90) |

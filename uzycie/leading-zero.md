@@ -1,0 +1,25 @@
+# leading zero → zero wiodące (lm. zera wiodące)
+
+Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 14 tekstów do poprawy).
+
+Tekstów QGIS zawierających termin: **15** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bleading[\s\-]*zero(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Show leading zeros for degrees | Wyświetl zera wiodące dla stopni | panel `QgsGeographicCoordinateNumericFormatWidgetBase` | [qgsgeographiccoordinatenumericformatwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/numericformats/qgsgeographiccoordinatenumericformatwidgetbase.ui) |
+| the minute with a leading zero (00 to 59) | minuty z zerem na początku (00-59) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L351) |
+| the second with a leading zero (00 to 59) | sekundy z zerem na początku (00-59) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L375) |
+| Show leading zeros for minutes and seconds | Wyświetl zera wiodące dla minut i sekund | panel `QgsGeographicCoordinateNumericFormatWidgetBase` | [qgsgeographiccoordinatenumericformatwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/numericformats/qgsgeographiccoordinatenumericformatwidgetbase.ui) |
+| the minute without a leading zero (0 to 59) | minuty bez zera na początku (0-59) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L339) |
+| the second without a leading zero (0 to 59) | sekundy bez zera na początku (0-59) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L363) |
+| the month as number with a leading zero (01-12) | miesiąc jako liczba z zerem na początku (01-12) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L210) |
+| the day as number with a leading zero (01 to 31) | dzień jako numer z zerem na początku (01-31) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L158) |
+| the month as number without a leading zero (1-12) | miesiąc jako liczba bez zera na początku (1-12) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L198) |
+| the day as number without a leading zero (1 to 31) | dzień jako numer bez zera na początku (1-31) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L146) |
+| the hour with a leading zero (00 to 23, even with AM/PM display) | godzina z zerem na początku (00-23, nawet jeśli format AM/PM) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L327) |
+| the hour without a leading zero (0 to 23, even with AM/PM display) | godzina bez zera na początku (0-23, nawet jeśli format AM/PM) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L315) |
+| the hour with a leading zero (00 to 23 or 01 to 12 if AM/PM display) | godzina z zerem na początku (00-23 lub 01-12 jeśli format AM/PM) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L303) |
+| the hour without a leading zero (0 to 23 or 1 to 12 if AM/PM display) | godzina bez zera na początku (0-23 lub 1-12 jeśli format AM/PM) | kod: klasa `QgsDateTimeEditConfig` | [qgsdatetimeeditconfig.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/editorwidgets/qgsdatetimeeditconfig.cpp#L291) |
+| String template used to format the string. Expression Output d the day as number without a leading zero (1 to 31) dd the day as number with a leading zero (01 to 31) ddd the abbreviated localized day name (e.g. 'Mon' to 'Sun') dddd the long localized day name… | Szablon używany do formatowania tekstu. Wyrażenie Wynik d dzień jako liczba (1-31) dd dzień jako liczba z zerem na początku (01-31) ddd skrócona zlokalizowana nazwa dnia (np. 'Mon' - 'Sun') dddd zlokalizowana nazwa dnia (np. 'Monday' - 'Sunday') M miesiąc jako… | Kreator wyrażeń (lista funkcji i ich pomoc) | — |

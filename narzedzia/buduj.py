@@ -41,6 +41,10 @@ g = wczytaj('glosariusz')
 hasla, NG = g['hasla'], g['naglowki']
 KL = list(NG)                                   # kolejność pól = kolejność kolumn
 SZ_G = [24, 18, 40, 26, 28, 40, 34, 11, 11, 10, 12, 60, 50, 22, 30]
+REPO = 'https://github.com/YacoobPL/qgis-tlumaczenie-pl/blob/main/'
+pu = os.path.join(DANE, 'uzycia_indeks.json')            # tworzy go narzedzia/uzycia.py
+UZYCIA = json.load(open(pu, encoding='utf-8')) if os.path.exists(pu) else {}
+KOL_UZYC = 'Użycia w QGIS (lista tekstów)'
 assert len({h['en'] for h in hasla}) == len(hasla), 'zduplikowane hasła EN'
 for h in hasla:
     assert h['pewnosc'] in FILL and h['status'] in ('ustalone', 'do decyzji'), h['en']
@@ -56,12 +60,18 @@ def wiersz_hasla(h):
 
 def arkusz_hasel(wb, nazwa, lista, walidacja=False):
     ws = wb.create_sheet(nazwa)
-    naglowek(ws, [NG[k] for k in KL], SZ_G)
+    naglowek(ws, [NG[k] for k in KL] + ([KOL_UZYC] if UZYCIA else []), SZ_G + [16])
     for i, h in enumerate(lista, start=2):
         for j, v in enumerate(wiersz_hasla(h), start=1):
             komorka(ws, i, j, v, ZOLTY if KL[j - 1] in ('decyzja_grupy', 'uwagi_grupy') else FILL[h['pewnosc']])
+        u = UZYCIA.get(h['en'])
+        if u:
+            c = ws.cell(i, len(KL) + 1, f"{u['tekstow']} tekstów")
+            c.hyperlink = REPO + u['strona']
+            c.font = Font(name='Calibri', size=11, color='FF0563C1', underline='single')
+            c.alignment = TOP
     last = len(lista) + 1
-    ws.auto_filter.ref = f'A1:{get_column_letter(len(KL))}{last}'
+    ws.auto_filter.ref = f'A1:{get_column_letter(len(KL) + (1 if UZYCIA else 0))}{last}'
     if walidacja:
         dv = DataValidation(type='list', formula1='"ustalone,do decyzji"', allow_blank=True)
         ws.add_data_validation(dv)

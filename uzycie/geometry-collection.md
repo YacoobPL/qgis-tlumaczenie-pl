@@ -1,0 +1,29 @@
+# geometry collection → kolekcja geometrii
+
+Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **19** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bgeometry[\s\-]*collection(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| GeometryCollection | Kolekcja (GeometryCollection) | kod programu (bez przypisanej klasy) | [qgswkbtypes.cpp](https://github.com/qgis/QGIS/blob/master/src/core/geometry/qgswkbtypes.cpp#L231) |
+| GEOMETRYCOLLECTION | kolekcja | kod: klasa `QgsSpatiaLiteConnection` | [qgsspatialiteconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialiteconnection.cpp#L332) |
+| geometry collection | geometria złożona (geometry collection) | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| geometry collection or multi-part geometry | kolekcja geometrii lub geometria wieloczęściowa | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| 'GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))' | 'GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))' | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Produce one feature for each geometry in any kind of geometry collection in the source file | Generuj jeden obiekt dla każdej geometrii każdego rodzaju geometrii pliku źródłowego | kod: klasa `Buffer` | — |
+| Produce one feature for each geometry in any kind of geometry collection in the source file | Generuj jeden obiekt dla każdej geometrii każdego rodzaju geometrii pliku źródłowego | kod: klasa `Dissolve` | — |
+| Produce one feature for each geometry in any kind of geometry collection in the source file | Generuj jeden obiekt dla każdej geometrii każdego rodzaju geometrii pliku źródłowego | kod: klasa `OneSideBuffer` | — |
+| num_geometries(geom_from_wkt('GEOMETRYCOLLECTION(POINT(0 1), POINT(0 0), POINT(1 0), POINT(1 1))')) | num_geometries(geom_from_wkt('GEOMETRYCOLLECTION(POINT(0 1), POINT(0 0), POINT(1 0), POINT(1 1))')) | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| geom_to_wkt(geometry_n(geom_from_wkt('GEOMETRYCOLLECTION(POINT(0 1), POINT(0 0), POINT(1 0), POINT(1 1))'),3)) | geom_to_wkt(geometry_n(geom_from_wkt('GEOMETRYCOLLECTION(POINT(0 1), POINT(0 0), POINT(1 0), POINT(1 1))'),3)) | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| geometries_to_array(geom_from_wkt('GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))')) | geometries_to_array(geom_from_wkt('GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))')) | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| 'GeometryCollection (MultiLineString ((126 156.25, 126 125),(101 150, 90 161),(90 161, 76 175)),MultiLineString EMPTY)' | 'GeometryCollection (MultiLineString ((126 156.25, 126 125),(101 150, 90 161),(90 161, 76 175)),MultiLineString EMPTY)' | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| 'GeometryCollection (MultiLineString EMPTY,MultiLineString ((76 175, 90 161),(90 161, 101 150),(126 125, 126 156.25)))' | 'GeometryCollection (MultiLineString EMPTY,MultiLineString ((76 175, 90 161),(90 161, 101 150),(126 125, 126 156.25)))' | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| geom_to_wkt(geometries_to_array(geom_from_wkt('GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))'))[0]) | geom_to_wkt(geometries_to_array(geom_from_wkt('GeometryCollection (Polygon ((5 8, 4 1, 3 2, 5 8)),LineString (3 2, 4 2))'))[0]) | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Returns the number of interior rings in a polygon or geometry collection, or NULL if the input geometry is not a polygon or collection. | Zwraca liczbę pierścieni wewnętrznych w poligonie lub kolekcji geometrii albo NULL, jeśli geometria wejściowa nie jest poligonem ani kolekcją. | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Returns a specific geometry from a geometry collection, or NULL if the input geometry is not a collection. Also returns a part from a multipart geometry. | Zwraca określoną geometrię z kolekcji geometrii lub NULL, jeśli geometria wejściowa nie jest kolekcją. Zwraca również część geometrii wieloczęściowej. | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Returns the number of rings (including exterior rings) in a polygon or geometry collection, or NULL if the input geometry is not a polygon or collection. | Zwraca liczbę pierścieni (w tym pierścieni zewnętrznych) w poligonie lub kolekcji geometrii albo NULL, jeśli geometria wejściowa nie jest poligonem ani kolekcją. | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Returns the number of geometries in a geometry collection, or the number of parts in a multi-part geometry. The function returns NULL if the input geometry is not a collection. | Zwraca liczbę geometrii w kolekcji geometrii lub liczbę części w geometrii wieloczęściowej. Funkcja zwraca NULL, jeśli geometria wejściowa nie jest kolekcją. | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Returns the closure of the combinatorial boundary of the geometry (ie the topological boundary of the geometry). For instance, a polygon geometry will have a boundary consisting of the linestrings for each ring in the polygon. Some geometry types do not have a… | Zwraca domknięcie granicy kombinatorycznej geometrii (tj. granicę topologiczną geometrii). Na przykład geometria poligonowa będzie miała granicę składającą się z linii odpowiadających poszczególnym pierścieniom poligonu. Niektóre typy geometrii, np. punkty lub… | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
