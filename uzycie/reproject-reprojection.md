@@ -1,6 +1,6 @@
 # reproject / reprojection → zmiana układu współrzędnych (rzecz.); przeliczyć do (innego) układu współrzędnych (czas.)
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **61** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\breproject(?:s|es|ed|d|ing)?\b|\breprojection(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

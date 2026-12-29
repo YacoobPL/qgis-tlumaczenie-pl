@@ -1,6 +1,6 @@
 # stroke style / pen style → styl obrysu (wartości: linia ciągła, linia kreskowa, linia kropkowa, linia kreska-kropka, linia kreska-kropka-kropka, bez linii)
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bstroke[\s\-]*style(?:s|es|ed|d|ing)?\b|\bpen[\s\-]*style(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

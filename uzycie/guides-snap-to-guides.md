@@ -1,6 +1,6 @@
 # guides / snap to guides → prowadnice; przyciągaj do prowadnic
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **30** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bguides(?:s|es|ed|d|ing)?\b|\bsnap[\s\-]*to[\s\-]*guides(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

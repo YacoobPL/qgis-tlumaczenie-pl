@@ -1,6 +1,6 @@
 # closest point / shortest line → najbliższy punkt; najkrótsza linia
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **20** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bclosest[\s\-]*point(?:s|es|ed|d|ing)?\b|\bshortest[\s\-]*line(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

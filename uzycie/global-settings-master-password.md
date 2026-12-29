@@ -1,6 +1,6 @@
 # global settings / master password → ustawienia globalne; hasło główne
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 15 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 15 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **43** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bglobal[\s\-]*settings(?:s|es|ed|d|ing)?\b|\bmaster[\s\-]*password(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

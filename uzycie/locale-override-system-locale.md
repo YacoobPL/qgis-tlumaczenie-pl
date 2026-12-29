@@ -1,6 +1,6 @@
 # locale / override system locale → ustawienia regionalne; Zastąp systemowe ustawienia regionalne
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 17 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 17 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **33** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blocale(?:s|es|ed|d|ing)?\b|\boverride[\s\-]*system[\s\-]*locale(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

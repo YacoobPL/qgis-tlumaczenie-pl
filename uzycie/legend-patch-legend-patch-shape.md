@@ -1,6 +1,6 @@
 # legend patch / legend patch shape → kształt symbolu w legendzie
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **27** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blegend[\s\-]*patch(?:s|es|ed|d|ing)?\b|\blegend[\s\-]*patch[\s\-]*shape(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # oriented minimum bounding box → minimalny zorientowany prostokąt ograniczający
 
-Status: **ustalone**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **1** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\boriented[\s\-]*minimum[\s\-]*bounding[\s\-]*box(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

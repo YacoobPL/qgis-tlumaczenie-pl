@@ -1,6 +1,6 @@
 # measure / measure tool → Pomiar (rzeczownik) / Zmierz (polecenie)
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **63** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bmeasure(?:s|es|ed|d|ing)?\b|\bmeasure[\s\-]*tool(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

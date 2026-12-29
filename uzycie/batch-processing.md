@@ -1,6 +1,6 @@
 # batch processing → przetwarzanie wsadowe
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **4** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bbatch[\s\-]*processing(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

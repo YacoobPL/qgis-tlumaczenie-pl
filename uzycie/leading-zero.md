@@ -1,6 +1,6 @@
 # leading zero → zero wiodące (lm. zera wiodące)
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 14 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 14 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **15** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bleading[\s\-]*zero(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # distance to nearest hub → odległość do najbliższego centrum (huba)
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **3** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bdistance[\s\-]*to[\s\-]*nearest[\s\-]*hub(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

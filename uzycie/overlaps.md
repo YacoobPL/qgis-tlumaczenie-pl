@@ -1,6 +1,6 @@
 # overlaps → nachodzi na (rel.: nachodzą na siebie)
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. None tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. None tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **41** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\boverlaps(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

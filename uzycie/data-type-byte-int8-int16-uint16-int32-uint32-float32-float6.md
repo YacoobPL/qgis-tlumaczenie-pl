@@ -1,6 +1,6 @@
 # data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64) → typ danych
 
-Status: **ustalone**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **81** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bdata[\s\-]*type(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

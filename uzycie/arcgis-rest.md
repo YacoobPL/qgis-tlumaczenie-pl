@@ -1,6 +1,6 @@
 # ArcGIS REST → ArcGIS REST (nazwa własna); „serwer ArcGIS REST”, „połączenie ArcGIS REST”
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **9** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bArcGIS[\s\-]*REST(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

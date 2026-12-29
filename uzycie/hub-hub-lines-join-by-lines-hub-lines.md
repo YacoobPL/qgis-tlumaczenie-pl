@@ -1,6 +1,6 @@
 # hub / hub lines / join by lines (hub lines) → Połącz liniami (linie gwiaździste); hub → punkt docelowy (centrum), spoke → punkt źródłowy (szprycha)
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 12 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 12 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **25** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bhub(?:s|es|ed|d|ing)?\b|\bhub[\s\-]*lines(?:s|es|ed|d|ing)?\b|\bjoin[\s\-]*by[\s\-]*lines(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

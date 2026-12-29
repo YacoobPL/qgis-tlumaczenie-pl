@@ -1,6 +1,6 @@
 # date / datetime / time → data / data i godzina / czas (godzina)
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 25 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **415** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bdate(?:s|es|ed|d|ing)?\b|\bdatetime(?:s|es|ed|d|ing)?\b|\btime(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

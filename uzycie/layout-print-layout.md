@@ -1,6 +1,6 @@
 # layout / print layout → Układ wydruku (print layout); Układ (layout, gdy kontekst jasny)
 
-Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **219** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blayout(?:s|es|ed|d|ing)?\b|\bprint[\s\-]*layout(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # bilinear → dwuliniowa (interpolacja dwuliniowa)
 
-Status: **ustalone**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **13** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bbilinear(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

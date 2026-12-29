@@ -1,6 +1,6 @@
 # DBSCAN / K-means clustering → Grupowanie metodą DBSCAN; Grupowanie metodą k-średnich
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `(?-i:\bDBSCAN\b)|\bK[\s\-]*means[\s\-]*clustering(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

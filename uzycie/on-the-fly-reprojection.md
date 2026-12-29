@@ -1,6 +1,6 @@
 # on-the-fly reprojection → przeliczanie (transformacja) układu współrzędnych w locie
 
-Status: **do decyzji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **4** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem (ustawionym ręcznie): `on[- ]the[- ]fly`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

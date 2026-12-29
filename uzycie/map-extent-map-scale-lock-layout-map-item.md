@@ -1,6 +1,6 @@
 # map extent / map scale lock (layout map item) → zasięg mapy; skala; zablokuj warstwy; zablokuj style warstw
 
-Status: **ustalone**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **25** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bmap[\s\-]*extent(?:s|es|ed|d|ing)?\b|\bmap[\s\-]*scale[\s\-]*lock(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

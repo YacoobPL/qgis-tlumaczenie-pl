@@ -1,0 +1,131 @@
+{
+ "opis": "Zmiana nazw statusów 29.12.2026: „ustalone” → „do potwierdzenia”, „do decyzji” → „do dyskusji”; nowy status „przyjęte przez grupę” (nadaje go wyłącznie decyzja grupy). Poniżej 18 haseł przeniesionych przy tej okazji z „ustalone” do „do dyskusji”.",
+ "przeniesione": [
+  {
+   "en": "point displacement",
+   "propozycja_pl": "Rozsunięcie punktów",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "circle",
+   "propozycja_pl": "okrąg (linia, brzeg); koło (obszar)",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "closest point / shortest line",
+   "propozycja_pl": "najbliższy punkt; najkrótsza linia",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "feature ID",
+   "propozycja_pl": "identyfikator obiektu (ID obiektu)",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "oriented minimum bounding box",
+   "propozycja_pl": "minimalny zorientowany prostokąt ograniczający",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "radians / degrees",
+   "propozycja_pl": "radiany / stopnie",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "temporary scratch layer / memory layer",
+   "propozycja_pl": "warstwa tymczasowa",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+   "propozycja_pl": "typ danych",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "fishnet",
+   "propozycja_pl": "siatka prostokątna",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "raster attribute table (RAT)",
+   "propozycja_pl": "tabela atrybutów rastra",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "translate (convert format)",
+   "propozycja_pl": "Konwertuj format",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "vector grid: rectangle / hexagon / diamond grid",
+   "propozycja_pl": "siatka (prostokątna / sześciokątna / rombowa)",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "virtual point cloud (VPC)",
+   "propozycja_pl": "wirtualna chmura punktów (VPC)",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  },
+  {
+   "en": "virtual raster (VRT)",
+   "propozycja_pl": "raster wirtualny (VRT)",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "direction field",
+   "propozycja_pl": "pole kierunku",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "time zone",
+   "propozycja_pl": "strefa czasowa",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "legend symbol",
+   "propozycja_pl": "symbol legendy",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”"
+  },
+  {
+   "en": "priority (label priority)",
+   "propozycja_pl": "priorytet",
+   "status_byl": "ustalone",
+   "status_jest": "do dyskusji",
+   "powod": "pewność propozycji oceniona jako niska"
+  }
+ ]
+}

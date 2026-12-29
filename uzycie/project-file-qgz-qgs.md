@@ -1,6 +1,6 @@
 # project file / .qgz / .qgs → plik projektu; .qgz – spakowany plik projektu (QGZ); .qgs – plik projektu QGS (XML)
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **46** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bproject[\s\-]*file(?:s|es|ed|d|ing)?\b|\bqgz(?:s|es|ed|d|ing)?\b|\bqgs(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # transformation types (georeferencer): Linear, Helmert, Polynomial 1/2/3, Thin Plate Spline, Projective → liniowa; Helmerta; wielomianowa 1./2./3. stopnia; funkcja sklejana cienkiej płyty (TPS); rzutowa
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **28** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem (ustawionym ręcznie): `\b(Helmert|Thin Plate Spline|Polynomial [123]|Projective)\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

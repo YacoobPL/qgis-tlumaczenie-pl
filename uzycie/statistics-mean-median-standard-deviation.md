@@ -1,6 +1,6 @@
 # statistics / mean / median / standard deviation → statystyki; średnia; mediana; odchylenie standardowe
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **277** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bstatistics(?:s|es|ed|d|ing)?\b|\bmean(?:s|es|ed|d|ing)?\b|\bmedian(?:s|es|ed|d|ing)?\b|\bstandard[\s\-]*deviation(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # draw effects / paint effects → Efekty rysowania
 
-Status: **do decyzji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **1** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bdraw[\s\-]*effects(?:s|es|ed|d|ing)?\b|\bpaint[\s\-]*effects(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

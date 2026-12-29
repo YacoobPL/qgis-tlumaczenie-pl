@@ -1,6 +1,6 @@
 # low / medium / high vegetation (point classes 3–5) → niska roślinność; średnia roślinność; wysoka roślinność
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **28** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blow(?:s|es|ed|d|ing)?\b|\bmedium(?:s|es|ed|d|ing)?\b|\bhigh[\s\-]*vegetation(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

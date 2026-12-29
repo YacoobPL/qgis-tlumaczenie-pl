@@ -25,7 +25,7 @@ Materiały robocze grupy zajmującej się spójnością i jakością polskiego t
 - Tłumaczenia mają mieć oparcie w polskiej literaturze fachowej: aktach prawnych, materiałach GUGiK, normach PN-EN ISO 19xxx, podręcznikach i artykułach naukowych; dla terminów ogólnoinformatycznych w terminologii Microsoft i polskich lokalizacjach wolnego oprogramowania.
 - Nie korzystamy z materiałów Esri/ArcGIS ani innych dostawców komercyjnego oprogramowania GIS jako źródła terminologii.
 - Obecna praktyka w Transifex nie jest autorytetem. Służy do policzenia, ile tekstów trzeba poprawić.
-- Niepewność jest zapisana jawnie: każde hasło ma pewność (wysoka / średnia / niska) i status („ustalone” albo „do decyzji”), a cytaty ze źródeł są sprawdzane w dokumentach (`[otwarto i sprawdzono cytat …]`, `[NIEZWERYFIKOWANE: …]`).
+- Niepewność jest zapisana jawnie: każde hasło ma pewność (wysoka / średnia / niska) i status („przyjęte przez grupę”, „do potwierdzenia” albo „do dyskusji”; dwa ostatnie to ocena autora opracowania, nie decyzja grupy), a cytaty ze źródeł są sprawdzane w dokumentach (`[otwarto i sprawdzono cytat …]`, `[NIEZWERYFIKOWANE: …]`).
 - Część haseł to terminy własne QGIS, których literatura nie zna. Dla nich potrzebna jest konwencja grupy, nie cytat.
 
 ## Jak zgłosić uwagę

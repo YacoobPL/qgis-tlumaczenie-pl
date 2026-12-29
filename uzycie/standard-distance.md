@@ -1,6 +1,6 @@
 # standard distance → odległość standardowa
 
-Status: **do decyzji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **0** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem (ustawionym ręcznie): `\bstandard distance\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

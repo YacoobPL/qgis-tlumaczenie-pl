@@ -1,6 +1,6 @@
 # geoid / geoidal separation (undulation) → geoida; undulacja geoidy (odstęp geoidy od elipsoidy)
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 1 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 1 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bgeoid(?:s|es|ed|d|ing)?\b|\bgeoidal[\s\-]*separation(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

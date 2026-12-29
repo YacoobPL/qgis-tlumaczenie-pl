@@ -1,6 +1,6 @@
 # recent projects / open recent → ostatnie projekty; menu: Otwórz ostatnie
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 5 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **2** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\brecent[\s\-]*projects(?:s|es|ed|d|ing)?\b|\bopen[\s\-]*recent(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

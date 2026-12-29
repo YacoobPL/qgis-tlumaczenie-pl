@@ -1,6 +1,6 @@
 # clip to min/max → przytnij do min./maks.
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 9 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 9 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **98** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bclip[\s\-]*to[\s\-]*min(?:s|es|ed|d|ing)?\b|\bmax(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

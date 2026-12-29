@@ -1,6 +1,6 @@
 # mode (statystyka) → dominanta
 
-Status: **do decyzji**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 7 tekstów do poprawy).
+Status: **do dyskusji**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 7 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **200** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bmode(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

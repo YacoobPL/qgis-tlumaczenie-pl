@@ -1,6 +1,6 @@
 # layer definition file (.qlr) → plik definicji warstwy (.qlr)
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **3** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\blayer[\s\-]*definition[\s\-]*file(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

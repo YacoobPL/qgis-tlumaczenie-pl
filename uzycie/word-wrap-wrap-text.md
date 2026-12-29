@@ -1,6 +1,6 @@
 # word wrap / wrap text → zawijanie tekstu (wierszy); wrap on character = zawijaj przy znaku
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **8** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bword[\s\-]*wrap(?:s|es|ed|d|ing)?\b|\bwrap[\s\-]*text(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # shortest path (point to point / point to layer / layer to point) → najkrótsza ścieżka (z punktu do punktu) / (z punktu do warstwy) / (z warstwy do punktu)
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **12** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bshortest[\s\-]*path(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

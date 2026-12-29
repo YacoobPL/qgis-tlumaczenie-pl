@@ -1,6 +1,6 @@
 # line pattern fill → wypełnienie deseniem liniowym
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **1** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bline[\s\-]*pattern[\s\-]*fill(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

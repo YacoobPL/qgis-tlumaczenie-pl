@@ -1,6 +1,6 @@
 # delimited text / comma separated values (CSV) → tekst rozdzielany (separatorami); warstwa tekstu rozdzielanego; CSV (wartości rozdzielane przecinkami)
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **26** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `(?-i:\bCSV\b)|\bdelimited[\s\-]*text(?:s|es|ed|d|ing)?\b|\bcomma[\s\-]*separated[\s\-]*values(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -45,9 +45,10 @@ STRONA = 'https://yacoobpl.github.io/qgis-tlumaczenie-pl/#/haslo/'    # strona g
 pu = os.path.join(DANE, 'uzycia_indeks.json')            # tworzy go narzedzia/uzycia.py
 UZYCIA = json.load(open(pu, encoding='utf-8')) if os.path.exists(pu) else {}
 KOL_UZYC = 'Hasło na stronie (użycia w QGIS)'
+STATUSY = ('przyjęte przez grupę', 'do potwierdzenia', 'do dyskusji')
 assert len({h['en'] for h in hasla}) == len(hasla), 'zduplikowane hasła EN'
 for h in hasla:
-    assert h['pewnosc'] in FILL and h['status'] in ('ustalone', 'do decyzji'), h['en']
+    assert h['pewnosc'] in FILL and h['status'] in STATUSY, h['en']
 
 
 def wiersz_hasla(h):
@@ -73,7 +74,7 @@ def arkusz_hasel(wb, nazwa, lista, walidacja=False):
     last = len(lista) + 1
     ws.auto_filter.ref = f'A1:{get_column_letter(len(KL) + (1 if UZYCIA else 0))}{last}'
     if walidacja:
-        dv = DataValidation(type='list', formula1='"ustalone,do decyzji"', allow_blank=True)
+        dv = DataValidation(type='list', formula1='"' + ','.join(STATUSY) + '"', allow_blank=True)
         ws.add_data_validation(dv)
         dv.add(f'{get_column_letter(KL.index("status") + 1)}2:{get_column_letter(KL.index("status") + 1)}{last}')
 
@@ -84,7 +85,7 @@ wb.remove(wb.active)
 stat = collections.Counter(h['status'] for h in hasla)
 bez = sum(1 for h in hasla if not any(re.search(r'https?://', z) for z in h['zrodla']))
 zmian = sum(1 for h in hasla if h['zmiana_w_qgis'].strip().lower() != 'bez zmian')
-LICZBY = (f'Haseł: {len(hasla)} (w tym nowych: {sum(h["nowe"] for h in hasla)}); ustalone: {stat["ustalone"]}; do decyzji: {stat["do decyzji"]}; '
+LICZBY = (f'Haseł: {len(hasla)} (w tym nowych: {sum(h["nowe"] for h in hasla)}); ' + '; '.join(f'{s}: {stat[s]}' for s in STATUSY) + '; '
           f'z rozbieżnością względem QGIS: {sum(h["rozbieznosc"] for h in hasla)}; ze zmianą w tłumaczeniu QGIS: {zmian}; '
           f'bez źródła zewnętrznego (terminy własne QGIS, terminy interfejsu opisane tylko praktyką, nazwy własne, nie znaleziono): {bez}.')
 wl = wb.create_sheet('Legenda')
@@ -98,7 +99,7 @@ for i, x in enumerate(wczytaj('legenda'), start=1):
     b.font = Font(name='Calibri', bold=True) if x['styl'] == 'naglowek' else Font(name='Calibri', size=11)
 # --- arkusze haseł
 arkusz_hasel(wb, 'Glosariusz', hasla, walidacja=True)
-arkusz_hasel(wb, 'Do decyzji', [h for h in hasla if h['status'] == 'do decyzji'])
+arkusz_hasel(wb, 'Do dyskusji', [h for h in hasla if h['status'] == 'do dyskusji'])
 arkusz_hasel(wb, 'Rozbieżności', sorted([h for h in hasla if h['rozbieznosc']], key=lambda h: -(h['teksty_do_poprawy'] or 0)))
 arkusz_hasel(wb, 'Nowe hasła', [h for h in hasla if h['nowe']])
 # --- arkusze raportów

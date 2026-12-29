@@ -1,6 +1,6 @@
 # fix / position fix / fix quality → wyznaczenie pozycji (wyznaczona pozycja); jakość rozwiązania
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 9 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 9 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **160** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bfix(?:s|es|ed|d|ing)?\b|\bposition[\s\-]*fix(?:s|es|ed|d|ing)?\b|\bfix[\s\-]*quality(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

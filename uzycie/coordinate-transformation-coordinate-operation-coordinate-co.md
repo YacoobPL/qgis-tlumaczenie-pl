@@ -1,6 +1,6 @@
 # coordinate transformation / coordinate operation / coordinate conversion → transformacja współrzędnych / operacja na współrzędnych / konwersja (przeliczenie) współrzędnych
 
-Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **14** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bcoordinate[\s\-]*transformation(?:s|es|ed|d|ing)?\b|\bcoordinate[\s\-]*operation(?:s|es|ed|d|ing)?\b|\bcoordinate[\s\-]*conversion(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

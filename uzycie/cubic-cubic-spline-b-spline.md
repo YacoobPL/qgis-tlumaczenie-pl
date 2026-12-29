@@ -1,6 +1,6 @@
 # cubic / cubic spline (B-spline) → sześcienna (jądro 4×4); sześcienna funkcja B-sklejana (jądro 4×4)
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 11 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 11 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **32** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bcubic(?:s|es|ed|d|ing)?\b|\bcubic[\s\-]*spline(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

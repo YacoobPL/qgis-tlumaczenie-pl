@@ -1,6 +1,6 @@
 # vertical CRS / vertical datum → pionowy układ współrzędnych (vertical CRS); układ wysokościowy (vertical datum)
 
-Status: **ustalone**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **25** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bvertical[\s\-]*CRS(?:s|es|ed|d|ing)?\b|\bvertical[\s\-]*datum(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

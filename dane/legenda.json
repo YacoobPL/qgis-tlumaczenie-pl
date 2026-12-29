@@ -61,7 +61,7 @@
  },
  {
   "a": "Status",
-  "b": "ustalone = zgodność źródeł i praktyki; do decyzji = brak pewności, wieloznaczność, brak źródła po usunięciu Esri",
+  "b": "przyjęte przez grupę = jest decyzja grupy (wpisana w kolumnie „Decyzja grupy”); do potwierdzenia = propozycja bez znanego sporu, czeka na zatwierdzenie przez grupę; do dyskusji = są równorzędne warianty, brakuje źródła albo pewność jest niska. Statusy „do potwierdzenia” i „do dyskusji” to ocena autora opracowania, nie decyzja grupy. Do 29.12.2026 nazywały się „ustalone” i „do decyzji”.",
   "styl": ""
  },
  {
@@ -91,12 +91,12 @@
  },
  {
   "a": "Jak pracować",
-  "b": "Dyskutujcie arkusz „Do decyzji”, wpisujcie decyzję w kolumnie „Decyzja grupy”, po zatwierdzeniu zmieńcie status na „ustalone”. Arkusz „Rozbieżności” to lista tekstów do poprawy w Transifex.",
+  "b": "Dyskutujcie arkusz „Do dyskusji”, wpisujcie decyzję w kolumnie „Decyzja grupy”, po zatwierdzeniu zmieńcie status na „przyjęte przez grupę”. Hasła „do potwierdzenia” można zatwierdzać hurtem. Arkusz „Rozbieżności” to lista tekstów do poprawy w Transifex.",
   "styl": ""
  },
  {
   "a": "Arkusz „Uzupełnienie źródeł”",
-  "b": "Wynik poszukiwania źródeł (28.12.2026) dla 203 haseł bez źródła. Werdykt: potwierdza propozycję / potwierdza częściowo / literatura wskazuje inną formę (propozycji NIE zmieniano – decyzja grupy) / termin własny QGIS / nie wymaga źródła / nie znaleziono. Status zmieniano tylko według reguły z legendy: „do decyzji” → „ustalone”, gdy sprawdzone źródło potwierdza propozycję i nie ma rozbieżności z QGIS; „ustalone” → „do decyzji”, gdy literatura wskazuje inną formę.",
+  "b": "Wynik poszukiwania źródeł (28.12.2026) dla 203 haseł bez źródła. Werdykt: potwierdza propozycję / potwierdza częściowo / literatura wskazuje inną formę (propozycji NIE zmieniano – decyzja grupy) / termin własny QGIS / nie wymaga źródła / nie znaleziono. Status zmieniano tylko według reguły z legendy: „do decyzji” → „ustalone”, gdy sprawdzone źródło potwierdza propozycję i nie ma rozbieżności z QGIS; „ustalone” → „do decyzji”, gdy literatura wskazuje inną formę. Arkusz używa nazw statusów sprzed 29.12.2026 („ustalone” = dziś „do potwierdzenia”, „do decyzji” = dziś „do dyskusji”).",
   "styl": ""
  }
 ]

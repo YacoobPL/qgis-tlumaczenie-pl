@@ -1,6 +1,6 @@
 # one-way / forward direction / backward direction / both directions → jednokierunkowy; kierunek zgodny (z kierunkiem digitalizacji); kierunek przeciwny; oba kierunki (dwukierunkowy)
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 6 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 6 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **10** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bone[\s\-]*way(?:s|es|ed|d|ing)?\b|\bforward[\s\-]*direction(?:s|es|ed|d|ing)?\b|\bbackward[\s\-]*direction(?:s|es|ed|d|ing)?\b|\bboth[\s\-]*directions(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

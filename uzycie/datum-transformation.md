@@ -1,6 +1,6 @@
 # datum transformation → transformacja współrzędnych (w oknach wyboru transformacji); transformacja między układami odniesienia (w opisach)
 
-Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **7** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bdatum[\s\-]*transformation(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

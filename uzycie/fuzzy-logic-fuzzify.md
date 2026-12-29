@@ -1,6 +1,6 @@
 # fuzzy logic / fuzzify → logika rozmyta; Rozmyj raster (fuzyfikacja)
 
-Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **14** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bfuzzy[\s\-]*logic(?:s|es|ed|d|ing)?\b|\bfuzzify(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

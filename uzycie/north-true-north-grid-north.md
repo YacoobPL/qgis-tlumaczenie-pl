@@ -1,6 +1,6 @@
 # north: true north / grid north → północ geograficzna / północ topograficzna (siatki)
 
-Status: **do decyzji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **72** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bnorth(?:s|es|ed|d|ing)?\b|\btrue[\s\-]*north(?:s|es|ed|d|ing)?\b|\bgrid[\s\-]*north(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

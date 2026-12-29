@@ -1,6 +1,6 @@
 # symbol layer → Warstwa symbolu
 
-Status: **do decyzji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **22** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bsymbol[\s\-]*layer(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

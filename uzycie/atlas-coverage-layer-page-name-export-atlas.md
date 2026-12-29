@@ -1,6 +1,6 @@
 # atlas: coverage layer / page name / export atlas → warstwa zasięgu atlasu; nazwa strony; Eksportuj atlas jako…
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **123** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\batlas(?:s|es|ed|d|ing)?\b|\bcoverage[\s\-]*layer(?:s|es|ed|d|ing)?\b|\bpage[\s\-]*name(?:s|es|ed|d|ing)?\b|\bexport[\s\-]*atlas(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

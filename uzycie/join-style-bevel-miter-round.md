@@ -1,6 +1,6 @@
 # join style (bevel / miter / round) → styl połączenia: ścięty / zaostrzony / zaokrąglony
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 7 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 7 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **28** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bjoin[\s\-]*style(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # IDW (inverse distance weighting) → interpolacja IDW (metoda odwrotnych odległości)
 
-Status: **do decyzji**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **11** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\binverse[\s\-]*distance[\s\-]*weighting(?:s|es|ed|d|ing)?\b|(?-i:\bIDW\b)`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

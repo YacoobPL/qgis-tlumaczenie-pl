@@ -1,6 +1,6 @@
 # cell-by-cell evaluation (local operations) → obliczenia komórka po komórce
 
-Status: **do decyzji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+Status: **do dyskusji**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **41** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem (ustawionym ręcznie): `cell[- ]by[- ]cell|pixel[- ]by[- ]pixel|\bper[- ](cell|pixel)\b|\beach (cell|pixel)\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

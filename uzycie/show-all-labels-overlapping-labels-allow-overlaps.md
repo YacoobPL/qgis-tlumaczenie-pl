@@ -1,6 +1,6 @@
 # show all labels / overlapping labels / allow overlaps → pokaż wszystkie etykiety (również kolidujące); nakładające się etykiety; zezwalaj na nakładanie się
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 3 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bshow[\s\-]*all[\s\-]*labels(?:s|es|ed|d|ing)?\b|\boverlapping[\s\-]*labels(?:s|es|ed|d|ing)?\b|\ballow[\s\-]*overlaps(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

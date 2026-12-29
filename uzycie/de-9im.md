@@ -1,6 +1,6 @@
 # DE-9IM → model DE-9IM (macierz dziewięciu przecięć)
 
-Status: **ustalone**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do potwierdzenia**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **4** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bDE[\s\-]*9IM(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

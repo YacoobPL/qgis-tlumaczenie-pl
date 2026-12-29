@@ -1,6 +1,6 @@
 # vector grid: rectangle / hexagon / diamond grid → siatka (prostokątna / sześciokątna / rombowa)
 
-Status: **ustalone**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **53** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bvector[\s\-]*grid(?:s|es|ed|d|ing)?\b|\brectangle(?:s|es|ed|d|ing)?\b|\bhexagon(?:s|es|ed|d|ing)?\b|\bdiamond[\s\-]*grid(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

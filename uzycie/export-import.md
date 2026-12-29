@@ -1,6 +1,6 @@
 # export / import → Eksportuj / Importuj (polecenia); eksport / import (rzeczowniki)
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **719** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bexport(?:s|es|ed|d|ing)?\b|\bimport(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

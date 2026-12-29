@@ -1,6 +1,6 @@
 # WMS / WMTS / WFS / WCS → WMS, WMTS, WFS, WCS (skróty bez tłumaczenia); w opisach: usługa przeglądania (WMS/WMTS), usługa pobierania (WFS/WCS)
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 2 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **120** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `(?-i:\bWMS\b)|(?-i:\bWMTS\b)|(?-i:\bWFS\b)|(?-i:\bWCS\b)`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

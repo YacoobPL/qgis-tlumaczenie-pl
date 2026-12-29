@@ -1,6 +1,6 @@
 # temporary scratch layer / memory layer → warstwa tymczasowa
 
-Status: **ustalone**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
+Status: **do dyskusji**, pewność: niska. Bez rozbieżności z obecnym tłumaczeniem.
 
 Tekstów QGIS zawierających termin: **16** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\btemporary[\s\-]*scratch[\s\-]*layer(?:s|es|ed|d|ing)?\b|\bmemory[\s\-]*layer(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

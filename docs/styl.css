@@ -1,5 +1,5 @@
 /* Glosariusz QGIS – arkusz stylów.
-   Barwy wzięte z konwencji polskich map topograficznych: zieleń lasu (ustalone), brąz poziomic (do decyzji),
+   Barwy wzięte z konwencji polskich map topograficznych: zieleń lasu (przyjęte i do potwierdzenia), brąz poziomic (do dyskusji),
    fiolet aktualizacji (do zmiany w QGIS), błękit wód (odsyłacze). Filtry mają postać objaśnień mapy.
    Polskie terminy i nagłówki składane są Antykwą Półtawskiego, angielskie terminy krojem Lato: ozdobne „y” antykwy
    w angielskich słowach myli się z „ų”. */
@@ -67,8 +67,9 @@ main:focus { outline: none; }
 
 /* ---------- znaki umowne ---------- */
 .znak { display: inline-block; width: 0.9rem; height: 0.9rem; flex: none; }
-.znak-ustalone { background: var(--las); }
-.znak-dodecyzji { border: 1.5px solid var(--poziomica); background: repeating-linear-gradient(135deg, var(--poziomica) 0 1.5px, transparent 1.5px 4.5px); }
+.znak-przyjete { background: var(--las); }
+.znak-dopotwierdzenia { border: 2.5px solid var(--las); }
+.znak-dodyskusji { border: 1.5px solid var(--poziomica); background: repeating-linear-gradient(135deg, var(--poziomica) 0 1.5px, transparent 1.5px 4.5px); }
 .znak-rozbieznosc { border: 2.5px solid var(--aktualizacja); border-radius: 50%; }
 .znak-pewnosc { width: 1.6rem; height: 0; align-self: center; border-top: 3px solid var(--tusz); }
 .znak-pewnosc.srednia { border-top-width: 1.5px; }
@@ -86,7 +87,7 @@ main:focus { outline: none; }
 .filtr:hover { background: var(--linia-2); }
 .filtr[aria-pressed="true"] { background: var(--tusz); color: var(--biel); }
 .filtr[aria-pressed="true"] .znak-pewnosc { border-top-color: var(--biel); }
-.filtr[aria-pressed="true"] .znak-ustalone, .filtr[aria-pressed="true"] .znak-dodecyzji, .filtr[aria-pressed="true"] .znak-rozbieznosc { box-shadow: 0 0 0 2px var(--biel); background-color: var(--biel); }
+.filtr[aria-pressed="true"] .znak-przyjete, .filtr[aria-pressed="true"] .znak-dopotwierdzenia, .filtr[aria-pressed="true"] .znak-dodyskusji, .filtr[aria-pressed="true"] .znak-rozbieznosc { box-shadow: 0 0 0 2px var(--biel); background-color: var(--biel); }
 .filtr-nazwa { flex: 1; }
 .filtr-liczba { font-variant-numeric: tabular-nums; font-size: 0.85rem; opacity: 0.75; }
 .wyczysc { margin-top: 1rem; background: none; border: 1px solid var(--tusz); border-radius: 2px; padding: 0.35rem 0.75rem; cursor: pointer; font-size: 0.9rem; }
@@ -110,8 +111,10 @@ main:focus { outline: none; }
 .haslo-bok { text-align: right; font-size: 0.85rem; color: var(--tusz-2); white-space: nowrap; display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem; }
 .plakietka { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; line-height: 1.2; padding: 0.15rem 0.5rem; border-radius: 2px; white-space: nowrap; }
 .plakietka-rozbieznosc { color: var(--aktualizacja); background: var(--aktualizacja-tlo); font-weight: 700; }
-.plakietka-ustalone { color: var(--las); background: var(--las-tlo); font-weight: 700; }
-.plakietka-dodecyzji { color: var(--poziomica); background: var(--poziomica-tlo); font-weight: 700; }
+.plakietka-przyjete { color: var(--biel); background: var(--las); font-weight: 700; }
+.plakietka-przyjete .znak { background: var(--biel); }
+.plakietka-dopotwierdzenia { color: var(--las); background: var(--las-tlo); font-weight: 700; }
+.plakietka-dodyskusji { color: var(--poziomica); background: var(--poziomica-tlo); font-weight: 700; }
 .plakietka-zwykla { color: var(--tusz-2); background: var(--linia-2); }
 .pusto { padding: 2rem 0; }
 .pusto p + p { margin-top: 0.5rem; }
@@ -136,6 +139,8 @@ main:focus { outline: none; }
 .zrodla li + li { margin-top: 0.6rem; }
 .zrodla li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.5rem; border-top: 1.5px solid var(--tusz); }
 .dopisek { color: var(--tusz-2); font-size: 0.95rem; }
+.podstawa { color: var(--tusz-2); font-size: 0.95rem; margin-bottom: 0.6rem; }
+.podstawa-slaba { color: var(--poziomica); font-weight: 700; }
 
 .bok { border: 1px solid var(--tusz); background: var(--biel); padding: 1rem 1.1rem 1.2rem; }
 .bok h2 { font: 700 1.1rem/1.25 var(--antykwa); margin-bottom: 0.4rem; }

@@ -1,6 +1,6 @@
 # message log / log messages → dziennik komunikatów (panel: Dziennik komunikatów)
 
-Status: **ustalone**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: średnia. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **17** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bmessage[\s\-]*log(?:s|es|ed|d|ing)?\b|\blog[\s\-]*messages(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

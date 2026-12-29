@@ -58,7 +58,16 @@
     return f;
   }
 
-  function znakStatusu(st) { return el('span', { class: 'znak ' + (st === 'ustalone' ? 'znak-ustalone' : 'znak-dodecyzji'), 'aria-hidden': 'true' }); }
+  var STATUSY = ['przyjęte przez grupę', 'do potwierdzenia', 'do dyskusji'];
+  var KLASA_STATUSU = { 'przyjęte przez grupę': 'przyjete', 'do potwierdzenia': 'dopotwierdzenia', 'do dyskusji': 'dodyskusji' };
+  var PODSTAWA = {
+    cytat: ['Co najmniej jeden cytat sprawdzono w dokumencie źródłowym.', false],
+    niesprawdzone: ['Cytaty z tych źródeł nie przeszły jeszcze ponownej kontroli w dokumentach.', false],
+    niezweryfikowane: ['Źródła nie udało się otworzyć i sprawdzić. Propozycja wymaga potwierdzenia w innym źródle.', true],
+    transifex: ['Jedyną podstawą jest obecna praktyka w Transifex. To opis stanu, a nie źródło.', true],
+    brak: ['Hasło nie ma źródła.', true]
+  };
+  function znakStatusu(st) { return el('span', { class: 'znak znak-' + (KLASA_STATUSU[st] || 'dodyskusji'), 'aria-hidden': 'true' }); }
 
   function pokaz(wezel, tytul) {
     widok.replaceChildren(wezel);
@@ -153,9 +162,11 @@
     function ustaw(pole2, wartosc) { return function () { filtry[pole2] = filtry[pole2] === wartosc ? (pole2 === 'roz' ? false : '') : wartosc; zbudujObjasnienia(); odswiez(); }; }
 
     function zbudujObjasnienia() {
-      var status = el('ul', null,
-        przelacznik('ustalone', ile(function (h) { return h.st === 'ustalone'; }), filtry.st === 'ustalone', el('span', { class: 'znak znak-ustalone', 'aria-hidden': 'true' }), ustaw('st', 'ustalone')),
-        przelacznik('do decyzji', ile(function (h) { return h.st === 'do decyzji'; }), filtry.st === 'do decyzji', el('span', { class: 'znak znak-dodecyzji', 'aria-hidden': 'true' }), ustaw('st', 'do decyzji')),
+      var status = el('ul');
+      STATUSY.forEach(function (s) {
+        status.appendChild(przelacznik(s, ile(function (h) { return h.st === s; }), filtry.st === s, znakStatusu(s), ustaw('st', s)));
+      });
+      status.appendChild(
         przelacznik('do zmiany w QGIS', ile(function (h) { return h.roz; }), filtry.roz, el('span', { class: 'znak znak-rozbieznosc', 'aria-hidden': 'true' }), ustaw('roz', true)));
       var pewnosc = el('ul', null, ['wysoka', 'średnia', 'niska'].map(function (p) {
         return przelacznik(p, ile(function (h) { return h.pew === p; }), filtry.pew === p, el('span', { class: 'znak znak-pewnosc ' + norm(p), 'aria-hidden': 'true' }), ustaw('pew', p));
@@ -216,14 +227,16 @@
     }
     var adres = location.origin + location.pathname + '#/haslo/' + h.s;
     var znaki = el('div', { class: 'haslo-znaki' },
-      el('span', { class: 'plakietka ' + (h.st === 'ustalone' ? 'plakietka-ustalone' : 'plakietka-dodecyzji') }, znakStatusu(h.st), h.st),
+      el('span', { class: 'plakietka plakietka-' + (KLASA_STATUSU[h.st] || 'dodyskusji') }, znakStatusu(h.st), h.st),
       el('span', { class: 'plakietka plakietka-zwykla' }, el('span', { class: 'znak znak-pewnosc ' + norm(h.pew), 'aria-hidden': 'true' }), 'pewność ' + h.pew),
       h.roz ? el('span', { class: 'plakietka plakietka-rozbieznosc' }, el('span', { class: 'znak znak-rozbieznosc', 'aria-hidden': 'true' }), h.doPoprawy ? 'do zmiany w QGIS: ok. ' + odmiana(h.doPoprawy, 'tekst', 'teksty', 'tekstów') : 'do zmiany w QGIS') : null);
 
     var zrodla = null;
     if (h.zrodla && h.zrodla.length) {
-      zrodla = el('ul', { class: 'zrodla' });
-      h.zrodla.forEach(function (z) { zrodla.appendChild(el('li', null, zLinkami(z))); });
+      var lista = el('ul', { class: 'zrodla' });
+      h.zrodla.forEach(function (z) { lista.appendChild(el('li', null, zLinkami(z))); });
+      var p = PODSTAWA[h.podstawa];
+      zrodla = el('div', null, p ? el('p', { class: 'podstawa' + (p[1] ? ' podstawa-slaba' : ''), text: p[0] }) : null, lista);
     }
     var dzis = el('div', null, akapity(h.dzis));
     if (h.zmiana) dzis.appendChild(el('p', { class: 'dopisek' }, 'Zmiana od listopada 2026: ' + h.zmiana));
@@ -231,7 +244,7 @@
     var kopiujLink = el('button', { type: 'button', class: 'przycisk przycisk-drugi', text: 'Kopiuj link do hasła', onclick: function () { kopiuj(adres, kopiujLink, 'Skopiowano link'); } });
     var bok = el('aside', { class: 'bok', 'aria-label': 'Decyzja grupy i zgłaszanie uwag' },
       el('h2', { text: 'Decyzja grupy' }),
-      h.decyzja ? akapity(h.decyzja) : el('p', { text: 'Grupa nie podjęła jeszcze decyzji. Powyżej jest propozycja.' }),
+      h.decyzja ? akapity(h.decyzja) : el('p', { text: 'Grupa nie podjęła jeszcze decyzji. Status „' + h.st + '” to ocena autora opracowania.' }),
       h.uwagiGrupy ? akapity(h.uwagiGrupy) : null,
       el('hr'),
       el('h2', { text: 'Masz uwagę albo źródło?' }),

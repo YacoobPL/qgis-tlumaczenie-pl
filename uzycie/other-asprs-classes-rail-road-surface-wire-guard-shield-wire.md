@@ -1,6 +1,6 @@
 # other ASPRS classes: rail, road surface, wire – guard (shield), wire – conductor (phase), transmission tower, wire-structure connector (insulator), bridge deck, overlap, model key-point, reserved → tory kolejowe; nawierzchnia drogi; przewód odgromowy; przewód fazowy; słup linii przesyłowej; łącznik przewodu z konstrukcją (izolator); pomost mostu; wielokrotne pokrycie; punkt kluczowy modelu; zarezerwowane
 
-Status: **do decyzji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
+Status: **do dyskusji**, pewność: niska. Rozbieżność z obecnym tłumaczeniem: tak (szac. 4 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem (ustawionym ręcznie): `\b(Road Surface|Transmission Tower|Bridge Deck|Model Key[- ]?point|Wire[ -–]+(Guard|Conductor|Structure)|Overlap Points?)\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 

@@ -1,6 +1,6 @@
 # select / selection / selected → zaznacz / zaznaczenie / zaznaczone (dla obiektów i elementów); wybierz / wybór / wybrany (dla opcji, plików, wartości)
 
-Status: **ustalone**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 45 tekstów do poprawy).
+Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłumaczeniem: tak (szac. 45 tekstów do poprawy).
 
 Tekstów QGIS zawierających termin: **1140** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bselect(?:s|es|ed|d|ing)?\b|\bselection(?:s|es|ed|d|ing)?\b|\bselected(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 
