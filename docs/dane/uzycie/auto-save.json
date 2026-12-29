@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bauto[\\s\\-]*save(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Auto-save script before running","pl":"Automatycznie zapisuj skrypt przed uruchomieniem","m":"panel SettingsDialogPythonConsole → grupa „Uruchom i debuguj”","r":"ścieżka","plik":"python/console/console_settings.ui","w":null,"n":1}]}

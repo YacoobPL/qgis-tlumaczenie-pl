@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glosariusz QGIS – słownik terminów interfejsu EN → PL</title>
+<meta name="description" content="Roboczy glosariusz polskiego tłumaczenia interfejsu QGIS: propozycje terminów, źródła, obecne tłumaczenie i miejsca użycia w programie.">
+<meta name="color-scheme" content="light">
+<link rel="preload" href="fonty/antpolt-bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<a class="przeskocz" href="#widok">Przejdź do treści</a>
+
+<header class="winieta">
+  <div class="szpalta winieta-uklad">
+    <a class="marka" href="#/">
+      <span class="marka-tytul">Glosariusz QGIS</span>
+      <span class="marka-opis">angielsko-polski słownik terminów interfejsu</span>
+    </a>
+    <nav aria-label="Główna">
+      <a href="#/" data-nav="hasla">Hasła</a>
+      <a href="#/decyzje" data-nav="decyzje">Decyzje</a>
+      <a href="#/o-projekcie" data-nav="o-projekcie">O projekcie</a>
+    </nav>
+  </div>
+</header>
+
+<main id="widok" class="szpalta" tabindex="-1">
+  <p class="ladowanie">Wczytywanie glosariusza…</p>
+  <noscript><p class="blad">Ta strona potrzebuje JavaScriptu. Bez niego glosariusz można pobrać jako arkusz z <a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl">repozytorium projektu</a>.</p></noscript>
+</main>
+
+<footer class="stopka">
+  <div class="szpalta">
+    <p>Wersja robocza grupy roboczej tłumaczenia QGIS. Propozycje nie są jeszcze decyzjami grupy.</p>
+    <p><a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl">Repozytorium z danymi i skryptami</a></p>
+  </div>
+</footer>
+
+<template id="szablon-o-projekcie">
+  <article class="proza">
+    <h1>O projekcie</h1>
+    <p class="wstep">Polskie tłumaczenie interfejsu QGIS powstawało latami, rękami wielu osób, bez wspólnego słownika. Ten sam termin angielski bywa tłumaczony na kilka sposobów, a różne terminy na ten sam. Glosariusz ma to uporządkować.</p>
+
+    <h2>Jak czytać hasło</h2>
+    <p>Każde hasło podaje <strong>propozycję</strong> polskiego terminu, jej źródła oraz to, jak termin jest przetłumaczony w QGIS dziś. Pod spodem jest lista tekstów programu, w których termin występuje, z miejscem w interfejsie i linkiem do pliku źródłowego.</p>
+    <ul class="objasnienia-lista">
+      <li><span class="znak znak-ustalone" aria-hidden="true"></span><span><strong>Ustalone</strong> – propozycja ma oparcie w źródłach albo jest bezsporna.</span></li>
+      <li><span class="znak znak-dodecyzji" aria-hidden="true"></span><span><strong>Do decyzji</strong> – są równorzędne warianty albo brakuje źródła; rozstrzyga grupa.</span></li>
+      <li><span class="znak znak-rozbieznosc" aria-hidden="true"></span><span><strong>Do zmiany w QGIS</strong> – obecne tłumaczenie różni się od propozycji.</span></li>
+    </ul>
+    <p>Pewność (wysoka, średnia, niska) mówi, jak mocne są źródła propozycji.</p>
+
+    <h2>Zasady</h2>
+    <ul>
+      <li>Tłumaczenie ma mieć oparcie w polskiej literaturze fachowej: aktach prawnych, materiałach GUGiK, normach PN-EN ISO 19xxx, podręcznikach i artykułach naukowych.</li>
+      <li>Dokumentacja komercyjnych producentów oprogramowania GIS nie jest źródłem terminologii.</li>
+      <li>Obecne tłumaczenie w Transifex nie jest argumentem. Pokazuje, ile tekstów trzeba poprawić, a nie jak powinno być.</li>
+      <li>Terminy własne QGIS, których literatura nie zna, wymagają umowy grupy, a nie cytatu.</li>
+      <li>Niepewność jest zapisana jawnie przy każdym haśle.</li>
+    </ul>
+
+    <h2>Jak zgłosić uwagę</h2>
+    <p>Na stronie hasła jest przycisk „Zgłoś uwagę do hasła”. Otwiera formularz zgłoszenia w serwisie GitHub z wpisaną nazwą hasła; potrzebne jest konto GitHub. Sprawy ogólne można zgłaszać w <a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl/issues">zgłoszeniach repozytorium</a>.</p>
+
+    <h2>Ograniczenia listy użyć</h2>
+    <ul>
+      <li>Teksty są wyszukiwane wzorcem, który łapie słowo, a nie znaczenie. Przy wyrazach ogólnych lista zawiera też inne użycia.</li>
+      <li>Pełną ścieżkę (menu, okno, karta, grupa) da się podać tylko dla tekstów zapisanych w plikach okien. Dla tekstów ustawianych w kodzie znana jest kategoria albo nazwa klasy.</li>
+      <li>Numery wierszy w linkach do kodu pochodzą z eksportu tłumaczenia i mogą się różnić od bieżącej wersji QGIS.</li>
+    </ul>
+
+    <h2>Pliki do pobrania</h2>
+    <ul>
+      <li><a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl/raw/main/glosariusz_QGIS_PL.xlsx">Glosariusz jako arkusz (xlsx)</a> – te same dane do filtrowania i druku.</li>
+      <li><a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl/raw/main/glosariusz_QGIS_PL_transifex.csv">Glosariusz w formacie Transifex (csv)</a>.</li>
+      <li><a href="https://github.com/YacoobPL/qgis-tlumaczenie-pl/tree/main/lista_robot">Lista robót</a> – teksty niezgodne z regułami zaproponowanymi na start.</li>
+    </ul>
+
+    <h2>Pochodzenie danych</h2>
+    <p>Teksty i tłumaczenia pochodzą z eksportu polskiego tłumaczenia QGIS z Transifex (<span data-pole="eksport"></span>); należą do projektu QGIS. Część opracowania (wyszukiwanie i wstępna ocena źródeł, skrypty) powstała z pomocą asystenta AI; cytaty sprawdzono w dokumentach źródłowych, ale całość wymaga przeglądu przez grupę.</p>
+    <p>Kroje pisma: Antykwa Półtawskiego (GUST e-foundry) i Lato (Łukasz Dziedzic); licencje w katalogu <a href="fonty/LICENCJE.txt">fonty</a>.</p>
+  </article>
+</template>
+
+<script src="app.js" defer></script>
+</body>
+</html>

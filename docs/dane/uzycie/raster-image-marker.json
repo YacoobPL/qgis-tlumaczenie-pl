@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\braster[\\s\\-]*image[\\s\\-]*marker(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Raster Image Marker","pl":"znacznik z rastra","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/symbology/qgssymbollayerregistry.cpp","w":"56","n":1}]}

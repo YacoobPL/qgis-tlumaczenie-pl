@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bcount[\\s\\-]*points[\\s\\-]*in[\\s\\-]*polygon(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Count points in polygon","pl":"Policz punkty w poligonie","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmpointsinpolygon.cpp","w":"55","n":1}]}

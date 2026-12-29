@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bnearest[\\s\\-]*neighbour[\\s\\-]*analysis(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Nearest neighbour analysis","pl":"Analiza najbliższego sąsiada","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmnearestneighbouranalysis.cpp","w":"38","n":1}]}

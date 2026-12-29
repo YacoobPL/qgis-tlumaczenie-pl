@@ -12,6 +12,8 @@ TS = sys.argv[1]
 SRC = sys.argv[2] if len(sys.argv) > 2 else None
 OUT = os.path.join(ROOT, 'uzycie')
 LIMIT = 150                      # najwyżej tyle wierszy w tabeli jednego hasła (pełna liczba jest w nagłówku)
+OUT_WWW = os.path.join(ROOT, 'docs', 'dane', 'uzycie')     # te same dane dla strony glosariusza (JSON na hasło)
+LIMIT_WWW = 500
 GH = 'https://github.com/qgis/QGIS/blob/master/'
 
 
@@ -205,6 +207,13 @@ def md(s, n=260):
     return s.replace('|', '\\|').replace('`', "'") or '—'
 
 
+def czysty(s, n=320):
+    """Tekst do wyświetlenia na stronie: bez znaczników HTML i nadmiarowych odstępów, przycięty."""
+    surowy = re.sub(r'\s+', ' ', s or '').strip()
+    s = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', surowy)).strip() or surowy
+    return s[:n].rstrip() + '…' if len(s) > n else s
+
+
 def slug(en, zajete):
     s = re.sub(r'[^a-z0-9]+', '-', en.lower()).strip('-')[:60].strip('-') or 'haslo'
     b, i = s, 2
@@ -215,7 +224,8 @@ def slug(en, zajete):
 
 
 os.makedirs(OUT, exist_ok=True)
-for f in glob.glob(os.path.join(OUT, '*.md')):
+os.makedirs(OUT_WWW, exist_ok=True)
+for f in glob.glob(os.path.join(OUT, '*.md')) + glob.glob(os.path.join(OUT_WWW, '*.json')):
     os.remove(f)
 zajete, indeks, stat = set(), [], collections.Counter()
 for h in hasla:
@@ -248,6 +258,10 @@ for h in hasla:
     else:
         L.append('Nie znaleziono tekstów z tym terminem (termin opisowy albo wzorzec wymaga ręcznej poprawki w `dane/wzorce_uzyc.json`).')
     open(os.path.join(OUT, sl + '.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(L) + '\n')
+    www = {'tekstow': len(traf), 'roznych': len(wiersze), 'wzorzec': rx, 'reczny': reczny,
+           'wiersze': [{'en': czysty(en), 'pl': czysty(pl), 'm': m.replace('`', ''), 'r': g['rodzaj'], 'plik': g['plik'], 'w': g['wiersz'], 'n': g['n']}
+                       for (en, pl, m), g in wiersze[:LIMIT_WWW] if czysty(en)]}
+    open(os.path.join(OUT_WWW, sl + '.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(www, ensure_ascii=False, separators=(',', ':')))
     indeks.append((h['en'], h['propozycja_pl'], h['kategoria'], len(traf), sl))
 
 L = ['# Gdzie terminy glosariusza występują w QGIS', '',
@@ -259,7 +273,7 @@ L = ['# Gdzie terminy glosariusza występują w QGIS', '',
 for en, pl, kat, n, sl in sorted(indeks, key=lambda x: x[0].lower()):
     L.append(f'| {md(en)} | {md(pl, 80)} | {kat} | {n} | [użycia]({sl}.md) |')
 open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(L) + '\n')
-json.dump({en: {'strona': f'uzycie/{sl}.md', 'tekstow': n} for en, pl, kat, n, sl in indeks},
+json.dump({en: {'strona': f'uzycie/{sl}.md', 'slug': sl, 'tekstow': n} for en, pl, kat, n, sl in indeks},
           open(os.path.join(ROOT, 'dane', 'uzycia_indeks.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 lic = [x[3] for x in indeks]
 print('okien z plików .ui:', len(okna), '| tekstów z ustaloną ścieżką:', len(sciezki))

@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bmean[\\s\\-]*coordinates(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Mean coordinates","pl":"Środek ciężkości","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmmeancoordinates.cpp","w":"56","n":1}]}

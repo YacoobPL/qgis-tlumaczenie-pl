@@ -41,10 +41,10 @@ g = wczytaj('glosariusz')
 hasla, NG = g['hasla'], g['naglowki']
 KL = list(NG)                                   # kolejność pól = kolejność kolumn
 SZ_G = [24, 18, 40, 26, 28, 40, 34, 11, 11, 10, 12, 60, 50, 22, 30]
-REPO = 'https://github.com/YacoobPL/qgis-tlumaczenie-pl/blob/main/'
+STRONA = 'https://yacoobpl.github.io/qgis-tlumaczenie-pl/#/haslo/'    # strona glosariusza (GitHub Pages)
 pu = os.path.join(DANE, 'uzycia_indeks.json')            # tworzy go narzedzia/uzycia.py
 UZYCIA = json.load(open(pu, encoding='utf-8')) if os.path.exists(pu) else {}
-KOL_UZYC = 'Użycia w QGIS (lista tekstów)'
+KOL_UZYC = 'Hasło na stronie (użycia w QGIS)'
 assert len({h['en'] for h in hasla}) == len(hasla), 'zduplikowane hasła EN'
 for h in hasla:
     assert h['pewnosc'] in FILL and h['status'] in ('ustalone', 'do decyzji'), h['en']
@@ -67,7 +67,7 @@ def arkusz_hasel(wb, nazwa, lista, walidacja=False):
         u = UZYCIA.get(h['en'])
         if u:
             c = ws.cell(i, len(KL) + 1, f"{u['tekstow']} tekstów")
-            c.hyperlink = REPO + u['strona']
+            c.hyperlink = STRONA + u['slug']
             c.font = Font(name='Calibri', size=11, color='FF0563C1', underline='single')
             c.alignment = TOP
     last = len(lista) + 1

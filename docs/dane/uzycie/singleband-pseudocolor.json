@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bsingleband[\\s\\-]*pseudocolor(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Singleband pseudocolor","pl":"Jednokanałowy pseudokolor","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/raster/qgsrasterrendererregistry.cpp","w":"75","n":1}]}

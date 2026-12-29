@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bread[\\s\\-]*only[\\s\\-]*field(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Read-only field that generates a UUID if empty.","pl":"Pole tylko do odczytu, dla którego generowane jest UUID (jeśli puste).","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/gui/editorwidgets/qgsuuidwidgetfactory.cpp","w":"33","n":1}]}

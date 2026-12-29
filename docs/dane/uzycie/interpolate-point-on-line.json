@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\binterpolate[\\s\\-]*point[\\s\\-]*on[\\s\\-]*line(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Interpolate point on line","pl":"Interpoluj punkt na linii","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithminterpolatepoint.cpp","w":"36","n":1}]}

@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bsimple[\\s\\-]*fill(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Simple Fill","pl":"zwykłe wypełnienie","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/symbology/qgssymbollayerregistry.cpp","w":"68","n":1}]}

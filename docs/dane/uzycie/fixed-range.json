@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bfixed[\\s\\-]*range(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Fixed range temporal navigation","pl":"Sterowanie czasem w danym zakresie","m":"okno „QgsDockWidget”","r":"ścieżka","plik":"src/ui/qgstemporalcontrollerwidgetbase.ui","w":null,"n":1}]}

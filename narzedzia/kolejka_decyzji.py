@@ -86,6 +86,12 @@ for i, (razem, d, tab) in enumerate(wyniki, start=1):
     else:
         L.append('Stan w tłumaczeniu: nie da się policzyć prostym wzorcem (zagadnienie dotyczy formy, nie jednego słowa).')
     L += ['', f"**Decyzja grupy:** {d['Decyzja grupy'] or 'brak'}"]
+json.dump({'eksport': os.path.basename(TS), 'tekstow': len(teksty),
+           'decyzje': [{'nr': i, 'zagadnienie': d['Zagadnienie'], 'problem': d['Opis problemu'], 'warianty': d['Warianty'], 'uwagi': d['Uwagi'],
+                        'decyzja': d['Decyzja grupy'], 'tekstow': razem if tab else None,
+                        'pomiary': [{'termin': e, 'tekstow': n, 'warianty': licz.most_common()} for e, n, licz in tab]}
+                       for i, (razem, d, tab) in enumerate(wyniki, start=1)]},
+          open(os.path.join(ROOT, 'dane', 'kolejka_decyzji.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 os.makedirs(os.path.join(ROOT, 'decyzje'), exist_ok=True)
 open(os.path.join(ROOT, 'decyzje', 'kolejka_decyzji.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(L) + '\n')
 for razem, d, tab in wyniki:

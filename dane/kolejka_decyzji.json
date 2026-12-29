@@ -1,0 +1,721 @@
+{
+ "eksport": "qgis_pl_transifex_2026-12-07.ts",
+ "tekstow": 36514,
+ "decyzje": [
+  {
+   "nr": 1,
+   "zagadnienie": "select vs choose",
+   "problem": "Zaznacz/zaznaczenie dla obiektów, wierszy i elementów; wybierz/wybór dla plików, opcji, warstw, układów.",
+   "warianty": "Przyjąć regułę (zgodna z przewodnikiem stylu Microsoft)",
+   "uwagi": "Ok. 249 wystąpień do przejrzenia.",
+   "decyzja": "",
+   "tekstow": 1214,
+   "pomiary": [
+    {
+     "termin": "select",
+     "tekstow": 1140,
+     "warianty": [
+      [
+       "wybierz / wybór",
+       639
+      ],
+      [
+       "zaznacz-",
+       415
+      ],
+      [
+       "inne tłumaczenie",
+       75
+      ],
+      [
+       "zaznacz- + wybierz / wybór",
+       11
+      ]
+     ]
+    },
+    {
+     "termin": "choose",
+     "tekstow": 74,
+     "warianty": [
+      [
+       "wybierz / wybór",
+       56
+      ],
+      [
+       "inne tłumaczenie",
+       11
+      ],
+      [
+       "wybierz / wybór + zaznacz-",
+       5
+      ],
+      [
+       "zaznacz-",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "zagadnienie": "Remove vs Delete",
+   "problem": "Oba „Usuń”, a Delete Layer kasuje dane w źródle.",
+   "warianty": "Doprecyzować: „Usuń z projektu” vs „Usuń trwale / ze źródła danych”",
+   "uwagi": "Ryzyko utraty danych przez użytkownika.",
+   "decyzja": "",
+   "tekstow": 967,
+   "pomiary": [
+    {
+     "termin": "remove",
+     "tekstow": 533,
+     "warianty": [
+      [
+       "usuń / usuwanie",
+       512
+      ],
+      [
+       "inne tłumaczenie",
+       21
+      ]
+     ]
+    },
+    {
+     "termin": "delete",
+     "tekstow": 434,
+     "warianty": [
+      [
+       "usuń / usuwanie",
+       412
+      ],
+      [
+       "inne tłumaczenie",
+       19
+      ],
+      [
+       "skasuj / kasowanie",
+       2
+      ],
+      [
+       "usuń / usuwanie + skasuj / kasowanie",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "zagadnienie": "CRS",
+   "problem": "„Układ współrzędnych” w UI vs ściśle wg rozporządzenia 2012: „system odniesienia” (CRS) i „układ odniesienia” (datum).",
+   "warianty": "A) zostawić „układ współrzędnych”; B) „system odniesienia przestrzennego”",
+   "uwagi": "Nigdy „układ odniesienia” dla CRS — to datum.",
+   "decyzja": "",
+   "tekstow": 433,
+   "pomiary": [
+    {
+     "termin": "CRS",
+     "tekstow": 433,
+     "warianty": [
+      [
+       "układ współrzędnych",
+       393
+      ],
+      [
+       "CRS (skrót)",
+       16
+      ],
+      [
+       "układ współrzędnych + CRS (skrót)",
+       13
+      ],
+      [
+       "inne tłumaczenie",
+       10
+      ],
+      [
+       "układ współrzędnych + układ odniesienia",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "zagadnienie": "mesh vs grid",
+   "problem": "Oba tłumaczone jako „siatka”.",
+   "warianty": "A) mesh = siatka, grid = siatka (współrzędnych/kilometrowa/kartograficzna) z doprecyzowaniem; B) mesh = siatka nieregularna / siatka obliczeniowa",
+   "uwagi": "Kolizja widoczna w Processing i we właściwościach warstw.",
+   "decyzja": "",
+   "tekstow": 423,
+   "pomiary": [
+    {
+     "termin": "mesh",
+     "tekstow": 199,
+     "warianty": [
+      [
+       "siatka",
+       185
+      ],
+      [
+       "mesh (bez tłumaczenia)",
+       10
+      ],
+      [
+       "inne tłumaczenie",
+       4
+      ]
+     ]
+    },
+    {
+     "termin": "grid",
+     "tekstow": 224,
+     "warianty": [
+      [
+       "siatka",
+       209
+      ],
+      [
+       "inne tłumaczenie",
+       10
+      ],
+      [
+       "grid (bez tłumaczenia)",
+       4
+      ],
+      [
+       "siatka + grid (bez tłumaczenia)",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "zagadnienie": "feature vs item",
+   "problem": "feature = obiekt (warstwy), item = element (wydruku, legendy, listy). Dziś ok. 100 „item” przetłumaczono jako „obiekt”.",
+   "warianty": "Przyjąć regułę bez wyjątków",
+   "uwagi": "Rekomendacja zgodna od dwóch agentów.",
+   "decyzja": "",
+   "tekstow": 317,
+   "pomiary": [
+    {
+     "termin": "item",
+     "tekstow": 317,
+     "warianty": [
+      [
+       "element",
+       165
+      ],
+      [
+       "obiekt",
+       98
+      ],
+      [
+       "inne tłumaczenie",
+       50
+      ],
+      [
+       "element + pozycja",
+       2
+      ],
+      [
+       "pozycja",
+       1
+      ],
+      [
+       "element + obiekt",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "zagadnienie": "Zapożyczenia",
+   "problem": "renderer, resampling, Georeferencer, Halo, Atlas.",
+   "warianty": "Ustalić, które zapożyczenia zostają",
+   "uwagi": "Propozycje: resampling → przepróbkowanie; renderer → typ symbolizacji w UI.",
+   "decyzja": "",
+   "tekstow": 231,
+   "pomiary": [
+    {
+     "termin": "renderer",
+     "tekstow": 54,
+     "warianty": [
+      [
+       "inne tłumaczenie",
+       37
+      ],
+      [
+       "renderer",
+       8
+      ],
+      [
+       "renderer + styl / symbolizacja",
+       5
+      ],
+      [
+       "styl / symbolizacja",
+       4
+      ]
+     ]
+    },
+    {
+     "termin": "resampling",
+     "tekstow": 48,
+     "warianty": [
+      [
+       "przepróbkowanie",
+       36
+      ],
+      [
+       "inne tłumaczenie",
+       8
+      ],
+      [
+       "resampling",
+       4
+      ]
+     ]
+    },
+    {
+     "termin": "halo",
+     "tekstow": 4,
+     "warianty": [
+      [
+       "halo",
+       3
+      ],
+      [
+       "otoczka / obwódka",
+       1
+      ]
+     ]
+    },
+    {
+     "termin": "atlas",
+     "tekstow": 125,
+     "warianty": [
+      [
+       "atlas",
+       123
+      ],
+      [
+       "inne tłumaczenie",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "zagadnienie": "Typy multi",
+   "problem": "Akty prawne (BDOT500, GESUT) i standard LP: multipunkt / multilinia / multipoligon; QGIS: wielopunkt / wielolinia / wielopoligon.",
+   "warianty": "A) multi- (zgodnie z prawem); B) wielo- (obecny stan QGIS)",
+   "uwagi": "Decyzja dla całej rodziny typów naraz.",
+   "decyzja": "",
+   "tekstow": 216,
+   "pomiary": [
+    {
+     "termin": "multi…",
+     "tekstow": 216,
+     "warianty": [
+      [
+       "wielo-",
+       127
+      ],
+      [
+       "multi-",
+       59
+      ],
+      [
+       "multi- + wielo-",
+       29
+      ],
+      [
+       "inne tłumaczenie",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "zagadnienie": "Zoom",
+   "problem": "Mieszają się powiększ/pomniejsz i przybliż/oddal.",
+   "warianty": "Ujednolicić na Powiększ/Pomniejsz",
+   "uwagi": "Rekomendacja agenta: powiększ/pomniejsz.",
+   "decyzja": "",
+   "tekstow": 186,
+   "pomiary": [
+    {
+     "termin": "zoom",
+     "tekstow": 186,
+     "warianty": [
+      [
+       "powiększ / pomniejsz",
+       103
+      ],
+      [
+       "przybliż / oddal",
+       36
+      ],
+      [
+       "zoom (bez tłumaczenia)",
+       22
+      ],
+      [
+       "inne tłumaczenie",
+       18
+      ],
+      [
+       "powiększ / pomniejsz + zoom (bez tłumaczenia)",
+       5
+      ],
+      [
+       "powiększ / pomniejsz + przybliż / oddal",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "zagadnienie": "unikalny vs unikatowy",
+   "problem": "Oba w użyciu (unique values, unique constraint).",
+   "warianty": "Wybrać jedną formę",
+   "uwagi": "Słowniki dopuszczają oba; chodzi o spójność.",
+   "decyzja": "",
+   "tekstow": 139,
+   "pomiary": [
+    {
+     "termin": "unique",
+     "tekstow": 139,
+     "warianty": [
+      [
+       "unikalny",
+       110
+      ],
+      [
+       "inne tłumaczenie",
+       18
+      ],
+      [
+       "unikatowy",
+       11
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "zagadnienie": "Dissolve vs Aggregate",
+   "problem": "Oba algorytmy istnieją w Processing; Dissolve = „Agreguj”, Aggregate = „Agregacja”.",
+   "warianty": "A) Dissolve = Scal według atrybutu / Rozpuść granice; B) Aggregate = Agreguj obiekty, Dissolve zostaje",
+   "uwagi": "Kolizja nazw zgłoszona przez dwóch agentów.",
+   "decyzja": "",
+   "tekstow": 130,
+   "pomiary": [
+    {
+     "termin": "dissolve",
+     "tekstow": 33,
+     "warianty": [
+      [
+       "agreguj / agregacja",
+       27
+      ],
+      [
+       "złącz / scal / połącz",
+       3
+      ],
+      [
+       "inne tłumaczenie",
+       2
+      ],
+      [
+       "agreguj / agregacja + złącz / scal / połącz",
+       1
+      ]
+     ]
+    },
+    {
+     "termin": "aggregate",
+     "tekstow": 97,
+     "warianty": [
+      [
+       "agreguj / agregacja",
+       56
+      ],
+      [
+       "inne tłumaczenie",
+       35
+      ],
+      [
+       "agreguj / agregacja + złącz / scal / połącz",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "zagadnienie": "precision",
+   "problem": "„precyzja” vs „dokładność” (accuracy).",
+   "warianty": "precision = precyzja; accuracy = dokładność",
+   "uwagi": "Sprawa także dla pól i współrzędnych.",
+   "decyzja": "",
+   "tekstow": 94,
+   "pomiary": [
+    {
+     "termin": "precision",
+     "tekstow": 52,
+     "warianty": [
+      [
+       "dokładność",
+       39
+      ],
+      [
+       "inne tłumaczenie",
+       7
+      ],
+      [
+       "precyzja",
+       6
+      ]
+     ]
+    },
+    {
+     "termin": "accuracy",
+     "tekstow": 42,
+     "warianty": [
+      [
+       "dokładność",
+       34
+      ],
+      [
+       "inne tłumaczenie",
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "zagadnienie": "color ramp: skala barw vs paleta",
+   "problem": "Glosariusz: skala barw; QGIS: ok. 70× „paleta kolorów”, a „paleta” to też raster paletowy.",
+   "warianty": "A) skala barw; B) gradient kolorów; C) zostawić paletę kolorów",
+   "uwagi": "Duża liczba tekstów do zmiany.",
+   "decyzja": "",
+   "tekstow": 80,
+   "pomiary": [
+    {
+     "termin": "color ramp",
+     "tekstow": 80,
+     "warianty": [
+      [
+       "paleta (kolorów)",
+       75
+      ],
+      [
+       "gradient",
+       2
+      ],
+      [
+       "paleta (kolorów) + gradient",
+       2
+      ],
+      [
+       "inne tłumaczenie",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 13,
+   "zagadnienie": "tab vs bookmark",
+   "problem": "tab = karta (LibreOffice, Mozilla, GTK, Qt); bookmark = zakładka. Dziś tab to w QGIS 19× „zakładka”.",
+   "warianty": "Przyjąć: tab = karta",
+   "uwagi": "Rozwiązuje kolizję z zakładkami przestrzennymi.",
+   "decyzja": "",
+   "tekstow": 55,
+   "pomiary": [
+    {
+     "termin": "tab",
+     "tekstow": 55,
+     "warianty": [
+      [
+       "inne tłumaczenie",
+       39
+      ],
+      [
+       "zakładka",
+       15
+      ],
+      [
+       "karta",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "zagadnienie": "Manager",
+   "problem": "Dziś „Zarządzanie …” (Zarządzanie wtyczkami, Zarządzanie źródłami danych). Propozycje: „Menedżer …”.",
+   "warianty": "A) Menedżer …; B) Zarządzanie …",
+   "uwagi": "Dotyczy wielu okien; decyzja dla wszystkich naraz.",
+   "decyzja": "",
+   "tekstow": 47,
+   "pomiary": [
+    {
+     "termin": "manager",
+     "tekstow": 47,
+     "warianty": [
+      [
+       "Zarządzanie / Zarządzaj",
+       34
+      ],
+      [
+       "Menedżer",
+       8
+      ],
+      [
+       "inne tłumaczenie",
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 15,
+   "zagadnienie": "data-defined",
+   "problem": "Obecnie „oparte na danych”; alternatywa „definiowany danymi”.",
+   "warianty": "Wybrać jedną formę dla setek przycisków nadpisania",
+   "uwagi": "Dotyczy przycisku data-defined override w całej aplikacji.",
+   "decyzja": "",
+   "tekstow": 37,
+   "pomiary": [
+    {
+     "termin": "data-defined",
+     "tekstow": 37,
+     "warianty": [
+      [
+       "oparte na danych",
+       23
+      ],
+      [
+       "inne tłumaczenie",
+       8
+      ],
+      [
+       "definiowane danymi",
+       5
+      ],
+      [
+       "zależne od danych",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "zagadnienie": "commit / rollback",
+   "problem": "commit = zatwierdź, rollback = wycofaj (Undo = cofnij).",
+   "warianty": "Przyjąć regułę",
+   "uwagi": "Kolizja z Cofnij.",
+   "decyzja": "",
+   "tekstow": 34,
+   "pomiary": [
+    {
+     "termin": "commit",
+     "tekstow": 22,
+     "warianty": [
+      [
+       "zatwierdź",
+       16
+      ],
+      [
+       "inne tłumaczenie",
+       6
+      ]
+     ]
+    },
+    {
+     "termin": "rollback",
+     "tekstow": 12,
+     "warianty": [
+      [
+       "cofnij",
+       6
+      ],
+      [
+       "inne tłumaczenie",
+       3
+      ],
+      [
+       "wycofaj",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 17,
+   "zagadnienie": "Raster calculator",
+   "problem": "„Kalkulator rastra” (QGIS) vs „Kalkulator rastrów” (glosariusz).",
+   "warianty": "Wybrać jedną formę",
+   "uwagi": "Drobne, ale widoczne.",
+   "decyzja": "",
+   "tekstow": 10,
+   "pomiary": [
+    {
+     "termin": "raster calculator",
+     "tekstow": 10,
+     "warianty": [
+      [
+       "Kalkulator rastra",
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 18,
+   "zagadnienie": "Forma nazw algorytmów Processing",
+   "problem": "Obecnie i w propozycjach mieszają się rzeczowniki (Bufor, Iloczyn, Suma, Różnica) i czasowniki (Przytnij, Agreguj, Uprość, Wygładź).",
+   "warianty": "A) rzeczowniki wszędzie (Bufor, Przycięcie, Agregacja); B) tryb rozkazujący wszędzie (Buforuj, Przytnij, Agreguj); C) mieszanie, ale stała, zamknięta lista nazw",
+   "uwagi": "Najwięcej wpływu na spójność Processing; dotyczy kilkuset nazw.",
+   "decyzja": "",
+   "tekstow": null,
+   "pomiary": []
+  },
+  {
+   "nr": 19,
+   "zagadnienie": "Wielkie litery",
+   "problem": "Etykiety UI: wielka litera tylko na początku. W glosariuszu terminy pisane małą literą, chyba że to nazwa własna/skrót.",
+   "warianty": "Przyjąć regułę",
+   "uwagi": "W arkuszu część propozycji ma wielką literę (forma etykiety) — do ujednolicenia.",
+   "decyzja": "",
+   "tekstow": null,
+   "pomiary": []
+  }
+ ]
+}

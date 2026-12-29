@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bpath[\\s\\-]*type(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Path type to calculate","pl":"Typ ścieżki do obliczenia","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmnetworkanalysisbase.cpp","w":"59","n":1}]}

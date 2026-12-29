@@ -1,0 +1,230 @@
+/* Glosariusz QGIS – arkusz stylów.
+   Barwy wzięte z konwencji polskich map topograficznych: zieleń lasu (ustalone), brąz poziomic (do decyzji),
+   fiolet aktualizacji (do zmiany w QGIS), błękit wód (odsyłacze). Filtry mają postać objaśnień mapy.
+   Polskie terminy i nagłówki składane są Antykwą Półtawskiego, angielskie terminy krojem Lato: ozdobne „y” antykwy
+   w angielskich słowach myli się z „ų”. */
+
+@font-face { font-family: "Antykwa Poltawskiego"; src: url("fonty/antpolt-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Antykwa Poltawskiego"; src: url("fonty/antpolt-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Antykwa Poltawskiego"; src: url("fonty/antpolt-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-400-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-700-ext.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-400i-ext.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Lato"; src: url("fonty/lato-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --papier: #f2f5f3;
+  --biel: #ffffff;
+  --tusz: #14262e;
+  --tusz-2: #4a5d64;
+  --linia: #c7d1cc;
+  --linia-2: #e1e7e3;
+  --las: #2b6a4c;
+  --las-tlo: #dcebe2;
+  --poziomica: #8a5420;
+  --poziomica-tlo: #f3e6d6;
+  --aktualizacja: #a81f74;
+  --aktualizacja-tlo: #f7e3ef;
+  --woda: #1a5f93;
+  --antykwa: "Antykwa Poltawskiego", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --lato: "Lato", "Segoe UI", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papier); color: var(--tusz); font: 400 1.0625rem/1.55 var(--lato); min-height: 100vh; display: flex; flex-direction: column; }
+a { color: var(--woda); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--woda); outline-offset: 2px; border-radius: 2px; }
+button, input, select { font: inherit; color: inherit; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+
+.szpalta { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1.5rem; }
+.przeskocz { position: absolute; left: -999rem; top: 0; background: var(--tusz); color: var(--biel); padding: 0.5rem 1rem; z-index: 10; }
+.przeskocz:focus { left: 0; }
+
+/* ---------- winieta ---------- */
+.winieta { background: var(--biel); border-bottom: 1px solid var(--tusz); }
+.winieta-uklad { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; padding-block: 1rem 0.85rem; }
+.marka { text-decoration: none; color: var(--tusz); display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; }
+.marka-tytul { font: 700 1.6rem/1.1 var(--antykwa); letter-spacing: 0.005em; }
+.marka-opis { font-size: 0.95rem; color: var(--tusz-2); }
+.winieta nav { display: flex; gap: 0.25rem; }
+.winieta nav a { color: var(--tusz); text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 2px; }
+.winieta nav a:hover { background: var(--linia-2); }
+.winieta nav a[aria-current="page"] { background: var(--tusz); color: var(--biel); }
+
+main { flex: 1; padding-block: 2rem 4rem; }
+main:focus { outline: none; }
+.ladowanie, .blad { padding-block: 3rem; color: var(--tusz-2); }
+.blad { color: var(--aktualizacja); }
+
+.stopka { border-top: 1px solid var(--linia); padding-block: 1.25rem; font-size: 0.9rem; color: var(--tusz-2); }
+.stopka .szpalta { display: flex; justify-content: space-between; gap: 0.5rem 2rem; flex-wrap: wrap; }
+
+/* ---------- znaki umowne ---------- */
+.znak { display: inline-block; width: 0.9rem; height: 0.9rem; flex: none; }
+.znak-ustalone { background: var(--las); }
+.znak-dodecyzji { border: 1.5px solid var(--poziomica); background: repeating-linear-gradient(135deg, var(--poziomica) 0 1.5px, transparent 1.5px 4.5px); }
+.znak-rozbieznosc { border: 2.5px solid var(--aktualizacja); border-radius: 50%; }
+.znak-pewnosc { width: 1.6rem; height: 0; align-self: center; border-top: 3px solid var(--tusz); }
+.znak-pewnosc.srednia { border-top-width: 1.5px; }
+.znak-pewnosc.niska { border-top: 1.5px dashed var(--tusz); }
+
+/* ---------- widok listy ---------- */
+.lista-uklad { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+
+.objasnienia { background: var(--biel); border: 1px solid var(--tusz); padding: 1rem 1rem 1.1rem; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; }
+.objasnienia h2 { font: 700 1.15rem/1.2 var(--antykwa); margin-bottom: 0.2rem; }
+.objasnienia-pomoc { font-size: 0.85rem; color: var(--tusz-2); margin-bottom: 0.75rem; }
+.objasnienia h3 { font: 700 0.85rem/1.3 var(--lato); color: var(--tusz-2); margin: 1rem 0 0.3rem; }
+.objasnienia summary { font-weight: 700; cursor: pointer; }
+.filtr { display: flex; align-items: center; gap: 0.6rem; width: 100%; text-align: left; background: none; border: 0; border-radius: 2px; padding: 0.28rem 0.4rem; margin-inline: -0.4rem; width: calc(100% + 0.8rem); cursor: pointer; font-size: 0.95rem; line-height: 1.3; }
+.filtr:hover { background: var(--linia-2); }
+.filtr[aria-pressed="true"] { background: var(--tusz); color: var(--biel); }
+.filtr[aria-pressed="true"] .znak-pewnosc { border-top-color: var(--biel); }
+.filtr[aria-pressed="true"] .znak-ustalone, .filtr[aria-pressed="true"] .znak-dodecyzji, .filtr[aria-pressed="true"] .znak-rozbieznosc { box-shadow: 0 0 0 2px var(--biel); background-color: var(--biel); }
+.filtr-nazwa { flex: 1; }
+.filtr-liczba { font-variant-numeric: tabular-nums; font-size: 0.85rem; opacity: 0.75; }
+.wyczysc { margin-top: 1rem; background: none; border: 1px solid var(--tusz); border-radius: 2px; padding: 0.35rem 0.75rem; cursor: pointer; font-size: 0.9rem; }
+.wyczysc:hover { background: var(--tusz); color: var(--biel); }
+.wyczysc[hidden] { display: none; }
+
+.szukaj { position: relative; }
+.szukaj label { display: block; font: 700 2.1rem/1.15 var(--antykwa); margin-bottom: 0.8rem; max-width: 22ch; }
+.szukaj input { width: 100%; font: 400 1.35rem/1.2 var(--lato); padding: 0.75rem 1rem; background: var(--biel); border: 1.5px solid var(--tusz); border-radius: 2px; }
+.szukaj input::placeholder { color: #7b8a8f; font-style: italic; }
+.szukaj input:focus-visible { outline-offset: 0; }
+.stan { margin: 0.9rem 0 0.25rem; font-size: 0.95rem; color: var(--tusz-2); min-height: 1.5em; }
+
+.hasla > li { border-top: 1px solid var(--linia); }
+.hasla > li:last-child { border-bottom: 1px solid var(--linia); }
+.haslo-wiersz { display: grid; grid-template-columns: 0.9rem minmax(0, 1fr) auto; column-gap: 0.9rem; align-items: baseline; padding: 0.7rem 0.5rem 0.75rem; margin-inline: -0.5rem; text-decoration: none; color: inherit; border-radius: 2px; }
+.haslo-wiersz:hover { background: var(--biel); }
+.haslo-wiersz .znak { transform: translateY(0.1rem); }
+.haslo-en { font: 700 1.15rem/1.3 var(--lato); display: block; overflow-wrap: anywhere; }
+.haslo-pl { display: block; margin-top: 0.1rem; overflow-wrap: anywhere; }
+.haslo-bok { text-align: right; font-size: 0.85rem; color: var(--tusz-2); white-space: nowrap; display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem; }
+.plakietka { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; line-height: 1.2; padding: 0.15rem 0.5rem; border-radius: 2px; white-space: nowrap; }
+.plakietka-rozbieznosc { color: var(--aktualizacja); background: var(--aktualizacja-tlo); font-weight: 700; }
+.plakietka-ustalone { color: var(--las); background: var(--las-tlo); font-weight: 700; }
+.plakietka-dodecyzji { color: var(--poziomica); background: var(--poziomica-tlo); font-weight: 700; }
+.plakietka-zwykla { color: var(--tusz-2); background: var(--linia-2); }
+.pusto { padding: 2rem 0; }
+.pusto p + p { margin-top: 0.5rem; }
+.przycisk-tekst { background: none; border: 0; padding: 0; color: var(--woda); text-decoration: underline; cursor: pointer; }
+
+/* ---------- widok hasła ---------- */
+.powrot { display: inline-block; margin-bottom: 1.5rem; }
+.haslo-naglowek { border-bottom: 1px solid var(--tusz); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+.haslo-kategoria { color: var(--tusz-2); font-size: 0.95rem; margin-bottom: 0.4rem; }
+.haslo-naglowek h1 { font: 700 1.35rem/1.3 var(--lato); color: var(--tusz-2); overflow-wrap: anywhere; }
+.haslo-propozycja { font: 700 clamp(1.9rem, 1.2rem + 2.6vw, 3.1rem)/1.12 var(--antykwa); margin-top: 0.35rem; max-width: 26ch; overflow-wrap: anywhere; }
+.haslo-znaki { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.1rem; }
+.haslo-znaki .plakietka { font-size: 0.9rem; padding: 0.25rem 0.65rem; }
+
+.haslo-uklad { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 3rem; align-items: start; }
+.sekcja + .sekcja { margin-top: 1.75rem; }
+.sekcja h2 { font: 700 1.2rem/1.25 var(--antykwa); margin-bottom: 0.35rem; }
+.sekcja p, .sekcja li { max-width: 72ch; overflow-wrap: anywhere; }
+.sekcja p + p { margin-top: 0.6rem; }
+.sekcja-rozbieznosc { border-left: 4px solid var(--aktualizacja); padding-left: 1rem; }
+.zrodla li { padding-left: 1.1rem; position: relative; }
+.zrodla li + li { margin-top: 0.6rem; }
+.zrodla li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.5rem; border-top: 1.5px solid var(--tusz); }
+.dopisek { color: var(--tusz-2); font-size: 0.95rem; }
+
+.bok { border: 1px solid var(--tusz); background: var(--biel); padding: 1rem 1.1rem 1.2rem; }
+.bok h2 { font: 700 1.1rem/1.25 var(--antykwa); margin-bottom: 0.4rem; }
+.bok p { font-size: 0.95rem; }
+.bok p + p { margin-top: 0.5rem; }
+.bok .przycisk { margin-top: 0.9rem; }
+.bok hr { border: 0; border-top: 1px solid var(--linia); margin: 1.1rem 0; }
+.przycisk { display: inline-block; background: var(--tusz); color: var(--biel); border: 1.5px solid var(--tusz); border-radius: 2px; padding: 0.5rem 0.9rem; text-decoration: none; cursor: pointer; font-size: 0.95rem; line-height: 1.3; }
+.przycisk:hover { background: var(--biel); color: var(--tusz); }
+.przycisk-drugi { background: var(--biel); color: var(--tusz); }
+.przycisk-drugi:hover { background: var(--tusz); color: var(--biel); }
+
+.uzycia { margin-top: 3rem; border-top: 1px solid var(--tusz); padding-top: 1.5rem; }
+.uzycia h2 { font: 700 1.6rem/1.2 var(--antykwa); }
+.uzycia-opis { margin-top: 0.4rem; max-width: 75ch; color: var(--tusz-2); font-size: 0.95rem; }
+.uzycia-filtr { margin: 1.1rem 0 0.4rem; display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
+.uzycia-filtr input { flex: 1 1 18rem; max-width: 30rem; padding: 0.5rem 0.75rem; background: var(--biel); border: 1.5px solid var(--tusz); border-radius: 2px; }
+.uzycia-filtr span { font-size: 0.9rem; color: var(--tusz-2); }
+.tabela-uzyc { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin-top: 0.5rem; }
+.tabela-uzyc th { text-align: left; font-weight: 700; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1.5px solid var(--tusz); vertical-align: bottom; position: sticky; top: 0; background: var(--papier); }
+.tabela-uzyc td { padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--linia); vertical-align: top; overflow-wrap: anywhere; }
+.tabela-uzyc td:nth-child(1), .tabela-uzyc td:nth-child(2) { width: 27%; }
+.tabela-uzyc td:nth-child(4) { width: 11rem; }
+.tabela-uzyc .ile { color: var(--tusz-2); font-size: 0.85rem; white-space: nowrap; }
+.tabela-uzyc .slabe { color: var(--tusz-2); }
+.kopiuj { background: none; border: 1px solid var(--linia); border-radius: 2px; padding: 0 0.4rem; margin-left: 0.4rem; font-size: 0.8rem; line-height: 1.5; color: var(--tusz-2); cursor: pointer; white-space: nowrap; }
+.kopiuj:hover { border-color: var(--tusz); color: var(--tusz); }
+
+/* ---------- decyzje ---------- */
+.naglowek-widoku h1 { font: 700 2.1rem/1.15 var(--antykwa); max-width: 24ch; }
+.naglowek-widoku p { margin-top: 0.75rem; max-width: 70ch; color: var(--tusz-2); }
+.spis-decyzji { margin: 1.75rem 0 2.5rem; columns: 2 18rem; column-gap: 2.5rem; }
+.spis-decyzji li { break-inside: avoid; display: flex; gap: 0.6rem; align-items: baseline; padding: 0.25rem 0; border-bottom: 1px solid var(--linia-2); }
+.spis-decyzji .nr { width: 1.7rem; text-align: right; color: var(--tusz-2); font-variant-numeric: tabular-nums; }
+.spis-decyzji a { flex: 1; }
+.spis-decyzji .ile { font-size: 0.85rem; color: var(--tusz-2); white-space: nowrap; }
+.decyzja { border-top: 1px solid var(--tusz); padding: 1.5rem 0 2rem; display: grid; grid-template-columns: 3rem minmax(0, 1fr); column-gap: 1rem; }
+.decyzja-nr { font: 400 1.9rem/1 var(--antykwa); color: var(--tusz-2); }
+.decyzja h2 { font: 700 1.6rem/1.2 var(--antykwa); }
+.decyzja dl { margin-top: 0.9rem; display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.5rem 1rem; max-width: 62rem; }
+.decyzja dt { font-weight: 700; }
+.decyzja dd { max-width: 72ch; }
+.pomiar { margin-top: 1.25rem; max-width: 46rem; }
+.pomiar h3 { font: 700 1rem/1.3 var(--lato); margin-bottom: 0.4rem; }
+.pomiar h3 span { font-weight: 400; color: var(--tusz-2); }
+.slupki li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 3.2rem; gap: 0.75rem; align-items: center; padding: 0.15rem 0; font-size: 0.95rem; }
+.slupek { height: 0.8rem; background: var(--linia-2); }
+.slupek i { display: block; height: 100%; background: var(--tusz); min-width: 2px; }
+.slupki .ile { text-align: right; font-variant-numeric: tabular-nums; }
+.decyzja-stan { margin-top: 1.1rem; }
+
+/* ---------- proza ---------- */
+.proza { max-width: 44rem; }
+.proza h1 { font: 700 2.1rem/1.15 var(--antykwa); }
+.proza .wstep { font-size: 1.15rem; margin-top: 0.9rem; }
+.proza h2 { font: 700 1.35rem/1.25 var(--antykwa); margin: 2.25rem 0 0.5rem; }
+.proza p + p, .proza ul + p, .proza p + ul { margin-top: 0.7rem; }
+.proza ul:not(.objasnienia-lista) li { padding-left: 1.1rem; position: relative; }
+.proza ul:not(.objasnienia-lista) li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.5rem; border-top: 1.5px solid var(--tusz); }
+.proza li + li { margin-top: 0.4rem; }
+.objasnienia-lista li { display: flex; gap: 0.7rem; align-items: baseline; }
+.objasnienia-lista .znak { transform: translateY(0.1rem); }
+
+/* ---------- małe ekrany ---------- */
+@media (max-width: 60rem) {
+  .lista-uklad { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .objasnienia { position: static; max-height: none; order: 2; }
+  .haslo-uklad { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .szukaj label { font-size: 1.7rem; }
+}
+@media (max-width: 44rem) {
+  body { font-size: 1rem; }
+  .szpalta { padding-inline: 1rem; }
+  .szukaj input { font-size: 1.2rem; }
+  .haslo-wiersz { grid-template-columns: 0.9rem minmax(0, 1fr); }
+  .haslo-bok { grid-column: 2; flex-direction: row; align-items: center; gap: 0.6rem; margin-top: 0.35rem; text-align: left; }
+  .tabela-uzyc thead { position: absolute; left: -999rem; }
+  .tabela-uzyc, .tabela-uzyc tbody, .tabela-uzyc tr, .tabela-uzyc td { display: block; width: auto !important; }
+  .tabela-uzyc tr { border-bottom: 1px solid var(--linia); padding: 0.6rem 0; }
+  .tabela-uzyc td { border: 0; padding: 0.1rem 0; }
+  .tabela-uzyc td::before { content: attr(data-etykieta) ": "; color: var(--tusz-2); font-size: 0.85rem; }
+  .decyzja { grid-template-columns: minmax(0, 1fr); }
+  .decyzja-nr { margin-bottom: 0.25rem; }
+  .decyzja dl { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  .decyzja dd { margin-bottom: 0.6rem; }
+  .slupki li { grid-template-columns: minmax(0, 1fr) 3.2rem; }
+  .slupki .slupek { grid-column: 1 / -1; order: 3; }
+}
+@media print {
+  .winieta nav, .objasnienia, .bok .przycisk, .kopiuj, .uzycia-filtr, .stopka { display: none; }
+  body { background: #fff; }
+}

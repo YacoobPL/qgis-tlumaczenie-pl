@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bspeed[\\s\\-]*field(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Speed field","pl":"Pole prędkości","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmnetworkanalysisbase.cpp","w":"87","n":1}]}

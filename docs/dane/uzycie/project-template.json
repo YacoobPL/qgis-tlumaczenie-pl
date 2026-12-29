@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bproject[\\s\\-]*template(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Add Project Template Path","pl":"Dodaj ścieżkę szablonów projektów","m":"okno „Opcje” (tekst ustawiany w kodzie)","r":"okno","plik":"src/app/options/qgsoptions.cpp","w":"2296","n":1}]}
