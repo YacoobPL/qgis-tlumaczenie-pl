@@ -1,0 +1,672 @@
+{
+ "hasla": [
+  {
+   "en": "tiled scene",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Warstwa 3D zbudowana z kafli (format 3D Tiles), strumieniowana z usługi lub pliku.",
+   "propozycja_pl": "scena kafelkowa",
+   "alternatywy": "scena kafli 3D; scena w kaflach (szkic)",
+   "obecnie_w_qgis": "„scena kafelkowa” (15 z 15 tekstów, np. „Połączenie sceny kafelkowej”, „Utwórz dostawców scen kafelkowych”); jeden tekst ma formę „scenach kafelkowanych”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Szkic „scena 3D w kaflach” zmieniono na „scena kafelkowa”: tak QGIS tłumaczy już w całości i tak tworzy się przymiotnik od „kafelek” (kafelki mapowe w WMTS). Literatura fachowa nie zna „tiled scene” (termin pochodzi ze standardu 3D Tiles); źródło potwierdza tylko składnik „kafelki”. Spójne z istniejącym „scene (3D scene) = scena (3D)”. Do rozstrzygnięcia: kafel / kafelek (wariant rzeczownika) w całym QGIS.",
+   "zrodla": [
+    {
+     "opis": "Państwowa Agencja Kosmiczna (POLSA), platforma NSIS, materiały szkoleniowe „Produkty NSIS”, 2024: „WMTS dzieli mapę na mniejsze kawałki (kafelki) o stałej wielkości, które są przechowywane na serwerze w różnych skalach i rozdzielczościach.”",
+     "url": "https://nsisplatforma.polsa.gov.pl/cms_data/szkolenia_admin_pub_2024_nsis/Gospodarka_przestrzenna/Specjalistyczne/6_produkty_NSIS_cz1_2g.pdf",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "permission",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Prawo dostępu do zasobu (pliku, bazy, usługi) nadane użytkownikowi lub aplikacji.",
+   "propozycja_pl": "uprawnienie",
+   "alternatywy": "zezwolenie (tylko w znaczeniu „zezwolić na”)",
+   "obecnie_w_qgis": "„uprawnienia” (42 z 42 tekstów: „Brak uprawnień”, „Sprawdź uprawnienia lub usuń go ręcznie”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne z praktyką Microsoft i bez rozbieżności w QGIS. Nie mylić z „privilege” (przywilej/uprawnienie w SQL), jeśli takie hasło się pojawi.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Uprawnienia aplikacji (Windows 10/11): „Jak zarządzać uprawnieniami aplikacji w systemie Windows?”",
+     "url": "https://support.microsoft.com/pl-pl/windows/uprawnienia-aplikacji-aea98a7c-b61a-1930-6ed0-47f0ed2ee15c",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "port",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Numer identyfikujący usługę lub kanał komunikacji na hoście (sieciowy lub szeregowy).",
+   "propozycja_pl": "port",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„port” (39 z 48 tekstów); pozostałe 9 to opisy algorytmów (np. „Port” w kontekście NMT) lub sformułowania opisowe, nie błędy.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zapożyczenie ogólnoinformatyczne, nie wymaga tłumaczenia. Nie mylić z „port” w sensie portu szeregowego GPS (też „port”, ale „serial port” = port szeregowy).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Uzyskiwanie dostępu do zasobów platformy Azure przy użyciu tożsamości zarządzanej na serwerach z obsługą usługi Azure Arc: „pobiera token z hosta lokalnego na określonym porcie”",
+     "url": "https://learn.microsoft.com/pl-pl/azure/azure-arc/servers/managed-identity-authentication",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Wikipedia PL, Port protokołu: „Port protokołu lub numer portu protokołu – liczba, która pozwala unikalnie identyfikować różne, specyficzne procesy wymiany danych pomiędzy różnymi komputerami za pośrednictwem Internetu.”",
+     "url": "https://pl.wikipedia.org/wiki/Port_sieciowy",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "host",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Komputer (serwer) w sieci, z którym łączy się klient; także nazwa lub adres takiego komputera.",
+   "propozycja_pl": "host",
+   "alternatywy": "serwer (gdy chodzi o sam serwer usługi)",
+   "obecnie_w_qgis": "„host” (33 z 37 tekstów: „Host”, „Niezgodność nazwy hosta”), „serwer” (4).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 4,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Microsoft używa „host” (odmiana: hosta, hostem). W polach połączeń (PostgreSQL, Oracle, SAP HANA) konsekwentnie „Host”; 4 teksty z „serwer” warto zweryfikować, czy chodzi o „host”, czy o „server”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Uzyskiwanie dostępu do zasobów platformy Azure przy użyciu tożsamości zarządzanej na serwerach z obsługą usługi Azure Arc: „pobiera token z hosta lokalnego na określonym porcie”",
+     "url": "https://learn.microsoft.com/pl-pl/azure/azure-arc/servers/managed-identity-authentication",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "sensor",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Urządzenie lub moduł dostarczający odczyty na żywo (GPS, gniazdo TCP/UDP, port szeregowy, satelita).",
+   "propozycja_pl": "sensor",
+   "alternatywy": "czujnik",
+   "obecnie_w_qgis": "„sensor” (20 z 29 tekstów: „sensor gniazda TCP”, „Sensor satelity”), „czujnik” (9: „Czujnik satelitarny”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 9,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Szkic „czujnik / sensor” zawężono do „sensor”: tak jest w 2/3 tekstów QGIS, a w teledetekcji (preskrypt UJK) przyjęło się „sensor satelitarny”. „Czujnik” jest równoprawny (Wikipedia: „Czujnik, sensor”). Do decyzji grupy: jedna forma w całym QGIS (panel Sensory/Sensors i sensory teledetekcyjne).",
+   "zrodla": [
+    {
+     "opis": "E. Osińska-Skotak, Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt), Uniwersytet Jana Kochanowskiego: „Wybór sensora satelitarnego.”",
+     "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    },
+    {
+     "opis": "Wikipedia PL, Czujnik: „Czujnik, sensor – fizyczne bądź biologiczne narzędzie będące najczęściej elementem składowym większego układu, którego zadaniem jest wychwytywanie sygnałów z otaczającego środowiska, rozpoznawanie i rejestrowanie ich.”",
+     "url": "https://pl.wikipedia.org/wiki/Czujnik",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "bundle",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Zestaw powiązanych elementów (certyfikat z kluczem, tożsamość, zasoby) traktowany jako jedna całość.",
+   "propozycja_pl": "pakiet",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„pakiet” (25 z 26 tekstów: „Pakiety certyfikatów”, „Pakiety tożsamości użytkownika”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Microsoft: „pakiet zaufania” (trust bundle). Uwaga: „package” (pakiet instalacyjny/wtyczek) ma to samo polskie słowo; rozróżnia kontekst.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Zarządzanie certyfikatami IoT Edge: „Użyj pliku PEM jako pakietu zaufania.”",
+     "url": "https://learn.microsoft.com/pl-pl/azure/iot-edge/how-to-manage-device-certificates",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "geometry column",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Kolumna tabeli bazy danych przechowująca geometrię obiektów (np. PostGIS).",
+   "propozycja_pl": "kolumna geometrii",
+   "alternatywy": "kolumna z geometrią; kolumna przestrzenna",
+   "obecnie_w_qgis": "„kolumna geometrii” (43 z 49 tekstów, np. „Kolumna geometrii” w oknach połączeń), „pole geometrii” (4).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 4,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Spójne z istniejącym „column = kolumna” (a „field = pole” dla warstw wektorowych). W polskich materiałach PostGIS występują „kolumna z geometrią”, „kolumna geometrii” i „kolumna przestrzenna”; dla zgodności z QGIS zostaje „kolumna geometrii”.",
+   "zrodla": [
+    {
+     "opis": "Szkolenie „Język SQL w praktyce w PostgreSQL z PostGIS”, ćwiczenia, ekoportal.gov.pl: „Aktualizuje SRID wszystkich elementów w kolumnie geometrii”",
+     "url": "https://www.ekoportal.gov.pl/fileadmin/user_upload/04_CWICZENIA_Jezyk_SQL_w_praktyce_w_PostgreSQL_z_PostGIS_poziom_sredniozaawansowany.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    },
+    {
+     "opis": "S. Ernst, GIS i dane geograficzne w bazach relacyjnych, AGH, 2016: „Kolumnę przestrzenną dodajemy do tabeli przy pomocy polecenia AddGeometryColumn”",
+     "url": "https://home.agh.edu.pl/~wojnicki/wiki/_media/pl:ztb:ztb-gis-2016.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "attribute index",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Indeks bazy danych założony na kolumnie atrybutowej w celu przyspieszenia zapytań (w odróżnieniu od indeksu przestrzennego).",
+   "propozycja_pl": "indeks atrybutowy",
+   "alternatywy": "indeks atrybutów; indeks dla atrybutu",
+   "obecnie_w_qgis": "„indeks” (11 z 15 tekstów), w tym „Twórz indeks atrybutowy”, „indeks atrybutów”, „indeksu dla atrybutu”; formy się różnią.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 4,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Nie znaleziono otwartego polskiego źródła z tym terminem. Uwaga na kolizję znaczeń: „Attribute index %1 out of bounds” to numer atrybutu (indeks liczbowy), nie indeks bazy danych; tego przypadku nie obejmuje hasło. Istniejące „spatial index = indeks przestrzenny” sugeruje parę „indeks przestrzenny / indeks atrybutowy”.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "token",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Ciąg znaków potwierdzający tożsamość lub uprawnienia klienta w usłudze (np. OAuth).",
+   "propozycja_pl": "token",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„token” (23 z 23 tekstów: „Token URL”, „Metoda użycia tokenu dostępu do zasobu”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zapożyczenie ogólnoinformatyczne (Microsoft: „token dostępu”). Odmiana: tokenu, tokeny.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Żądany token dostępu. Aplikacja może używać tego tokenu do uwierzytelniania w zabezpieczonym zasobie, takim jak internetowy interfejs API.”",
+     "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "response",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Komunikat zwracany przez serwer usługi w odpowiedzi na zapytanie klienta.",
+   "propozycja_pl": "odpowiedź",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„odpowiedź” (62 z 64 tekstów: „Surowa odpowiedź API”, „Zapytanie API / Odpowiedź”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Para „request / response” = „żądanie / odpowiedź” (QGIS tłumaczy request różnie: „żądanie”, „zapytanie”; to osobne hasło).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Platforma tożsamości Microsoft zwraca odpowiedź do aplikacji pod wskazanym redirect_uri adresem”",
+     "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "region",
+   "kategoria": "Analizy i Processing",
+   "definicja": "W GRASS: obliczeniowy zasięg i rozdzielczość, w jakich wykonywane są obliczenia na rastrach; poza GRASS: region mapy lub obszar.",
+   "propozycja_pl": "region",
+   "alternatywy": "region obliczeniowy (pełna nazwa w GRASS); obszar (poza GRASS)",
+   "obecnie_w_qgis": "„region” (185 z 194 tekstów, głównie algorytmy GRASS: „Użyj bieżącego regionu”, „przycinanie regionu”), „obszar” (11).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Nie znaleziono polskiego źródła fachowego dla terminu GRASS „region”. Kolizja z istniejącym „extent = zasięg”: region GRASS to zasięg wraz z rozdzielczością, więc „region” trzeba zostawić dla GRASS, a „obszar” dla „area”. Ostrożnie z „region growing” (rozrost regionów, segmentacja), osobne znaczenie.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "radius",
+   "kategoria": "Dane i geometria",
+   "definicja": "Odległość od środka (okręgu, koła, bufora, okna wyszukiwania) do jego brzegu.",
+   "propozycja_pl": "promień",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„promień” (103 z 109 tekstów: „Zewnętrzny promień wyszukiwania”, „Promień bufora w komórkach rastra”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Termin ogólnomatematyczny; źródło encyklopedyczne (pomocnicze).",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, Promień (geometria): „Promień (oznaczany literą r od łac. radius) – odcinek łączący środek koła, okręgu, kuli lub sfery z dowolnym punktem położonym na jej brzegu, a także długość tego odcinka”",
+     "url": "https://pl.wikipedia.org/wiki/Promie%C5%84_(geometria)",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "face",
+   "kategoria": "Dane i geometria",
+   "definicja": "Wielokątna ściana siatki lub bryły (np. siatka MESH, model 3D).",
+   "propozycja_pl": "ściana",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„ściana” (42 z 46 tekstów: „Eksport ścian siatki”, „Ściana %1 jest niepoprawna”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "W znaczeniu geometrycznym „ściana wielościanu”. Do odróżnienia od „edge = krawędź” i „vertex = wierzchołek” (istniejące hasła); komplet krawędź–ściana–wierzchołek jest spójny. „Back faces” = tylne ściany.",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, Wielościan: „ścian – wielokątów, które razem tworzą powierzchnię wielościanu”",
+     "url": "https://pl.wikipedia.org/wiki/Wielo%C5%9Bcian",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "identifier",
+   "kategoria": "Dane i geometria",
+   "definicja": "Wartość jednoznacznie wskazująca obiekt, rekord lub zasób (np. ID obiektu, identyfikator stylu).",
+   "propozycja_pl": "identyfikator",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„identyfikator” (48 z 55 tekstów; 7 inaczej lub pominięte, np. „ID”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 7,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "W rozporządzeniach o BDOT10k „identyfikator” (IdIIP, identyfikator lokalny). Zob. istniejące „primary key = klucz główny”: identyfikator to ogólne pojęcie, klucz główny to konkretny mechanizm bazy.",
+   "zrodla": [
+    {
+     "opis": "Rozporządzenie Ministra Administracji i Cyfryzacji z 12.02.2013 r. w sprawie bazy danych geodezyjnej ewidencji sieci uzbrojenia terenu, bazy danych obiektów topograficznych oraz mapy zasadniczej (Dz.U. 2013 poz. 383): „identyfikator infrastruktury informacji przestrzennej, zwany dalej „IdIIP””",
+     "url": "https://www.dziennikustaw.gov.pl/D2013000038301.pdf",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    },
+    {
+     "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Identyfikator aplikacji (klienta) przypisany do Twojej aplikacji przez Microsoft Entra admin center”",
+     "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "dimension",
+   "kategoria": "Dane i geometria",
+   "definicja": "Liczba niezależnych kierunków (współrzędnych) geometrii lub danych: 2D, 3D, wymiar Z/M; także wymiar kreskowany w CAD i stylu wymiarów.",
+   "propozycja_pl": "wymiar",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„wymiar” (42 z 51 tekstów: „wymiar Z”, „Wymiar fraktalny powierzchni”, „Style wymiarów”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Hasło łączy dwa znaczenia: wymiar przestrzeni/danych i wymiar rysunkowy (annotacja kreskowa, dimension styles). W obu polska nazwa to „wymiar”; kontekst rozstrzyga. Można rozdzielić na dwa hasła, jeśli grupa tego zechce.",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, Wymiar (matematyka): „Wymiar – minimalna liczba niezależnych parametrów potrzebnych do opisania jakiegoś zbioru.”",
+     "url": "https://pl.wikipedia.org/wiki/Wymiar_(matematyka)",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "binary",
+   "kategoria": "Dane i geometria",
+   "definicja": "Dwójkowy: dotyczący dwóch wartości (0/1) lub zapisu w postaci bitów (plik binarny, operator binarny).",
+   "propozycja_pl": "binarny",
+   "alternatywy": "dwójkowy (tylko w opisach matematycznych)",
+   "obecnie_w_qgis": "„binarny” (40 z 48 tekstów: „binarna mapa rastrowa”, „operator binarny”, „plik binarny”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Zapożyczenie utrwalone w informatyce i teledetekcji. Nie ma rozbieżności w QGIS.",
+   "zrodla": [
+    {
+     "opis": "E. Osińska-Skotak, Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt), Uniwersytet Jana Kochanowskiego: „Dane cyfrowe zapisywane są w formacie binarnym.”",
+     "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "bound",
+   "kategoria": "Dane i geometria",
+   "definicja": "W QGIS: granica zasięgu (bounds), także w znaczeniu ograniczenia wartości; poza tym „Bound” jako powiązany.",
+   "propozycja_pl": "granica",
+   "alternatywy": "zakres (gdy „bounds” = zakres wartości); ograniczenie (constraint)",
+   "obecnie_w_qgis": "„granica/granice” (30 z 50 tekstów: „Granice”, „górne/dolne punkty graniczne”), „ograniczenie” (3), „zasięg” (4); „Bound” = „Powiązany”; „out of bounds” = „poza zakresem”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 10,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Nie znaleziono źródła fachowego dla „bound/bounds” w tym znaczeniu. Kolizje z istniejącymi: „boundary = granica”, „extent = zasięg”, „constraint = ograniczenie”. Trzeba rozstrzygnąć, czy „bounds” (zasięg obejmujący) ma być „granice”, czy „zasięg”. Szkic „granica” zachowano jako punkt wyjścia.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "accuracy",
+   "kategoria": "Dane i geometria",
+   "definicja": "Stopień zgodności wyniku pomiaru z wartością prawdziwą; odrębne od precyzji (rozrzutu powtórzonych wyników).",
+   "propozycja_pl": "dokładność",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„dokładność” (32 z 32 tekstów: „Dokładność [m]”, „Dokładność H/V/3D”, „dokładność w poziomie”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do dyskusji",
+   "uwagi": "Źródło wyraźnie odróżnia dokładność od precyzji, co jest zgodne z istniejącym „precision = precyzja”. Para accuracy / precision należy do otwartych decyzji przekrojowych grupy, więc status zostaje „do dyskusji”.",
+   "zrodla": [
+    {
+     "opis": "zpe.gov.pl, Dokładność i precyzja podczas dokonywania pomiarów (Fizyka, liceum i technikum): „Dokładność pomiaru to stopień zgodności między wynikiem pomiaru a wartością prawdziwą wielkości mierzonej.”",
+     "url": "https://zpe.gov.pl/a/przeczytaj/DLVqPCbY8",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    },
+    {
+     "opis": "zpe.gov.pl, Dokładność i precyzja podczas dokonywania pomiarów (Fizyka, liceum i technikum): „Precyzja pomiarów to stopień zgodności pomiędzy wynikami pomiarów wykonanych w tych samych warunkach pomiarowych.”",
+     "url": "https://zpe.gov.pl/a/przeczytaj/DLVqPCbY8",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "triangle",
+   "kategoria": "Dane i geometria",
+   "definicja": "Trójkąt: wielokąt o trzech wierzchołkach; element triangulacji (np. Delone) i siatki trójkątów (TIN).",
+   "propozycja_pl": "trójkąt",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„trójkąt” (27 z 31 tekstów: „Trójkąt”, „Tworzenie trójkątów Delone”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Termin ogólnomatematyczny; w NMT „trójkąty elementarne” modelu triangulacyjnego (TIN).",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, Numeryczny model terenu: „Powierzchnia terenu jest dzielona na trójkąty elementarne, których wierzchołki odpowiadają punktom wysokościowym.”",
+     "url": "https://pl.wikipedia.org/wiki/Numeryczny_model_terenu",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    },
+    {
+     "opis": "Wikipedia PL, Trójkąt: „Trójkąt – rodzaj figury geometrycznej definiowany dwojako: zbiór punktów ograniczony łamaną zamkniętą złożoną z trzech odcinków”",
+     "url": "https://pl.wikipedia.org/wiki/Tr%C3%B3jk%C4%85t",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "corner",
+   "kategoria": "Dane i geometria",
+   "definicja": "Narożnik: wierzchołek wielokąta lub ramki, w którym spotykają się dwa boki (także narożnik wydruku i etykiety).",
+   "propozycja_pl": "narożnik",
+   "alternatywy": "róg (w opisie położenia: „prawy górny róg”)",
+   "obecnie_w_qgis": "„narożnik” (19 z 28 tekstów: „Prostuj zewnętrzne narożniki”, „Wygładź narożniki”), „róg” (6), 3 inaczej.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 6,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Nie znaleziono polskiego źródła fachowego dla „corner” w tym znaczeniu. Warto ujednolicić „narożnik” (kształt, wygładzanie) i „róg” (położenie, np. „lewy górny róg”) lub wybrać jedną formę.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "floating point",
+   "kategoria": "Dane i geometria",
+   "definicja": "Sposób zapisu liczb rzeczywistych z ruchomym przecinkiem (pojedynczej i podwójnej precyzji).",
+   "propozycja_pl": "liczba zmiennoprzecinkowa",
+   "alternatywy": "liczba rzeczywista (w kontekście typów danych); typ zmiennoprzecinkowy",
+   "obecnie_w_qgis": "„zmiennoprzecinkowy/-a” (26 z 26 tekstów: „Zakres liczb zmiennoprzecinkowych”, „dane zmiennoprzecinkowe”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Istniejące hasło „decimal / double / float” przewiduje „liczba dziesiętna (double)” w etykietach typów pól i „liczba zmiennoprzecinkowa” w opisach technicznych; to hasło dotyczy opisów technicznych. Zob. uwagi do „decimal number”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, float i real (Transact-SQL): „Dane zmiennoprzecinkowe są przybliżone; dlatego nie wszystkie wartości w zakresie typów danych mogą być reprezentowane dokładnie.”",
+     "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/float-and-real-transact-sql",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Dokumentacja Pythona (wersja polska), rozdział o liczbach zmiennoprzecinkowych: „15. Arytmetyka liczb zmiennoprzecinkowych: Problemy i ograniczenia”",
+     "url": "https://docs.python.org/pl/3.11/tutorial/floatingpoint.html",
+     "otwarte": true,
+     "rodzaj": "wolne oprogramowanie"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "integer value",
+   "kategoria": "Dane i geometria",
+   "definicja": "Wartość będąca liczbą całkowitą (w odróżnieniu od dziesiętnej).",
+   "propozycja_pl": "wartość całkowita",
+   "alternatywy": "liczba całkowita",
+   "obecnie_w_qgis": "„całkowit-” (19 z 20 tekstów: „Wymuś zapis wartości jako liczb całkowitych”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Spójne z istniejącym „integer = liczba całkowita”. Hasło dotyczy wyrażenia „integer value”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, int, bigint, smallint i tinyint (Transact-SQL): „bigint jest przeznaczony do użycia, gdy wartości całkowite mogą przekraczać zakres obsługiwany przez typ danych int”",
+     "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/int-bigint-smallint-and-tinyint-transact-sql",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "key field",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Pole (kolumna) pełniące rolę klucza w widoku, zapytaniu lub złączeniu.",
+   "propozycja_pl": "pole klucza",
+   "alternatywy": "pole kluczowe",
+   "obecnie_w_qgis": "„klucz” (14 z 14 tekstów), w tym „pole klucza” (9): „Nie znaleziono pola klucza '%1' dla widoku/zapytania”; „Primary key field” = „Klucz główny”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Źródła mówią „klucz główny / podstawowy”, a nie „pole klucza”. Zob. istniejące „primary key = klucz główny”, „foreign key = klucz obcy”.",
+   "zrodla": [
+    {
+     "opis": "zpe.gov.pl, Budowanie relacji w relacyjnej bazie danych: „Klucz występujący w różnych aplikacjach pod nazwą klucza podstawowego lub klucza głównego traktujemy jako ten sam typ klucza”",
+     "url": "https://zpe.gov.pl/watek/LP6PNCMD3B/6/a/budowanie-relacji-w-relacyjnej-bazie-danych/DCOZ44LSR",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "candidate",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Możliwe położenie etykiety (lub inna propozycja do wyboru) rozważane przez algorytm rozmieszczania.",
+   "propozycja_pl": "kandydat (położenia etykiety)",
+   "alternatywy": "propozycja; potencjalny (np. potencjalny układ współrzędnych)",
+   "obecnie_w_qgis": "„propozycja/propozycje” (14 z 25 tekstów), „kandydat” (6: „Generowanie kandydatów na etykiety”), „potencjalny” (np. „Potencjalne układy współrzędnych”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 14,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Nie znaleziono polskiego źródła fachowego. Istniejące hasło „label candidates = pozycje kandydujące” sugeruje formę „kandydat”. Dla CRS „candidate” tłumaczy się „potencjalny”, co warto uzgodnić.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "label anchor",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Punkt, względem którego ustawiana jest etykieta (kotwiczenie etykiety).",
+   "propozycja_pl": "punkt zakotwiczenia etykiety",
+   "alternatywy": "kotwica etykiety",
+   "obecnie_w_qgis": "„zakotwiczenia” (9 z 15 tekstów: „procentowe położenie punktu zakotwiczenia etykiety”), „kotwiczenie” (13: „Kotwiczenie etykiety”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Zgodne z istniejącym „anchor point = punkt zakotwiczenia”. Nie znaleziono polskiego źródła fachowego.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "zoom level",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Poziom w schemacie kafli (TileMatrix) lub w usłudze mapowej; kolejne poziomy odpowiadają kolejnym skalom.",
+   "propozycja_pl": "poziom powiększenia",
+   "alternatywy": "poziom zoomu",
+   "obecnie_w_qgis": "„poziom powiększenia” (23 z 41 tekstów), „zoom” (17: „Poziomy zoomu”, „Maksymalny zoom level”), „poziom przybliżenia” (1); kilka tekstów zostawiło „zoom level” bez tłumaczenia.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 17,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Polskie materiały o WMTS (POLSA) piszą „poziom powiększenia (zoom level)”. Hasło dotyka otwartej decyzji przekrojowej „zoom (powiększ / przybliż)”, więc zostaje „do dyskusji”.",
+   "zrodla": [
+    {
+     "opis": "Państwowa Agencja Kosmiczna (POLSA), platforma NSIS, materiały szkoleniowe „Produkty NSIS”, 2024: „Każdy kafelek jest identyfikowany przez swój unikalny indeks (koordynaty X i Y) oraz poziom powiększenia (zoom level).”",
+     "url": "https://nsisplatforma.polsa.gov.pl/cms_data/szkolenia_admin_pub_2024_nsis/Gospodarka_przestrzenna/Specjalistyczne/6_produkty_NSIS_cz1_2g.pdf",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  }
+ ],
+ "odrzucone": [
+  {
+   "en": "decimal number",
+   "powod": "Pokryte istniejącym hasłem „decimal / double / float” („liczba dziesiętna (double)” w etykietach typów pól; QGIS: 23 z 23 tekstów, bez rozbieżności)."
+  }
+ ]
+}

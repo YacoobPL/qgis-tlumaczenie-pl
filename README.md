@@ -11,7 +11,7 @@ Materiały robocze grupy zajmującej się spójnością i jakością polskiego t
 | Ścieżka | Zawartość |
 |---|---|
 | `docs/` | Strona glosariusza (https://yacoobpl.github.io/qgis-tlumaczenie-pl/): wyszukiwarka, strona każdego hasła ze stałym adresem, decyzje przekrojowe. Dane strony (`docs/dane/`) są generowane. |
-| `glosariusz_QGIS_PL.xlsx` | Ten sam glosariusz jako arkusz do pobrania (635 haseł EN → PL, źródła, pewność, status, rozbieżności z obecnym tłumaczeniem) – do filtrowania offline i druku. Plik generowany – nie edytować ręcznie. |
+| `glosariusz_QGIS_PL.xlsx` | Ten sam glosariusz jako arkusz do pobrania (886 haseł EN → PL, źródła, pewność, status, rozbieżności z obecnym tłumaczeniem) – do filtrowania offline i druku. Plik generowany – nie edytować ręcznie. |
 | `glosariusz_QGIS_PL_transifex.csv` | Ten sam glosariusz w formacie do wczytania w Transifex. Plik generowany. |
 | `dane/` | Źródło prawdy: te same dane jako pliki JSON, żeby każdą zmianę było widać w historii repozytorium. |
 | `decyzje/kolejka_decyzji.md` | Decyzje przekrojowe (np. select/choose, Manager, typy multi-) ułożone według liczby tekstów, których dotyczą, z policzonymi wariantami obecnymi dziś w tłumaczeniu. |

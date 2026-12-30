@@ -1,0 +1,621 @@
+{
+ "hasla": [
+  {
+   "en": "expand",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Rozwinięcie zwiniętego elementu drzewa, grupy lub sekcji tak, aby widać było jego zawartość (przeciwieństwo: collapse = zwiń).",
+   "propozycja_pl": "rozwiń",
+   "alternatywy": "rozwiń wszystkie (Expand All); rozwijanie (rzecz.)",
+   "obecnie_w_qgis": "Ok. 21 tekstów: „rozwiń” ok. 14, jedno „powiększ”, jedno „rozszerz”, ok. 5 inaczej lub pominięte (np. „Expand Block Geometries” oddane opisowo jako „Importuj bloki jako obiekty”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": 2,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Para z „collapse” = „zwiń”. Wyjątek: „Expand Block Geometries” (DWG/DXF) to rozbicie bloków na obiekty, nie rozwijanie węzła; tłumaczone opisowo. Nie mylić z „extend” (rozszerz/wydłuż) i „zoom”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Widoki drzewa: „Użytkownicy mogą rozwijać i zwijać węzły kontenera, klikając przyciski plusa i minus ekspandera.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/ctrl-tree-views",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "retry",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Ponowne podjęcie operacji, która się nie powiodła (przycisk, komunikat, mechanizm ponawiania).",
+   "propozycja_pl": "ponów próbę",
+   "alternatywy": "ponów; ponów operację; ponawianie (rzecz.); „ponownie” w opisach komunikatów",
+   "obecnie_w_qgis": "Ok. 19 tekstów: „ponów” ok. 13 (głównie w zdaniach „Sprawdź uprawnienia i spróbuj ponownie”, „ponów po…”), ok. 6 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Microsoft używa rzeczownika „ponawianie (prób)” dla mechanizmu retry; przycisk „Retry” w systemie Windows to „Ponów próbę” (potwierdzone tylko na forum Microsoft Q&A, treść użytkowników, nie liczona jako źródło). W komunikatach QGIS „please … and retry” oddawane jest naturalnie jako „spróbuj ponownie”. Do rozstrzygnięcia: przycisk = „Ponów próbę”, zdanie = „spróbuj ponownie”?",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wzorzec ponawiania prób, Azure Architecture Center: „Zapewnij możliwość obsługi błędów przejściowych w aplikacji podczas próby nawiązania połączenia z usługą lub zasobem sieciowym poprzez niewidoczne ponawianie operacji, która zakończyła się niepowodzeniem.”",
+     "url": "https://learn.microsoft.com/pl-pl/azure/architecture/patterns/retry",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "warning",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Komunikat lub poziom komunikatu informujący o sytuacji, która może prowadzić do problemu, ale nie przerywa działania; także poziom dziennika.",
+   "propozycja_pl": "ostrzeżenie",
+   "alternatywy": "uwaga (gdy „Warning” jest zwykłą uwagą w opisie algorytmu)",
+   "obecnie_w_qgis": "Ok. 73 teksty: „ostrzeż…” ok. 64, „uwag…” ok. 5, ok. 4 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Odróżniać od „error” = błąd i od „note” = uwaga/notatka. Microsoft wyraźnie rozdziela błąd (problem, który już wystąpił) i ostrzeżenie (możliwość kontynuacji). „Uwag…” w kilku tekstach to prawdopodobnie „Note”/„Caution”, nie „Warning”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Niektóre problemy można przedstawić jako błąd, ostrzeżenie lub informacje”; „jeśli użytkownik może kontynuować, przedstawić go jako ostrzeżenie.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "error",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Komunikat, stan lub poziom komunikatu informujący o problemie, który uniemożliwił wykonanie operacji; także różnica wartości w obliczeniach (error = błąd).",
+   "propozycja_pl": "błąd",
+   "alternatywy": "pomyłka (tylko poza komunikatami systemowymi)",
+   "obecnie_w_qgis": "Ok. 971 tekstów: „błąd” (w odmianie, także „błędu”, „błędy”) ok. 953, ok. 18 inaczej lub pominięte. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Hasło istniejące „RMSE / mean error” dotyczy błędu średniego kwadratowego i nie koliduje. W kontekście statystycznym (error = błąd, np. „standard error” = błąd standardowy) odpowiednik jest ten sam.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Błędy nie są ostrzeżeniami.”; „Obsługa nieznanych błędów”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "failed",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Stan lub komunikat informujący, że operacja nie została wykonana poprawnie („Failed to …”).",
+   "propozycja_pl": "nie powiodło się",
+   "alternatywy": "nie udało się; zakończyło się niepowodzeniem; niepowodzenie (rzecz.)",
+   "obecnie_w_qgis": "Ok. 500 tekstów: „nie powiodło się” ok. 400 (także „Nie powiodło się stworzenie…”), „nie udało się” ok. 58, ok. 20 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 58,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Dwa konkurencyjne zwroty: „nie powiodło się” (ok. 80 %) i „nie udało się” (ok. 12 %); do grupy należy wybór jednego. Microsoft stosuje oba typy sformułowań („niepowodzenie”, „nie powiodło się”). Uwaga na zgodność rodzaju („Nie powiodła się …”). Forma przymiotnikowa „failed” bywa oddawana opisowo.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Zadanie zostało ukończone pomyślnie z punktu widzenia użytkownika, ale nie powiodło się z punktu widzenia programu dezinstalacji.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "invalid",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O danych, wartości, geometrii, wyrażeniu lub ustawieniu niespełniającym wymagań; błędny.",
+   "propozycja_pl": "nieprawidłowy",
+   "alternatywy": "niepoprawny; błędny (gdy brzmi lepiej); nieważny (tylko o certyfikacie, haśle)",
+   "obecnie_w_qgis": "Ok. 371 tekstów: „nieprawidł…” ok. 241, „niepopraw…” ok. 64, ok. 50 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 64,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Zgodne z istniejącym hasłem „invalid geometry / valid geometry” = nieprawidłowa / prawidłowa geometria. Microsoft używa obu form (w wytycznych także „niepoprawne”), więc literatura nie rozstrzyga; propozycja opiera się na spójności z hasłem o geometrii. „invalid” ≠ „incorrect” ani „wrong”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Nieprawidłowy schemat, błąd formatu komunikatu z serwera.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "unknown",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O wartości, formacie, typie lub błędzie, którego nie rozpoznano lub nie można określić.",
+   "propozycja_pl": "nieznany",
+   "alternatywy": "nierozpoznany (o formatach, typach plików)",
+   "obecnie_w_qgis": "Ok. 101 tekstów: „nieznan…” ok. 99, ok. 2 inaczej lub pominięte. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Wyrażenie „unknown CRS / unknown units” = nieznany układ / nieznane jednostki. Do uważnego rozróżnienia od „unspecified” (nieokreślony).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Nieznany błąd serwera.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "unsupported",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O formacie, typie, wersji lub operacji, której program lub biblioteka nie obsługuje.",
+   "propozycja_pl": "nieobsługiwany",
+   "alternatywy": "nie jest obsługiwany (w zdaniach)",
+   "obecnie_w_qgis": "Ok. 72 teksty: „nieobsług…” ok. 70, „nie jest obsług…” 2. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Odpowiada standardowemu „supported” = obsługiwany (np. „Supported formats” = obsługiwane formaty). Nie „niewspierany”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Określona platforma (np. Windows) lub wersja nie jest obsługiwana.”; „Na serwerze wystąpił nieobsługiwany wyjątek.”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "missing",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O brakującym elemencie, wartości, polu lub pliku (także w znaczeniu „brak wartości”).",
+   "propozycja_pl": "brakujący",
+   "alternatywy": "brak (w nagłówkach i krótkich etykietach); nie znaleziono (gdy missing = not found)",
+   "obecnie_w_qgis": "Ok. 123 teksty: „brak…” ok. 109 (w tym „Brakujący urząd certyfikacji”, „Brak tagu <renderer>”), ok. 14 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Dwie funkcje: przymiotnik („brakujący certyfikat”) i etykieta lub orzeczenie („brak”, „brakuje”). W wyrażeniach QGIS „Is missing (null)” = „Puste (null)”, co jest osobnym znaczeniem (zob. „null”). Źródło potwierdza tylko pokrewną formę „brakuje”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach (forma pokrewna): „problem jest naprawdę nieznany, ponieważ brakuje obsługi błędów programu”",
+     "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "required",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O parametrze, polu lub ustawieniu, które trzeba podać (przeciwieństwo: optional).",
+   "propozycja_pl": "wymagany",
+   "alternatywy": "obowiązkowy (tylko jeśli grupa zdecyduje inaczej)",
+   "obecnie_w_qgis": "Ok. 106 tekstów: „wymag…” ok. 101, ok. 4 inaczej lub pominięte, 1 „konieczn…”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Para z „optional” = opcjonalny. Microsoft traktuje „obowiązkowy (wymagany)” jako synonimy (PowerShell: „Mandatory”).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Programowanie w C#, Argumenty nazwane i opcjonalne: „Każde wywołanie musi podać argumenty dla wszystkich wymaganych parametrów, ale może pominąć argumenty dla parametrów opcjonalnych.”",
+     "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "optional",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O parametrze, polu lub ustawieniu, które można pominąć (przeciwieństwo: required).",
+   "propozycja_pl": "opcjonalny",
+   "alternatywy": "nieobowiązkowy",
+   "obecnie_w_qgis": "Ok. 133 teksty: „opcjonaln…” ok. 126, ok. 7 inaczej lub pominięte. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Uwaga na „Optional” jako etykietę pól w algorytmach Processing (pole można zostawić puste).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Parameters: „Parametry opcjonalne mają wartość domyślną, czyli wartość, która jest używana lub zakładana, gdy parametr nie jest określony w poleceniu.”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "custom",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O elemencie lub ustawieniu zdefiniowanym przez użytkownika, a nie standardowym (Custom CRS, Custom color, Custom format).",
+   "propozycja_pl": "niestandardowy",
+   "alternatywy": "własny; użytkownika (w nazwach: „Układ użytkownika”, „Format użytkownika”)",
+   "obecnie_w_qgis": "Ok. 118 tekstów: „niestandard…” ok. 55, „użytkownika” ok. 25, „własn…” ok. 13, ok. 25 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 38,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Kolizja z istniejącym hasłem „dash pattern / custom dash pattern” = własny wzór kresek (propozycja tam: „własny”). Trzy konkurujące formy; potrzebna decyzja grupy, czy „custom” = niestandardowy czy własny.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Parameters: „Można również ustawić niestandardową wartość domyślną dla dowolnego parametru polecenia cmdlet lub funkcji zaawansowanej.”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "automatic",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "O ustawieniu lub działaniu wykonywanym przez program bez ingerencji użytkownika.",
+   "propozycja_pl": "automatyczny",
+   "alternatywy": "samoczynny (rzadko)",
+   "obecnie_w_qgis": "Ok. 32 teksty: „automat…” 32. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Znalezione cytaty mają przysłówek „automatycznie”; ten sam rdzeń, brak sporu. „Auto” w skrótach (Auto-detect) = automatyczne wykrywanie.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Functions_Advanced_Parameters (forma pokrewna): „program PowerShell automatycznie dodaje parametry wspólne.”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.4",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "input",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Dane, warstwa lub wartość podawana do algorytmu, narzędzia lub parametru; także (jako przymiotnik) wejściowy.",
+   "propozycja_pl": "dane wejściowe (jako przymiotnik: wejściowy)",
+   "alternatywy": "wejście (krótka etykieta pola); źródłowy (np. „Input layer” = warstwa wejściowa, nie „źródłowa”)",
+   "obecnie_w_qgis": "Ok. 815 tekstów: „wejści…” ok. 732, „źródłow…” ok. 17, „wprowad…” ok. 10, ok. 56 inaczej lub pominięte. Etykieta pola „Input” → „Wejście”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 27,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Etykieta „Input” jako samo słowo jest oddawana „Wejście” (zgodnie z „Output” = „Wyjście”); w zdaniach lepiej „dane wejściowe”. Do rozstrzygnięcia z „output” (wyjście / wynik). „Input layer” = warstwa wejściowa, „source layer” = warstwa źródłowa (osobne hasło).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Parameters: „polega na parametrach, aby umożliwić użytkownikom wybieranie opcji lub podawanie danych wejściowych”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "output",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Dane, warstwa lub plik tworzony przez algorytm lub narzędzie; także (jako przymiotnik) wyjściowy.",
+   "propozycja_pl": "dane wyjściowe / wynik (jako przymiotnik: wyjściowy)",
+   "alternatywy": "wyjście (krótka etykieta pola); wynik; docelowy (dla warstwy docelowej)",
+   "obecnie_w_qgis": "Ok. 609 tekstów: „wyjści…” ok. 306, „wynik…” ok. 207, „docelow…” ok. 19, ok. 77 inaczej lub pominięte.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 100,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Dwie konkurujące konwencje: „Wyjście” i „Wynik” (Output → Wynik ok. 207). Należy ujednolicić razem z „input”. Nie mylić z „result”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Redirection: „Domyślnie program PowerShell wysyła dane wyjściowe do hosta programu PowerShell.”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_redirection?view=powershell-7.4",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "parameter",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Wartość lub ustawienie sterujące działaniem algorytmu, funkcji lub polecenia.",
+   "propozycja_pl": "parametr",
+   "alternatywy": "argument (gdy chodzi o wartość przekazaną do funkcji w wywołaniu)",
+   "obecnie_w_qgis": "Ok. 350 tekstów: „parametr” ok. 326, ok. 23 inaczej lub pominięte, jeden „argument”. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "W wyrażeniach QGIS „parameter” (definicja funkcji) to parametr, a wartość podana przy wywołaniu to argument (C#). Zgodne z dotychczasową praktyką.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Programowanie w C#, Argumenty nazwane i opcjonalne: „Definicja metody, konstruktora, indeksatora lub delegata może określać, czy jej parametry są wymagane lub opcjonalne.”",
+     "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Microsoft Learn, PowerShell, about_Parameters: „Typ parametrów i wymagania dotyczące tych parametrów różnią się.”",
+     "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "threshold",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Wartość graniczna, od której zmienia się klasyfikacja lub zachowanie algorytmu.",
+   "propozycja_pl": "próg",
+   "alternatywy": "wartość progowa; odległość progowa (threshold distance)",
+   "obecnie_w_qgis": "Ok. 66 tekstów: „próg” (w odmianie, także „progu”) ok. 62, ok. 4 inaczej lub pominięte. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Przymiotnik: „progowy”. Nie mylić z „tolerance” (tolerancja) i „limit”.",
+   "zrodla": [
+    {
+     "opis": "Jacek Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „wartości stanowiących bariery (progi) pomiędzy klasami”; „reklasyfikacji w oparciu o wybraną wartość progową” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]",
+     "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "seed (random)",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Wartość początkowa generatora liczb pseudolosowych; ta sama wartość daje powtarzalny wynik.",
+   "propozycja_pl": "ziarno (generatora losowego)",
+   "alternatywy": "zarodek",
+   "obecnie_w_qgis": "Ok. 32 teksty „seed”: „ziarno/ziarn…” ok. 14, ok. 18 inaczej lub pominięte; dopasowania do znaczenia „losowego” w stylach symboli („Seed” → „Ziarno”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "W QGIS „seed” ma drugie znaczenie: punkt początkowy w algorytmach rastrowych GRASS (Seed point = punkt początkowy; Seed boundary cells = inicjalizacja komórek na granicy; Streamlines seeding = rozmieszczanie punktów początkowych). To znaczenie wymaga osobnego hasła („seed (starting point)”) i nie zostało tu opracowane. Źródło pomocnicze (Wikipedia) podaje „ziarno, zarodek”.",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, Generator liczb pseudolosowych: „który na podstawie niewielkiej ilości informacji (ziarno, zarodek, ang. seed) generuje deterministycznie ciąg bitów”",
+     "url": "https://pl.wikipedia.org/wiki/Generator_liczb_pseudolosowych",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "iteration",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Pojedynczy przebieg powtarzanej operacji; także liczba powtórzeń.",
+   "propozycja_pl": "iteracja",
+   "alternatywy": "powtórzenie (w potocznych opisach)",
+   "obecnie_w_qgis": "Ok. 26 tekstów: „iterac…” ok. 24, ok. 2 inaczej lub pominięte. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Dotyczy też pętli po obiektach („Prepare feature iteration” = przygotowanie iteracji po obiektach).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Programowanie w C#, Instrukcje skoku: „Instrukcja continue rozpoczyna nową iterację najbliższej otaczającej instrukcji iteracji”",
+     "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/language-reference/statements/jump-statements",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Wikipedia PL, Iteracja: „czynność powtarzania tej samej operacji w pętli z góry określoną liczbę razy lub aż do spełnienia określonego warunku.”",
+     "url": "https://pl.wikipedia.org/wiki/Iteracja",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "search radius",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Odległość od punktu lub kursora, w której program wyszukuje obiekty, wierzchołki lub dane (interpolacja, digitalizacja, narzędzia mapy).",
+   "propozycja_pl": "promień wyszukiwania",
+   "alternatywy": "promień przeszukiwania; tolerancja wyszukiwania (w digitalizacji)",
+   "obecnie_w_qgis": "Ok. 14 tekstów: „promień wyszukiwania” ok. 10, „promie…” ok. 3, „promień szuk…” 1.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Wzorzec z pary „search ellipse” (elipsa wyszukiwania). W ustawieniach digitalizacji bliskie „tolerancji” (tolerance) i „snapping”; ewentualnie rozważyć „tolerancja wyszukiwania”.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "search ellipse",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Elipsa określająca kształt i obszar wyszukiwania sąsiednich punktów przy interpolacji gridowej (GDAL grid): dwie półosie i kąt.",
+   "propozycja_pl": "elipsa wyszukiwania",
+   "alternatywy": "elipsa przeszukiwania",
+   "obecnie_w_qgis": "Ok. 12 tekstów, tylko GDAL grid: „Pierwszy promień elipsy wyszukiwania” (spójnie).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "W tekstach GDAL „radius” oznacza półoś (nie średnicę) elipsy, co wymaga komentarza dla tłumacza. Literatura geostatystyczna mówi o „sąsiedztwie wyszukiwania” i zasięgach większym i mniejszym.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "channel",
+   "kategoria": "Raster i chmury punktów",
+   "definicja": "Pojedyncza warstwa obrazu wielospektralnego (zakres promieniowania); w QGIS używany głównie w algorytmach GRASS i w tekstach ogólnych jako synonim „band”.",
+   "propozycja_pl": "kanał",
+   "alternatywy": "pasmo (gdy chodzi o zakres widma); składowa (RGB)",
+   "obecnie_w_qgis": "Ok. 36 tekstów: „kanał…” ok. 28, ok. 8 inaczej lub pominięte. Spójnie z „band” = „kanał”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne z istniejącym hasłem „band” = kanał (także „singleband / multiband” = jedno- / wielokanałowy). Nie mylić z „channel” w znaczeniu kanału komunikacji (rzadkie w QGIS).",
+   "zrodla": [
+    {
+     "opis": "Wojciech Drzewiecki (AGH), Teledetekcja, materiał dydaktyczny: „Poszczególne obrazy składające się na obraz wielospektralny, jak również zakresy promieniowania, w których zostały one zarejestrowane, noszą nazwę kanałów.” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]",
+     "url": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "pyramid",
+   "kategoria": "Raster i chmury punktów",
+   "definicja": "Zestaw kopii rastra o coraz mniejszej rozdzielczości, przyspieszający wyświetlanie przy małych skalach (QGIS: „Piramidy”, w GDAL: overviews).",
+   "propozycja_pl": "piramida",
+   "alternatywy": "piramida obrazu; podgląd (overview – GDAL)",
+   "obecnie_w_qgis": "Ok. 24 teksty: „piramid…” 24. Spójnie („Twórz piramidy”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasło „overview” zawiera już „Piramidy (raster)”; tutaj dodano formę pojedynczą jako wpis wyszukiwalny. Nie znaleziono otwartego polskiego źródła fachowego (wyniki: tylko mirror Wikipedii z tłumaczenia maszynowego i docplayer bez dostępu). Nie mylić z mapą przeglądową (overview map).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "raster map",
+   "kategoria": "Raster i chmury punktów",
+   "definicja": "Mapa w postaci rastra; w QGIS głównie w tekstach algorytmów GRASS („Name of raster map”) i w opisach.",
+   "propozycja_pl": "mapa rastrowa",
+   "alternatywy": "warstwa rastrowa (gdy chodzi o warstwę w projekcie)",
+   "obecnie_w_qgis": "Ok. 285 tekstów: „mapy rastr…” ok. 131 (w tym „mapy rastrowej”), „rastr…” ok. 102 (w tym „raster”), „mapa rastr…” ok. 32, „map rastr…” ok. 18, ok. 2 inaczej lub pominięte; jedno „Name of raster map” przełożono jako „Wybierz warstwę rastrową”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 3,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "W GRASS „raster map” to każdy zbiór rastrowy; w QGIS ujednolicone do „warstwa rastrowa”. Sens kartograficzny „mapa rastrowa” (zeskanowana mapa w skali i odwzorowaniu) jest węższy. Grupa powinna zdecydować, czy w GRASS pisać „mapa rastrowa” czy „raster / warstwa rastrowa”.",
+   "zrodla": [
+    {
+     "opis": "Jacek Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Mapy rastrowe obiektów mogą być uzyskane w procesie rasteryzacji danych wektorowych” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]",
+     "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    },
+    {
+     "opis": "Wikipedia PL, Mapa rastrowa: „bitmapa będąca cyfrową reprezentacją mapy wykonanej w konkretnej skali i odwzorowaniu kartograficznym”",
+     "url": "https://pl.wikipedia.org/wiki/Mapa_rastrowa",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  }
+ ],
+ "odrzucone": [
+  {
+   "en": "nearest neighbor",
+   "powod": "Dubel istniejącego hasła „nearest neighbour (resampling)” = najbliższy sąsiad (metoda najbliższego sąsiada); a także „k-nearest neighbours” i „nearest neighbour analysis”. Uwaga dla grupy: Urbański, GIS w badaniach przyrodniczych (2008) w resamplingu używa formy „metoda najbliższego sąsiedztwa (nearest neighbor)” i zaznacza, że „w polskiej literaturze używa się terminu przepróbkowania” dla resamplingu; warto dopisać „najbliższe sąsiedztwo” do alternatyw istniejącego hasła."
+  },
+  {
+   "en": "smoothing",
+   "powod": "Dubel istniejącego hasła „smooth” = Wygładź (algorytm); wygładzanie. Źródło: Urbański, GIS w badaniach przyrodniczych (2008): „wykorzystywana do wygładzania map (filtr dolnoprzepustowy)” potwierdza formę „wygładzanie”."
+  },
+  {
+   "en": "clipping",
+   "powod": "Dubel istniejącego hasła „clip” = Przytnij (algorytm); przycinanie (operacja). W stylach symboli „Clipping” = przycinanie (spójnie)."
+  }
+ ]
+}

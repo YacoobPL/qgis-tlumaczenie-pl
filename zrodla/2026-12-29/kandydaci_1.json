@@ -1,0 +1,1718 @@
+[
+ {
+  "en": "scale dependent",
+  "kategoria_robocza": "Mapa",
+  "wstepna_propozycja": "zależny od skali",
+  "wstepna_definicja": "",
+  "uzyc": 13,
+  "obecne_warianty_przyblizone": [
+   [
+    "zależn",
+    13
+   ]
+  ],
+  "przyklady": [
+   [
+    "Scale Dependent Size",
+    "rozmiar zależny od skali",
+    "Warstwa adnotacji → styl i właściwości adnotacji"
+   ],
+   [
+    "Scale Dependent Size",
+    "rozmiar zależny od skali",
+    "Warstwa adnotacji → styl i właściwości adnotacji"
+   ],
+   [
+    "Scale dependent visibility",
+    "Widoczność zależna od skali",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu"
+   ],
+   [
+    "Scale dependent visibility",
+    "Widoczność zależna od skali",
+    "Warstwa → Właściwości warstwy → Kartodiagram"
+   ]
+  ]
+ },
+ {
+  "en": "annotation layer",
+  "kategoria_robocza": "Mapa",
+  "wstepna_propozycja": "warstwa adnotacji",
+  "wstepna_definicja": "",
+  "uzyc": 15,
+  "obecne_warianty_przyblizone": [
+   [
+    "adnotac",
+    15
+   ]
+  ],
+  "przyklady": [
+   [
+    "Annotation Layer",
+    "Warstwa adnotacji",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 2 z 4"
+   ],
+   [
+    "New annotation layer",
+    "Nowa warstwa adnotacji",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Przenieś adnotacje z warstwy głównej"
+   ],
+   [
+    "New Annotation Layer",
+    "Nowa warstwa adnotacji",
+    "Widok → Paski narzędzi → Adnotacje"
+   ],
+   [
+    "Annotation Layer Properties",
+    "Właściwości warstwy adnotacji",
+    "Warstwa → Właściwości warstwy (opisów) → Informacje"
+   ]
+  ]
+ },
+ {
+  "en": "time range",
+  "kategoria_robocza": "Mapa",
+  "wstepna_propozycja": "zakres czasu",
+  "wstepna_definicja": "",
+  "uzyc": 12,
+  "obecne_warianty_przyblizone": [
+   [
+    "zakres",
+    12
+   ]
+  ],
+  "przyklady": [
+   [
+    "Fixed Time Range",
+    "stały zakres czasu",
+    "Warstwa → Właściwości warstwy → Czas"
+   ],
+   [
+    "Fixed Time Range",
+    "stały zakres czasu",
+    "Warstwa → Właściwości warstwy → Czas"
+   ],
+   [
+    "Fixed Time Range Per Band",
+    "stały zakres czasu na kanał",
+    "Warstwa → Właściwości warstwy → Czas"
+   ],
+   [
+    "End of the map's temporal time range (as a datetime value)",
+    "Koniec zakresu czasowego mapy (jako wartość daty i czasu)",
+    "Kreator wyrażeń → Zmienne → opisy zmiennych → opis zmiennej → część 1 z 2"
+   ]
+  ]
+ },
+ {
+  "en": "deselect",
+  "kategoria_robocza": "Mapa",
+  "wstepna_propozycja": "odznacz",
+  "wstepna_definicja": "",
+  "uzyc": 30,
+  "obecne_warianty_przyblizone": [
+   [
+    "odznacz",
+    29
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Deselect all",
+    "Odznacz wszystko",
+    "Projekt → (menu) → Układ wydruku → Edycja"
+   ],
+   [
+    "D&eselect All",
+    "Od&znacz wszystko",
+    "Projekt → (menu) → Układ wydruku → Edycja"
+   ],
+   [
+    "Deselect all",
+    "Odznacz wszystko",
+    "Warstwa → Otwórz tabelę atrybutów → formularz obiektu → relacje → Połącz istniejące obiekty potomne"
+   ],
+   [
+    "Deselect All",
+    "Odznacz wszystko",
+    "Projekt → Import/Eksport → Importuj warstwy z DWG/DXF → Import DWG/DXF"
+   ],
+   [
+    "Hide Deselected Layers",
+    "Ukryj niewybrane",
+    "Widok → (menu) → Paski narzędzi"
+   ]
+  ]
+ },
+ {
+  "en": "unit",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "jednostka",
+  "wstepna_definicja": "Jednostka miary.",
+  "uzyc": 252,
+  "obecne_warianty_przyblizone": [
+   [
+    "jednost",
+    235
+   ],
+   [
+    "inaczej lub pominięte",
+    17
+   ]
+  ],
+  "przyklady": [
+   [
+    "Unit",
+    "Jednostki",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: linia hash → Wybór symbolu"
+   ],
+   [
+    "Unit",
+    "Jednostka",
+    "Warstwa adnotacji → styl i właściwości adnotacji → Adnotacja tekstowa w punkcie"
+   ],
+   [
+    "Unit",
+    "Jednostki",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (znacznik): znacznik SVG → Wybór symbolu"
+   ],
+   [
+    "Unit",
+    "jednostek",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie"
+   ],
+   [
+    "map units",
+    "jedn. mapy",
+    "Warstwa → Georeferencer → nagłówek kolumny"
+   ],
+   [
+    " map units",
+    " jedn. mapy",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Pokaż cienie"
+   ],
+   [
+    " map units",
+    " jedn. mapy",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Ustawienia zaawansowane"
+   ],
+   [
+    "Target height, DEM units",
+    "Wysokość celu, jedn. NMT",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Pole widzenia"
+   ]
+  ]
+ },
+ {
+  "en": "version",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "wersja",
+  "wstepna_definicja": "",
+  "uzyc": 209,
+  "obecne_warianty_przyblizone": [
+   [
+    "wersj",
+    201
+   ],
+   [
+    "inaczej lub pominięte",
+    8
+   ]
+  ],
+  "przyklady": [
+   [
+    "Version",
+    "Wersja",
+    "Ustawienia → Opcje → Uwierzytelnianie → komunikaty i teksty bez obrazu → nagłówek kolumny"
+   ],
+   [
+    "Version",
+    "Wersja",
+    "Warstwa → Zarządzanie źródłami danych → komunikaty przy dodawaniu warstwy → informacje o warstwie"
+   ],
+   [
+    "Version",
+    "Wersja",
+    "Warstwa → Zarządzanie źródłami danych → WFS / OGC API - Features → Nowe połączenie → Edytuj połączenie x \"Przykład\""
+   ],
+   [
+    "Version",
+    "Wersja",
+    "Warstwa → Właściwości warstwy → Informacje → informacje o warstwie"
+   ],
+   [
+    "uuid(version:=7)",
+    "uuid(version:=7)",
+    "Kreator wyrażeń → Wiersz i atrybuty → uuid"
+   ],
+   [
+    "version,spatial,reference,calculations,rotated,system",
+    "version,spatial,reference,calculations,rotated,system",
+    "Kreator wyrażeń → Geometria → rotate"
+   ],
+   [
+    "curve,version,extension,input,specified,extruded,linestring,multi",
+    "curve,version,extension,input,specified,extruded,linestring,multi",
+    "Kreator wyrażeń → Geometria → extrude"
+   ],
+   [
+    "added,dropped,new,deleted,features,geometries,difference,delta,revised,original,version",
+    "added,dropped,new,deleted,features,geometries,difference,delta,revised,original,version",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Wykryj zmiany w zestawie danych"
+   ]
+  ]
+ },
+ {
+  "en": "directory",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "katalog",
+  "wstepna_definicja": "",
+  "uzyc": 143,
+  "obecne_warianty_przyblizone": [
+   [
+    "katalog",
+    137
+   ],
+   [
+    "inaczej lub pominięte",
+    3
+   ],
+   [
+    "folder",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Directory",
+    "Katalog",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Utwórz katalog"
+   ],
+   [
+    "Directory",
+    "Katalog",
+    "Ustawienia → Opcje → Sieć"
+   ],
+   [
+    "Directory",
+    "Katalog",
+    "Przetwarzanie → Przetwarzanie wsadowe → Dodaj pliki według wzorca → panel „Wzorzec nazwy pliku, Szukaj w”"
+   ],
+   [
+    "&Directory",
+    "&Katalog",
+    "Warstwa → Zarządzanie źródłami danych → Wektor"
+   ],
+   [
+    "tiles,xyz,tms,directory",
+    "tiles,xyz,tms,directory",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — narzędzia → Generuj kafle XYZ (katalog)"
+   ],
+   [
+    "Directory for text output",
+    "Ścieżka dla tekstu wyjściowego",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tworzenie → Stwórz ścieżkę na podstawie punktów"
+   ],
+   [
+    "extension,name,directory,file,path",
+    "extension,name,directory,file,path",
+    "Kreator wyrażeń → Pliki i ścieżki → file_name"
+   ],
+   [
+    "path,directory,folder",
+    "path,directory,folder",
+    "Kreator wyrażeń → Pliki i ścieżki → is_directory"
+   ],
+   [
+    "path,directory,name,folder,file",
+    "path,directory,name,folder,file",
+    "Kreator wyrażeń → Pliki i ścieżki → file_path"
+   ],
+   [
+    "suffix,base,directory,name,file,folder,path",
+    "suffix,base,directory,name,file,folder,path",
+    "Kreator wyrażeń → Pliki i ścieżki → base_file_name"
+   ]
+  ]
+ },
+ {
+  "en": "folder",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "folder / katalog",
+  "wstepna_definicja": "Do ustalenia, czy odróżniać od „directory”.",
+  "uzyc": 78,
+  "obecne_warianty_przyblizone": [
+   [
+    "katalog",
+    59
+   ],
+   [
+    "folder",
+    18
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Folder",
+    "Katalog",
+    "Widok → Widok mapy 3D → Mapa 3D 1 → panel „Eksport terenu, Informacje”"
+   ],
+   [
+    "Folder",
+    "Katalog",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozycja listy"
+   ],
+   [
+    "Folder",
+    "Katalog",
+    "Widok → (menu) → Panele → Przeglądarka → Katalog domowy → Nowy"
+   ],
+   [
+    "File/Folder",
+    "Plik/Katalog",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 2 z 4"
+   ],
+   [
+    "folder",
+    "folderu",
+    "Źródła danych → Pliki wektorowe i rastrowe → komunikaty"
+   ],
+   [
+    "folder",
+    "folder",
+    "Widok → Panele → Przeglądarka → menu i komunikaty → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "new,make,folder",
+    "new,make,folder",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Utwórz katalog"
+   ],
+   [
+    "Temporary folder",
+    "Folder tymczasowy",
+    "Przetwarzanie → Processing Context Options"
+   ],
+   [
+    "qgis.db doesn't exist in the user's profile folder",
+    "qgis.db nie istnieje w folerze profilu użytkownika",
+    "Uruchamianie programu"
+   ]
+  ]
+ },
+ {
+  "en": "level",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "poziom",
+  "wstepna_definicja": "",
+  "uzyc": 120,
+  "obecne_warianty_przyblizone": [
+   [
+    "poziom",
+    99
+   ],
+   [
+    "inaczej lub pominięte",
+    21
+   ]
+  ],
+  "przyklady": [
+   [
+    "Levels",
+    "Poziomy",
+    "Warstwa → Zapisz jako → Zapisz warstwę rastrową jako…"
+   ],
+   [
+    "Last level",
+    "Ostatni poziom",
+    "Projekt → Właściwości → Właściwości projektu"
+   ],
+   [
+    "Zoom level",
+    "Poziom zoomu",
+    "Projekt → Układ wydruku → Okno układu wydruku"
+   ],
+   [
+    "Base level",
+    "Poziom bazowy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Objętość powierzchni z rastra"
+   ],
+   [
+    "Logging level",
+    "Szczegółowość notowania w dzienniku",
+    "Przetwarzanie → Processing Context Options"
+   ],
+   [
+    "Min. zoom level",
+    "Minimalny zoom level",
+    "Przetwarzanie → panel „Minimalny zoom level, Maksymalny zoom level”"
+   ],
+   [
+    "Magnifier level",
+    "Wielkość powiększenia",
+    "Główne okno QGIS"
+   ],
+   [
+    "Max. zoom level",
+    "Maksymalny zoom level",
+    "Przetwarzanie → panel „Minimalny zoom level, Maksymalny zoom level”"
+   ]
+  ]
+ },
+ {
+  "en": "character",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "znak",
+  "wstepna_definicja": "Pojedynczy znak tekstu.",
+  "uzyc": 115,
+  "obecne_warianty_przyblizone": [
+   [
+    "znak",
+    91
+   ],
+   [
+    "inaczej lub pominięte",
+    24
+   ]
+  ],
+  "przyklady": [
+   [
+    "Character",
+    "Znak",
+    "Warstwa → Właściwości warstwy (chmury punktów) → Informacje"
+   ],
+   [
+    "Character",
+    "Znak",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (znacznik): znacznik z czcionki"
+   ],
+   [
+    "characters",
+    "znaki/ów",
+    "Ustawienia → Opcje → Python"
+   ],
+   [
+    " characters",
+    " znaków",
+    "Warstwa → Właściwości warstwy → Etykiety → Formatowanie"
+   ],
+   [
+    "Field separator character.",
+    "Separator kolumn.",
+    "Warstwa → Zapisz jako… → opcje formatów i błędy zapisu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "associated,character,unicode,code",
+    "associated,character,unicode,code",
+    "Kreator wyrażeń → Tekstowe → char"
+   ],
+   [
+    "Tab character is one of the delimiters",
+    "Tabulator jest jednym z separatorów",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "length,characters,count,minimum,strings",
+    "length,characters,count,minimum,strings",
+    "Kreator wyrażeń → Funkcje agregujące → min_length"
+   ]
+  ]
+ },
+ {
+  "en": "title",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "tytuł",
+  "wstepna_definicja": "",
+  "uzyc": 113,
+  "obecne_warianty_przyblizone": [
+   [
+    "tytuł",
+    95
+   ],
+   [
+    "inaczej lub pominięte",
+    18
+   ]
+  ],
+  "przyklady": [
+   [
+    "Title",
+    "Tytuł",
+    "Warstwa → Właściwości warstwy → Formularz atrybutów → panel „Rozmiar, Kontroluj widoczność wyrażeniem”"
+   ],
+   [
+    "Title",
+    "Tytuł",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie"
+   ],
+   [
+    "Title",
+    "Tytuł",
+    "Warstwa → Właściwości warstwy → Styl → Legenda wielkości → Rozmiar legendy oparty na danych"
+   ],
+   [
+    "Title",
+    "Tytuł",
+    "Widok → Zarządzanie zakładkami → Wynik identyfikacji"
+   ],
+   [
+    "title",
+    "title",
+    "Kreator wyrażeń → Warstwy mapy → layer_property"
+   ],
+   [
+    "Title Case",
+    "każde słowo wielką literą",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu"
+   ],
+   [
+    "Short Title",
+    "Krótka nazwa",
+    "Warstwa → Właściwości warstwy → Akcje"
+   ],
+   [
+    "title('hello WOrld')",
+    "title('witaj ŚWiecie')",
+    "Kreator wyrażeń → Tekstowe → title"
+   ]
+  ]
+ },
+ {
+  "en": "target",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "docelowy",
+  "wstepna_definicja": "",
+  "uzyc": 103,
+  "obecne_warianty_przyblizone": [
+   [
+    "docelow",
+    79
+   ],
+   [
+    "inaczej lub pominięte",
+    20
+   ],
+   [
+    "cel",
+    3
+   ],
+   [
+    "przeznacz",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Target CRS",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Zmień układ współrzędnych"
+   ],
+   [
+    "Target CRS",
+    "Docelowy układ współrzędnych",
+    "Warstwa → Georeferencer → Ustawienia transformacji"
+   ],
+   [
+    "Target CRS",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — projekcja → Zmień odwzorowanie"
+   ],
+   [
+    "Target CRS",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — przetwarzanie → Przytnij raster do maski"
+   ],
+   [
+    "Target field",
+    "Pole złączenia",
+    "Warstwa → Właściwości warstwy → Etykiety → Tekst → Dodaj złączenie"
+   ],
+   [
+    "Target field",
+    "Pole złączenia",
+    "Warstwa → Właściwości warstwy → Etykiety → Tekst"
+   ],
+   [
+    "Target extent",
+    "Wyjściowy zasięg przestrzenny",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — przetwarzanie → Przytnij raster do maski"
+   ],
+   [
+    "CRS of the target raster extent",
+    "Układ współrzędnych rastra wynikowego",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — projekcja → Zmień odwzorowanie"
+   ],
+   [
+    "Target height, DEM units",
+    "Wysokość celu, jedn. NMT",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Pole widzenia"
+   ],
+   [
+    "upslope,area,flow,accumulation,hydrology,catchment,watershed,target",
+    "w górę stoku,obszar,przepływ,akumulacja,hydrologia,zlewnia,zlewnia,cel",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Upslope area (from layer)"
+   ],
+   [
+    "This algorithm analyzes a network vector layer to identify data and topology errors that may affect network analysis tools (like shortest path).\n\nOptional checks include:\n\n1. Validating the 'Direction",
+    "Ten algorytm analizuje wektorową warstwę sieci w celu identyfikacji błędów danych i topologii, które mogą wpływać na narzędzia analizy sieci (takie jak wyznaczanie najkrótszej ścieżki).\n\nOpcjonalne sp",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza sieciowa → Sprawdź poprawność sieci"
+   ],
+   [
+    "Target",
+    "Przeznaczenie",
+    "Warstwa → Właściwości warstwy → Etykiety → Tekst"
+   ]
+  ]
+ },
+ {
+  "en": "destination",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "docelowy / miejsce docelowe",
+  "wstepna_definicja": "",
+  "uzyc": 118,
+  "obecne_warianty_przyblizone": [
+   [
+    "docelow",
+    98
+   ],
+   [
+    "inaczej lub pominięte",
+    10
+   ],
+   [
+    "cel",
+    5
+   ],
+   [
+    "wynikow",
+    4
+   ],
+   [
+    "przeznacz",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Destination CRS",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Złącz warstwy wektorowe"
+   ],
+   [
+    "Destination CRS",
+    "Docelowy układ współrzędnych",
+    "Ustawienia → Opcje → Transformacje współrzędnych"
+   ],
+   [
+    "Destination CRS",
+    "Docelowy układ współrzędnych",
+    "Ustawienia → Opcje → Transformacje współrzędnych → Domyślne transformacje współrzędnych → Wybór transformacji współrzędnych"
+   ],
+   [
+    "Destination URL",
+    "Docelowy adres URL",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "File destination",
+    "Ścieżka zapisu pliku",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Pliki → Pobierz plik przez HTTP(S)"
+   ],
+   [
+    "File destination",
+    "Ścieżka zapisu pliku",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Pliki → Żądanie HTTP(S) POST/GET"
+   ],
+   [
+    "Bookmark destination",
+    "Zapisz zakładkę w",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Konwertuj warstwę na zakładki przestrzenne"
+   ],
+   [
+    "Using specified destination CRS %1",
+    "Użyto wybranego układu współrzędnych: %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Złącz warstwy wektorowe"
+   ],
+   [
+    "Destination",
+    "Cel",
+    "Warstwa → Właściwości warstwy → Etykiety → Objaśnienia"
+   ],
+   [
+    "Destination",
+    "Cel",
+    "Warstwa → Właściwości warstwy → Etykiety → linie odniesienia etykiet → panel „Rozmieszczenie oparte na danych, Styl linii”"
+   ],
+   [
+    "Destination",
+    "Cel",
+    "Warstwa → Georeferencer → Wstaw transformacje"
+   ],
+   [
+    "Destination",
+    "Cel",
+    "Ustawienia → Zarządzaj stylami → Zapisz → Zapisz nowy symbol"
+   ],
+   [
+    "Could not create destination file.",
+    "Nie można utworzyć pliku wynikowego.",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 1 z 2"
+   ],
+   [
+    "Could not create destination file.",
+    "Nie można utworzyć pliku wynikowego.",
+    "Warstwa → Georeferencer → komunikaty i teksty bez obrazu → komunikat na pasku"
+   ],
+   [
+    "Could not create destination file %1.",
+    "Nie można utworzyć pliku wynikowego %1.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kafle 3D → Konwertuj B3DM do GLTF"
+   ],
+   [
+    "Could not transform anchor point to destination CRS",
+    "Nie można przetransformować punku odniesienia do wynikowego układu współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Obróć"
+   ],
+   [
+    "str: using vector provider ID prefix and destination URI, e.g. 'postgres:…' to store result in PostGIS table",
+    "str: ID dostawcy danych wektorowych i adresu URI przeznaczenia, np. 'postgres:…', aby zachować wynik w tabeli PostGIS",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 4 z 4"
+   ]
+  ]
+ },
+ {
+  "en": "component",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "składowa / składnik",
+  "wstepna_definicja": "Składowa wektora lub koloru; składnik programu.",
+  "uzyc": 93,
+  "obecne_warianty_przyblizone": [
+   [
+    "składow",
+    60
+   ],
+   [
+    "inaczej lub pominięte",
+    21
+   ],
+   [
+    "komponent",
+    9
+   ],
+   [
+    "składni",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Y (v) component",
+    "Składowa Y (v)",
+    "Warstwy rastrowe → nazwy i komunikaty"
+   ],
+   [
+    "Component Bands",
+    "Kanały składowych",
+    "Warstwy rastrowe → nazwy i komunikaty → pozycja listy"
+   ],
+   [
+    "X (u) component",
+    "Składowa X (u)",
+    "Warstwy rastrowe → nazwy i komunikaty"
+   ],
+   [
+    "Type of components",
+    "Typ składowych",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.net.components"
+   ],
+   [
+    "Lowest Label Component",
+    "najniższy element etykiety",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu"
+   ],
+   [
+    "Delete Selected Components",
+    "Usuń zaznaczone elementy",
+    "Przetwarzanie → (menu) → Projektant modeli → Edycja"
+   ],
+   [
+    "[ ] marks optional components",
+    "[ ] oznacza elementy opcjonalne",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "Delete selected model components",
+    "Usuń zaznaczone elementy modelu",
+    "Przetwarzanie → (menu) → Projektant modeli → Edycja"
+   ],
+   [
+    "Delete Components",
+    "Usuń komponent",
+    "Przetwarzanie → Projektant modeli → Projekt modelu: model → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Missing components",
+    "Brakujące komponenty",
+    "Ustawienia → Opcje → Uwierzytelnianie → Importuj tożsamość"
+   ],
+   [
+    "Missing components",
+    "Brakujące komponenty",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Pakiet, Urzędy certyfikacji”"
+   ],
+   [
+    "Missing components",
+    "Brakujące komponenty",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Certyfikat, Urzędy certyfikacji”"
+   ],
+   [
+    "Results cannot be shown for an invalid model component",
+    "Nie można wyświetlić wyników dla nieprawidłowego składnika modelu",
+    "Przetwarzanie → Projektant modeli → Projekt modelu: model → komunikaty i teksty bez obrazu → komunikat na pasku"
+   ],
+   [
+    "SQLite composite keys are not supported in query layer, using the first component only. %1",
+    "Klucze złożone SQLite nie są obsługiwane w warstwie zapytania, użyty zostanie tylko pierwszy składnik. %1",
+    "Źródła danych → SpatiaLite → komunikaty → wpis w dzienniku"
+   ],
+   [
+    "if set to true, then components that have collapsed into a lower dimensionality will be kept. For example, a ring collapsing to a line, or a line collapsing to a point.",
+    "jeśli ustawiono na true, zachowane zostaną składniki, których wymiar uległ obniżeniu. Na przykład pierścień zredukowany do linii lub linia zredukowana do punktu.",
+    "Kreator wyrażeń → Geometria → make_valid"
+   ]
+  ]
+ },
+ {
+  "en": "download",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "pobierz / pobieranie",
+  "wstepna_definicja": "",
+  "uzyc": 111,
+  "obecne_warianty_przyblizone": [
+   [
+    "pobier",
+    66
+   ],
+   [
+    "pobra",
+    40
+   ],
+   [
+    "inaczej lub pominięte",
+    5
+   ]
+  ],
+  "przyklady": [
+   [
+    "Download",
+    "Pobierz",
+    "Widok → Zarządzanie zakładkami → Wynik identyfikacji"
+   ],
+   [
+    "Download File",
+    "Pobierz plik",
+    "Widok → Zarządzanie zakładkami → Wynik identyfikacji"
+   ],
+   [
+    "Track download",
+    "Pobieranie śladów",
+    "Ustawienia → Opcje → GPSBabel"
+   ],
+   [
+    "Route download",
+    "Pobieranie tras",
+    "Ustawienia → Opcje → GPSBabel"
+   ],
+   [
+    "%1 downloads",
+    "%1 pobrań",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "%1 downloaded",
+    "Pobrano %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Pliki → Pobierz plik przez HTTP(S)"
+   ],
+   [
+    "Sort by Downloads",
+    "Sortuj wg liczby pobrań",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "%1 of %2 downloaded",
+    "Pobrano %1 z %2",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Pliki → Pobierz plik przez HTTP(S)"
+   ],
+   [
+    "open,url,internet,url,fetch,get,post,request,https,http,download",
+    "open,url,internet,url,fetch,get,post,request,https,http,download",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Pliki → Żądanie HTTP(S) POST/GET"
+   ],
+   [
+    "Installed plugins with more recent version available for download",
+    "Lista zainstalowanych wtyczek, możliwych do aktualizacji do nowszej wersji",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "If you haven't canceled the download manually, it might be caused by a timeout. In this case consider increasing the connection timeout value in QGIS options.",
+    "Jeśli nie przerwano połączenia ręcznie, najprawdopodobniej nastąpiło przekroczenie limitu czasu dla połączeń sieciowych. W tym wypadku rozważ zwiększenie limitu czasu w oknie głównych opcji QGIS-a.",
+    "Wtyczki → Zarządzaj wtyczkami"
+   ],
+   [
+    "If you haven't canceled the download manually, it was most likely caused by a timeout. In this case consider increasing the connection timeout value in QGIS options window.",
+    "Jeśli nie przerwano połączenia ręcznie, najprawdopodobniej nastąpiło przekroczenie limitu czasu dla połączeń sieciowych. W tym wypadku rozważ zwiększenie limitu czasu w oknie głównych opcji QGIS-a.",
+    "Wtyczki → Zarządzaj wtyczkami"
+   ]
+  ]
+ },
+ {
+  "en": "upload",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "wyślij / wysyłanie",
+  "wstepna_definicja": "",
+  "uzyc": 37,
+  "obecne_warianty_przyblizone": [
+   [
+    "inaczej lub pominięte",
+    28
+   ],
+   [
+    "przesł",
+    4
+   ],
+   [
+    "wysył",
+    3
+   ],
+   [
+    "prześl",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Track upload",
+    "Przesyłanie śladów",
+    "Ustawienia → Opcje → GPSBabel"
+   ],
+   [
+    "Route upload",
+    "Przesyłanie tras",
+    "Ustawienia → Opcje → GPSBabel"
+   ],
+   [
+    "Waypoint upload",
+    "Przesyłanie punktów",
+    "Ustawienia → Opcje → GPSBabel"
+   ],
+   [
+    "Upload command: ",
+    "Polecenie wczytywania:",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → GPS → Prześlij dane GPS do odbiornika"
+   ],
+   [
+    "%1 uploaded",
+    "Przesłano %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "File to upload",
+    "Plik do przesłania",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "%1 of %2 uploaded",
+    "Przesłano %1 z %2",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "Successfully uploaded file to %1",
+    "Pomyślnie przesłano plik do %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "Uploads data to a GPS device from the GPX standard format.",
+    "Wysyła dane ze standardowego formatu GPX do odbiornika GPS.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → GPS → Prześlij dane GPS do odbiornika"
+   ],
+   [
+    "The optional form name field parameter emulates a filled-in form in which a user has pressed the submit button. This enables uploading of binary files when url end point requires a form name key",
+    "Opcjonalny parametr nazwy pola formularza emuluje wypełniony formularz, w którym użytkownik nacisnął przycisk wysyłania. Umożliwia to przesyłanie plików binarnych, gdy punkt końcowy pod adresem URL wy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "This algorithm uploads a file to the URL via a HTTP(S) request\n\nThe optional form name field parameter emulates a filled-in form in which a user has pressed the submit button. This enables uploading o",
+    "Ten algorytm przesyła plik pod adres URL za pomocą żądania HTTP(S)\n\nOpcjonalny parametr nazwy pola formularza emuluje wypełniony formularz, w którym użytkownik nacisnął przycisk wysyłania. Umożliwia t",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "Upload a file via HTTP(S)",
+    "Prześlij plik przez HTTP(S)",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia plikowe → Prześlij plik przez HTTP(S)"
+   ],
+   [
+    "Upload GPS data to device",
+    "Prześlij dane GPS do odbiornika",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → GPS → Prześlij dane GPS do odbiornika"
+   ]
+  ]
+ },
+ {
+  "en": "element",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "element",
+  "wstepna_definicja": "Uwaga: „item” to też „element”.",
+  "uzyc": 82,
+  "obecne_warianty_przyblizone": [
+   [
+    "element",
+    70
+   ],
+   [
+    "inaczej lub pominięte",
+    12
+   ]
+  ],
+  "przyklady": [
+   [
+    "Element description",
+    "Opis elementu",
+    "Przetwarzanie → Projektant modeli → Edytuj pomoc modelu"
+   ],
+   [
+    "elements,array,count",
+    "elements,array,count",
+    "Kreator wyrażeń → Tablice → array_length"
+   ],
+   [
+    "Select element to edit",
+    "Wybierz element do edycji",
+    "Przetwarzanie → Projektant modeli → Edytuj pomoc modelu"
+   ],
+   [
+    "Digitize Mesh Elements",
+    "Digitalizuj elementy siatki",
+    "Widok → Paski narzędzi → Digitalizacja warstwy siatkowej"
+   ],
+   [
+    "Type element is required.",
+    "Wymagany typ.",
+    "Warstwa → Właściwości warstwy → Metadane → komunikat o błędzie"
+   ],
+   [
+    "Title element is required.",
+    "Wymagany tytuł.",
+    "Warstwa → Właściwości warstwy → Metadane → komunikat o błędzie"
+   ],
+   [
+    "Language element is required.",
+    "Wymagany język.",
+    "Warstwa → Właściwości warstwy → Metadane → komunikat o błędzie"
+   ],
+   [
+    "Abstract element is required.",
+    "Wymagane streszczenie.",
+    "Warstwa → Właściwości warstwy → Metadane → komunikat o błędzie"
+   ]
+  ]
+ },
+ {
+  "en": "factor",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "współczynnik",
+  "wstepna_definicja": "",
+  "uzyc": 68,
+  "obecne_warianty_przyblizone": [
+   [
+    "współczynnik",
+    67
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Z Factor",
+    "Współczynnik Z",
+    "Projekt → Właściwości → Właściwości projektu → Wysokość"
+   ],
+   [
+    "Z Factor",
+    "Współczynnik Z",
+    "Warstwa → Właściwości warstwy (chmury punktów) → Styl"
+   ],
+   [
+    "Z factor",
+    "Współczynnik Z",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Ekspozycja"
+   ],
+   [
+    "Z Factor",
+    "Współczynnik Z",
+    "Warstwa → Właściwości warstwy → Styl → Rodzaj: Cieniowanie"
+   ],
+   [
+    "Calculate optimal index factor table for LANDSAT-TM raster",
+    "Oblicz optymalną tablicę wskaźników dla obrazów rastrowych LANDSAR TM",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 1 z 6"
+   ]
+  ]
+ },
+ {
+  "en": "sort",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "sortuj / sortowanie",
+  "wstepna_definicja": "",
+  "uzyc": 72,
+  "obecne_warianty_przyblizone": [
+   [
+    "sort",
+    69
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ],
+   [
+    "porządk",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Sort…",
+    "Sortuj…",
+    "Warstwa → Otwórz tabelę atrybutów → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "&Sort…",
+    "&Sortuj…",
+    "Warstwa → Otwórz tabelę atrybutów → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Sort by",
+    "Sortuj według",
+    "Projekt → Układ wydruku → Właściwości elementu: Wykres"
+   ],
+   [
+    "Sorting",
+    "Sortuj",
+    "Projekt → Układ wydruku → Właściwości elementu: Tabela atrybutów → Atrybuty → Wybierz atrybuty"
+   ],
+   [
+    "Sort nulls first",
+    "NULL na początku",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Dodaj pole z autonumeracją"
+   ],
+   [
+    "<h3>Installed Plugins</h3><p>Here you only see plugins <b>installed on your QGIS</b>.</p><p>Click on the name to see details. </p><p>Click the checkbox or double-click the name to <i>activate</i> or <",
+    "<h3>Zainstalowane wtyczki</h3><p>W tej zakładce wyświetlane są tylko wtyczki <b>zainstalowane w QGIS</b>.</p><p>Kliknij na nazwie wtyczki, aby przeczytać o niej więcej. </p><p>Kliknij pole wyboru albo",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "set this parameter to false to sort the array in descending order",
+    "ustaw ten parametr na false, aby posortować tablicę w porządku malejącym",
+    "Kreator wyrażeń → Tablice → array_sort"
+   ]
+  ]
+ },
+ {
+  "en": "exception",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "wyjątek",
+  "wstepna_definicja": "Błąd zgłoszony przez program.",
+  "uzyc": 39,
+  "obecne_warianty_przyblizone": [
+   [
+    "wyjąt",
+    35
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Exception",
+    "Wyjątek",
+    "Główne okno QGIS → komunikaty i pytania → okno komunikatu"
+   ],
+   [
+    "Exception",
+    "Wyjątek",
+    "Źródła danych → WCS → komunikaty i informacje o warstwie → komunikat o błędzie"
+   ],
+   [
+    "Dom Exception",
+    "Wyjątek DOM",
+    "Źródła danych → WCS → komunikaty i informacje o warstwie → komunikat o błędzie"
+   ],
+   [
+    "Exception: %1",
+    "Wyjątek: %1",
+    "Bez ustalonego okna → Rdzeń, ogólne → wpis w dzienniku"
+   ],
+   [
+    "return,tries,error,alternative,provided,exception",
+    "return,tries,error,alternative,provided,exception",
+    "Kreator wyrażeń → Wyrażenia warunkowe → try"
+   ],
+   [
+    "Could not get WMS Service Exception: %1 at line %2 column %3\n\nResponse was:\n\n%4",
+    "Nie można pobrać WCS Service Exception: %1, wiersz %2, kolumna %3\n\nOdpowiedź:\n\n%4",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie → komunikat o błędzie"
+   ],
+   [
+    "Could not get WCS Service Exception at %1 at line %2 column %3\n\nResponse was:\n\n%4",
+    "Nie można pobrać WCS Service Exception w %1: wiersz %2, kolumna %3\n\nOdpowiedź:\n\n%4",
+    "Źródła danych → WCS → komunikaty i informacje o warstwie → komunikat o błędzie"
+   ],
+   [
+    "No other exceptionCode specified by this service and server applies to this exception.",
+    "Brak innych exceptionCode zwracanych przez usługę.",
+    "Źródła danych → WCS → komunikaty i informacje o warstwie → komunikat o błędzie"
+   ]
+  ]
+ },
+ {
+  "en": "registry",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "rejestr",
+  "wstepna_definicja": "",
+  "uzyc": 39,
+  "obecne_warianty_przyblizone": [
+   [
+    "rejestr",
+    39
+   ]
+  ],
+  "przyklady": [
+   [
+    "Setup GPS registry",
+    "Inicjalizacja rejestru GPS",
+    "Widok → Panele → Debugowanie/programowanie"
+   ],
+   [
+    "Setup plot registry",
+    "Inicjalizacja rejestru wykresów",
+    "Widok → Panele → Debugowanie/programowanie"
+   ],
+   [
+    "Setup sensor registry",
+    "Inicjalizacja rejestru czujników",
+    "Widok → Panele → Debugowanie/programowanie"
+   ],
+   [
+    "Setup callout registry",
+    "Inicjalizacja rejestru odnośników",
+    "Widok → Panele → Debugowanie/programowanie"
+   ]
+  ]
+ },
+ {
+  "en": "prefix",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "przedrostek",
+  "wstepna_definicja": "",
+  "uzyc": 31,
+  "obecne_warianty_przyblizone": [
+   [
+    "przedrost",
+    26
+   ],
+   [
+    "inaczej lub pominięte",
+    5
+   ]
+  ],
+  "przyklady": [
+   [
+    "Prefix",
+    "Przedrostek",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda → panel „Etykieta, Kształt”"
+   ],
+   [
+    "Prefix",
+    "Przedrostek",
+    "Ustawienia → Opcje → Wyszukiwanie"
+   ],
+   [
+    "Prefix",
+    "Przedrostek",
+    "Warstwa → Zarządzanie źródłami danych → Zarządzanie źródłami danych — Serwer REST ArcGIS → Utwórz nowe połączenie z ArcGIS REST Server"
+   ],
+   [
+    "Prefix",
+    "Przedrostek",
+    "Projekt → Układ wydruku → Format liczb → walutowy → Format liczbowy"
+   ],
+   [
+    "prefixed,keys,map",
+    "prefixed,keys,map",
+    "Kreator wyrażeń → Mapy wartości → map_prefix_keys"
+   ],
+   [
+    "User-Agent prefix",
+    "Prefiz User-Agent",
+    "Ustawienia → Opcje → Sieć"
+   ],
+   [
+    "Returns a map with all keys prefixed by a given string.",
+    "Zwraca mapę, w której wszystkie klucze są poprzedzone podanym tekstem.",
+    "Kreator wyrażeń → Mapy wartości → map_prefix_keys"
+   ],
+   [
+    "str: using vector provider ID prefix and destination URI, e.g. 'postgres:…' to store result in PostGIS table",
+    "str: ID dostawcy danych wektorowych i adresu URI przeznaczenia, np. 'postgres:…', aby zachować wynik w tabeli PostGIS",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 4 z 4"
+   ]
+  ]
+ },
+ {
+  "en": "clipboard",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "schowek",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "schow",
+    26
+   ]
+  ],
+  "przyklady": [
+   [
+    "Copy to Clipboard",
+    "Kopiuj do schowka",
+    "Projekt → Import/Eksport → Eksportuj mapę jako obraz → Zapisz mapę jako obraz"
+   ],
+   [
+    "Copy to Clipboard",
+    "Kopiuj do schowka",
+    "Pomoc → O programie"
+   ],
+   [
+    "Copy to Clipboard",
+    "Kopiuj do schowka",
+    "Warstwa → Georeferencer → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Copy Log to Clipboard",
+    "Kopiuj dziennik do schowka",
+    "Przetwarzanie → panel „Anuluj, Tak”"
+   ]
+  ]
+ },
+ {
+  "en": "blank",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "pusty",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "pust",
+    24
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Blank",
+    "Pusty",
+    "Projekt"
+   ],
+   [
+    "Blank Segments",
+    "Puste odcinki",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): linia hash → Wybór symbolu"
+   ],
+   [
+    "New Blank Project",
+    "Nowy pusty projekt",
+    "Główne okno QGIS → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Line blank segments",
+    "Puste odcinki linii",
+    "Warstwa → Właściwości warstwy → Styl → symbole i renderowanie → nazwa właściwości definiowanej danymi"
+   ],
+   [
+    "about:blank",
+    "informacja:brak",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Error while parsing feature blank segments: %1",
+    "Błąd podczas analizy niewidocznych segmentów obiektu: %1",
+    "Edycja na mapie → podpowiedzi i komunikaty narzędzi → komunikat na pasku"
+   ]
+  ]
+ },
+ {
+  "en": "close",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "zamknij",
+  "wstepna_definicja": "",
+  "uzyc": 72,
+  "obecne_warianty_przyblizone": [
+   [
+    "zamk",
+    48
+   ],
+   [
+    "inaczej lub pominięte",
+    12
+   ],
+   [
+    "blisk",
+    10
+   ],
+   [
+    "zamyk",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Close",
+    "Zamknij",
+    "Wtyczki → Konsola Pythona"
+   ],
+   [
+    "Close",
+    "Zamknij",
+    "Kreator wyrażeń"
+   ],
+   [
+    "Close",
+    "Zamknij",
+    "Przetwarzanie → (menu) → Projektant modeli → Model"
+   ],
+   [
+    "Close",
+    "Zamknij",
+    "Wtyczki → GRASS → Moduł GRASS"
+   ],
+   [
+    "ring %1 not closed",
+    "pierścień %1 nie jest domknięty",
+    "Widok → Panele → Sprawdzanie geometrii → komunikat o błędzie"
+   ],
+   [
+    "distance,near,close,current,target,array,features",
+    "distance,near,close,current,target,array,features",
+    "Kreator wyrażeń → Geometria → overlay_nearest"
+   ],
+   [
+    "polygon,perfect,flat,close,shape,calculates,circle",
+    "polygon,perfect,flat,close,shape,calculates,circle",
+    "Kreator wyrażeń → Geometria → roundness"
+   ],
+   [
+    "points,start,closed,end,coincident,result,false,line",
+    "points,start,closed,end,coincident,result,false,line",
+    "Kreator wyrażeń → Geometria → is_closed"
+   ],
+   [
+    "features too close",
+    "obiekty zbyt blisko",
+    "Geometrie → nazwy typów i błędy geometrii → komunikat o błędzie"
+   ],
+   [
+    "Node too close to adjacent node (%1 < %2)",
+    "Węzeł zbyt blisko sąsiedniego węzła (%1 < %2)",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza sieciowa → Sprawdź poprawność sieci"
+   ],
+   [
+    "Node too close to non-noded segment (%1 < %2)",
+    "Węzeł zbyt blisko segmentu bez węzła (%1 < %2)",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza sieciowa → Sprawdź poprawność sieci"
+   ],
+   [
+    "geometry's coordinates are too close to each other and simplification failed - skipping",
+    "współrzędne geometrii są zbyt blisko siebie i upraszczanie nie powiodło się - pomijanie",
+    "Widok → Panele → Komunikaty → działanie programu → komunikat o błędzie"
+   ],
+   [
+    "Close added boundaries (using threshold distance)",
+    "Zamykaj dodane granice (z użyciem odległości progowej)",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.edit"
+   ],
+   [
+    "optional argument specifying whether to include duplicate nodes which close lines or polygons rings. Defaults to false, set to true to avoid including these duplicate nodes in the output collection.",
+    "opcjonalny argument określający, czy należy uwzględnić zduplikowane węzły zamykające linie lub wielokąty; wartość domyślna to false, ustaw na true, aby uniknąć uwzględniania zduplikowanych węzłów w zb",
+    "Kreator wyrażeń → Geometria → nodes_to_points"
+   ]
+  ]
+ },
+ {
+  "en": "discard",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "odrzuć",
+  "wstepna_definicja": "",
+  "uzyc": 30,
+  "obecne_warianty_przyblizone": [
+   [
+    "odrzu",
+    21
+   ],
+   [
+    "inaczej lub pominięte",
+    6
+   ],
+   [
+    "pomi",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Discard All",
+    "Odrzuć wszystkie",
+    "Edycja → Wklej obiekty"
+   ],
+   [
+    "Discard changes",
+    "Odrzuć zmiany",
+    "Kreator wyrażeń"
+   ],
+   [
+    "discard (slower)",
+    "odrzuć (wolniej)",
+    "Warstwa → Właściwości warstwy → Styl → parametr algorytmu"
+   ],
+   [
+    "Discard All Invalid",
+    "Odrzuć wszystkie nieprawidłowe",
+    "Edycja → Wklej obiekty"
+   ],
+   [
+    "Number of header lines to discard",
+    "Liczba ignorowanych wierszy",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "The number of lines to discard from the beginning of the file",
+    "Liczba ignorowanych wierszy z początku pliku",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "<b>Temporary layer only!</b><br>Contents will be discarded after closing QGIS.",
+    "<b>To jest tylko warstwa tymczasowa!</b><br>Zawartość zostanie utracona po zamknięciu QGIS.",
+    "Widok → Panele → Warstwy → komunikaty i podpowiedzi"
+   ],
+   [
+    "<b>Temporary scratch layer only!</b><br>Contents will be discarded after closing this project",
+    "<b>To jest tylko warstwa tymczasowa!</b><br>Zawartość zostanie utracona po zamknięciu projektu",
+    "Widok → Panele → Warstwy → komunikaty i podpowiedzi"
+   ],
+   [
+    "Discard empty fields",
+    "Pomiń puste kolumny",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "Discard empty fields in each record",
+    "Pomiń puste kolumny w każdym wierszu",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "If checked the time component of temporal queries will be discarded and only the date component will be used in server requests",
+    "Po zaznaczeniu tej opcji składowa czasu w zapytaniach czasowych będzie pomijana, a w żądaniach do serwera będzie używana tylko składowa daty",
+    "Warstwa → Właściwości warstwy (rastrowej) → Czas → Ustawienia WMS-T"
+   ]
+  ]
+ },
+ {
+  "en": "rename",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "zmień nazwę",
+  "wstepna_definicja": "",
+  "uzyc": 102,
+  "obecne_warianty_przyblizone": [
+   [
+    "zmień nazw",
+    62
+   ],
+   [
+    "inaczej lub pominięte",
+    37
+   ],
+   [
+    "zmian",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Rename",
+    "Zmień nazwę",
+    "Widok → Widok mapy 3D → Zarządzanie widokami 3D mapy"
+   ],
+   [
+    "&Rename…",
+    "&Zmień nazwę…",
+    "Widok → Widok mapy 3D → Zarządzanie widokami 3D mapy"
+   ],
+   [
+    "Re&name…",
+    "Zmień &nazwę…",
+    "Projekt → Zarządzanie wydrukami"
+   ],
+   [
+    "Re&name…",
+    "Zmień &nazwę…",
+    "Widok → Profil wysokości → Zarządzanie przekrojami wysokościowymi"
+   ],
+   [
+    "Renamed",
+    "Zmieniona nazwa",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Zmień nazwę pola"
+   ],
+   [
+    "Renames a layer.",
+    "Zmienia nazwę warstwy.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Zmień nazwę warstwy"
+   ],
+   [
+    "Could not rename %1",
+    "Nie można zmienić nazwy %1",
+    "Widok → Panele → Komunikaty → pliki i sieć → komunikat o błędzie"
+   ],
+   [
+    "Cannot rename table",
+    "Nie można zmienić nazwy tabeli",
+    "Widok → Panele → Przeglądarka → menu i komunikaty → pozycja menu → część 1 z 2"
+   ],
+   [
+    "Field to rename",
+    "Pole do zmiany nazwy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Zmień nazwę pola"
+   ],
+   [
+    "Failed to rename attributes: %1",
+    "Zmiana nazw pól nie powiodła się: %1",
+    "Źródła danych → SAP HANA → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Failed to rename field to '%1'. Is the field name unique?",
+    "Nie powiodła się zmiana nazwy pola na '%1'. Czy nazwa pola jest unikalna?",
+    "Warstwa → Właściwości warstwy → Pola"
+   ]
+  ]
+ }
+]

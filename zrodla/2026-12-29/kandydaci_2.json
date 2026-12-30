@@ -1,0 +1,1896 @@
+[
+ {
+  "en": "expand",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "rozwiń",
+  "wstepna_definicja": "",
+  "uzyc": 21,
+  "obecne_warianty_przyblizone": [
+   [
+    "rozwi",
+    14
+   ],
+   [
+    "inaczej lub pominięte",
+    5
+   ],
+   [
+    "powiększ",
+    1
+   ],
+   [
+    "rozszerz",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Expand All",
+    "Rozwiń wszystkie",
+    "Widok → Zarządzanie zakładkami → Wynik identyfikacji"
+   ],
+   [
+    "Expand All",
+    "Rozwiń wszystkie",
+    "Główne okno QGIS"
+   ],
+   [
+    "Expand all",
+    "Rozwiń wszystkie",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda"
+   ],
+   [
+    "&Expand All",
+    "&Rozwiń wszystkie",
+    "Widok → (menu) → Panele → Warstwy → menu pod prawym przyciskiem: puste miejsce"
+   ],
+   [
+    "Expand Block Geometries",
+    "Importuj bloki jako obiekty",
+    "Projekt → Import/Eksport → Importuj warstwy z DWG/DXF → Import DWG/DXF"
+   ],
+   [
+    "Expand Block Geometries and Add Insert Points",
+    "Importuj bloki jako obiekty oraz stwórz warstwę ich punktów wstawienia",
+    "Projekt → Import/Eksport → Importuj warstwy z DWG/DXF → Import DWG/DXF"
+   ],
+   [
+    "dynamic,fields,parameters,template,expand,context,passed,variables,evaluates",
+    "dynamic,fields,parameters,template,expand,context,passed,variables,evaluates",
+    "Kreator wyrażeń → General → eval_template"
+   ],
+   [
+    "dynamic,fields,parameters,expression,expand,context,passed,variables,evaluates",
+    "dynamic,fields,parameters,expression,expand,context,passed,variables,evaluates",
+    "Kreator wyrażeń → General → eval"
+   ],
+   [
+    "Expanded",
+    "Powiększona",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.grow"
+   ],
+   [
+    "Evaluates an expression which is passed in a string. Useful to expand dynamic parameters passed as context variables or fields.",
+    "Oblicza wyrażenie, które jest przekazywane w ciągu znaków. Przydatne do rozszerzenia parametrów dynamicznych przekazywanych jako zmienne kontekstowe lub pola.",
+    "Kreator wyrażeń → General → eval"
+   ]
+  ]
+ },
+ {
+  "en": "retry",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "ponów próbę",
+  "wstepna_definicja": "",
+  "uzyc": 19,
+  "obecne_warianty_przyblizone": [
+   [
+    "pono",
+    13
+   ],
+   [
+    "inaczej lub pominięte",
+    6
+   ]
+  ],
+  "przyklady": [
+   [
+    "Connection failed %1s ago - skipping retry",
+    "Połączenie nie powiodło się %1s temu - nie łączę ponownie",
+    "Źródła danych → Oracle → komunikaty → wpis w dzienniku"
+   ],
+   [
+    "Could not copy %1 to %2. Please check folder permissions and retry.",
+    "Nie można skopiować pliku „%1” do lokalizacji „%2”. Sprawdź uprawnienia do folderu docelowego i spróbuj ponownie.",
+    "Okno wyboru układu współrzędnych → brakująca siatka transformacji"
+   ],
+   [
+    "ERROR: Failed to created SLD style file as %1. Check file permissions and retry.",
+    "BŁĄD: Nie powiodło się stworzenie domyślnego pliku stylu jako %1. Sprawdź uprawnienia i spróbuj ponownie.",
+    "Warstwa → Właściwości warstwy → Informacje"
+   ],
+   [
+    "Failed to created DXF Export settings file as %1. Check file permissions and retry.",
+    "Nie udało się utworzyć pliku ustawień eksportu do DXF jako %1. Sprawdź uprawnienia i spróbuj ponownie.",
+    "Projekt → Import/Eksport → Eksportuj projekt do DXF → Eksport do DXF"
+   ],
+   [
+    "retry after reset succeeded.",
+    "ponów po pomyślnym przywróceniu",
+    "Źródła danych → PostgreSQL → komunikaty → wpis w dzienniku"
+   ],
+   [
+    "retry after reset failed again.",
+    "ponów po kolejnym niepomyślnym zresetowaniu.",
+    "Źródła danych → PostgreSQL → komunikaty"
+   ],
+   [
+    "repeat tileRequest %1 tile %2(retry %3)",
+    "Powtórz tileRequest %1 dla kafla %2 (prób %3)",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie → wpis w dzienniku"
+   ],
+   [
+    "Max retry in case of tile or feature request errors",
+    "Limit prób przy błędach pobierania kafli lub obiektów",
+    "Ustawienia → Opcje → Sieć"
+   ]
+  ]
+ },
+ {
+  "en": "warning",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "ostrzeżenie",
+  "wstepna_definicja": "",
+  "uzyc": 73,
+  "obecne_warianty_przyblizone": [
+   [
+    "ostrzeż",
+    64
+   ],
+   [
+    "uwag",
+    5
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Warning",
+    "Ostrzeżenie",
+    "Wtyczki → GRASS → okno komunikatu"
+   ],
+   [
+    "Warning",
+    "Ostrzeżenie",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 2 z 2"
+   ],
+   [
+    "Warning",
+    "Ostrzeżenie",
+    "Widok → Panele → Komunikaty → działanie programu → okno komunikatu"
+   ],
+   [
+    "Warning",
+    "Ostrzeżenie",
+    "Wtyczki → GRASS → okno komunikatu"
+   ],
+   [
+    "Warning: this plugin isn't available in any accessible repository!",
+    "Uwaga: ta wtyczka jest niedostępna w żadnym z włączonych repozytoriów!",
+    "Wtyczki → Zarządzaj wtyczkami"
+   ],
+   [
+    "Warning: Not all input layers use the same CRS.\nThis can cause unexpected results.",
+    "Uwaga: Nie wszystkie warstwy wejściowe mają ten sam układ współrzędnych.\nMoże to skutkować nieoczekiwanymi rezultatami.",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → komunikat na pasku"
+   ],
+   [
+    "<i><b>Warning:</b> Temporary scratch layers are not saved and will be discarded when QGIS is closed.</i>",
+    "<i><b>Uwaga:</b> Warstwy tymczasowe nie są zapisywane na dysku i ich zawartość jest tracona po zamknięciu QGIS.</i>",
+    "Warstwa → Stwórz warstwę → Nowa warstwa tymczasowa"
+   ],
+   [
+    "Returns the x coordinate of the current point feature. If the feature is a multipoint feature, then the x-coordinate of the first point will be returned. <b>WARNING: This function is deprecated. It is",
+    "Zwraca współrzędną x dla bieżącego obiektu punktowego. Jeśli obiekt jest wielopunktem, zwrócona zostanie współrzędna x pierwszego punktu. <b>UWAGA: Ta funkcja jest przestarzała. Zaleca się użycie zast",
+    "Kreator wyrażeń → Geometria → $x"
+   ],
+   [
+    "Warning message",
+    "Komunikat ostrzegawczy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Zgłoś ostrzeżenie"
+   ],
+   [
+    "Raises an warning message.",
+    "Generuje komunikat ostrzegawczy.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Zgłoś ostrzeżenie"
+   ],
+   [
+    "Log level (default: 0)\n0: INFO\n1: WARNING\n2: CRITICAL",
+    "Poziom dziennika (domyślnie: 0)\n0: INFO\n1: WARNING\n2: CRITICAL",
+    "QGIS Server"
+   ],
+   [
+    "<html><head/><body><p><span style=\" font-family:'Sans Serif'; font-size:11pt; font-weight:600; color:#ff0000;\">Warning</span><span style=\" font-family:'Sans Serif'; font-size:11pt; color:#ff0000;\">:</",
+    "<html><head/><body><p><span style=\" font-family:'Sans Serif'; font-size:11pt; font-weight:600; color:#ff0000;\">Warning</span><span style=\" font-family:'Sans Serif'; font-size:11pt; color:#ff0000;\">:</",
+    "Ustawienia → Opcje → Uwierzytelnianie → Nie można uwierzytelnić połączenia"
+   ]
+  ]
+ },
+ {
+  "en": "error",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "błąd",
+  "wstepna_definicja": "",
+  "uzyc": 971,
+  "obecne_warianty_przyblizone": [
+   [
+    "błąd",
+    755
+   ],
+   [
+    "błęd",
+    198
+   ],
+   [
+    "inaczej lub pominięte",
+    18
+   ]
+  ],
+  "przyklady": [
+   [
+    "Error",
+    "Błąd",
+    "Okno wyboru układu współrzędnych"
+   ],
+   [
+    "Error",
+    "Błąd",
+    "Projekt → Otwórz z → PostgreSQL → Wczytaj projekt z PostgreSQL"
+   ],
+   [
+    "Error",
+    "Błąd",
+    "Wtyczki → Zarządzaj wtyczkami → Instalator wtyczek QGIS-a"
+   ],
+   [
+    "Error",
+    "Błąd",
+    "Edycja warstw → komunikaty → komunikat na pasku"
+   ],
+   [
+    "Errors",
+    "Błędy",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.clean"
+   ],
+   [
+    "Errors",
+    "Błędy",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → komunikat o błędzie"
+   ],
+   [
+    "Errors",
+    "Błędy",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie → informacje o warstwie"
+   ],
+   [
+    "No Error",
+    "Brak błędu",
+    "Ustawienia → Opcje → Uwierzytelnianie → komunikaty i teksty bez obrazu → komunikat o błędzie"
+   ],
+   [
+    "Dangle-end errors",
+    "Końce wiszących linii",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Sprawdź geometrię → Wiszące linie"
+   ],
+   [
+    "abort,warn,error,cancel",
+    "abort,warn,error,cancel",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Zgłoś wyjątek"
+   ],
+   [
+    "Self contact error points",
+    "Punkty samostyku",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Sprawdź geometrię → Samostyki"
+   ],
+   [
+    "valid,invalid,detect,error",
+    "valid,invalid,detect,error",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Sprawdź poprawność geometrii"
+   ]
+  ]
+ },
+ {
+  "en": "failed",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "nie powiodło się",
+  "wstepna_definicja": "Konstrukcja komunikatów o niepowodzeniu.",
+  "uzyc": 500,
+  "obecne_warianty_przyblizone": [
+   [
+    "nie powi",
+    400
+   ],
+   [
+    "nie udał",
+    58
+   ],
+   [
+    "inaczej lub pominięte",
+    20
+   ],
+   [
+    "błąd",
+    11
+   ],
+   [
+    "nieudan",
+    11
+   ]
+  ],
+  "przyklady": [
+   [
+    "failed",
+    "nie powiodło się",
+    "Edycja warstw → komunikaty"
+   ],
+   [
+    "Task failed",
+    "Zadanie nie powiodło się",
+    "Główne okno QGIS → komunikaty i pytania → postęp zadania"
+   ],
+   [
+    "Merge failed",
+    "Łączenie nie powiodło się",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 2 z 2"
+   ],
+   [
+    "Export Failed",
+    "Eksport nie powiódł się",
+    "Widok → Profil wysokości → Przekrój wysokościowy 1"
+   ],
+   [
+    "<span color=\"red\"><b>Fixed failed:</b> %1</span>",
+    "<span color=\"red\"><b>Nie udało się naprawić:</b> %1</span>",
+    "Wektor → Sprawdź geometrię"
+   ],
+   [
+    "Failed to get layers",
+    "Nie udało się pobrać warstw",
+    "Źródła danych → PostgreSQL → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Failed to get schemas",
+    "Nie udało się pobrać schematów",
+    "Źródła danych → PostgreSQL → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Failed to get schemas",
+    "Nie udało się pobrać schematów",
+    "Projekt → Zapisz do → Oracle → Zapisz projekt do Oracle"
+   ],
+   [
+    "Condition %1 failed",
+    "Warunek %1 niespełniony",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Gałąź warunkowa"
+   ],
+   [
+    "Start editing failed",
+    "Rozpocznij edycję pola",
+    "Edycja warstw → komunikaty → komunikat na pasku"
+   ],
+   [
+    "Start editing failed",
+    "Rozpocznij edycję pola",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 2 z 2"
+   ],
+   [
+    "Algorithm %1 failed…",
+    "Uruchomienie algorytmu %1 zakończyło się niepowodzeniem...",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "Transform Failed",
+    "Błąd transformacji",
+    "Warstwa → Georeferencer → komunikaty i teksty bez obrazu → komunikat na pasku"
+   ],
+   [
+    "Failed to delete vertex",
+    "Błąd podczas usuwania wierzchołka  ",
+    "Geometrie → nazwy typów i błędy geometrii → komunikat o błędzie"
+   ],
+   [
+    "Failed to delete vertex",
+    "Błąd podczas usuwania wierzchołka ",
+    "Geometrie → nazwy typów i błędy geometrii → komunikat o błędzie"
+   ],
+   [
+    "SpatiaLite metadata check failed",
+    "Błąd sprawdzania metadanych SpatiaLite",
+    "Warstwa → Zarządzanie źródłami danych → SpatiaLite"
+   ],
+   [
+    "%1 check failed",
+    "nieudane sprawdzenie %1",
+    "Edycja warstw → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Dropping column %1 failed",
+    "Nieudane usunięcie kolumny %1",
+    "Źródła danych → Oracle → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Adding attribute %1 failed",
+    "Nieudane dodawania atrybutu %1",
+    "Źródła danych → Oracle → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Update of feature %1 failed",
+    "Nieudana aktualizacja obiektu %1",
+    "Źródła danych → Oracle → komunikaty → komunikat o błędzie"
+   ]
+  ]
+ },
+ {
+  "en": "invalid",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "nieprawidłowy",
+  "wstepna_definicja": "Dla geometrii do uzgodnienia osobno.",
+  "uzyc": 371,
+  "obecne_warianty_przyblizone": [
+   [
+    "nieprawidł",
+    241
+   ],
+   [
+    "niepopraw",
+    64
+   ],
+   [
+    "inaczej lub pominięte",
+    50
+   ],
+   [
+    "błędn",
+    9
+   ],
+   [
+    "niespraw",
+    4
+   ],
+   [
+    "nieważn",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "invalid",
+    "nieprawidłowy",
+    "Bez ustalonego okna → Kontrolki wspólne"
+   ],
+   [
+    "invalid",
+    "nieprawidłowa",
+    "Kreator wyrażeń → Konwersja → to_int"
+   ],
+   [
+    "<i>Invalid</i>",
+    "<i>Nieprawidłowe</i>",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "(invalid)",
+    "(nieprawidłowe)",
+    "Warstwa → Otwórz tabelę atrybutów → nazwy typów i komunikaty"
+   ],
+   [
+    "invalid mesh",
+    "Niepoprawna siatka",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "invalid line",
+    "niepoprawna linia",
+    "Widok → Panele → Sprawdzanie geometrii → komunikat o błędzie"
+   ],
+   [
+    "Invalid layer",
+    "Niepoprawna warstwa",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 1 z 2"
+   ],
+   [
+    "Invalid result",
+    "Niepoprawny wynik",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 1 z 2"
+   ],
+   [
+    "Invalid conflict",
+    "Konflikt",
+    "Wektor → Sprawdzanie topologii"
+   ],
+   [
+    "Invalid Transform",
+    "Nieobsługiwana transformacja",
+    "Warstwa → Georeferencer → komunikaty i teksty bez obrazu → komunikat na pasku"
+   ],
+   [
+    "Expression invalid",
+    "Wyrażenie nie jest poprawne.",
+    "Raster → Kalkulator rastra"
+   ],
+   [
+    "Expression invalid",
+    "Wyrażenie nie jest poprawne",
+    "Siatka → Kalkulator siatki"
+   ],
+   [
+    "Invalid URL",
+    "Błędny URL",
+    "Widok → Zarządzanie zakładkami → Wynik identyfikacji"
+   ],
+   [
+    "Invalid regular expression",
+    "Błędne wyrażenie regularne",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "Expression is invalid <a href=more>(more info)</a>",
+    "Błędne wyrażenie <a href=more>(więcej info)</a>",
+    "Kreator wyrażeń → Warstwy mapy"
+   ],
+   [
+    "Invalid regular expression '%1': %2",
+    "Błędne wyrażenie regularne \"%1\": %2",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach → komunikat o błędzie → część 2 z 2"
+   ],
+   [
+    "Invalid",
+    "Niesprawne",
+    "Widok → Panele → GPS → komunikat o błędzie"
+   ],
+   [
+    "Invalid",
+    "Niesprawne",
+    "Widok → Panele → GPS"
+   ],
+   [
+    "Invalid",
+    "Niesprawne",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10)"
+   ],
+   [
+    "<h3>All Plugins</h3><p>On the left you see the list of all plugins available for your QGIS, both installed and available for download. Some plugins come with your QGIS installation while most of them ",
+    "<h3>Wszystkie wtyczki</h3><p>Lista wszystkich wtyczek dostępnych dla tej wersji QGIS, obejmująca zarówno te zainstalowane, jak i dostępne do pobrania. Niektóre z wtyczek są dostarczane z programem, le",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ]
+  ]
+ },
+ {
+  "en": "unknown",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "nieznany",
+  "wstepna_definicja": "",
+  "uzyc": 101,
+  "obecne_warianty_przyblizone": [
+   [
+    "nieznan",
+    99
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Unknown",
+    "Nieznany",
+    "Geometrie → nazwy typów i błędy geometrii"
+   ],
+   [
+    "unknown",
+    "nieznany",
+    "Widok → Panele → Narzędzia dewelopera i debugowania → Dziennik zapytań"
+   ],
+   [
+    "unknown",
+    "nieznany",
+    "Źródła danych → PostgreSQL → komunikaty"
+   ],
+   [
+    "unknown",
+    "nieznany",
+    "Widok → Panele → Zaawansowana digitalizacja → komunikaty i teksty bez obrazu → informacje o warstwie"
+   ],
+   [
+    "UNKNOWN",
+    "UNKNOWN",
+    "Przetwarzanie → Algorytmy → GDAL → Wektor — różne → Eksportuj do PostgreSQL (nowe połączenie)"
+   ],
+   [
+    "Leave as an unknown CRS (take no action)",
+    "pozostaw bez określonego układu współrzędnych (nie podejmuj żadnych działań)",
+    "Ustawienia → Opcje → Obsługa układów współrzędnych"
+   ]
+  ]
+ },
+ {
+  "en": "unsupported",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "nieobsługiwany",
+  "wstepna_definicja": "",
+  "uzyc": 72,
+  "obecne_warianty_przyblizone": [
+   [
+    "nieobsług",
+    70
+   ],
+   [
+    "nie jest obsług",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "unsupported",
+    "nieobsługiwane",
+    "Źródła danych → WFS i OGC API → komunikaty"
+   ],
+   [
+    "Unsupported SRS",
+    "Nieobsługiwany SRS",
+    "Warstwa → Zapisz jako… → opcje formatów i błędy zapisu → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Unsupported operation",
+    "Nieobsługiwana operacja",
+    "Warstwa → Zapisz jako… → opcje formatów i błędy zapisu → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Unsupported Data Source",
+    "Nieobsługiwane źródło danych",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 2 z 2"
+   ],
+   [
+    "Failed to empty table '%1': unsupported table",
+    "Opróżnienie tabeli '%1' nie powiodło się: tabela nie jest obsługiwana",
+    "Przetwarzanie → Algorytmy → (bez okna w tej instalacji) → %1:%2"
+   ],
+   [
+    "obsolete libspatialite: AbstractInterface is unsupported",
+    "przestarzała biblioteka libspatialite: AbstractInterface nie jest obsługiwany",
+    "Przetwarzanie → Algorytmy → GDAL → Wektor — różne → Eksportuj do PostgreSQL (nowe połączenie)"
+   ]
+  ]
+ },
+ {
+  "en": "missing",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "brakujący / brak",
+  "wstepna_definicja": "",
+  "uzyc": 123,
+  "obecne_warianty_przyblizone": [
+   [
+    "brak",
+    109
+   ],
+   [
+    "inaczej lub pominięte",
+    14
+   ]
+  ],
+  "przyklady": [
+   [
+    "missing",
+    "brak",
+    "Źródła danych → WFS i OGC API → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "missing",
+    "brak",
+    "Źródła danych → WFS i OGC API → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Missing CA",
+    "Brakujący urząd certyfikacji",
+    "Ustawienia → Opcje → Uwierzytelnianie → komunikaty i teksty bez obrazu → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Missing <renderer> tag",
+    "Brak tagu <renderer>",
+    "Warstwy kafelkowe → komunikaty wczytywania stylu → komunikat o błędzie"
+   ],
+   [
+    "Is missing (null)",
+    "Puste (null)",
+    "Edycja → (menu) → Zaznacz → Zaznacz obiekty przez wartość → przycisk „Wyklucz pole”"
+   ],
+   [
+    "aggregate,missing,count",
+    "aggregate,missing,count",
+    "Kreator wyrażeń → Funkcje agregujące → count_missing"
+   ],
+   [
+    "Is not missing (not null)",
+    "Niepuste (not null)",
+    "Edycja → (menu) → Zaznacz → Zaznacz obiekty przez wartość → przycisk „Wyklucz pole”"
+   ],
+   [
+    "fix,shp,shx,broken,missing",
+    "fix,shp,shx,broken,missing",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Napraw Shapefile"
+   ]
+  ]
+ },
+ {
+  "en": "required",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "wymagany",
+  "wstepna_definicja": "",
+  "uzyc": 106,
+  "obecne_warianty_przyblizone": [
+   [
+    "wymag",
+    101
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ],
+   [
+    "konieczn",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Required",
+    "wymagany",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Pakiet, Urzędy certyfikacji”"
+   ],
+   [
+    "Required",
+    "wymagany",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Zaawansowane, Dodatkowe parametry żądania” → Deklaracja oprogramowania"
+   ],
+   [
+    "Required",
+    "wymagane",
+    "Ustawienia → Opcje → Uwierzytelnianie → Resetuj główne hasło"
+   ],
+   [
+    "Required",
+    "Wymagane",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Nazwa użytkownika, Hasło”"
+   ],
+   [
+    "Prefer closest point, insert extra vertices where required",
+    "preferuj najbliższy punkt, w razie potrzeby wstaw dodatkowe wierzchołki",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Przyciągaj geometrie do warstwy"
+   ],
+   [
+    "Prompt to save project and data source changes when required",
+    "Ostrzegaj o niezapisanych zmianach w projekcie i warstwach",
+    "Ustawienia → Opcje → Ustawienia ogólne"
+   ],
+   [
+    "distance,required,edit,indicate,sensitive,similarity,insertions,similar,mean,measure,different,character,change,substitutions,strings,edits,distances,larger,deletions,equates,case,minimum,levenshtein,",
+    "distance,required,edit,indicate,sensitive,similarity,insertions,similar,mean,measure,different,character,change,substitutions,strings,edits,distances,larger,deletions,equates,case,minimum,levenshtein,",
+    "Kreator wyrażeń → Luźne dopasowywanie → levenshtein"
+   ],
+   [
+    "This algorithm sets a vector layer's renderer to a categorized renderer using matching symbols from a style database. If no style file is specified, symbols from the user's current style library are u",
+    "Ten algorytm ustawia dla warstwy wektorowej sklasyfikowany renderer, używając pasujących symboli z bazy danych stylów. Jeśli nie wskazano pliku stylów, używane są symbole z bieżącej biblioteki stylów ",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Stwórz skategoryzowany renderer ze stylów"
+   ],
+   [
+    "Allow Overlaps if Required",
+    "Zezwalaj na nachodzenie na siebie, jeśli to konieczne",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → komunikaty i teksty bez obrazu → pozycja listy"
+   ]
+  ]
+ },
+ {
+  "en": "optional",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "opcjonalny",
+  "wstepna_definicja": "",
+  "uzyc": 133,
+  "obecne_warianty_przyblizone": [
+   [
+    "opcjonaln",
+    126
+   ],
+   [
+    "inaczej lub pominięte",
+    7
+   ]
+  ],
+  "przyklady": [
+   [
+    "Optional",
+    "Opcjonalnie",
+    "Ustawienia → Opcje → Sieć"
+   ],
+   [
+    "Optional",
+    "Opcjonalnie",
+    "Warstwa → Zarządzanie źródłami danych → Kafle wektorowe → Połączenie ArcGIS Vector Tile Service"
+   ],
+   [
+    "Optional",
+    "Opcjonalne",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Zaawansowane, Dodatkowe parametry żądania” → Deklaracja oprogramowania"
+   ],
+   [
+    "Optional",
+    "opcjonalnie",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Użytkownik, Hasło”"
+   ],
+   [
+    "optional,point",
+    "optional,point",
+    "Kreator wyrażeń → Geometria → make_point"
+   ],
+   [
+    "outer,ring,series,inner,optional,polygon",
+    "outer,ring,series,inner,optional,polygon",
+    "Kreator wyrażeń → Geometria → make_polygon"
+   ],
+   [
+    "provided,additional,format,object,parse,time,converts,fromstring,optional,documentation,qtime,see",
+    "provided,additional,format,object,parse,time,converts,fromstring,optional,documentation,qtime,see",
+    "Kreator wyrażeń → Data i czas → to_time"
+   ],
+   [
+    "provided,additional,user,format_date,parse,qdate,converts,default,current,format,object,fromstring,date,optional,documentation,see",
+    "provided,additional,user,format_date,parse,qdate,converts,default,current,format,object,fromstring,date,optional,documentation,see",
+    "Kreator wyrażeń → Data i czas → to_date"
+   ]
+  ]
+ },
+ {
+  "en": "custom",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "własny / niestandardowy",
+  "wstepna_definicja": "",
+  "uzyc": 118,
+  "obecne_warianty_przyblizone": [
+   [
+    "niestandard",
+    55
+   ],
+   [
+    "użytkownik",
+    25
+   ],
+   [
+    "inaczej lub pominięte",
+    25
+   ],
+   [
+    "własn",
+    13
+   ]
+  ],
+  "przyklady": [
+   [
+    "Custom",
+    "niestandardowa",
+    "Projekt → Właściwości → Właściwości projektu → Ogólne"
+   ],
+   [
+    "Custom",
+    "Niestandardowe",
+    "Warstwa → Właściwości warstwy → Maski"
+   ],
+   [
+    "Custom",
+    "Niestandardowe",
+    "Okno wyboru układu współrzędnych"
+   ],
+   [
+    "Custom…",
+    "niestandardowe…",
+    "Warstwa → Właściwości warstwy → Etykiety → panel „Kotwiczenie etykiety, Punkt wstawienia tekstu”"
+   ],
+   [
+    "Custom",
+    "użytkownika",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Custom",
+    "Użytkownika",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Custom",
+    "użytkownika",
+    "Warstwa → Właściwości warstwy → Formularz atrybutów → Typ widżetu: Data/czas"
+   ],
+   [
+    "Custom",
+    "Użytkownika",
+    "Ustawienia → Opcje → Uwierzytelnianie → komunikaty i teksty bez obrazu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "Custom SVG",
+    "SVG",
+    "Widok → Dekoracje → Strzałka północy"
+   ],
+   [
+    "Custom extent",
+    "Wskazany zasięg",
+    "Siatka → Kalkulator siatki"
+   ],
+   [
+    "Custom Options",
+    "Opcje danych",
+    "Warstwa → Zapisz jako… → Zapisz warstwę wektorową jako…"
+   ],
+   [
+    "Custom delimiters",
+    "Rozdzielone innym znakiem",
+    "Warstwa → Zarządzanie źródłami danych → CSV"
+   ],
+   [
+    "Custom Symbol",
+    "Własny symbol",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda → panel „Etykieta, Kształt”"
+   ],
+   [
+    "Custom Expression",
+    "własne wyrażenie",
+    "Projekt → Układ wydruku → Format liczb → kierunkowy → Format liczbowy"
+   ],
+   [
+    "Custom Dash Pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Custom dash pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → symbole i renderowanie → nazwa właściwości definiowanej danymi"
+   ]
+  ]
+ },
+ {
+  "en": "automatic",
+  "kategoria_robocza": "Ogólne",
+  "wstepna_propozycja": "automatyczny",
+  "wstepna_definicja": "",
+  "uzyc": 32,
+  "obecne_warianty_przyblizone": [
+   [
+    "automat",
+    32
+   ]
+  ],
+  "przyklady": [
+   [
+    "Automatic",
+    "automatyczny",
+    "Widok → Dekoracje → Strzałka północy"
+   ],
+   [
+    "Automatic",
+    "Automatyczna",
+    "Widok → Panele → GPS"
+   ],
+   [
+    "Automatic",
+    "automatyczny",
+    "Warstwa → Właściwości warstwy → Etykiety → panel „Kotwiczenie etykiety, Punkt wstawienia tekstu”"
+   ],
+   [
+    "Automatic",
+    "automatycznie",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: linia hash → Wybór symbolu"
+   ]
+  ]
+ },
+ {
+  "en": "input",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "dane wejściowe (jako przymiotnik: wejściowy)",
+  "wstepna_definicja": "Dane przekazywane do algorytmu.",
+  "uzyc": 815,
+  "obecne_warianty_przyblizone": [
+   [
+    "wejści",
+    732
+   ],
+   [
+    "inaczej lub pominięte",
+    56
+   ],
+   [
+    "źródłow",
+    17
+   ],
+   [
+    "wprowad",
+    10
+   ]
+  ],
+  "przyklady": [
+   [
+    "Input",
+    "Wejście",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Oblicz wyrażenie"
+   ],
+   [
+    "Input",
+    "Wejście",
+    "Wtyczki → GRASS → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Input",
+    "Wejście",
+    "Widok → Panele → Przeglądarka → baza danych → Importuj warstwę wektorową"
+   ],
+   [
+    "Input",
+    "Wejście",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Wejście, Wyjście”"
+   ],
+   [
+    "Input extent",
+    "Zasięg danych",
+    "Przetwarzanie → Algorytmy → QGIS → Wektor — tworzenie → Regularne punkty"
+   ],
+   [
+    "Input parameters",
+    "Parametry",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "%1:&nbsp;no input",
+    "%1:&nbsp;brak źródła",
+    "Wtyczki → GRASS → komunikat o błędzie"
+   ],
+   [
+    "Input line layer",
+    "Warstwa wektorowa",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Gęstość linii"
+   ],
+   [
+    "Input file",
+    "Plik źródłowy",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — projekcja → Odczytaj odwzorowanie"
+   ],
+   [
+    "Input file",
+    "Plik źródłowy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → GPS → Konwertuj typ obiektu GPX"
+   ],
+   [
+    "Input files",
+    "Warstwy źródłowe",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Ponownie podziel na kafelki"
+   ],
+   [
+    "Input files",
+    "Warstwy źródłowe",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Indeks kafli"
+   ],
+   [
+    "Input: ",
+    "Wprowadź: ",
+    "Ustawienia → Skróty klawiszowe"
+   ],
+   [
+    "no input",
+    "nie wprowadzono",
+    "Wtyczki → GRASS → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Multiple Input",
+    "Wielokrotne wprowadzanie",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 3 z 4"
+   ],
+   [
+    "User input dock",
+    "Dok wprowadzania danych przez użytkownika",
+    "Główne okno QGIS → komunikaty i pytania → pozostałe teksty → część 2 z 2"
+   ]
+  ]
+ },
+ {
+  "en": "output",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "dane wyjściowe / wynik (jako przymiotnik: wyjściowy)",
+  "wstepna_definicja": "Dane zapisywane przez algorytm.",
+  "uzyc": 609,
+  "obecne_warianty_przyblizone": [
+   [
+    "wyjści",
+    306
+   ],
+   [
+    "wynik",
+    207
+   ],
+   [
+    "inaczej lub pominięte",
+    77
+   ],
+   [
+    "docelow",
+    19
+   ]
+  ],
+  "przyklady": [
+   [
+    "Output",
+    "Wyjście",
+    "Przetwarzanie → Algorytmy → QGIS → Raster — analiza → Kalkulator rastra"
+   ],
+   [
+    "Output",
+    "Wyjście",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Pole widzenia"
+   ],
+   [
+    "Output",
+    "Wyjście",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Wejście, Wyjście”"
+   ],
+   [
+    "Output",
+    "Wyjście",
+    "Przetwarzanie → Algorytmy → QGIS → Wektor — geometria → Prostokąty, owale, romby (zmienne)"
+   ],
+   [
+    "Output",
+    "Wynik",
+    "Przetwarzanie → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Outputs",
+    "Wyniki",
+    "Przetwarzanie → Algorytmy → GDAL → Konwersja rastra → Utwórz GeoTIFF zoptymalizowany pod kątem chmury"
+   ],
+   [
+    "SQL Output",
+    "Wynik SQL",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Wykonaj SQL"
+   ],
+   [
+    "Output Map",
+    "Mapa wynikowa",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.fill.stats"
+   ],
+   [
+    "Output",
+    "Zapisywanie",
+    "Projekt → Układ wydruku → Atlas → Mapa"
+   ],
+   [
+    "Output mode",
+    "Tryb zapisu",
+    "Warstwa → Zapisz jako → Zapisz warstwę rastrową jako…"
+   ],
+   [
+    "Time output",
+    "Format czasu",
+    "Warstwa → Właściwości warstwy → Formularz atrybutów → Typ widżetu: Data/czas"
+   ],
+   [
+    "Date output",
+    "Format daty",
+    "Warstwa → Właściwości warstwy → Formularz atrybutów → Typ widżetu: Data/czas"
+   ],
+   [
+    "Output directory",
+    "Katalog docelowy",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Stwórz plik COPC"
+   ],
+   [
+    "Output Directory",
+    "Katalog docelowy",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.colors"
+   ],
+   [
+    "Output directory",
+    "Katalog docelowy",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → gdal2tiles"
+   ],
+   [
+    "Output directory",
+    "Katalog docelowy",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Ponownie podziel na kafelki"
+   ]
+  ]
+ },
+ {
+  "en": "parameter",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "parametr",
+  "wstepna_definicja": "Wartość sterująca działaniem algorytmu lub funkcji.",
+  "uzyc": 350,
+  "obecne_warianty_przyblizone": [
+   [
+    "parametr",
+    326
+   ],
+   [
+    "inaczej lub pominięte",
+    23
+   ],
+   [
+    "argument",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Parameter",
+    "Parametr",
+    "Ustawienia → Opcje → Edytor kodu"
+   ],
+   [
+    "Parameters",
+    "Parametry",
+    "Ustawienia → Opcje → Układy współrzędnych użytkownika"
+   ],
+   [
+    "Parameters",
+    "Parametry",
+    "Wtyczki → Zarządzaj wtyczkami → Szczegóły repozytorium"
+   ],
+   [
+    "Parameters",
+    "Parametry",
+    "Przetwarzanie → panel „Anuluj, Tak”"
+   ],
+   [
+    "parameter",
+    "parameter",
+    "Kreator wyrażeń → Operatory → ILIKE"
+   ],
+   [
+    "Source CRS parameter",
+    "Źródłowy układ współrzędnych",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → etykieta"
+   ],
+   [
+    "parameter('BUFFER_SIZE')",
+    "parameter('BUFFER_SIZE')",
+    "Kreator wyrażeń → (poza listą funkcji) → parameter"
+   ],
+   [
+    "Destination CRS parameter",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → etykieta"
+   ],
+   [
+    "distance,segment,dissimilar,densify,linestrings,parallel,other,matching,total,close,executed,specifying,occurs,equal,fraction,testing,method,discrete,linear,default,approximate,sets,length,large,lower",
+    "distance,segment,dissimilar,densify,linestrings,parallel,other,matching,total,close,executed,specifying,occurs,equal,fraction,testing,method,discrete,linear,default,approximate,sets,length,large,lower",
+    "Kreator wyrażeń → Geometria → hausdorff_distance"
+   ]
+  ]
+ },
+ {
+  "en": "threshold",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "próg",
+  "wstepna_definicja": "Wartość graniczna.",
+  "uzyc": 66,
+  "obecne_warianty_przyblizone": [
+   [
+    "próg",
+    49
+   ],
+   [
+    "prog",
+    13
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Threshold",
+    "Próg",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Klasyfikuj punkty gruntu"
+   ],
+   [
+    "Threshold",
+    "Próg",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Generalizuj raster"
+   ],
+   [
+    "Gap threshold",
+    "Próg powierzchni luki",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Sprawdź geometrię → Małe luki"
+   ],
+   [
+    "Area threshold",
+    "Próg pola powierzchni",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Sprawdź geometrię → Małe poligony"
+   ],
+   [
+    "Use SFD above this threshold",
+    "Użyj SFD powyżej tego progu",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.stream.extract"
+   ],
+   [
+    "Threshold distance (coords,snap,query)",
+    "Odległość progowa (coords,snap,query)",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.edit"
+   ],
+   [
+    "Close added boundaries (using threshold distance)",
+    "Zamykaj dodane granice (z użyciem odległości progowej)",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.edit"
+   ],
+   [
+    "Grid lines intersecting the border below this threshold will be ignored.",
+    "Linie siatki przecinające ramkę poniżej tego progu będą ignorowane.",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Snap lines to vertex in threshold",
+    "Przyciągnij linie do wierzchołków w przedziale",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 6 z 6"
+   ],
+   [
+    "straight,large,deviations,nodes,algorithm,reduces,simplifies,segments,number,threshold,distance,removing,vertices,based,preserves",
+    "straight,large,deviations,nodes,algorithm,reduces,simplifies,segments,number,threshold,distance,removing,vertices,based,preserves",
+    "Kreator wyrażeń → Geometria → simplify"
+   ],
+   [
+    "spikes,areas,straight,nodes,algorithm,area,simplifies,removes,narrow,segments,visvalingam,threshold,create,vertices,removing,based,small",
+    "spikes,areas,straight,nodes,algorithm,area,simplifies,removes,narrow,segments,visvalingam,threshold,create,vertices,removing,based,small",
+    "Kreator wyrażeń → Geometria → simplify_vw"
+   ],
+   [
+    "This algorithm extracts vector channel network lines, drainage basin polygons, and topological junction node points using pre-computed elevation (DEM), D8 flow direction, and Strahler stream order ras",
+    "Ten algorytm wyodrębnia wektorowe linie sieci kanałów, poligony zlewni oraz topologiczne punkty węzłowe połączeń z wcześniej obliczonych rastrów: wysokościowego (NMT), kierunku spływu D8 i rzędu ciekó",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Channel network and drainage basins from multiple inputs"
+   ]
+  ]
+ },
+ {
+  "en": "nearest neighbor",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "najbliższy sąsiad",
+  "wstepna_definicja": "Metoda interpolacji i przepróbkowania.",
+  "uzyc": 16,
+  "obecne_warianty_przyblizone": [
+   [
+    "najbliższ",
+    16
+   ]
+  ],
+  "przyklady": [
+   [
+    "Grid (Nearest neighbor)",
+    "Siatka (najbliższy sąsiad)",
+    "Raster → (menu) → Narzędzia analizy"
+   ],
+   [
+    "Maximum nearest neighbors",
+    "Maksymalna liczba najbliższych sąsiadów",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Złącz atrybuty najbliższego obiektu"
+   ],
+   [
+    "Interpolate (Nearest Neighbor)",
+    "Interpolacja (najbliższy sąsiad)",
+    "Przetwarzanie → Okno algorytmu"
+   ],
+   [
+    "Interpolated (Nearest neighbor)",
+    "Interpolowane (najbliższy sąsiad)",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (najbliższy sąsiad)"
+   ]
+  ]
+ },
+ {
+  "en": "clipping",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "przycinanie",
+  "wstepna_definicja": "",
+  "uzyc": 29,
+  "obecne_warianty_przyblizone": [
+   [
+    "przycin",
+    28
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Clipping",
+    "Przycinanie",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem punktowym → Wybór symbolu"
+   ],
+   [
+    "Clipping",
+    "Przycinanie",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem liniowym → Wybór symbolu"
+   ],
+   [
+    "Clipping",
+    "Przycinanie",
+    "Warstwa → Właściwości warstwy → Etykiety → Line Anchor Settings"
+   ],
+   [
+    "No Clipping",
+    "Bez przycinania",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem liniowym → Wybór symbolu"
+   ],
+   [
+    "The attributes of the features are not modified, although properties such as area or length of the features will be modified by the clipping operation. If such properties are stored as attributes, tho",
+    "Atrybuty obiektów nie są modyfikowane, chociaż właściwości takie jak powierzchnia lub długość obiektów zostaną zmodyfikowane przez operację wycinania. Jeśli takie właściwości są przechowywane jako atr",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — algebra mapowa → Przytnij"
+   ]
+  ]
+ },
+ {
+  "en": "seed",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "ziarno (generatora losowego)",
+  "wstepna_definicja": "Wartość początkowa generatora liczb losowych.",
+  "uzyc": 32,
+  "obecne_warianty_przyblizone": [
+   [
+    "inaczej lub pominięte",
+    18
+   ],
+   [
+    "ziarn",
+    14
+   ]
+  ],
+  "przyklady": [
+   [
+    "Seed boundary cells",
+    "Inicjalizacja komórek na granicy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Wypełnij obszary bezodpływowe (Wang  Liu)"
+   ],
+   [
+    "Seed point coordinates",
+    "Współrzędne punktu początkowego",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.lake"
+   ],
+   [
+    "seed,attributes,create",
+    "seed,attributes,create",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tworzenie → Losowe punkty w poligonach"
+   ],
+   [
+    "Streamlines Seeding Method",
+    "Metoda rozmieszczania punktów początkowych linii prądu",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Seed",
+    "Ziarno",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem punktowym → Wybór symbolu"
+   ],
+   [
+    "Seed",
+    "Ziarno",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie SVG → Wybór symbolu"
+   ],
+   [
+    "Random seed",
+    "Losowe ziarno",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tworzenie → Losowe punkty w poligonach"
+   ],
+   [
+    "Random number seed",
+    "Ziarno generatora liczb losowych",
+    "Warstwa → Właściwości warstwy → Styl → symbole i renderowanie → nazwa właściwości definiowanej danymi"
+   ]
+  ]
+ },
+ {
+  "en": "iteration",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "iteracja",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "iterac",
+    24
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Iterations",
+    "Iteracje",
+    "Edycja → Edytuj geometrię → Narzędzie upraszczania"
+   ],
+   [
+    "Iterations",
+    "Iteracje",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Wygładź"
+   ],
+   [
+    "Number of iterations",
+    "Liczba iteracji",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.generalize"
+   ],
+   [
+    "Prepare feature iteration",
+    "Przygotowanie iteracji po obiektach",
+    "Widok → Panele → Zaawansowana digitalizacja → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "inaccessibility,precise,tolerances,boundary,iterations,internal,approximate,approach,polylabel,distant,pole",
+    "inaccessibility,precise,tolerances,boundary,iterations,internal,approximate,approach,polylabel,distant,pole",
+    "Kreator wyrażeń → Geometria → pole_of_inaccessibility"
+   ],
+   [
+    "geom_to_wkt(smooth(geometry:=geom_from_wkt('LineString(0 0, 5 0, 5 5)'),iterations:=1,offset:=0.2,min_length:=-1,max_angle:=180))",
+    "geom_to_wkt(smooth(geometry:=geom_from_wkt('LineString(0 0, 5 0, 5 5)'),iterations:=1,offset:=0.2,min_length:=-1,max_angle:=180))",
+    "Kreator wyrażeń → Geometria → smooth"
+   ]
+  ]
+ },
+ {
+  "en": "search radius",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "promień wyszukiwania",
+  "wstepna_definicja": "",
+  "uzyc": 14,
+  "obecne_warianty_przyblizone": [
+   [
+    "promień wyszuk",
+    10
+   ],
+   [
+    "promie",
+    3
+   ],
+   [
+    "promień szuk",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Outer search radius",
+    "Zewnętrzny promień wyszukiwania",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.geomorphon"
+   ],
+   [
+    "Inner search radius",
+    "Wewnętrzny promień wyszukiwania",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.geomorphon"
+   ],
+   [
+    "Search radius for vertex edits",
+    "Promień wyszukiwania przy edycji wierzchołków",
+    "Ustawienia → Opcje → Digitalizacja"
+   ],
+   [
+    "Search radius for identifying features and displaying map tips",
+    "Promień wyszukiwania przy wskazywaniu obiektów i wyświetlaniu podpowiedzi",
+    "Ustawienia → Opcje → Narzędzia mapy"
+   ],
+   [
+    "Minimum number of data cells within search radius",
+    "Minimalna liczba komórek z danymi w promieniu wyszukiwania",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.fill.stats"
+   ],
+   [
+    "Local maximum search radius. Points farther than this distance from a grid cell center are ignored.",
+    "Maksymalny promień lokalnego wyszukiwania. Punkty położone dalej niż ta odległość od środka komórki siatki są pomijane.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Thin Plate Spline interpolation (local)"
+   ],
+   [
+    "Maximum neighbors found within search radius was too small (got %1, required at least %2), output raster is empty",
+    "Maksymalna liczba sąsiadów znalezionych w promieniu wyszukiwania była zbyt mała (znaleziono %1, wymagane co najmniej %2), raster wynikowy jest pusty",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Thin Plate Spline interpolation (local)"
+   ],
+   [
+    "Search radius",
+    "Promień szukania",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Gęstość linii"
+   ]
+  ]
+ },
+ {
+  "en": "search ellipse",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "elipsa wyszukiwania",
+  "wstepna_definicja": "",
+  "uzyc": 12,
+  "obecne_warianty_przyblizone": [
+   [
+    "elips",
+    12
+   ]
+  ],
+  "przyklady": [
+   [
+    "The first radius of search ellipse",
+    "Pierwszy promień elipsy wyszukiwania",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (odwrotne odległości do potęgi)"
+   ],
+   [
+    "The first radius of search ellipse",
+    "Pierwszy promień elipsy wyszukiwania",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (miary)"
+   ],
+   [
+    "The first radius of search ellipse",
+    "Pierwszy promień elipsy wyszukiwania",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (ruchoma średnia)"
+   ],
+   [
+    "The first radius of search ellipse",
+    "Pierwszy promień elipsy wyszukiwania",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (najbliższy sąsiad)"
+   ]
+  ]
+ },
+ {
+  "en": "smoothing",
+  "kategoria_robocza": "Przetwarzanie",
+  "wstepna_propozycja": "wygładzanie",
+  "wstepna_definicja": "",
+  "uzyc": 22,
+  "obecne_warianty_przyblizone": [
+   [
+    "wygładz",
+    22
+   ]
+  ],
+  "przyklady": [
+   [
+    "Smoothing",
+    "Wygładzanie",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (odwrotne odległości do potęgi)"
+   ],
+   [
+    "Smoothing",
+    "Wygładzanie",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Siatka (IDW z wyszukiwaniem najbliższego sąsiada)"
+   ],
+   [
+    "Smoothing parameter",
+    "Parametr wygładzania",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.surf.rst"
+   ],
+   [
+    "Smoothing surface normals",
+    "Wygładzanie wektorów normalnych do powierzchni",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Wygładzanie NMT z zachowaniem obiektów"
+   ]
+  ]
+ },
+ {
+  "en": "channel",
+  "kategoria_robocza": "Raster",
+  "wstepna_propozycja": "kanał",
+  "wstepna_definicja": "Do odróżnienia od „band”.",
+  "uzyc": 36,
+  "obecne_warianty_przyblizone": [
+   [
+    "kanał",
+    28
+   ],
+   [
+    "inaczej lub pominięte",
+    8
+   ]
+  ],
+  "przyklady": [
+   [
+    "Channels",
+    "Kanały",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → parametr algorytmu"
+   ],
+   [
+    "Name of red channel",
+    "Nazwa kanału czerwonego",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.colors.enhance"
+   ],
+   [
+    "Name of blue channel",
+    "Nazwa kanału niebieskiego",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.colors.enhance"
+   ],
+   [
+    "Name of green channel",
+    "Nazwa kanału zielonego",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.colors.enhance"
+   ],
+   [
+    "Extend colors to full range of data on each channel",
+    "Rozciągnij kolory na pełny zakres danych w każdym kanale",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.colors.enhance"
+   ],
+   [
+    "Name of input 7th channel surface reflectance map [0.0-1.0]",
+    "Nazwa wejściowej mapy reflektancji powierzchni w 7. kanale [0.0-1.0]",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.vi"
+   ],
+   [
+    "Name of input nir channel surface reflectance map [0.0-1.0]",
+    "Nazwa wejściowej mapy reflektancji powierzchni w kanale NIR [0.0-1.0]",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.vi"
+   ],
+   [
+    "Name of input 5th channel surface reflectance map [0.0-1.0]",
+    "Nazwa wejściowej mapy reflektancji powierzchni w 5. kanale [0.0-1.0]",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.vi"
+   ]
+  ]
+ },
+ {
+  "en": "pyramid",
+  "kategoria_robocza": "Raster",
+  "wstepna_propozycja": "piramida",
+  "wstepna_definicja": "Obrazy rastra w zmniejszonej rozdzielczości.",
+  "uzyc": 24,
+  "obecne_warianty_przyblizone": [
+   [
+    "piramid",
+    24
+   ]
+  ],
+  "przyklady": [
+   [
+    "Pyramids",
+    "Piramidy",
+    "Warstwa → Zapisz jako → Zapisz warstwę rastrową jako…"
+   ],
+   [
+    "Pyramids",
+    "Piramidy",
+    "Warstwa → Właściwości warstwy"
+   ],
+   [
+    "Build Pyramids",
+    "Twórz piramidy",
+    "Warstwy rastrowe → nazwy i komunikaty"
+   ],
+   [
+    "Build Pyramids",
+    "Twórz piramidy",
+    "Warstwa → Właściwości warstwy → Piramidy"
+   ]
+  ]
+ },
+ {
+  "en": "raster map",
+  "kategoria_robocza": "Raster",
+  "wstepna_propozycja": "mapa rastrowa",
+  "wstepna_definicja": "Nazwa z GRASS, w QGIS „warstwa rastrowa”.",
+  "uzyc": 285,
+  "obecne_warianty_przyblizone": [
+   [
+    "mapy rastr",
+    131
+   ],
+   [
+    "rastr",
+    102
+   ],
+   [
+    "mapa rastr",
+    32
+   ],
+   [
+    "map rastr",
+    18
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Query raster maps",
+    "Odpytaj mapy rastrowe",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 5 z 6"
+   ],
+   [
+    "Name of raster map(s)",
+    "Nazwa mapy rastrowej lub nazwy map rastrowych",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.univar"
+   ],
+   [
+    "Name of raster maps(s)",
+    "Nazwa mapy rastrowej (map rastrowych)",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.colors"
+   ],
+   [
+    "Name of fPAR raster map",
+    "Nazwa mapy rastrowej fPAR",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.biomass"
+   ],
+   [
+    "Name of raster map",
+    "Wybierz warstwę rastrową",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.category"
+   ],
+   [
+    "Raster map to be sampled",
+    "Warstwa rastrowa do próbkowania",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.sample"
+   ],
+   [
+    "Generate binary raster map",
+    "Generuj binarną mapę rastrową",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.circle"
+   ],
+   [
+    "Input elevation raster map",
+    "Wejściowa rastrowa mapa wysokości",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.out.vtk"
+   ],
+   [
+    "Raster map to be queried",
+    "Mapa rastrowa do odczytu wartości",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.transect"
+   ],
+   [
+    "incidence angle raster map",
+    "mapa rastrowa kąta padania",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.sun.incidout"
+   ],
+   [
+    "Raster map to query colors",
+    "Mapa rastrowa do odpytania o kolory",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.what.color"
+   ],
+   [
+    "Output raster map as integer",
+    "Wynikowa mapa rastrowa jako liczba całkowita",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.atcorr"
+   ],
+   [
+    "Name of input raster maps",
+    "Nazwy wejściowych map rastrowych",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.albedo"
+   ],
+   [
+    "Graphical raster map calculator",
+    "Graficzny kalkulator map rastrowych",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 3 z 6"
+   ],
+   [
+    "Name of two or more input raster maps",
+    "Nazwy co najmniej dwóch wejściowych map rastrowych",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.pca"
+   ],
+   [
+    "Converts raster map series to MPEG movie",
+    "Konwertuje serię map rastrowych na film MPEG",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.out.mpeg"
+   ],
+   [
+    "Calculates shape index on a raster map",
+    "Oblicza indeks kształtu na mapie rastorowej.",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.li.shape"
+   ],
+   [
+    "Name of raster map for which to edit null values",
+    "Wybierz warstwę dla której edytowane będą wartości NULL",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.null"
+   ]
+  ]
+ }
+]

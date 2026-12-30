@@ -1,0 +1,1603 @@
+[
+ {
+  "en": "average",
+  "kategoria_robocza": "Statystyka",
+  "wstepna_propozycja": "średnia",
+  "wstepna_definicja": "",
+  "uzyc": 54,
+  "obecne_warianty_przyblizone": [
+   [
+    "średni",
+    46
+   ],
+   [
+    "inaczej lub pominięte",
+    8
+   ]
+  ],
+  "przyklady": [
+   [
+    "Average",
+    "średnia",
+    "Warstwa → Zapisz jako → Zapisz warstwę rastrową jako…"
+   ],
+   [
+    "Average",
+    "średnia",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Wyostrzanie obrazów satelitarnych"
+   ],
+   [
+    "Average",
+    "Średnia",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — projekcja → Zmień odwzorowanie"
+   ],
+   [
+    "Average",
+    "Średnia",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → Generuj piramidy"
+   ],
+   [
+    "average (aggr)",
+    "average (aggr)",
+    "Siatka → Kalkulator siatki"
+   ],
+   [
+    "average,aggregate,mean",
+    "average,aggregate,mean",
+    "Kreator wyrażeń → Funkcje agregujące → mean"
+   ],
+   [
+    "mean,average,coordinate",
+    "mean,average,coordinate",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza → Środek ciężkości"
+   ],
+   [
+    "centroid,center,average,point,middle",
+    "centroid,center,average,point,middle",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Centroidy"
+   ]
+  ]
+ },
+ {
+  "en": "quartile",
+  "kategoria_robocza": "Statystyka",
+  "wstepna_propozycja": "kwartyl",
+  "wstepna_definicja": "",
+  "uzyc": 28,
+  "obecne_warianty_przyblizone": [
+   [
+    "kwartyl",
+    18
+   ],
+   [
+    "inaczej lub pominięte",
+    10
+   ]
+  ],
+  "przyklady": [
+   [
+    "first quartile",
+    "pierwszy kwartyl",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach → nazwa"
+   ],
+   [
+    "Third quartile",
+    "Trzeci kwartyl",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza → Podstawowe statystyki pól"
+   ],
+   [
+    "First quartile",
+    "Pierwszy kwartyl",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza → Podstawowe statystyki pól"
+   ],
+   [
+    "third quartile",
+    "trzeci kwartyl",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach → nazwa"
+   ],
+   [
+    "inter quartile range",
+    "rozstęp ćwiartkowy",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach → nazwa"
+   ],
+   [
+    "field,quartile,first,calculated",
+    "field,quartile,first,calculated",
+    "Kreator wyrażeń → Funkcje agregujące → q1"
+   ],
+   [
+    "third,field,quartile,calculated",
+    "third,field,quartile,calculated",
+    "Kreator wyrażeń → Funkcje agregujące → q3"
+   ],
+   [
+    "cell,pixel,statistic,percentile,quantile,quartile",
+    "cell,pixel,statistic,percentile,quantile,quartile",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Stos komórek — percentyl"
+   ]
+  ]
+ },
+ {
+  "en": "weight",
+  "kategoria_robocza": "Statystyka",
+  "wstepna_propozycja": "waga",
+  "wstepna_definicja": "W czcionkach: grubość.",
+  "uzyc": 51,
+  "obecne_warianty_przyblizone": [
+   [
+    "wag",
+    32
+   ],
+   [
+    "inaczej lub pominięte",
+    19
+   ]
+  ],
+  "przyklady": [
+   [
+    "Show Weight",
+    "Pokaż wagę",
+    "Widok → (menu) → Panele → Zaawansowana digitalizacja → menu"
+   ],
+   [
+    "NURBS Weight",
+    "Waga NURBS",
+    "Edycja na mapie → podpowiedzi i komunikaty narzędzi → nagłówek kolumny"
+   ],
+   [
+    "Weight field",
+    "Pole wagi",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — analiza → Środek ciężkości"
+   ],
+   [
+    "Weight field ",
+    "Pole wagi ",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Gęstość linii"
+   ],
+   [
+    "Geometry Weighted Average",
+    "Średnia ważona geometrią",
+    "Widok → Panele → Przeglądarka → baza danych → Domena pola"
+   ],
+   [
+    "Use geometry weighted value",
+    "Użyj wartości ważonej geometrią",
+    "Widok → Panele → Przeglądarka → baza danych"
+   ],
+   [
+    "Use contour length weighting",
+    "Użyj ważenia długością warstwicy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Upslope area (from layer)"
+   ],
+   [
+    "Use Average Weighted by Geometry",
+    "Użyj średniej ważonej geometrią",
+    "Warstwa → Właściwości warstwy → Formularz atrybutów → komunikaty i teksty bez obrazu"
+   ]
+  ]
+ },
+ {
+  "en": "category",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "kategoria",
+  "wstepna_definicja": "W GRASS wartość łącząca obiekt z tabelą.",
+  "uzyc": 155,
+  "obecne_warianty_przyblizone": [
+   [
+    "kategori",
+    151
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Category",
+    "Kategoria",
+    "Wtyczki → Zarządzaj wtyczkami → Wszystkie (10) → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Category",
+    "Kategoria",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.category"
+   ],
+   [
+    "Category",
+    "Kategoria",
+    "Widok → Panele → Debugowanie/programowanie"
+   ],
+   [
+    "Categories",
+    "Kategorie",
+    "Warstwa → Właściwości warstwy → Metadane"
+   ],
+   [
+    "Category",
+    "Format liczbowy",
+    "Projekt → Układ wydruku → Format liczb → kierunkowy → Format liczbowy"
+   ],
+   [
+    "file,database,symbols,names,category,categories",
+    "file,database,symbols,names,category,categories",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Stwórz skategoryzowany renderer ze stylów"
+   ],
+   [
+    "categorize,categories,category,reclassify,classes,create",
+    "categorize,categories,category,reclassify,classes,create",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Dodaj pole wartości unikalnej z indeksem"
+   ],
+   [
+    "count,area,statistics,stats,zones,categories,minimum,maximum,mean,sum,total",
+    "count,area,statistics,stats,zones,categories,minimum,maximum,mean,sum,total",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Statystyki strefowe warstwy rastrowej"
+   ]
+  ]
+ },
+ {
+  "en": "rotation",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "obrót",
+  "wstepna_definicja": "Kąt obrócenia symbolu, etykiety lub mapy.",
+  "uzyc": 108,
+  "obecne_warianty_przyblizone": [
+   [
+    "obrót",
+    69
+   ],
+   [
+    "obrot",
+    34
+   ],
+   [
+    "obrac",
+    3
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Rotation",
+    "Obrót",
+    "Warstwa → Właściwości warstwy → Styl"
+   ],
+   [
+    "Rotation",
+    "Obrót",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: linia hash → Wybór symbolu"
+   ],
+   [
+    "Rotation",
+    "Obrót",
+    "Widok → Zarządzanie zakładkami → nagłówek kolumny"
+   ],
+   [
+    "Rotation",
+    "Obrót",
+    "Warstwa → Właściwości warstwy → Widok 3D → Transformacja"
+   ],
+   [
+    "Rotation",
+    "Kąt obrotu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Prostokąty, owale, romby"
+   ],
+   [
+    "Rotation",
+    "Kąt obrotu",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (znacznik): generator geometrii → Wybór symbolu"
+   ],
+   [
+    "Rotation",
+    "Kąt obrotu",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu"
+   ],
+   [
+    "Rotation",
+    "Kąt obrotu",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (znacznik): znacznik SVG → Wybór symbolu"
+   ],
+   [
+    "Map Centering and Rotation",
+    "Centrowanie i obracanie mapy",
+    "Ustawienia → Opcje → GPS"
+   ],
+   [
+    "Automatic map rotation frequency",
+    "Częstotliwość automatycznego obracania mapy",
+    "Ustawienia → Opcje → GPS"
+   ],
+   [
+    "Optionally, the rotation can occur around a preset point. If not set the rotation occurs around each feature's centroid.",
+    "Można obracać wokół określonego punktu. Jeśli nie ustawiono punktu, obiekt zostanie obrócony wokół swojego centroidu.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Obróć"
+   ],
+   [
+    "align,marker,stroke,fill,orient,points,lines,angles,rotation,rotate",
+    "align,marker,stroke,fill,orient,points,lines,angles,rotation,rotate",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Wyrównaj punkty do obiektów"
+   ],
+   [
+    "affine,coordinate,operations,spatial,transformation,reference,offset,system,calculations,translation,rotation,order,added,present,scale",
+    "affine,coordinate,operations,spatial,transformation,reference,offset,system,calculations,translation,rotation,order,added,present,scale",
+    "Kreator wyrażeń → Geometria → affine_transform"
+   ]
+  ]
+ },
+ {
+  "en": "border",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "ramka / krawędź",
+  "wstepna_definicja": "",
+  "uzyc": 29,
+  "obecne_warianty_przyblizone": [
+   [
+    "granic",
+    15
+   ],
+   [
+    "obram",
+    6
+   ],
+   [
+    "ramk",
+    6
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Line Border",
+    "linia granicy",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Region border",
+    "Granica regionu",
+    "Wtyczki → GRASS → Opcje GRASS"
+   ],
+   [
+    "Longest border",
+    "Najdłuższa granica",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — pokrycie → Wyczyść pokrycie"
+   ],
+   [
+    "Exclude border edges",
+    "Pomiń krawędzie granic",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.li.edgedensity"
+   ],
+   [
+    "Chart border color",
+    "Kolor obramowania wykresu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wykresy → Generuj obraz przekroju wysokościowego"
+   ],
+   [
+    "Change Legend Borders",
+    "Zmień obramowanie symboli rastrowych",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda"
+   ],
+   [
+    "Resize Legend Borders",
+    "Zmień szerokość obramowania symboli rastrowych",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda"
+   ],
+   [
+    "Line Border (Nautical)",
+    "Obramowanie liniowe (morskie)",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Border",
+    "Ramka",
+    "Projekt → Układ wydruku → Właściwości elementu: Przekrój wysokościowy"
+   ],
+   [
+    "Border",
+    "Ramka",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu liniowego"
+   ],
+   [
+    "Border",
+    "Ramka",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu słupkowego"
+   ],
+   [
+    "Change Profile Chart Border",
+    "Zmień ramkę wykresu przekroju",
+    "Projekt → Układ wydruku → Właściwości elementu: Przekrój wysokościowy"
+   ],
+   [
+    "boundary,ring,border,exterior",
+    "boundary,ring,border,exterior",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Granica"
+   ],
+   [
+    "distance,planimetric,length,perimeter,current,linestring,project,settings,ellipsoid,border,setting,calculated",
+    "distance,planimetric,length,perimeter,current,linestring,project,settings,ellipsoid,border,setting,calculated",
+    "Kreator wyrażeń → Geometria → $length"
+   ]
+  ]
+ },
+ {
+  "en": "transparent",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "przezroczysty",
+  "wstepna_definicja": "",
+  "uzyc": 28,
+  "obecne_warianty_przyblizone": [
+   [
+    "przezrocz",
+    26
+   ],
+   [
+    "przeźrocz",
+    1
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Transparent",
+    "Przezroczyste",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): rozbłysk linii → Wybór symbolu"
+   ],
+   [
+    "Transparent",
+    "Przezroczyste",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Paleta kolorów, Kolor jeśli NULL”"
+   ],
+   [
+    "Transparent",
+    "Przezroczyste",
+    "Okno wyboru palety kolorów → Gradient → Gradientowa paleta kolorów"
+   ],
+   [
+    "Transparent",
+    "Przezroczyste",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: linia interpolowana → Wybór symbolu"
+   ],
+   [
+    "Make NULL cells transparent",
+    "Przeźroczyste komórki o wartości NULL",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.out.png"
+   ],
+   [
+    "Load user defined fully transparent (100%) values ",
+    "Wczytaj z pliku",
+    "Warstwa → Zapisz jako → Zapisz warstwę rastrową jako…"
+   ]
+  ]
+ },
+ {
+  "en": "opaque",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "nieprzezroczysty",
+  "wstepna_definicja": "",
+  "uzyc": 28,
+  "obecne_warianty_przyblizone": [
+   [
+    "nieprzezrocz",
+    27
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Opaque",
+    "Nieprzezroczysty",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: linia interpolowana → Wybór symbolu"
+   ],
+   [
+    "Opaque",
+    "Nieprzezroczysty",
+    "Okno wyboru palety kolorów → Gradient → Gradientowa paleta kolorów"
+   ],
+   [
+    "Opaque",
+    "Nieprzezroczysty",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): rozbłysk linii → Wybór symbolu"
+   ],
+   [
+    "Opaque",
+    "Nieprzezroczysty",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Paleta kolorów, Kolor jeśli NULL”"
+   ],
+   [
+    "<html><head/><body><p>The color used to highlight identified feature. The alpha channel is only used for polygons fill, lines and outlines are fully opaque.</p></body></html>",
+    "<html><head/><body><p>Kolor umożliwiający odróżnienie wybranych obiektów. Kanał alfa (przezroczystości) ma zastosowanie tylko dla poligonów.</p></body></html>",
+    "Ustawienia → Opcje → Narzędzia mapy"
+   ]
+  ]
+ },
+ {
+  "en": "strength",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "siła",
+  "wstepna_definicja": "Siła efektu lub sygnału.",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "sił",
+    13
+   ],
+   [
+    "inaczej lub pominięte",
+    8
+   ],
+   [
+    "stopni",
+    3
+   ],
+   [
+    "natęż",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Strength",
+    "Siła",
+    "Projekt → Właściwości → Właściwości projektu → Wysokość"
+   ],
+   [
+    "Strength",
+    "Siła",
+    "Projekt → Właściwości → Właściwości projektu → Relacje"
+   ],
+   [
+    "Strength",
+    "Siła",
+    "Widok → Panele → Przeglądarka → baza danych → Domena pola"
+   ],
+   [
+    "Strength",
+    "Siła",
+    "Projekt → Właściwości → Właściwości projektu → Relacje"
+   ],
+   [
+    "Emission strength",
+    "Intensywność emisji",
+    "Warstwa → Właściwości warstwy → Widok 3D → panel „Tekstura koloru bazowego, Tekstura metaliczności”"
+   ],
+   [
+    "Emission strength",
+    "Intensywność emisji",
+    "Warstwa → Właściwości warstwy → Widok 3D → Cieniowanie"
+   ],
+   [
+    "Clear coat strength",
+    "Intensywność powłoki bezbarwnej",
+    "Warstwa → Właściwości warstwy → Widok 3D → Cieniowanie"
+   ],
+   [
+    "Height texture strength",
+    "Intensywność tekstury wysokości",
+    "Warstwa → Właściwości warstwy → Widok 3D → panel „Tekstura koloru bazowego, Tekstura metaliczności”"
+   ],
+   [
+    "Strength",
+    "W stopniu",
+    "Warstwa → Właściwości warstwy (chmury punktów) → Styl"
+   ],
+   [
+    "Strength",
+    "w stopniu",
+    "Warstwa → Etykietowanie → Stylizacja warstw → panel „Ustawienia wartości minimalnej i maksymalnej, Wyświetlanie warstwy”"
+   ],
+   [
+    "Strength",
+    "w stopniu",
+    "Warstwa → Właściwości warstwy (rastrowej) → Styl"
+   ],
+   [
+    "Strength",
+    "Natężenie",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Pokaż efekt poświaty"
+   ],
+   [
+    "Strength",
+    "Natężenie",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Tło"
+   ]
+  ]
+ },
+ {
+  "en": "data defined",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "definiowany danymi",
+  "wstepna_definicja": "Właściwość pobierana z atrybutu lub wyrażenia.",
+  "uzyc": 27,
+  "obecne_warianty_przyblizone": [
+   [
+    "oparte na danych",
+    14
+   ],
+   [
+    "danych",
+    7
+   ],
+   [
+    "inaczej lub pominięte",
+    5
+   ],
+   [
+    "danymi",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Data defined",
+    "Oparte na danych",
+    "Warstwa → Właściwości warstwy → Etykiety → Objaśnienia → panel „Marginesy, Styl”"
+   ],
+   [
+    "Data defined",
+    "Oparte na danych",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu"
+   ],
+   [
+    "Data defined override",
+    "Nadpisywanie oparte na danych",
+    "Przycisk „Ustawienia definiowane danymi” → (menu) → menu"
+   ],
+   [
+    "Data Defined Placement",
+    "Rozmieszczenie oparte na danych",
+    "Warstwa → Właściwości warstwy → Etykiety → linie odniesienia etykiet → panel „Marginesy, Rozmieszczenie oparte na danych”"
+   ],
+   [
+    "<b>Data defined override</b><br>",
+    "<b>Nadpisanie na podstawie danych</b><br>",
+    "Przycisk „Ustawienia definiowane danymi” → (menu) → menu"
+   ],
+   [
+    "Allow data defined symbol blocks",
+    "Zezwól na bloki symboli definiowane na podstawie danych",
+    "Przetwarzanie → panel „Atrybut warstwy wyjściowej, Nazwa warstwy wyjściowej”"
+   ],
+   [
+    "Invalid data defined label position (%1, %2)",
+    "Nieprawidłowa pozycja etykiety oparta na danych (%1, %2)",
+    "Warstwa → Właściwości warstwy → Etykiety → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Selected driver cannot store data defined on %1",
+    "Wybrany sterownik nie może przechowywać danych zdefiniowanych w %1",
+    "Siatka → Kalkulator siatki"
+   ],
+   [
+    "Select Data Defined Blocks",
+    "Zaznacz bloki definiowane przez dane",
+    "Projekt → Import/Eksport → Eksportuj projekt do DXF → Eksport do DXF"
+   ],
+   [
+    "Deselect Data Defined Blocks",
+    "Odznacz bloki definiowane przez dane",
+    "Projekt → Import/Eksport → Eksportuj projekt do DXF → Eksport do DXF"
+   ],
+   [
+    "Allow data defined symbol blocks",
+    "Zezwól na bloki symboli definiowane przez dane",
+    "Projekt → Import/Eksport → Eksportuj projekt do DXF → Eksport do DXF"
+   ],
+   [
+    "This algorithm creates a new point layer with random points inside the polygons of a given layer.The number of points in each polygon can be defined as a fixed count or as a density value. The count/d",
+    "Ten algorytm tworzy nową warstwę punktową z losowymi punktami wewnątrz poligonów podanej warstwy. Liczbę punktów w każdym poligonie można określić jako stałą liczbę lub wartość gęstości. Wartość liczb",
+    "Przetwarzanie → Algorytmy → QGIS → Wektor — tworzenie → Losowe punkty wewnątrz poligonów"
+   ],
+   [
+    "Change Data Defined Property",
+    "Zmień właściwość definiowaną danymi",
+    "Projekt → Układ wydruku → elementy i komunikaty → nazwa operacji w historii"
+   ]
+  ]
+ },
+ {
+  "en": "dash",
+  "kategoria_robocza": "Styl",
+  "wstepna_propozycja": "kreska",
+  "wstepna_definicja": "Kreska wzoru linii.",
+  "uzyc": 22,
+  "obecne_warianty_przyblizone": [
+   [
+    "inaczej lub pominięte",
+    11
+   ],
+   [
+    "kresk",
+    11
+   ]
+  ],
+  "przyklady": [
+   [
+    "Dash Space Pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Custom Dash Pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Custom dash pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → symbole i renderowanie → nazwa właściwości definiowanej danymi"
+   ],
+   [
+    "Custom Dash Pattern",
+    "Własny styl linii",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Dash",
+    "Długość kreski",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Dash",
+    "Długość kreski",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): obrys: zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Dash Line",
+    "linia kreskowa",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Dash Dot Line",
+    "linia kreska-kropka",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): zwykła linia → Wybór symbolu"
+   ]
+  ]
+ },
+ {
+  "en": "align",
+  "kategoria_robocza": "Układ wydruku",
+  "wstepna_propozycja": "wyrównaj",
+  "wstepna_definicja": "",
+  "uzyc": 56,
+  "obecne_warianty_przyblizone": [
+   [
+    "wyrówn",
+    41
+   ],
+   [
+    "inaczej lub pominięte",
+    9
+   ],
+   [
+    "dopasuj",
+    6
+   ]
+  ],
+  "przyklady": [
+   [
+    "Align &Top",
+    "Wyrównaj do &góry",
+    "Projekt → (menu) → Układ wydruku → Obiekty → Wyrównaj obiekty"
+   ],
+   [
+    "Align &Left",
+    "Wyrównaj do &lewej",
+    "Projekt → Układ wydruku → Okno układu wydruku"
+   ],
+   [
+    "Align &Right",
+    "Wyrównaj do &prawej",
+    "Projekt → (menu) → Układ wydruku → Obiekty → Wyrównaj obiekty"
+   ],
+   [
+    "&Align Items",
+    "&Wyrównaj obiekty",
+    "Projekt → (menu) → Układ wydruku → Obiekty"
+   ],
+   [
+    "Aligned rasters",
+    "Dopasowane rastry",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — narzędzia → Dopasuj rastry"
+   ],
+   [
+    "Failed to align rasters: %1",
+    "Nie udało się dopasować rastrów: %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — narzędzia → Dopasuj rastry"
+   ],
+   [
+    "Set region to align to raster",
+    "Region dopasowany do rastra",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 6 z 6"
+   ],
+   [
+    "raster,align,resample,rescale",
+    "raster,align,resample,rescale",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — narzędzia → Dopasuj rastry"
+   ],
+   [
+    "Align rasters",
+    "Dopasuj rastry",
+    "Raster → (menu)"
+   ],
+   [
+    "Align Pattern to Feature",
+    "Dopasuj wzór do obiektu",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem liniowym → Wybór symbolu"
+   ],
+   [
+    "Align Pattern to Feature",
+    "Dopasuj wzór do obiektu",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem punktowym → Wybór symbolu"
+   ],
+   [
+    "Align Pattern to Map Extent",
+    "Dopasuj wzór do zasięgu mapy",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem liniowym → Wybór symbolu"
+   ]
+  ]
+ },
+ {
+  "en": "alignment",
+  "kategoria_robocza": "Układ wydruku",
+  "wstepna_propozycja": "wyrównanie",
+  "wstepna_definicja": "",
+  "uzyc": 42,
+  "obecne_warianty_przyblizone": [
+   [
+    "wyrówn",
+    39
+   ],
+   [
+    "inaczej lub pominięte",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Alignment",
+    "Wyrównanie",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (wypełnienie): wypełnienie wzorem liniowym → Wybór symbolu"
+   ],
+   [
+    "Alignment",
+    "Wyrównanie",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Alignment",
+    "Wyrównanie",
+    "Projekt → Układ wydruku → Właściwości elementu: Legenda → Opcje legendy"
+   ],
+   [
+    "Alignment",
+    "Wyrównanie",
+    "Projekt → Układ wydruku → Właściwości elementu: Podziałka"
+   ],
+   [
+    "Change Label Alignment",
+    "Zmień położenie etykiety",
+    "Projekt → Układ wydruku → Właściwości elementu: Etykieta"
+   ],
+   [
+    "Follow Column Alignment",
+    "zgodne z kolumną",
+    "Projekt → Układ wydruku → właściwości elementu → Tabela atrybutów"
+   ],
+   [
+    "Follow Column Alignment",
+    "zgodne z kolumną",
+    "Projekt → Układ wydruku → Właściwości elementu: Tabela atrybutów"
+   ]
+  ]
+ },
+ {
+  "en": "transform",
+  "kategoria_robocza": "Układy współrzędnych",
+  "wstepna_propozycja": "przekształcenie / przekształć",
+  "wstepna_definicja": "Do odróżnienia od „transformation” (transformacja współrzędnych).",
+  "uzyc": 167,
+  "obecne_warianty_przyblizone": [
+   [
+    "transform",
+    96
+   ],
+   [
+    "przekształ",
+    67
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "transform",
+    "transform",
+    "Kreator wyrażeń → Geometria → transform"
+   ],
+   [
+    "Transform: ",
+    "Transformacja: ",
+    "Warstwa → Georeferencer → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Transformed",
+    "Transformowane",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Transformuj chmurę punktów"
+   ],
+   [
+    "Apply Transform",
+    "Zastosuj transformację",
+    "Edycja → Edycja siatki → DockWidget"
+   ],
+   [
+    "Transform",
+    "Przekształcenie",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Typ efektu, Rozmycie”"
+   ],
+   [
+    "Transformed",
+    "Przekształcone",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.transform"
+   ],
+   [
+    "Transform image",
+    "Przekształć obraz",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 6 z 6"
+   ],
+   [
+    "Transform features",
+    "Przekształcenia obiektów",
+    "Przetwarzanie → Algorytmy → GRASS → etykiety w pomocy algorytmów → pomoc algorytmu → część 6 z 6"
+   ],
+   [
+    "Missing datum transforms",
+    "Brakuje układów odniesienia",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 2 z 2"
+   ],
+   [
+    "Transforms are not installed: %1 ",
+    "Układy odniesienia nie są zainstalowane:%1 ",
+    "Główne okno QGIS → komunikaty i pytania → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Simplify transform error caught: %1",
+    "Błąd upraszczania: %1",
+    "Widok → Panele → Edycja wierzchołków"
+   ],
+   [
+    "There was a problem transforming the layer's extent. Layer skipped.",
+    "Wystąpił problem z przetworzeniem zasięgu warstwy. Warstwa została pominięta.",
+    "Główne okno QGIS → postęp rysowania mapy"
+   ]
+  ]
+ },
+ {
+  "en": "coordinate system",
+  "kategoria_robocza": "Układy współrzędnych",
+  "wstepna_propozycja": "układ współrzędnych",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "układ",
+    26
+   ]
+  ],
+  "przyklady": [
+   [
+    "Coordinate system",
+    "Układ współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Dodaj pola X/Y do warstwy"
+   ],
+   [
+    "Output coordinate system",
+    "Docelowy układ współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Siatka → Eksport ścian siatki"
+   ],
+   [
+    "Coordinate System Restriction",
+    "Ograniczenie układu współrzędnych",
+    "Projekt → Właściwości → Właściwości projektu"
+   ],
+   [
+    "Coordinate System Restrictions",
+    "Ograniczenia układu współrzędnych",
+    "Projekt → Właściwości → Właściwości projektu"
+   ]
+  ]
+ },
+ {
+  "en": "scale factor",
+  "kategoria_robocza": "Układy współrzędnych",
+  "wstepna_propozycja": "współczynnik skali",
+  "wstepna_definicja": "",
+  "uzyc": 17,
+  "obecne_warianty_przyblizone": [
+   [
+    "współczynnik",
+    17
+   ]
+  ],
+  "przyklady": [
+   [
+    "Scale factor",
+    "Współczynnik skali",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Drapuj (ustaw wartość Z według rastra)"
+   ],
+   [
+    "Scale Factor",
+    "Współczynnik skali",
+    "Widok → Nowy widok mapy → Mapa 1"
+   ],
+   [
+    "z-axis scale factor",
+    "współczynnik skali osi z",
+    "Kreator wyrażeń → Geometria → affine_transform"
+   ],
+   [
+    "y-axis scale factor",
+    "współczynnik skali osi y",
+    "Kreator wyrażeń → Geometria → affine_transform"
+   ]
+  ]
+ },
+ {
+  "en": "axis",
+  "kategoria_robocza": "Wykresy",
+  "wstepna_propozycja": "oś",
+  "wstepna_definicja": "Oś wykresu lub układu współrzędnych.",
+  "uzyc": 93,
+  "obecne_warianty_przyblizone": [
+   [
+    "osi",
+    62
+   ],
+   [
+    "oś",
+    30
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Axis type",
+    "Typ osi",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Pokaż oś 3D"
+   ],
+   [
+    "Axis type",
+    "Typ osi",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu słupkowego"
+   ],
+   [
+    "Axis type",
+    "Typ osi",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu liniowego"
+   ],
+   [
+    "Maximum X axis",
+    "Maksymalna wartość osi X",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu liniowego"
+   ],
+   [
+    "X Axis",
+    "Oś X",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu liniowego"
+   ],
+   [
+    "X Axis",
+    "Oś X",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu słupkowego"
+   ],
+   [
+    "Y Axis",
+    "Oś Y",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu liniowego"
+   ],
+   [
+    "Y Axis",
+    "Oś Y",
+    "Projekt → Układ wydruku → właściwości elementu: wykres → Ustawienia wykresu słupkowego"
+   ],
+   [
+    "oriented,minimal,covers,clockwise,angle,long,north,degrees,rectangle,axis,bounding",
+    "oriented,minimal,covers,clockwise,angle,long,north,degrees,rectangle,axis,bounding",
+    "Kreator wyrażeń → Geometria → main_angle"
+   ]
+  ]
+ },
+ {
+  "en": "chart",
+  "kategoria_robocza": "Wykresy",
+  "wstepna_propozycja": "wykres",
+  "wstepna_definicja": "Do odróżnienia od „diagram” (diagramy na mapie).",
+  "uzyc": 91,
+  "obecne_warianty_przyblizone": [
+   [
+    "wykres",
+    89
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Chart",
+    "Wykres",
+    "Projekt → Układ wydruku → Okno układu wydruku"
+   ],
+   [
+    "Chart",
+    "Wykres",
+    "Projekt → Układ wydruku → Właściwości elementu: Wykres"
+   ],
+   [
+    "Charts",
+    "Wykresy",
+    "Projekt → Układ wydruku → Okno układu wydruku → komunikaty i teksty bez obrazu → pozycja listy"
+   ],
+   [
+    "Chart DPI",
+    "DPI wykresu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wykresy → Generuj obraz przekroju wysokościowego"
+   ],
+   [
+    "Chart Ranges",
+    "Zakres przekroju",
+    "Widok → Profil wysokości → Przekrój wysokościowy 1 → Właściwości przekroju wysokościowego"
+   ],
+   [
+    "Change Profile Chart Elevation Font",
+    "Zmień czcionkę wysokości przekroju",
+    "Projekt → Układ wydruku → Właściwości elementu: Przekrój wysokościowy"
+   ]
+  ]
+ },
+ {
+  "en": "plot",
+  "kategoria_robocza": "Wykresy",
+  "wstepna_propozycja": "wykres",
+  "wstepna_definicja": "",
+  "uzyc": 39,
+  "obecne_warianty_przyblizone": [
+   [
+    "wykres",
+    37
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ],
+   [
+    "rysun",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Plot",
+    "Wykres",
+    "Okno wyboru palety kolorów → Gradient → Gradientowa paleta kolorów"
+   ],
+   [
+    "Plot",
+    "Wykres",
+    "Przetwarzanie → Algorytmy → QGIS → Wykresy → Wykres średniej i odchylenia standardowego"
+   ],
+   [
+    "Plots",
+    "Wykresy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wykresy → Generuj obraz przekroju wysokościowego"
+   ],
+   [
+    "Plots",
+    "Wykresy",
+    "Przetwarzanie → Algorytmy → QGIS → Wykresy → Wykres pudełkowy"
+   ],
+   [
+    "This algorithm computes hypsometric curves for an input Digital Elevation Model (DEM) clipped to the boundaries of features from a vector layer.\n\nA hypsometric curve is a cumulative distribution funct",
+    "Algorytm oblicza krzywe hipsometryczne dla wejściowego numerycznego modelu terenu (NMT) przyciętego do granic obiektów z warstwy wektorowej.\n\nKrzywa hipsometryczna jest funkcją skumulowanego rozkładu ",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Krzywe hipsometryczne"
+   ],
+   [
+    "Save plot",
+    "Zapisz rysunek",
+    "Warstwa → Właściwości warstwy → Histogram"
+   ]
+  ]
+ },
+ {
+  "en": "evaluate",
+  "kategoria_robocza": "Wyrażenia",
+  "wstepna_propozycja": "oblicz (wyrażenie)",
+  "wstepna_definicja": "Wyznaczenie wartości wyrażenia.",
+  "uzyc": 87,
+  "obecne_warianty_przyblizone": [
+   [
+    "inaczej lub pominięte",
+    46
+   ],
+   [
+    "oblicz",
+    36
+   ],
+   [
+    "ocen",
+    5
+   ]
+  ],
+  "przyklady": [
+   [
+    "evaluate,variable,store",
+    "evaluate,variable,store",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Oblicz wyrażenie"
+   ],
+   [
+    "array,items,limit,evaluates",
+    "array,items,limit,evaluates",
+    "Kreator wyrażeń → Tablice → array_filter"
+   ],
+   [
+    "Change Evaluate Expressions",
+    "Zmień wykonywanie wyrażeń QGIS",
+    "Projekt → Układ wydruku → Właściwości elementu: Ramka HTML"
+   ],
+   [
+    "evaluated,array,iterate,item",
+    "evaluated,array,iterate,item",
+    "Kreator wyrażeń → Tablice → array_foreach"
+   ],
+   [
+    "Could not evaluate the formula.",
+    "Nie można obliczyć formuły.",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 1 z 2"
+   ],
+   [
+    "The feature which should be evaluated.",
+    "Obiekt, dla którego mają zostać wykonane obliczenia.",
+    "Kreator wyrażeń → Wiersz i atrybuty → display_expression"
+   ],
+   [
+    "Cannot evaluate magnetic inclination: %1",
+    "Nie można obliczyć inklinacji magnetycznej: %1",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach → komunikat o błędzie → część 1 z 2"
+   ],
+   [
+    "Evaluate default values on provider side",
+    "Oblicz wartości domyślne po stronie dostawcy",
+    "Projekt → Właściwości → Właściwości projektu → Ogólne"
+   ],
+   [
+    "In case of no other information to evaluate the map unit sized symbols, it uses default scale (on projected CRS) or default map units per mm (on geographic CRS).",
+    "W przypadku braku innych informacji do oceny wielkości symboli w jednostkach mapy, używa domyślnej skali (w układzie współrzędnych płaskich) lub domyślnych jednostek mapy na mm (w układzie współrzędny",
+    "Projekt → Właściwości → Właściwości projektu → WMS"
+   ],
+   [
+    "When enabled, default values will be evaluated as early as possible. This will fill default values in the add feature form already and not only create them on commit. Only supported for postgres, GPKG",
+    "Po włączeniu wartości domyślne zostaną ocenione tak wcześnie, jak to możliwe. Spowoduje to wypełnienie domyślnych wartości w formularzu dodawania obiektu, a nie tylko utworzenie ich po zatwierdzeniu. ",
+    "Projekt → Właściwości → Właściwości projektu → Ogólne"
+   ],
+   [
+    "This algorithm evaluates on a cell-by-cell basis the frequency (number of times) the values of an input stack of rasters are equal to the value of a value raster. \n If multiband rasters are used in th",
+    "Algorytm ocenia komórka po komórce częstotliwość (liczbę razy), gdy wartości wejściowego stosu rastrów są równe wartości rastra wartości. \nJeśli w stosie rastrów danych używane są rastry wielokanałowe",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Równe częstotliwości"
+   ],
+   [
+    "This algorithm evaluates on a cell-by-cell basis the frequency (number of times) the values of an input stack of rasters are less than the value of a value raster. \n If multiband rasters are used in t",
+    "Algorytm ocenia komórka po komórce częstotliwość (liczbę razy), gdy wartości wejściowego stosu rastrów są mniejsze niż wartości rastra wartości. \nJeśli w stosie rastrów danych używane są rastry wielok",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza → Mniejsze niż częstotliwość"
+   ]
+  ]
+ },
+ {
+  "en": "condition",
+  "kategoria_robocza": "Wyrażenia",
+  "wstepna_propozycja": "warunek",
+  "wstepna_definicja": "",
+  "uzyc": 52,
+  "obecne_warianty_przyblizone": [
+   [
+    "warun",
+    48
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Condition",
+    "Warunek",
+    "Warstwa → Otwórz tabelę atrybutów → panel „Nazwa, Warunek”"
+   ],
+   [
+    "condition",
+    "warunek",
+    "Kreator wyrażeń → Operatory → AND"
+   ],
+   [
+    "Condition",
+    "Warunek",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → nagłówek kolumny"
+   ],
+   [
+    "Condition",
+    "Warunek",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia modelarza → Zgłoś wyjątek"
+   ],
+   [
+    "negates,condition",
+    "negates,condition",
+    "Kreator wyrażeń → Operatory → NOT"
+   ],
+   [
+    "substitute,equals,condition,compare",
+    "substitute,equals,condition,compare",
+    "Kreator wyrażeń → Wyrażenia warunkowe → nullif"
+   ],
+   [
+    "tests,different,check,result,conditional,depending,condition",
+    "tests,different,check,result,conditional,depending,condition",
+    "Kreator wyrażeń → Wyrażenia warunkowe → if"
+   ],
+   [
+    "casewhen,clause,series,met,first,corresponding,end,none,evaluated,components,conditions,optional,marks,return,evaluation,else,case,evaluate,result,stops,condition,set",
+    "casewhen,clause,series,met,first,corresponding,end,none,evaluated,components,conditions,optional,marks,return,evaluation,else,case,evaluate,result,stops,condition,set",
+    "Kreator wyrażeń → Wyrażenia warunkowe → CASE"
+   ]
+  ]
+ },
+ {
+  "en": "string representation",
+  "kategoria_robocza": "Wyrażenia",
+  "wstepna_propozycja": "reprezentacja tekstowa",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "inaczej lub pominięte",
+    18
+   ],
+   [
+    "tekstow",
+    8
+   ]
+  ],
+  "przyklady": [
+   [
+    "string representation of an expression",
+    "tekst reprezentujący wyrażenie",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "str: as string representation of int, e.g. '1'",
+    "str: liczba rzeczywista zapisana jako string, np. '1'",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 4 z 4"
+   ],
+   [
+    "DateTime or string representation of a DateTime",
+    "wartość typu DateTime lub tekst reprezentujący DateTime",
+    "Przycisk „Ustawienia definiowane danymi” → opis oczekiwanej wartości"
+   ],
+   [
+    "String representation of Proj coordinate operation",
+    "Tekst reprezentujący operacje na układzie współrzędnych dla Proj",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 4 z 4"
+   ],
+   [
+    "a color string representation or a color object",
+    "tekstowa reprezentacja koloru lub obiekt koloru",
+    "Kreator wyrażeń → Kolor → color_grayscale_average"
+   ],
+   [
+    "String representation of the frame time step unit during animation playback",
+    "Tekstowa reprezentacja jednostki kroku czasowego klatki podczas odtwarzania animacji",
+    "Kreator wyrażeń → Zmienne → opisy zmiennych → opis zmiennej → część 2 z 2"
+   ],
+   [
+    "Returns a lighter (or darker) color. Returned type is the same as color arguments, i.e. a color string representation or a color object.",
+    "Zwraca jaśniejszy (lub ciemniejszy) kolor. Typ wyniku jest taki sam jak typ argumentów koloru, tj. tekstowa reprezentacja koloru lub obiekt koloru.",
+    "Kreator wyrażeń → Kolor → lighter"
+   ],
+   [
+    "Returns a darker (or lighter) color. Returned type is the same as color arguments, i.e. a color string representation or a color object.",
+    "Zwraca ciemniejszy (lub jaśniejszy) kolor. Typ zwracanej wartości jest taki sam jak typ argumentów koloru, tj. tekstowa reprezentacja koloru lub obiekt koloru.",
+    "Kreator wyrażeń → Kolor → darker"
+   ]
+  ]
+ },
+ {
+  "en": "altitude",
+  "kategoria_robocza": "Wysokość i teren",
+  "wstepna_propozycja": "wysokość bezwzględna",
+  "wstepna_definicja": "Wysokość nad poziomem odniesienia (np. z odbiornika GPS).",
+  "uzyc": 25,
+  "obecne_warianty_przyblizone": [
+   [
+    "wysokoś",
+    22
+   ],
+   [
+    "altitude",
+    2
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Altitude",
+    "Wysokość",
+    "Warstwa → Właściwości warstwy (chmury punktów) → Styl"
+   ],
+   [
+    "Altitude",
+    "Wysokość",
+    "Warstwa → Właściwości warstwy → Styl → Rodzaj: Cieniowanie"
+   ],
+   [
+    "Altitude",
+    "Wysokość",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Światła"
+   ],
+   [
+    "Altitude binding",
+    "Powiązanie wysokości",
+    "Warstwa → Właściwości warstwy → Widok 3D"
+   ],
+   [
+    "altitude,elevation,terrain,dem",
+    "altitude,elevation,terrain,dem",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wykresy → Generuj obraz przekroju wysokościowego"
+   ],
+   [
+    "first,point,current,multipoint,altitude,3D",
+    "first,point,current,multipoint,altitude,3D",
+    "Kreator wyrażeń → Geometria → $z"
+   ],
+   [
+    "Altitude of the sun in degrees above the horizon",
+    "Położenie słońca w stopniach w górę od horyzontu",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.relief"
+   ]
+  ]
+ },
+ {
+  "en": "relief",
+  "kategoria_robocza": "Wysokość i teren",
+  "wstepna_propozycja": "rzeźba terenu",
+  "wstepna_definicja": "",
+  "uzyc": 26,
+  "obecne_warianty_przyblizone": [
+   [
+    "rzeźb",
+    25
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Relief",
+    "Rzeźba terenu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Rzeźba terenu"
+   ],
+   [
+    "Color relief",
+    "Barwna rzeźba terenu",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — analiza → Barwna rzeźba terenu"
+   ],
+   [
+    "Relief colors",
+    "Kolory rzeźby terenu",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 4 z 4"
+   ],
+   [
+    "Relief colors",
+    "Kolory rzeźby terenu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Rzeźba terenu"
+   ],
+   [
+    "Drapes a color raster over an shaded relief or aspect map. ",
+    "Nakłada kolorowy raster na cieniowanie lub mapę ekspozycji.",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.shade"
+   ]
+  ]
+ },
+ {
+  "en": "stream",
+  "kategoria_robocza": "Wysokość i teren",
+  "wstepna_propozycja": "ciek",
+  "wstepna_definicja": "W hydrologii ciek, w informatyce strumień.",
+  "uzyc": 30,
+  "obecne_warianty_przyblizone": [
+   [
+    "strumie",
+    18
+   ],
+   [
+    "ciek",
+    10
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Stream segments",
+    "Odcinki strumieni",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.watershed"
+   ],
+   [
+    "Streaming Tolerance",
+    "Tolerancja digitalizacji strumieniowej",
+    "Widok → (menu) → Paski narzędzi → Digitalizacja"
+   ],
+   [
+    "Adjusted stream points",
+    "Skorygowane punkty strumieni",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.carve"
+   ],
+   [
+    "Unique stream ids (rast)",
+    "Unikalne identyfikatory strumieni (raster)",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.stream.extract"
+   ],
+   [
+    "Unique stream ids (vect)",
+    "Unikalne identyfikatory cieków (wektor)",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.stream.extract"
+   ],
+   [
+    "Stream network extraction",
+    "Wyodrębnianie sieci cieków",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.stream.extract"
+   ],
+   [
+    "Vector layer containing stream(s)",
+    "Warstwa wektorowa zawierająca cieki",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.carve"
+   ],
+   [
+    "Additional stream depth (in meters)",
+    "Dodatkowa głębokość cieku (w metrach)",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.carve"
+   ],
+   [
+    "Stream Digitizing",
+    "Digitalizacja swobodna",
+    "Ustawienia → Skróty klawiszowe"
+   ],
+   [
+    "Toggles stream digitizing mode",
+    "Włącza/wyłącza digitalizację swobodną",
+    "Widok → (menu) → Paski narzędzi → Digitalizacja"
+   ]
+  ]
+ }
+]

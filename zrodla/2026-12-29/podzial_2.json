@@ -1,0 +1,654 @@
+[
+ {
+  "en": "supervised / unsupervised classification",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Klasyfikacja obrazu: nadzorowana – na podstawie pól (próbek) treningowych; nienadzorowana – grupowanie statystyczne (np. k-średnich, ISODATA) bez próbek.",
+  "propozycja_pl": "klasyfikacja nadzorowana; klasyfikacja nienadzorowana",
+  "alternatywy": "klasyfikacja z nadzorem / bez nadzoru, klasyfikacja kierowana / niekierowana (starsze)",
+  "obecnie_w_qgis": "Termin prawie nie występuje w rdzeniu QGIS; „K-means clustering” → „Klastry K-średnich”, „Ground truth training map” → „Mapa treningowa z danymi referencyjnymi”, „training points” → „punkty uczące”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Utrwalone w polskich materiałach teledetekcyjnych (UJK, IMGW, PG). Training sample/area → próbka/pole treningowe (wzorcowe); signature → sygnatura spektralna; ground truth → dane referencyjne (weryfikacja terenowa).",
+  "zrodla": [
+   "UJK Kielce, Zakład Hydrologii i Geoinformacji – „Klasyfikacja nadzorowana (ang. supervised classification) … Klasyfikacja nienadzorowana (ang. unsupervised classification)” [zweryfikowano 12.2026]: https://zhig.ujk.edu.pl/ts/polecenie_cw_6.pdf",
+   "IMGW-PIB Sat4Envi e-learning, M. Mróz – „Klasyfikacja nienadzorowana generuje klastry spójne spektralnie.” [zweryfikowano 12.2026]: https://sat4envi.imgw.pl/elearning/pluginfile.php/2266/mod_resource/content/1/MD-1.4_Podstawowe_przetworzenia_cyfrowe_obrazow_satelitarnych_MMroz.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "thinning (point cloud) / decimation",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Przerzedzanie – zmniejszanie liczby punktów chmury (co N-ty punkt = decymacja; wg promienia/odległości; wg siatki).",
+  "propozycja_pl": "przerzedzanie (rzecz.); Przerzedź (polecenie); decymacja",
+  "alternatywy": "redukcja liczby punktów, dziesiątkowanie",
+  "obecnie_w_qgis": "„Thin (by skipping points)” → „Uprość (poprzez pomijanie punktów)”, „Thin (by sampling radius)” → „Uprość (poprzez promień próbkowania)”, „Thinned” → „Uproszczona chmura punktów (…)” (2×); „Decimates a point cloud” → „Przerzedza chmurę punktów”; „thinned version” → „przerzedzoną wersję”; „grid-based decimation” → „dziesiątkowanie” (2×) i „decymacja” (1×); r.thin → „pocieniania”. Niespójnie: Uprość/Uproszczona (ok. 5×), przerzedz- (3×), dziesiątkowanie (2×).",
+  "zmiana_w_qgis": "Przerzedzanie pojawia się w nowych opisach; „Uprość” nadal w nazwach algorytmów.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 5,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Uprość” koliduje z hasłem simplify = Uprość (upraszczanie geometrii). W literaturze ALS: „redukcja ilościowa danych/punktów” (Bakuła, AFKiT 2014); „przerzedzanie” jest dosłowne i zrozumiałe. „Dziesiątkowanie” to kalka – w przetwarzaniu sygnałów „decymacja”. „Thin” w znaczeniu morfologicznym dla rastrów (r.thin) → „ścienianie”.",
+  "zrodla": [
+   "Bakuła K., AFKiT 26 (2014) – Porównanie algorytmów ekstrakcji punktów istotnych (redukcja ilościowa danych ALS); znane tylko z fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-43ad7af4-030b-4963-addd-0cf222570271/c/AFKiT_2014_26_Bakula.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "unclassified / created, never classified (point classes 1, 0)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Klasa 1 – punkty przetworzone, ale niesklasyfikowane; klasa 0 – punkty utworzone, nigdy nie poddane klasyfikacji.",
+  "propozycja_pl": "niesklasyfikowane; utworzone, nigdy niesklasyfikowane",
+  "alternatywy": "nieklasyfikowane",
+  "obecnie_w_qgis": "„Unclassified” → „Niesklasyfikowane”, „Created, Never Classified” → „Utworzono, nigdy nie sklasyfikowano” (forma zdaniowa).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Etykiety klas powinny być przymiotnikowe, nie zdaniowe: „Utworzone, nigdy niesklasyfikowane”. Geoportal opisuje „punkty przetwarzane, ale niesklasyfikowane”.",
+  "zrodla": [
+   "Geoportal GUGiK – Dane pomiarowe LiDAR (klasy punktów LAS po polsku: grunt, niska/średnia/wysoka roślinność, budynki i budowle, szum, woda, wielokrotne pokrycie; intensywność odbicia, echo); strona przeczytana: https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "vector grid: rectangle / hexagon / diamond grid",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Siatka wektorowa (punkty, linie lub poligony) o oczkach prostokątnych, sześciokątnych lub rombowych.",
+  "propozycja_pl": "siatka (prostokątna / sześciokątna / rombowa)",
+  "alternatywy": "siatka heksagonalna",
+  "obecnie_w_qgis": "„Create grid” → „Utwórz siatkę”, „Grid type” → „Typ siatki”, „Rectangle (Polygon)” → „Prostokąt (poligon)”, „Hexagon (Polygon)” → „Sześciokąt (poligon)”, „Diamond (Polygon)” → „Romb (poligon)”. Spójnie.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Poprawne. „Siatka” ma w QGIS wiele znaczeń (glosariusz: siatka współrzędnych, mesh = siatka) – w algorytmie kontekst jest jednoznaczny. „Heksagonalna” dopuszczalna, ale „sześciokątna” spójna z „Sześciokąt”. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.] [29.12.2026: przeniesione z „ustalone” do „do dyskusji” – pewność propozycji oceniona jako niska.]",
+  "zrodla": [
+   "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Rys. 3.15 Modelowanie pól za pomocą modelu wektorowego: a – nieregularnie rozmieszczone punkty; b – regularnie rozmieszczone punkty; c – poligony Thiessena; d – siatka wektorowa” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "Voronoi polygons / Voronoi diagram",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Podział płaszczyzny na obszary najbliższe poszczególnym punktom generującym.",
+  "propozycja_pl": "poligony Woronoja; diagram Woronoja",
+  "alternatywy": "wieloboki Thiessena, komórki Woronoja, tesselacja Woronoja",
+  "obecnie_w_qgis": "„Voronoi polygons” → „Poligony Woronoja”; „Voronoi diagram” → „diagram Woronoja” (3×) i „podział Woronoja” (4×); „Voronoi” → „Voronoi” (1×). Niespójnie diagram/podział.",
+  "zmiana_w_qgis": "Moduły GRASS przetłumaczone („diagram Woronoja”, „podział Woronoja”).",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 5,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Wikipedia PL: „diagram Woronoja” (polska transkrypcja nazwiska). Ujednolicić „podział/diagram” na „diagram Woronoja” i spolszczyć pojedyncze „Voronoi”. W hydrologii i klimatologii spotyka się „wieloboki (poligony) Thiessena” – dobre słowo kluczowe, nie nazwa algorytmu.",
+  "zrodla": [
+   "Wikipedia PL – Diagram Woronoja („diagram Woronoja, tesselacja Dirichleta, tesselacja Woronoja lub komórki Woronoja”); strona przeczytana: https://pl.wikipedia.org/wiki/Diagram_Woronoja"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "cluster / clustering",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Grupowanie obiektów w skupienia na podstawie podobieństwa lub bliskości przestrzennej; cluster – pojedyncza grupa (skupienie).",
+  "propozycja_pl": "grupowanie (clustering); skupienie lub klaster (cluster)",
+  "alternatywy": "klasteryzacja, klastrowanie, analiza skupień; praktyka Transifex: klaster (cluster); grupowanie (clustering – czynność/metoda)",
+  "obecnie_w_qgis": "Przeważnie „klaster” (ok. 28 tekstów: „Liczba klastrów”, „Minimalny rozmiar klastra”, „Symbol klastra”, „Klaster punktów”), „grupowanie” (7), „skupienie” (4), „klasteryzacja” (1: „Metoda klasteryzacji”). Niespójnie w jednym algorytmie: „Klastry metodą DBSCAN” vs opis „Grupowanie klastra obiektów…” vs „numer skupienia” (k-średnich).",
+  "zmiana_w_qgis": "bez zmian; dominacja „klaster” utrwalona (propozycja skorygowana pod praktykę)",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 8,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Zmieniono propozycję: dla wyniku (cluster) praktyka jest jednolicie „klaster”, co jest poprawne fachowo (informatyka/ML), a „skupienie” pojawia się tylko w 4 tekstach – do ujednolicenia na „klaster”. Dla czynności (clustering) zostaje „grupowanie” (Sobolewski; materiały ML). Do poprawy: „Metoda klasteryzacji” → „Metoda grupowania”; „Nazwa pola rozmiaru skupienia” → „…klastra”; „numer skupienia” → „numer klastra”; słowa kluczowe „kśrednie” → „k-średnie”; renderer „Point Cluster” → „Klaster punktów” (zostaje). WERYFIKACJA 12.2026: Nowa forma zawęża starą („skupienie lub klaster”) do „klaster” dla wyniku i „grupowanie” dla czynności; spójna z praktyką i terminologią ML (Sobolewski; Google PL „grupowanie k-średnich”). Uwaga: w polskiej statystyce klasyczny jest też „analiza skupień”, więc „skupienie” nie jest błędne. Źródeł w tej sesji nie otwierano.",
+  "zrodla": [
+   "Sobolewski i in., „Grupowanie metodą k-średnich z warunkiem spójności” (2017, dLibra): terminologia „grupowanie”, „metoda k-średnich”; znane z tytułu/fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://dlibra.kdm.wcss.pl//Content/37258/PDF/Sobolewski_Grupowanie_Metoda_K_Srednich_z_Warunkiem_Spojnosci_2017.pdf",
+   "Google for Developers PL – „Co to jest grupowanie k-średnich?”: https://developers.google.com/machine-learning/clustering/kmeans/overview?hl=pl"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "cost / travel cost",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Wartość minimalizowana w analizie sieciowej: długość, czas przejazdu lub inna impedancja przypisana krawędziom.",
+  "propozycja_pl": "koszt / koszt przejazdu",
+  "alternatywy": "koszt podróży (obecne), impedancja (literatura transportowa), koszt dojazdu",
+  "obecnie_w_qgis": "„Travel cost” → „Koszt podróży” (2×); pokrewne: „Ścieżka najmniejszego kosztu”, „Koszt skumulowany”, „Warstwa kosztu jednostkowego”, „Koszty dla izolinii”, „Mapa alokacji kosztowej” (ok. 29 tekstów, spójnie „koszt”).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do dyskusji",
+  "uwagi": "„Koszt podróży” jest poprawny i spójny z praktyką; „koszt przejazdu” lepiej oddaje kontekst sieci drogowej, ale zmiana nie jest konieczna. „Impedancja” do opisów, nie etykiet. brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: źródło uzupełniono – potwierdza propozycję.]",
+  "zrodla": [
+   "Piotr Cichociński (AGH), Analizy sieciowe w bazach danych przestrzennych, Studia Informatica 33(2B), 2012: „pewna miara określająca koszt (albo opór) ruchu wzdłuż odcinków sieci” [otwarto i sprawdzono cytat 28.12.2026]: https://delibra.bg.polsl.pl//Content/76496/BCPS-86010_2012_Analizy-sieciowe-w-b_0000.pdf",
+   "Jadwiga Brzuchowska, Propozycje analiz zjawisk transportowych opartych na mapach rastrowych i narzędziach GIS (Politechnika Krakowska): „budowy mapy zakumulowanego kosztu przemieszczania uwzględniającego koszt przejazdu przez poszczególne komórki rastra” [otwarto i sprawdzono cytat 28.12.2026]: https://repozytorium.biblos.pk.edu.pl/redo/resources/32874/file/suwFiles/BrzuchowskaJ_PropozycjeAnaliz.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "DBSCAN / K-means clustering",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Nazwy algorytmów grupowania: gęstościowy DBSCAN (parametry ε i minimalna liczba punktów, szum) oraz k-średnich (zadana liczba skupień).",
+  "propozycja_pl": "Grupowanie metodą DBSCAN; Grupowanie metodą k-średnich",
+  "alternatywy": "Klasteryzacja DBSCAN / k-średnich, Klastry metodą DBSCAN (obecne)",
+  "obecnie_w_qgis": "Spójnie wzorzec „Klastry metodą X”: „Klastry metodą DBSCAN”, „Klastry metodą ST-DBSCAN”, „Klastry K-średnich”; opisy: „grupuje obiekty punktowe…”. „Treat border points as noise (DBSCAN*)” → „Traktuj punkty graniczne jako szum”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 4,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Praktyka QGIS: „Klastry metodą…”. Propozycja „Grupowanie metodą …” zostaje: nazwa algorytmu opisuje czynność (parametr wynikowy to klastry), a nazwa „Klastry K-średnich” jest nieparalelna z „Klastry metodą DBSCAN”. Zalecenie minimalne: ujednolicić na „Klastry metodą k-średnich”. „k-średnich” małą literą. Różnica dotyczy 3 nazw algorytmów + opisy.",
+  "zrodla": [
+   "Sobolewski i in., „Grupowanie metodą k-średnich z warunkiem spójności” (2017, dLibra): terminologia „grupowanie”, „metoda k-średnich”; znane z tytułu/fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://dlibra.kdm.wcss.pl//Content/37258/PDF/Sobolewski_Grupowanie_Metoda_K_Srednich_z_Warunkiem_Spojnosci_2017.pdf",
+   "Google for Developers PL – „Co to jest grupowanie k-średnich?”: https://developers.google.com/machine-learning/clustering/kmeans/overview?hl=pl"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "event layer / event",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Warstwa zdarzeń: obiekty z czasem rozpoczęcia i trwania (konfiguracja czasowa) lub zdarzenia lokalizowane na trasie w odniesieniu liniowym.",
+  "propozycja_pl": "warstwa zdarzeń / zdarzenie",
+  "alternatywy": "warstwa wydarzeń, zdarzenia trasowe (linear referencing)",
+  "obecnie_w_qgis": "„Zdarzenie” (Czas trwania zdarzenia, Pole czasu trwania zdarzenia, Jednostki czasu trwania zdarzenia, „Śledzenie zdarzeń”); jedyna niespójność: „oddzielne pola dla rozpoczęcia i czasu trwania wydarzenia” (1).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "„Zdarzenie” jest terminem odniesienia liniowego i konfiguracji czasowej; „wydarzenie” (1 tekst) do ujednolicenia. zostaje artykuł o systemie referencyjnym dróg (zdarzenia). Nie mylić z „Event Tracing” (profiler).",
+  "zrodla": [
+   "Artykuł (2003, Agro/ICM) o systemie referencyjnym sieci dróg krajowych w GIS: „system kilometrowania dróg”, „punkty referencyjne”, „zdarzenia zlokalizowane w systemie referencyjnym”; znane z abstraktu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://yadda.icm.edu.pl/agro/element/bwmeta1.element.agro-article-5453f5e0-f68e-4b26-ad8d-23b95a242cf4"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "fix / position fix / fix quality",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Fix – wyznaczona przez odbiornik pozycja (rozwiązanie nawigacyjne); jakość/typ fixa: brak, 2D, 3D, DGPS, RTK fixed/float.",
+  "propozycja_pl": "wyznaczenie pozycji (wyznaczona pozycja); jakość rozwiązania",
+  "alternatywy": "ustalenie pozycji, rozwiązanie (pozycyjne), fix (żargon), RTK: rozwiązanie fixed (ustalone) / float (zmiennoprzecinkowe)",
+  "obecnie_w_qgis": "Mieszanina polsko-angielska: „fix” wtrącone w 6 tekstach („położenia fix”, „Brak fixa”, „fix 3D”), przy czym „Fix” (naprawa geometrii) → „Napraw” w ok. 40 tekstach – to inne znaczenie. „Time of fix” → „Czas fix”.",
+  "zmiana_w_qgis": "bez zmian; nadal do poprawy",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 9,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Obecne tłumaczenia (ok. 9 tekstów GPS) to półkalki. Propozycje: „Szerokość geograficzna wyznaczonej pozycji (stopnie)”, „Data/czas wyznaczenia pozycji (UTC)”, „Liczba satelitów użytych do wyznaczenia pozycji”, „Wymiar rozwiązania: 2D, 3D lub brak pozycji”. W RTK fixed/float: „rozwiązanie ustalone (fixed)”. Nie mylić z „Fix geometry” → „Napraw geometrie”.",
+  "zrodla": [
+   "Banachowicz A., Bober R., Szewczuk T., Wolski A., „Badanie wpływu geometrii systemu na dokładność określania pozycji za pomocą odbiornika GPS”, Zeszyty Naukowe AMW 4(175) 2008 – GDOP „ogólny współczynnik geometryczny”, PDOP „pozycyjny współczynnik geometryczny”, HDOP „horyzontalny…”, VDOP „wertykalny…”; „rekordy $GPGGA… w formacie NMEA-0183”; „liczba satelitów wykorzystanych do określania pozycji” (tekst przeczytany): https://bibliotekanauki.pl/articles/222212.pdf",
+   "Geoforum/Magazyn Geoinformacyjny NAWI (luty 2007) – „rozwiązanie ustalone jednoznacznie („fixed”)”; znane z fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://sww.geoforum.pl/upload/files/site_catalog_text/2793_NAWI_luty2007_ebook_z.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "GPS / GNSS",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "GNSS – ogólna nazwa globalnych systemów nawigacji satelitarnej (GPS, GLONASS, Galileo, BeiDou); GPS – system amerykański, potocznie każdy odbiornik.",
+  "propozycja_pl": "GPS / GNSS (globalny system nawigacji satelitarnej)",
+  "alternatywy": "GPS/GNSS, nawigacja satelitarna",
+  "obecnie_w_qgis": "„GPS” pozostawione (71 tekstów); GNSS rozwinięte: „GNSS (globalny system nawigacji satelitarnej)”; „GPS Bearing” → „Azymut GPS”; „GPS Toolbar” → „GPS”.",
+  "zmiana_w_qgis": "GNSS rozwinięte po polsku (wcześniej po angielsku); „GPS Bearing”: „Kierunek GPS” → „Azymut GPS”",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Zmiany w nowym pliku zgodne z propozycją. Nadal „GPS Toolbar” → „GPS”: lepiej „Pasek narzędzi GPS”.",
+  "zrodla": [
+   "Banachowicz A., Bober R., Szewczuk T., Wolski A., „Badanie wpływu geometrii systemu na dokładność określania pozycji za pomocą odbiornika GPS”, Zeszyty Naukowe AMW 4(175) 2008 – GDOP „ogólny współczynnik geometryczny”, PDOP „pozycyjny współczynnik geometryczny”, HDOP „horyzontalny…”, VDOP „wertykalny…”; „rekordy $GPGGA… w formacie NMEA-0183”; „liczba satelitów wykorzystanych do określania pozycji” (tekst przeczytany): https://bibliotekanauki.pl/articles/222212.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "hub / hub lines / join by lines (hub lines)",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Algorytm łączący punkty warstwy źródłowej („szprychy”) liniami z punktami docelowymi („huby”) wg wspólnego identyfikatora – diagram typu hub and spoke.",
+  "propozycja_pl": "Połącz liniami (linie gwiaździste); hub → punkt docelowy (centrum), spoke → punkt źródłowy (szprycha)",
+  "alternatywy": "Połącz liniami (diagram piasta–szprychy), linie hub–szprycha, hub (bez tłumaczenia, odmiana: huba, huby), węzeł centralny",
+  "obecnie_w_qgis": "Niespójnie (ok. 25 tekstów): „huba/hubów/hub-ów”, „Linie hubów”, „Punkty hubów”, „Połącz liniami (linie huba)”; opis „diagramy piasty-szprych”; „Szprychy”; wariant „hub-ów i źródeł” (jednorazowo).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 12,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Praktyka: „hub” z odmianą; opis używa „piasty-szprych”. Brak polskiego źródła ustalającego jedną nazwę. „Odległość huba” błędne – „Odległość do huba”. Decyzja grupy: „hub” czy „centrum/punkt docelowy”. Do ujednolicenia „hub-ów” → „hubów” i „źródeł” → „szprych”. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+  "zrodla": [
+   "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026).",
+   "Ewa Kowalska-Napora, Hub-and-spoke: Centralny port lotniczy, 2018: „szprych łączących odległe punkty z centralnym koncentratorem” [NIEZWERYFIKOWANE: dokumentu nie udało się pobrać w kontroli 28.12.2026]: https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-c2f370d7-b196-4396-bcc3-d3ee48663287/c/1094_Kowalska_Hub.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "lines to points / points to path",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Konwersje: wierzchołki lub punkty z linii (linie → punkty) oraz łączenie uporządkowanych punktów w linię (punkty → ścieżka).",
+  "propozycja_pl": "linie na punkty; punkty na ścieżkę (linię)",
+  "alternatywy": "Konwertuj linie na punkty, Utwórz ścieżkę z punktów",
+  "obecnie_w_qgis": "„Points to path” → „Stwórz ścieżkę na podstawie punktów”; „Lines to points” brak w core.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "W nazwach algorytmów konsekwentnie „Utwórz” zamiast „Stwórz”; propozycja: „Utwórz ścieżkę z punktów”. Do poprawy 1 tekst. [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+  "zrodla": [
+   "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "measure (M value) / Z value",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "M – dodatkowa wartość miary zapisana w wierzchołku (np. kilometraż, czas); Z – wysokość wierzchołka.",
+  "propozycja_pl": "wartość M (miara) / wartość Z",
+  "alternatywy": "miara (M), współrzędna M / współrzędna Z",
+  "obecnie_w_qgis": "„wartość/wartości M” (19+ tekstów), „wartość/wartości Z”, „Pomiar” dla measure tool; „Include M values” → „Zawiera miarę (M)” (3×); „Returns the minimum m value” → „maksymalną wartość m” (błąd); „Returns the m (measure) value of a point” → „wartość p (pomiaru)” (błąd).",
+  "zmiana_w_qgis": "bez zmian; zmiany tylko w „Measure Bearing” → „Pomiar azymutu” (inne znaczenie)",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 5,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Ujednolicić „wartość M/Z”; „Include M values” → „Uwzględnij wartości M”. Błędy merytoryczne w 2 opisach (min/max, „p”). [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Paweł Potasiński (WWSI), Dane przestrzenne w bazach danych MS SQL Server 2008 R2 – wprowadzenie, Zeszyty Naukowe WWSI: „POINT – punkt w przestrzeni określony współrzędnymi X i Y (opcjonalnie Z i M).” [otwarto i sprawdzono cytat 28.12.2026]: https://zeszyty-naukowe.wwsi.edu.pl/zeszyty/zeszyt4/Dane_Przestrzenne_W_Bazach_Sanych_Systemu_Microsoft_SQL_Server_2008_R2_-_Wprowadzenie.pdf",
+   "Rozporządzenie Komisji (UE) nr 1089/2010 (wersja PL, tekst skonsolidowany), pkt 1.7.3: „wartości właściwości ukształtowania terenu uwzględnia się jedynie w ramach trzeciej współrzędnej (Z) tych geometrii” [otwarto i sprawdzono cytat 28.12.2026]: https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:02010R1089-20141231"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "one-way / forward direction / backward direction / both directions",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Kierunkowość odcinka sieci względem kierunku digitalizacji linii (od pierwszego do ostatniego wierzchołka).",
+  "propozycja_pl": "jednokierunkowy; kierunek zgodny (z kierunkiem digitalizacji); kierunek przeciwny; oba kierunki (dwukierunkowy)",
+  "alternatywy": "w przód / wstecz / w obie strony, kierunek wprost / odwrotny, kierunek prosty / powrotny",
+  "obecnie_w_qgis": "Niespójnie (10): „kierunek w przód”, „kierunek powrotny”, „w obie strony” (listy, małą literą); „Wartość dla kierunku odwróconego”; „kierunku wstecznym” / „kierunku przeciwnym” (łuk); jednokierunkowy – w opisach zgodnie z propozycją („ruch jednokierunkowy zgodny z kierunkiem digitalizacji / przeciwny”).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 6,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "W oryginale forward/backward oznaczają kierunek zgodny/przeciwny do kierunku digitalizacji (tak też wyjaśnia dokumentacja v.net). „Kierunek powrotny” i „odwrócony” sugerują coś innego (powrót, odwrócenie geometrii). Proponowane pary: „Wartość dla kierunku zgodnego”, „Wartość dla kierunku przeciwnego”, „Wartość dla obu kierunków”, „Domyślny kierunek: Zgodny / Przeciwny / Oba kierunki”. Ulica jednokierunkowa/dwukierunkowa – terminy prawa o ruchu drogowym. Opcje list pisać wielką literą.",
+  "zrodla": [
+   "Politechnika Poznańska (dts.put.poznan.pl) – materiały „QGIS analizy sieciowe”: najkrótsza ścieżka, obszar obsługi; znane tylko z fragmentu w wynikach wyszukiwania (certyfikat serwera uniemożliwił pobranie) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://www.dts.put.poznan.pl/wp-content/uploads/QGIS/QGIS_analizy_sieciowe.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "playback / loop",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Odtwarzanie animacji czasowej (odtwórz, wstrzymaj, krok w przód/wstecz) oraz tryb powtarzania od początku.",
+  "propozycja_pl": "odtwarzanie / powtarzaj w pętli",
+  "alternatywy": "zapętl, odtwarzanie w pętli",
+  "obecnie_w_qgis": "„Powtarzaj w pętli” (2), „Sterowanie odtwarzaniem”, „Wyłącz obsługę pętli”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Poprawne. Pokrewne: Play → „Odtwórz”, Pause → „Wstrzymaj”, Next frame → „Następna klatka”. brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+  "zrodla": [
+   "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026)."
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "satellites used / satellites in view",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Liczba satelitów wykorzystanych w rozwiązaniu pozycji oraz liczba satelitów widocznych nad horyzontem.",
+  "propozycja_pl": "satelity użyte / satelity widoczne",
+  "alternatywy": "liczba używanych satelitów, satelity w zasięgu",
+  "obecnie_w_qgis": "„Liczba satelitów”, „liczbę używanych satelit” (błąd: biernik i zła forma), „liczba satelitów do ustalenia położenia fix”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 2,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "BŁĄD: „liczbę używanych satelit” – zły przypadek (biernik) i forma „satelit” zamiast „satelitów”; poprawnie „Użyte satelity” lub „Liczba użytych satelitów”. Propozycja: „%1 użytych (%2 widocznych)”. Banachowicz i in.: „liczba satelitów wykorzystanych do określania pozycji”.",
+  "zrodla": [
+   "Banachowicz A., Bober R., Szewczuk T., Wolski A., „Badanie wpływu geometrii systemu na dokładność określania pozycji za pomocą odbiornika GPS”, Zeszyty Naukowe AMW 4(175) 2008 – GDOP „ogólny współczynnik geometryczny”, PDOP „pozycyjny współczynnik geometryczny”, HDOP „horyzontalny…”, VDOP „wertykalny…”; „rekordy $GPGGA… w formacie NMEA-0183”; „liczba satelitów wykorzystanych do określania pozycji” (tekst przeczytany): https://bibliotekanauki.pl/articles/222212.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "track / route / waypoint",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Typy danych GPX: ślad (zapis przebytej drogi), trasa (zaplanowany ciąg punktów), punkt nawigacyjny (zapisana pozycja).",
+  "propozycja_pl": "ślad / trasa / punkt nawigacyjny",
+  "alternatywy": "waypoint → punkt, punkt trasy, waypoint (bez tłumaczenia), track → ścieżka, trajektoria (niezalecane)",
+  "obecnie_w_qgis": "Spójnie: „Ślady” (2), „Trasy” (2), „Punkty nawigacyjne” (ok. 14), „Pobieranie/Przesyłanie śladów/tras”; „Punkty nawigacyjne z trasy”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Praktyka QGIS jest spójna i zgodna z podziałem GPX (waypoint = miejsce, route = plan, track = zapis przebytej drogi). Usunięto odwołanie do instrukcji Garmin (producent urządzeń/oprogramowania GIS). Źródłem jest tylko opis formatu GDAL i praktyka QGIS; brak polskiego źródła fachowego. W QGIS „punkt” jest zbyt ogólny, stąd „punkt nawigacyjny”. Do sprawdzenia „Waypoint upload” → „Przesyłanie punktów”. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+  "zrodla": [
+   "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026).",
+   "Wikipedia PL, Waypoint: „W nawigacji GPS istnieje pojęcie trasy, która zwykle definiowana jest jako seria dwóch lub więcej waypointów.”; we wstępie wśród odpowiedników „punkt orientacyjny, punkt nawigacyjny, punkt odniesienia” (brak terminu „ślad” w artykule) [otwarto i sprawdzono cytat 28.12.2026] [źródło pomocnicze]: https://pl.wikipedia.org/wiki/Waypoint"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "track points / route points",
+  "kategoria": "Sieci, GPS i czas",
+  "definicja": "Punkty składowe śladu (z czasem, wysokością) i trasy w pliku GPX; w OGR osobne warstwy track_points, route_points.",
+  "propozycja_pl": "punkty śladu / punkty trasy",
+  "alternatywy": "wierzchołki śladu",
+  "obecnie_w_qgis": "Brak źródłowych „track points” w .ts (0).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Nazwy warstw OGR (track_points, route_points) to identyfikatory – nie tłumaczyć. W UI: „punkty śladu”, „punkty trasy”. Usunięto źródło Garmin; podstawą jest sterownik GDAL GPX. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „rejestracja śladu (ang. track) - pamiętanie kolejnych pozycji odbiornika GPS i wyświetlanie przebytej trasy” [otwarto i sprawdzono cytat 28.12.2026]: http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf",
+   "Kazimierz Miśkiewicz (Politechnika Śląska), Zastosowanie odbiorników GPS w geoturystyce, Zeszyty Naukowe Pol. Śl., Górnictwo z. 273, 2006: „Trasa (route) jest ciągiem charakterystycznych punktów w terenie (np. skrzyżowań).” [otwarto i sprawdzono cytat 28.12.2026]: http://delibra.bg.polsl.pl/Content/74995/BCPS-83974_2006_Zastosowanie-odbiorn.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "around point / offset from point",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Tryby rozmieszczenia etykiet punktowych: „wokół punktu” (etykieta w jednej z pozycji na okręgu wokół punktu) i „odsunięcie od punktu” (w wybranym kwadrancie z zadanym przesunięciem).",
+  "propozycja_pl": "wokół punktu; odsunięcie od punktu",
+  "alternatywy": "w pobliżu punktu, przesunięcie względem punktu",
+  "obecnie_w_qgis": "„Around point” → „wokół punktu”, „Around Centroid” → „wokół centroidu”, „Offset from Point” → „odsunięcie od punktu”; „Over point” → „ponad punktem”, „Over Centroid” → „ponad centroidem”, „Using Perimeter” → „z użyciem obwodu”. Dla poligonów niespójnie.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 4,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Ujednolicić „odsunięcie od punktu” i „odsunięcie od centroidu”. „Over Centroid/Point” oznacza położenie na centroidzie, nie nad nim, więc lepiej „na centroidzie” lub „w centroidzie”. „Using Perimeter” → „wzdłuż obwodu” (lepsze niż „z użyciem obwodu”). [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+  "zrodla": [
+   "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "atlas: coverage layer / page name / export atlas",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Atlas generuje wiele stron z jednego układu; coverage layer to warstwa, której obiekty wyznaczają kolejne strony (arkusze); page name to wyrażenie nazywające stronę.",
+  "propozycja_pl": "warstwa zasięgu atlasu; nazwa strony; Eksportuj atlas jako…",
+  "alternatywy": "warstwa pokrycia, warstwa opracowania, warstwa arkuszy",
+  "obecnie_w_qgis": "„Coverage layer” → „Warstwa opracowania” (2); „Export Atlas as PDF/Image/SVG” → „Eksportuj atlas jako …” (spójnie, ok. 8); „Atlas layout” → „Atlas”; „Page name” → „Nazwa strony”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 2,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "„Warstwa opracowania” sugeruje warstwę tematyczną, a „obszar opracowania” jest używany też w innych miejscach (np. „…dla obszaru opracowania” przy siatkach). W kartografii odpowiednikiem jest podział na arkusze (Głażewski: mapy wieloarkuszowe, ramki arkusza). Proponuję „warstwa zasięgu atlasu” lub „warstwa podziału na arkusze”. Brak źródła z ugruntowanym terminem.",
+  "zrodla": [
+   "Głażewski, Kałamucki, Kowalski, Stankiewicz, „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015 (PDF pobrany i przeszukany): znak = „kontur i wypełnienie”, „deseń sygnaturowy/tonalny”, „desenie kropkowe i kreskowe”, „kreskowanie”, „ramka wewnętrzna/zewnętrzna”, „ramka minutowa”, „opisy pozaramkowe”, „krój pisma”, „kolizje”, „cieniowanie”: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "dash pattern / custom dash pattern",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Wzór linii przerywanej zdefiniowany jako ciąg długości kresek i przerw.",
+  "propozycja_pl": "wzór kresek; własny wzór kresek",
+  "alternatywy": "deseń kreskowania, własny wzór linii przerywanej, własny styl linii",
+  "obecnie_w_qgis": "„Custom Dash Pattern” / „Dash Space Pattern” / „Custom dash pattern” → „Własny styl linii” (5); „Dash pattern offset” → „Przesunięcie wzoru kreski”; „Align dash pattern…” → „wzór kresek”; nowe: „niestandardowy wzór kreskowania” (ostrzeżenie), „wzór kreskowania” (funkcja apply_dash_pattern). Niespójnie (4 warianty).",
+  "zmiana_w_qgis": "Pojawiło się „wzór kreskowania” w komunikatach funkcji i ostrzeżeń (3), kolejny wariant obok „wzoru kreski/kresek”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 5,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Własny styl linii” myli się z polem „Stroke style”. Proponuję „wzór kresek” w każdym miejscu („Własny wzór kresek”, „Przesunięcie wzoru kresek”), w liczbie mnogiej, bo wzór składa się z wielu kresek. GIMP PL: „Deseń kreski”; InDesign PL (według fragmentu): „własny styl obrysu… wzorek”. W tabeli edytora: „Kreska” / „Przerwa”.",
+  "zrodla": [
+   "GIMP, polskie tłumaczenie (po/pl.po, przeszukane): Miter limit → Ograniczenie zaostrzenia; Letter spacing → Odstęp między literami; Line spacing → Odstęp między wierszami; Dash pattern → Deseń kreski; Guides → Prowadnice; Drop Shadow → Rzucanie cienia; Cap style → „Wygląd trzonka” (tłumaczenie nietypowe): https://gitlab.gnome.org/GNOME/gimp/-/raw/master/po/pl.po",
+   "Adobe InDesign — Pomoc PL, ustawienia obrysu (strona zwróciła 403; znana tylko z fragmentu w wynikach wyszukiwania): „Własny styl obrysu może być kreskowany, kropkowany albo paskowany… wzorek, zakończenia i atrybuty narożnika” [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://helpx.adobe.com/pl/indesign/using/applying-line-stroke-settings.html"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "font / font family",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Czcionka: komputerowa realizacja kroju pisma; font family: rodzina odmian jednego kroju (regular, bold, italic…).",
+  "propozycja_pl": "czcionka; font family = krój pisma (rodzina czcionek); font style = odmiana (styl czcionki)",
+  "alternatywy": "font; krój pisma; rodzaj czcionki (obecnie w 4 komunikatach); praktyka Transifex: czcionka; font family = rodzina czcionek; font style = styl czcionki (lub odmiana)",
+  "obecnie_w_qgis": "„Font” → „Czcionka” (25); „Font style” → „Styl czcionki” (2); „Font family/Family” → „Rodzaj czcionki” (4) vs „Rodzina czcionek/czcionki” (4: „Font Families”, „Default font family…”, „Chart text font family”, „Current font family and style”).",
+  "zmiana_w_qgis": "Pojawiły się nowe tłumaczenia z „rodziną czcionek” (3), zbliżając praktykę do „rodzina czcionek”. Zmieniono propozycję na „rodzina czcionek”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 4,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "„Czcionka” jest standardem polskich interfejsów (LibreOffice, Adobe). Typograficznie i kartograficznie poprawnie mówi się „krój pisma” (Głażewski: „krój pisma, wielkość czcionki”). „Rodzaj czcionki” to termin nieprecyzyjny. Dla „font family” proponuję „Krój pisma” (lub „Rodzina czcionek” dla spójności z „Font Families”). Propozycja zmieniona względem poprzedniej wersji glosariusza (zob. zmiana_w_qgis). WERYFIKACJA 12.2026: Głażewski i in. (2015) używają „krój pisma” (z wcześniejszej analizy), a „krój pisma” = typeface, czyli font family; „rodzina czcionek” jest jednak dosłowne i spójne z „czcionka”. Obie formy mają oparcie, więc proponuję zachować jedną jako główną i drugą w nawiasie.",
+  "zrodla": [
+   "Głażewski, Kałamucki, Kowalski, Stankiewicz, „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015 (PDF pobrany i przeszukany): znak = „kontur i wypełnienie”, „deseń sygnaturowy/tonalny”, „desenie kropkowe i kreskowe”, „kreskowanie”, „ramka wewnętrzna/zewnętrzna”, „ramka minutowa”, „opisy pozaramkowe”, „krój pisma”, „kolizje”, „cieniowanie”: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf",
+   "LibreOffice, polskie tłumaczenie interfejsu (cui/messages.po, przeszukane): Styl narożnika: Zaokrąglony/Zaostrzony/Ścięty; Styl końcówki: Płaski/Zaokrąglony/Kwadratowy; Kreskowanie; Deseń; Gradient; Odstępy między znakami; Interlinia; Orientacja: Pionowa/Pozioma; Zachowaj proporcje: https://raw.githubusercontent.com/LibreOffice/translations/master/source/pl/cui/messages.po"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "free (angled) / horizontal (polygon label placement)",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Tryb rozmieszczenia etykiety wewnątrz poligonu pod dowolnym kątem, tak by najlepiej się mieściła.",
+  "propozycja_pl": "dowolnie (pod kątem)",
+  "alternatywy": "swobodnie (obrócone), dowolny kąt",
+  "obecnie_w_qgis": "„Free (Angled)” → „rozrzucone (obrócone)” (1); tryby pokrewne: „Horizontal” → „poziomo/poziomy/pozioma” (ok. 15). Opis trybu: „rozrzucone po całym poligonie” (2).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Rozrzucone” sugeruje rozproszenie wielu etykiet, co nie odpowiada działaniu trybu. Przysłówek „dowolnie” pasuje do pozostałych trybów (poziomo, równolegle). [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+  "zrodla": [
+   "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "guides / snap to guides",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Pomocnicze linie (niewidoczne na wydruku) do wyrównywania elementów układu oraz przyciąganie elementów do nich.",
+  "propozycja_pl": "prowadnice; przyciągaj do prowadnic",
+  "alternatywy": "linie pomocnicze",
+  "obecnie_w_qgis": "„Guides” → „Prowadnice”, „Show guides” → „Pokaż prowadnice”, „Snap to Guides” → „Przyciągaj do prowadnic”, „Smart guides” → „Inteligentne prowadnice”; spójnie (ok. 26).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Zgodne z GIMP PL („Prowadnice”) i z glosariuszem (snapping = przyciąganie). Obce komunikaty edytora kodu („Fold guide” → „Kolumna zwijania” itp.) dotyczą innego znaczenia słowa.",
+  "zrodla": [
+   "GIMP, polskie tłumaczenie (po/pl.po, przeszukane): Miter limit → Ograniczenie zaostrzenia; Letter spacing → Odstęp między literami; Line spacing → Odstęp między wierszami; Dash pattern → Deseń kreski; Guides → Prowadnice; Drop Shadow → Rzucanie cienia; Cap style → „Wygląd trzonka” (tłumaczenie nietypowe): https://gitlab.gnome.org/GNOME/gimp/-/raw/master/po/pl.po"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "map extent / map scale lock (layout map item)",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Zasięg i skala mapy w elemencie układu; opcje blokowania warstw i stylów oraz synchronizacji z obszarem mapy.",
+  "propozycja_pl": "zasięg mapy; skala; zablokuj warstwy; zablokuj style warstw",
+  "alternatywy": "stała skala (fixed scale)",
+  "obecnie_w_qgis": "„Map extent” → „Zasięg mapy” (ok. 12 komunikatów: „Zmień zasięg mapy”, „% zasięgu mapy”, „Ustaw zasięg mapy na zasięg warstwy”); „Interactively Edit Map Extent” → „zasięg wydruku”; „Follow map theme” → „Ustaw motyw mapy”. W kontekstach niespójnie „zakres map”.",
+  "zmiana_w_qgis": "Panel „A group box to enter a map extent” → „Panel do wprowadzania zasięgu mapy”; „Follow map theme” → „Ustaw motyw mapy” (zmiana).",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "W QGIS zostaje „Zablokuj…”. Poprawić: „Ustaw zasięg mapy na zasięg obszaru mapy”, „Pokaż zasięg mapy w obszarze mapy”, „Edytuj zasięg mapy interaktywnie” (glosariusz: map canvas = obszar mapy), „Follow map theme” → „Zgodnie z motywem mapy”, „Lock styles for layers” → „Zablokuj style warstw”. Jedyne zewnętrzne źródło usunięto (niedozwolone); w zastępstwie opis praktyki z podręcznika QGIS PL (nie jest autorytetem), pewność obniżona.",
+  "zrodla": [
+   "Podręcznik QGIS 3.44 (PL), element mapy układu wydruku („Zasięg”, „Skala”): opis praktyki, nie autorytet: https://docs.qgis.org/3.44/pl/docs/user_manual/print_layout/layout_items/layout_map.html"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "map frame / frame",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Obramowanie elementu mapy (lub innego elementu układu) oraz ramka siatki rysowana wzdłuż krawędzi mapy.",
+  "propozycja_pl": "ramka mapy; ramka",
+  "alternatywy": "obramowanie",
+  "obecnie_w_qgis": "„Frame” → „Ramka” (7), „Frames” → „Ramki” (4), „Map frame” → „Ramka mapy”, „Frame style” → „Styl ramki” (3); „Border” → „Ramka” (3); literówka „Ostęp od ramki mapy” (2).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Głażewski: „ramka mapy”, „ramka wewnętrzna i zewnętrzna”, „opisy pozaramkowe”. Glosariusz: frame = Ramka. Poprawić literówkę „Ostęp” → „Odstęp”. „Border” lepiej tłumaczyć jako „obramowanie”, żeby nie mylić z „frame”.",
+  "zrodla": [
+   "Głażewski, Kałamucki, Kowalski, Stankiewicz, „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015 (PDF pobrany i przeszukany): znak = „kontur i wypełnienie”, „deseń sygnaturowy/tonalny”, „desenie kropkowe i kreskowe”, „kreskowanie”, „ramka wewnętrzna/zewnętrzna”, „ramka minutowa”, „opisy pozaramkowe”, „krój pisma”, „kolizje”, „cieniowanie”: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "outer glow / inner glow",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Pokrewne: efekty rysowania tworzące rozmytą poświatę na zewnątrz lub wewnątrz kształtu.",
+  "propozycja_pl": "blask zewnętrzny; blask wewnętrzny",
+  "alternatywy": "poświata zewnętrzna/wewnętrzna, otoczka zewnętrzna/wewnętrzna",
+  "obecnie_w_qgis": "„Outer Glow” → „Otoczka zewnętrzna”, „Inner Glow” → „Otoczka wewnętrzna”; nowe: „Select Glow Color” → „Wybierz kolor poświaty”.",
+  "zmiana_w_qgis": "Pojawił się wariant „poświata” (1) obok „otoczka” (2).",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Adobe Photoshop PL: „Blask zewnętrzny” i „Blask wewnętrzny”; LibreOffice PL: „efekt blasku” (glow). „Otoczka” kłóci się z obwódką i halo etykiet. Zalecam „blask”.",
+  "zrodla": [
+   "Adobe Photoshop (mobile) — Pomoc PL, style warstw: „Cień”, „Cień wewnętrzny”, „Blask zewnętrzny”, „Blask wewnętrzny” (znane z fragmentu i streszczenia wyników wyszukiwania) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://helpx.adobe.com/pl/photoshop/mobile/edit-images/manage-layers/apply-layer-styles.html",
+   "LibreOffice PL (svx/messages.po, przeszukane): Hatching → Kreskowanie, efekt blasku (glow) → blask, Extrusion object → Obiekt z perspektywą: https://raw.githubusercontent.com/LibreOffice/translations/master/source/pl/svx/messages.po"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "page size / orientation (portrait / landscape)",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Wymiary strony układu (format, np. A4, A3 lub własny) oraz jej orientacja.",
+  "propozycja_pl": "rozmiar strony; orientacja: pionowa / pozioma",
+  "alternatywy": "format strony, format arkusza, pionowo / poziomo",
+  "obecnie_w_qgis": "„Page size” → „Rozmiar strony” (4), „Orientation” → „Orientacja” (6), „Portrait/Landscape” → „Pionowo/Poziomo” (3+3).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "LibreOffice PL: „Orientacja: Pionowa / Pozioma”; Obie formy są poprawne; przymiotnik pasuje do „orientacji”, przysłówek do listy rozwijanej. W poligrafii „format” to nazwa wymiaru (A4), więc „Size” → „Rozmiar”, a lista rozmiarów → „Format”.",
+  "zrodla": [
+   "LibreOffice, polskie tłumaczenie interfejsu (cui/messages.po, przeszukane): Styl narożnika: Zaokrąglony/Zaostrzony/Ścięty; Styl końcówki: Płaski/Zaokrąglony/Kwadratowy; Kreskowanie; Deseń; Gradient; Odstępy między znakami; Interlinia; Orientacja: Pionowa/Pozioma; Zachowaj proporcje: https://raw.githubusercontent.com/LibreOffice/translations/master/source/pl/cui/messages.po"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "parallel / curved / horizontal (line label placement)",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Tryby rozmieszczenia etykiet liniowych: równolegle do linii (prosto), krzywoliniowo wzdłuż linii (znaki podążają za przebiegiem), poziomo.",
+  "propozycja_pl": "równolegle; krzywoliniowo (wzdłuż linii); poziomo",
+  "alternatywy": "zakrzywione, wzdłuż krzywej",
+  "obecnie_w_qgis": "„Parallel” → „Równolegle” (2), „Curved” → „elastycznie” (1), „Curved label mode” → „Tryb etykiety zakrzywionej”, „Curved placement” → „po krzywej”; „Horizontal” → „poziomo/poziomy/pozioma” (ok. 15).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "BŁĄD: „elastycznie” nie oddaje znaczenia. Polska kartografia mówi o napisach „wzdłuż linii” lub „krzywoliniowych”. Proponuję „krzywoliniowo” (przysłówek jak „równolegle” i „poziomo”); dla trybu poligonowego „Using Perimeter (Curved)” → „wzdłuż obwodu (krzywoliniowo)”. „Horizontal” jako tryb etykiety: przysłówek „poziomo”. „Curved character angles” → „Maksymalne kąty między znakami” (opcja ogranicza kąt między sąsiednimi znakami).",
+  "zrodla": [
+   "Głażewski, Kałamucki, Kowalski, Stankiewicz, „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015 (PDF pobrany i przeszukany): znak = „kontur i wypełnienie”, „deseń sygnaturowy/tonalny”, „desenie kropkowe i kreskowe”, „kreskowanie”, „ramka wewnętrzna/zewnętrzna”, „ramka minutowa”, „opisy pozaramkowe”, „krój pisma”, „kolizje”, „cieniowanie”: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "resolution (DPI) / export resolution",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Gęstość pikseli przy eksporcie do obrazu lub rasteryzacji wydruku, w punktach na cal.",
+  "propozycja_pl": "rozdzielczość (DPI); rozdzielczość eksportu",
+  "alternatywy": "dpi, punkty na cal",
+  "obecnie_w_qgis": "„Resolution” → „Rozdzielczość” (4+), „Export resolution” → „Rozdzielczość” (2), „DPI”/„dpi” (ok. 7); nowy wariant „Resolution” → „Wymiary rastra” (1 błędny).",
+  "zmiana_w_qgis": "Pojawił się 1 błędny wariant „Wymiary rastra” dla „Resolution”.",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Bez wątpliwości. Pokrewne: „Print as raster” → „Drukuj jako raster”, „Always export as vectors” → „Zawsze eksportuj jako wektor” (lepiej „…w postaci wektorowej”). Jedyne zewnętrzne źródło usunięto (niedozwolone); w zastępstwie opis praktyki z podręcznika QGIS PL (nie jest autorytetem), pewność obniżona.",
+  "zrodla": [
+   "Podręcznik QGIS 3.44 (PL), tworzenie wydruku, eksport i rozdzielczość: opis praktyki, nie autorytet: https://docs.qgis.org/3.44/pl/docs/user_manual/print_layout/create_output.html"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "show all labels / overlapping labels / allow overlaps",
+  "kategoria": "Symbole, etykiety i wydruk",
+  "definicja": "Opcje renderowania etykiet: wyświetlanie także etykiet kolidujących ze sobą oraz zezwolenie na nakładanie się etykiet na inne etykiety i obiekty.",
+  "propozycja_pl": "pokaż wszystkie etykiety (również kolidujące); nakładające się etykiety; zezwalaj na nakładanie się",
+  "alternatywy": "nachodzące na siebie etykiety, zezwalaj na zachodzenie, kolizje etykiet",
+  "obecnie_w_qgis": "„Allow Overlaps if Required” → „Zezwalaj na nachodzenie na siebie, jeśli to konieczne”; „…without Penalty” → „…bez ograniczeń”; „Overlapping labels” → „Nachodzące na siebie etykiety”; „…including collisions” → „łącznie z kolizjami”; „Prevent Labels Overlapping Features” → „Zapobiegaj nakładaniu się etykiet na obiekty”. Ogólnie „nakładanie się” (geometrie) vs „nachodzenie” (etykiety).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Wybrać jedną parę: „nakładanie się” (overlap) i „kolizja” (collision). Głażewski mówi o „kolizjach” i „konfliktach” znaków i napisów; „Without Penalty” → „bez kary (bez obniżania oceny pozycji)” albo „bez obniżania priorytetu”. Rendering = „Renderowanie” (glosariusz).",
+  "zrodla": [
+   "Głażewski, Kałamucki, Kowalski, Stankiewicz, „Podstawy wizualizacji kartograficznej”, UMCS/PW 2015 (PDF pobrany i przeszukany): znak = „kontur i wypełnienie”, „deseń sygnaturowy/tonalny”, „desenie kropkowe i kreskowe”, „kreskowanie”, „ramka wewnętrzna/zewnętrzna”, „ramka minutowa”, „opisy pozaramkowe”, „krój pisma”, „kolizje”, „cieniowanie”: https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ }
+]

@@ -1,0 +1,1582 @@
+[
+ {
+  "en": "tiled scene",
+  "kategoria_robocza": "3D",
+  "wstepna_propozycja": "scena 3D w kaflach",
+  "wstepna_definicja": "Dane 3D Tiles.",
+  "uzyc": 15,
+  "obecne_warianty_przyblizone": [
+   [
+    "kafel",
+    15
+   ]
+  ],
+  "przyklady": [
+   [
+    "Tiled Scene",
+    "Scena kafelkowa",
+    "Kreator wyrażeń → Komunikaty i nazwy w wyrażeniach"
+   ],
+   [
+    "Tiled Scene",
+    "Scena kafelkowa",
+    "Główne okno QGIS → nazwy wspólne dla wielu okien"
+   ],
+   [
+    "Tiled scene dataset",
+    "Zbiór danych sceny kafelkowej",
+    "Warstwa → Zarządzanie źródłami danych → Scena"
+   ],
+   [
+    "Tiled Scene Connection",
+    "Połączenie sceny kafelkowej",
+    "Warstwa → Zarządzanie źródłami danych → Scena"
+   ]
+  ]
+ },
+ {
+  "en": "permission",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "uprawnienie",
+  "wstepna_definicja": "",
+  "uzyc": 42,
+  "obecne_warianty_przyblizone": [
+   [
+    "uprawnie",
+    42
+   ]
+  ],
+  "przyklady": [
+   [
+    "Permissions",
+    "Uprawnienia",
+    "Widok → Panele → Przeglądarka → menu i komunikaty → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Insufficient permissions",
+    "Brak uprawnień",
+    "Główne okno QGIS → komunikaty i pytania → komunikat na pasku → część 1 z 2"
+   ],
+   [
+    "Check permissions or remove it manually",
+    "Sprawdź uprawnienia lub usuń go ręcznie",
+    "Wtyczki → Zarządzaj wtyczkami"
+   ],
+   [
+    "Provider does not have enough permissions",
+    "Dostawca nie ma wystarczających uprawnień",
+    "Źródła danych → SAP HANA → komunikaty → komunikat o błędzie"
+   ]
+  ]
+ },
+ {
+  "en": "port",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "port",
+  "wstepna_definicja": "",
+  "uzyc": 48,
+  "obecne_warianty_przyblizone": [
+   [
+    "port",
+    39
+   ],
+   [
+    "inaczej lub pominięte",
+    9
+   ]
+  ],
+  "przyklady": [
+   [
+    "Port",
+    "Port",
+    "Widok → Panele → GPS"
+   ],
+   [
+    "Port",
+    "Port",
+    "Warstwa → Zarządzanie źródłami danych → Zarządzanie źródłami danych — Oracle → Utwórz nowe połączenie Oracle"
+   ],
+   [
+    "Port",
+    "Port",
+    "Ustawienia → Opcje → GPS"
+   ],
+   [
+    "Port",
+    "Port",
+    "Warstwa → Zarządzanie źródłami danych → Wektor → Utwórz nowe połączenie z bazą danych (OGR)"
+   ],
+   [
+    "This algorithm calculates Strahler stream order from an input elevation raster (DEM) and a pre-computed D8 flow direction raster.\n\nConfluences of two stream channels of order N produce a downstream ch",
+    "Ten algorytm oblicza rząd strumieni według Strahlera na podstawie wejściowego rastra wysokościowego (NMT) i wcześniej obliczonego rastra kierunku spływu D8.\n\nPołączenie dwóch kanałów strumieni rzędu N",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Strahler order from DEM and flow direction"
+   ],
+   [
+    "This algorithm creates a 'Thin Plate Spline' (TPS) surface for each grid point based on scattered data points within a specified local search distance. The number of points evaluated per cell can be c",
+    "Ten algorytm tworzy powierzchnię 'splajnu cienkiej płyty' (TPS) dla każdego punktu siatki na podstawie rozproszonych punktów danych w określonym lokalnym zasięgu wyszukiwania. Liczbę punktów uwzględni",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Interpolacje → Thin Plate Spline interpolation (local)"
+   ],
+   [
+    "This algorithm calculates Strahler stream order from an input elevation raster (DEM).\n\nD8 flow directions are computed internally to traverse channel trees topographically.\nConfluences of two stream c",
+    "Ten algorytm oblicza rząd strumieni według Strahlera na podstawie wejściowego rastra wysokościowego (NMT).\n\nKierunki spływu D8 są obliczane wewnętrznie w celu przechodzenia przez drzewa kanałów w porz",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Strahler order from DEM"
+   ],
+   [
+    "This algorithm calculates deterministic 8 (D8) flow connectivity for each cell in an input elevation raster (DEM).\n\nOutput cell values represent the number of immediate 8-neighbor adjacent cells (0 to",
+    "Algorytm oblicza łączność spływu metodą deterministyczną ośmiokierunkową (D8) dla każdej komórki wejściowego rastra wysokościowego (NMT).\n\nWartości komórek wynikowych oznaczają liczbę bezpośrednio sąs",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Łączność przepływu"
+   ]
+  ]
+ },
+ {
+  "en": "host",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "host",
+  "wstepna_definicja": "",
+  "uzyc": 39,
+  "obecne_warianty_przyblizone": [
+   [
+    "host",
+    35
+   ],
+   [
+    "serwer",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Host",
+    "Host",
+    "Przetwarzanie → Algorytmy → GDAL → Wektor — różne → Eksportuj do PostgreSQL (nowe połączenie)"
+   ],
+   [
+    "Host",
+    "Host",
+    "Warstwa → Zarządzanie źródłami danych → Wektor → Utwórz nowe połączenie z bazą danych (OGR)"
+   ],
+   [
+    "Host",
+    "Host",
+    "Ustawienia → Opcje → GPS"
+   ],
+   [
+    "Host",
+    "Host",
+    "Ustawienia → Opcje → Uwierzytelnianie → komunikaty i teksty bez obrazu → nagłówek kolumny"
+   ],
+   [
+    "Resolving host name…",
+    "Rozpoznawanie nazwy serwera…",
+    "Wtyczki → Zarządzaj wtyczkami → Instalator wtyczek QGIS-a"
+   ],
+   [
+    "Resolving host name…",
+    "Rozpoznawanie nazwy serwera…",
+    "Wtyczki → Zarządzaj wtyczkami → Pobieranie zawartości repozytoriów"
+   ],
+   [
+    "Host connected. Sending request…",
+    "Podłączono do serwera. Wysyłanie żądania…",
+    "Wtyczki → Zarządzaj wtyczkami → Instalator wtyczek QGIS-a"
+   ],
+   [
+    "Host connected. Sending request…",
+    "Podłączono do serwera. Wysyłanie żądania…",
+    "Wtyczki → Zarządzaj wtyczkami → Pobieranie zawartości repozytoriów"
+   ]
+  ]
+ },
+ {
+  "en": "sensor",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "czujnik / sensor",
+  "wstepna_definicja": "Urządzenie dostarczające odczyty na żywo.",
+  "uzyc": 28,
+  "obecne_warianty_przyblizone": [
+   [
+    "sensor",
+    20
+   ],
+   [
+    "czujnik",
+    8
+   ]
+  ],
+  "przyklady": [
+   [
+    "Sensor",
+    "Sensor",
+    "Warstwa → Zarządzanie źródłami danych → SensorThings"
+   ],
+   [
+    "Sensors",
+    "Sensory",
+    "Kreator wyrażeń → (poza listą funkcji) → Sensors"
+   ],
+   [
+    "Sensors",
+    "Sensory",
+    "Projekt → Otwieranie i zapis projektu → komunikaty"
+   ],
+   [
+    "Sensors",
+    "Sensory",
+    "Projekt → Właściwości → Właściwości projektu → Sensory"
+   ],
+   [
+    "the sensor name",
+    "nazwa czujnika",
+    "Kreator wyrażeń → (poza listą funkcji) → sensor_data"
+   ],
+   [
+    "Satellite sensor",
+    "Czujnik satelitarny",
+    "Przetwarzanie → Algorytmy → GRASS → Zobrazowania (i.*) → i.tasscap"
+   ],
+   [
+    "Setup sensor registry",
+    "Inicjalizacja rejestru czujników",
+    "Widok → Panele → Debugowanie/programowanie"
+   ],
+   [
+    "Toggle sensor connection status",
+    "Przełącz stan połączenia czujnika",
+    "Projekt → Właściwości → Właściwości projektu → Sensory"
+   ]
+  ]
+ },
+ {
+  "en": "bundle",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "pakiet",
+  "wstepna_definicja": "Pakiet certyfikatu z kluczem.",
+  "uzyc": 29,
+  "obecne_warianty_przyblizone": [
+   [
+    "pakiet",
+    25
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Bundle",
+    "Pakiet",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Pakiet, Urzędy certyfikacji”"
+   ],
+   [
+    "Bundle",
+    "Pakiet",
+    "Ustawienia → Opcje → Uwierzytelnianie → Importuj tożsamość"
+   ],
+   [
+    "Certificate Bundles",
+    "Pakiety certyfikatów",
+    "Ustawienia → Opcje → Uwierzytelnianie → Edytor certyfikatów uwierzytelniania"
+   ],
+   [
+    "User Identity Bundles",
+    "Pakiety tożsamości użytkownika",
+    "Ustawienia → Opcje → Uwierzytelnianie → Edytor certyfikatów tożsamości"
+   ],
+   [
+    "QGZ Bundled project format",
+    "Spakowany format QGZ",
+    "Ustawienia → Opcje → Ustawienia ogólne"
+   ],
+   [
+    "QGIS Bundled Project Format",
+    "Format spakowanego projektu QGIS",
+    "Widok → Panele → Przeglądarka → menu i komunikaty → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "QGIS Bundled Project Format",
+    "spakowany format projektu QGIS",
+    "Główne okno QGIS → komunikaty i pytania → pozostałe teksty → część 2 z 2"
+   ],
+   [
+    "Show information for bundle",
+    "Pokaż informacje o pakiecie",
+    "Ustawienia → Opcje → Uwierzytelnianie → Edytor certyfikatów tożsamości"
+   ]
+  ]
+ },
+ {
+  "en": "geometry column",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "kolumna geometrii",
+  "wstepna_definicja": "",
+  "uzyc": 47,
+  "obecne_warianty_przyblizone": [
+   [
+    "kolumn",
+    43
+   ],
+   [
+    "pol",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Geometry column",
+    "Kolumna geometrii",
+    "Widok → Panele → Zaawansowana digitalizacja → komunikaty i teksty bez obrazu → informacje o warstwie"
+   ],
+   [
+    "Geometry column",
+    "Kolumna geometrii",
+    "Warstwa → Stwórz warstwę → Nowa warstwa SpatiaLite"
+   ],
+   [
+    "Geometry column",
+    "Kolumna geometrii",
+    "Bazy danych → Wykonaj zapytanie SQL → panel „Wczytaj jako nową warstwę, Uruchom”"
+   ],
+   [
+    "Geometry column",
+    "Kolumna geometrii",
+    "Warstwa → Zarządzanie źródłami danych → Oracle"
+   ],
+   [
+    "Geometry column",
+    "Pole geometrii",
+    "Warstwa → Zarządzanie źródłami danych → Warstwa wirtualna"
+   ],
+   [
+    "Geometry column",
+    "Pole geometrii",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Database → Export to PostgreSQL"
+   ],
+   [
+    "Geometry column",
+    "Pole geometrii",
+    "Warstwa → Stwórz warstwę → Nowa warstwa GeoPackage"
+   ],
+   [
+    "Geometry column",
+    "Pole geometrii",
+    "Warstwa → Zarządzanie źródłami danych → GeoPackage"
+   ]
+  ]
+ },
+ {
+  "en": "attribute index",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "indeks atrybutowy",
+  "wstepna_definicja": "",
+  "uzyc": 15,
+  "obecne_warianty_przyblizone": [
+   [
+    "indeks",
+    11
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Create attribute index",
+    "Twórz indeks atrybutowy",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Twórz indeks atrybutowy"
+   ],
+   [
+    "Create Attribute Indexes",
+    "Twórz indeksy atrybutów",
+    "Widok → Panele → Komunikaty → źródła danych"
+   ],
+   [
+    "Invalid attribute index: %1",
+    "Nieprawidłowy indeks atrybutu: %1",
+    "Źródła danych → SQL Server → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Could not create attribute index",
+    "Nie można utworzyć indeksu dla atrybutu",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Twórz indeks atrybutowy"
+   ],
+   [
+    "Invalid attribute index",
+    "Nieprawidłowy index atrybutu",
+    "Źródła danych → Pliki wektorowe i rastrowe → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Invalid attribute index: %1",
+    "Nieprawidłowy index atrybutu: %1",
+    "Źródła danych → Oracle → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Invalid attribute index: %1",
+    "Nieprawidłowy index atrybutu: %1",
+    "Źródła danych → SAP HANA → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Invalid attribute index: %1",
+    "Nieprawidłowy index atrybutu: %1",
+    "Źródła danych → PostgreSQL → komunikaty → komunikat o błędzie"
+   ]
+  ]
+ },
+ {
+  "en": "token",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "token",
+  "wstepna_definicja": "",
+  "uzyc": 23,
+  "obecne_warianty_przyblizone": [
+   [
+    "token",
+    23
+   ]
+  ],
+  "przyklady": [
+   [
+    "Token",
+    "Token",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Token”"
+   ],
+   [
+    "Tokens",
+    "Tokeny",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Zaawansowane, Dodatkowe parametry żądania”"
+   ],
+   [
+    "Token URL",
+    "URL tokenu",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Zaawansowane, Dodatkowe parametry żądania”"
+   ],
+   [
+    "ESRI token",
+    "Token ESRI",
+    "Ustawienia → Opcje → Uwierzytelnianie → Installed Authentication Method Plugins"
+   ]
+  ]
+ },
+ {
+  "en": "response",
+  "kategoria_robocza": "Bazy i usługi",
+  "wstepna_propozycja": "odpowiedź",
+  "wstepna_definicja": "",
+  "uzyc": 64,
+  "obecne_warianty_przyblizone": [
+   [
+    "odpowied",
+    62
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Response",
+    "Odpowiedź",
+    "Internet → MetaSearch → Zapytanie API / Odpowiedź"
+   ],
+   [
+    "empty response",
+    "pusta odpowiedź",
+    "Warstwa → Zarządzanie źródłami danych → WFS / OGC API - Features"
+   ],
+   [
+    "empty response",
+    "pusta odpowiedź",
+    "Warstwa → Zarządzanie źródłami danych → WFS / OGC API - Features"
+   ],
+   [
+    "empty response",
+    "pusta odpowiedź",
+    "Źródła danych → WFS i OGC API → komunikaty → komunikat o błędzie"
+   ],
+   [
+    "Add geometry to feature response",
+    "Dodaj geometrię do zwracanego obiektu",
+    "Projekt → Właściwości → Właściwości projektu → WMS"
+   ],
+   [
+    "Cannot parse multipart response: %1",
+    "Nie można przetworzyć wyniku wieloczęściowego: %1",
+    "Źródła danych → WCS → komunikaty i informacje o warstwie → wpis w dzienniku"
+   ]
+  ]
+ },
+ {
+  "en": "region",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "region / obszar",
+  "wstepna_definicja": "W GRASS region obliczeniowy, poza GRASS zwykły obszar.",
+  "uzyc": 194,
+  "obecne_warianty_przyblizone": [
+   [
+    "region",
+    185
+   ],
+   [
+    "obszar",
+    7
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Region",
+    "Region",
+    "Ustawienia → Opcje → Uwierzytelnianie → panel „Nazwa użytkownika, Hasło”"
+   ],
+   [
+    "Region",
+    "Region",
+    "Wtyczki → GRASS"
+   ],
+   [
+    "Region",
+    "Region",
+    "Wtyczki → GRASS → Region"
+   ],
+   [
+    "Region",
+    "Region",
+    "Warstwa → Otwórz tabelę atrybutów → nazwy typów i komunikaty → nazwa typu danych"
+   ],
+   [
+    "Region",
+    "Obszar",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "%1 regions defined",
+    "Liczba zdefiniowanych obszarów: %1",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → tekst w oknie"
+   ],
+   [
+    "No regions defined",
+    "Brak zdefiniowanych obszarów",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → tekst w oknie"
+   ],
+   [
+    "Buffer region (% of extent)",
+    "Obszar bufora (% zasięgu)",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Poligony Woronoja"
+   ],
+   [
+    "GRASS region cellsize (leave 0 for default)",
+    "Wielkość komórki GRASS (pozostaw 0, aby użyć domyślnej wartości)",
+    "Przetwarzanie → Algorytmy → GRASS → komunikaty wspólne algorytmów → pomoc algorytmu"
+   ],
+   [
+    "Align the current region to the input raster map",
+    "Wyrównaj obecny zakres do wejściowej mapy rastrowej",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.recode"
+   ]
+  ]
+ },
+ {
+  "en": "radius",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "promień",
+  "wstepna_definicja": "",
+  "uzyc": 105,
+  "obecne_warianty_przyblizone": [
+   [
+    "promie",
+    101
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Radius",
+    "Promień",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Okluzja otoczenia"
+   ],
+   [
+    "Radius",
+    "Promień",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Filtruj szumy (promieniem)"
+   ],
+   [
+    "Radius",
+    "Promień",
+    "Warstwa → Właściwości warstwy → Widok 3D"
+   ],
+   [
+    "Radius",
+    "Promień",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → panel „Rozmiar od, Metoda skalowania”"
+   ],
+   [
+    "pdal,lidar,filter,noise,radius",
+    "pdal,lidar,filter,noise,radius",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Filtruj szumy (promieniem)"
+   ],
+   [
+    "pdal,lidar,thin,reduce,decrease,size,sampling,radius",
+    "pdal,lidar,thin,reduce,decrease,size,sampling,radius",
+    "Przetwarzanie → Algorytmy → QGIS (PDAL) → Chmura punktów — zarządzanie danymi → Uprość (poprzez promień próbkowania)"
+   ],
+   [
+    "Labels are placed in an equal radius circle around point features.",
+    "Etykiety są rozmieszczane w równej odległości wokół obiektów punktowych.",
+    "Warstwa → Właściwości warstwy → Kartodiagram"
+   ],
+   [
+    "an array of maps containing 'id', 'result', 'overlap' and 'radius'",
+    "tablica map zawierających 'id', 'result', 'overlap' i 'radius'",
+    "Kreator wyrażeń → Geometria → overlay_intersects"
+   ]
+  ]
+ },
+ {
+  "en": "face",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "ściana",
+  "wstepna_definicja": "Ściana siatki lub bryły.",
+  "uzyc": 54,
+  "obecne_warianty_przyblizone": [
+   [
+    "ścian",
+    50
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "faces",
+    "ściany",
+    "Warstwa → Właściwości warstwy → Styl → komunikaty i teksty bez obrazu → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    " faces ",
+    " ściany ",
+    "Siatka → Kalkulator siatki"
+   ],
+   [
+    "Face count",
+    "Liczba ścian",
+    "Warstwa → Właściwości warstwy (siatkowej) → Informacje"
+   ],
+   [
+    "Face Index",
+    "Indeks ściany",
+    "Widok → Panele → Wyniki identyfikacji"
+   ],
+   [
+    "index,mesh,face,current",
+    "index,mesh,face,current",
+    "Kreator wyrażeń → (poza listą funkcji) → $face_index"
+   ],
+   [
+    "Invalid type definition, must be Vertex/Edge/Face Vector/Scalar Name",
+    "Nieprawidłowa definicja typu, wymagana postać: Vertex/Edge/Face Vector/Scalar Name",
+    "Warstwy siatkowe → edycja i komunikaty → komunikat o błędzie"
+   ],
+   [
+    "planimetric,mesh,current,area,surface,project,settings,face,ellipsoid,setting,calculated,set",
+    "planimetric,mesh,current,area,surface,project,settings,face,ellipsoid,setting,calculated,set",
+    "Kreator wyrażeń → (poza listą funkcji) → $face_area"
+   ],
+   [
+    "Should all the low level geometry primitives be returned as special IsolatedNode, ConnectedNode, Edge and Face layers.",
+    "Czy geometrie najniższego poziomu należy zwracać jako warstwy specjalne IsolatedNode, ConnectedNode, Edge oraz Face.",
+    "Warstwa → Zapisz jako… → opcje formatów i błędy zapisu → pozostałe teksty → część 2 z 2"
+   ]
+  ]
+ },
+ {
+  "en": "identifier",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "identyfikator",
+  "wstepna_definicja": "",
+  "uzyc": 55,
+  "obecne_warianty_przyblizone": [
+   [
+    "identyfikator",
+    48
+   ],
+   [
+    "inaczej lub pominięte",
+    7
+   ]
+  ],
+  "przyklady": [
+   [
+    "identifier",
+    "identyfikator",
+    "Warstwa → Właściwości warstwy → Metadane → komunikat o błędzie"
+   ],
+   [
+    "Identifier",
+    "Identyfikator",
+    "Warstwa → Właściwości warstwy → Informacje"
+   ],
+   [
+    "Identifier",
+    "Identyfikator",
+    "Ustawienia → Opcje → Edytor kodu"
+   ],
+   [
+    "Identifier",
+    "Identyfikator",
+    "Warstwa → Zarządzanie źródłami danych → Wyszukiwanie metadanych"
+   ],
+   [
+    "Unique identifier column",
+    "Kolumna z wartością unikalną",
+    "Warstwa → Zarządzanie źródłami danych → Warstwa wirtualna"
+   ],
+   [
+    "set,metadata,title,abstract,identifier",
+    "set,metadata,title,abstract,identifier",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Narzędzia metadanych → Ustaw pola metadanych"
+   ],
+   [
+    "Two letter identifier for current QGIS locale.",
+    "Dwuliterowe oznaczenie bieżącego ustawienia lokalizacji QGIS.",
+    "Kreator wyrażeń → Zmienne → opisy zmiennych → opis zmiennej → część 2 z 2"
+   ],
+   [
+    "createuuid,generates,method,unique,quuid,identifier,row",
+    "createuuid,generates,method,unique,quuid,identifier,row",
+    "Kreator wyrażeń → Wiersz i atrybuty → uuid"
+   ]
+  ]
+ },
+ {
+  "en": "dimension",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "wymiar",
+  "wstepna_definicja": "",
+  "uzyc": 50,
+  "obecne_warianty_przyblizone": [
+   [
+    "wymiar",
+    41
+   ],
+   [
+    "inaczej lub pominięte",
+    9
+   ]
+  ],
+  "przyklady": [
+   [
+    "Dimension",
+    "Wymiar",
+    "Warstwa → Właściwości warstwy → Etykiety → Tekst"
+   ],
+   [
+    "Dimension",
+    "Wymiar",
+    "Warstwa → Zarządzanie źródłami danych → WMS/WMTS"
+   ],
+   [
+    "Dimensions",
+    "Wymiary",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie"
+   ],
+   [
+    "Dimensions",
+    "Wymiary",
+    "Warstwa → Właściwości warstwy"
+   ],
+   [
+    "Dimensions",
+    "Przestrzeń",
+    "Widok → Panele → GPS"
+   ],
+   [
+    "Include Z dimension",
+    "Uwzględnij wysokość (Z)",
+    "Widok → Panele → Przeglądarka → Nowa tabela"
+   ],
+   [
+    "Include Z dimension",
+    "Zawiera wysokość (Z)",
+    "Warstwa → Stwórz warstwę → Nowa warstwa GeoPackage"
+   ],
+   [
+    "Include Z dimension",
+    "Zawiera wysokość (Z)",
+    "Warstwa → Stwórz warstwę → Nowa warstwa SpatiaLite"
+   ]
+  ]
+ },
+ {
+  "en": "binary",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "binarny",
+  "wstepna_definicja": "",
+  "uzyc": 49,
+  "obecne_warianty_przyblizone": [
+   [
+    "binarn",
+    40
+   ],
+   [
+    "inaczej lub pominięte",
+    9
+   ]
+  ],
+  "przyklady": [
+   [
+    "Binary",
+    "Binarny",
+    "Przetwarzanie → komunikaty i teksty bez obrazu → pozycja listy"
+   ],
+   [
+    "Binary (%1)",
+    "Binarny (%1)",
+    "Bazy danych → Wykonaj zapytanie SQL"
+   ],
+   [
+    "Binary (%1)",
+    "Binarny (%1)",
+    "Warstwa → Otwórz tabelę atrybutów → nazwy typów i komunikaty"
+   ],
+   [
+    "Binary field",
+    "Pole binarne",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — tabela atrybutów → Wyodrębnij pole binarne"
+   ],
+   [
+    "type,data,binary",
+    "type,data,binary",
+    "Kreator wyrażeń → General → mime_type"
+   ],
+   [
+    "Arc/Info Binary Coverage",
+    "Arc/Info Binary Coverage",
+    "Ustawienia → Opcje → GDAL → Sterowniki wektorowe"
+   ],
+   [
+    "encoding,base,binary,decodes",
+    "encoding,base,binary,decodes",
+    "Kreator wyrażeń → Konwersja → from_base64"
+   ],
+   [
+    "encoding,base,binary,encodes",
+    "encoding,base,binary,encodes",
+    "Kreator wyrażeń → Konwersja → to_base64"
+   ]
+  ]
+ },
+ {
+  "en": "bound",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "granica",
+  "wstepna_definicja": "„bounds” jako granice zasięgu; „bound” też jako „powiązany”.",
+  "uzyc": 113,
+  "obecne_warianty_przyblizone": [
+   [
+    "granic",
+    32
+   ],
+   [
+    "ogranicz",
+    29
+   ],
+   [
+    "zasięg",
+    25
+   ],
+   [
+    "inaczej lub pominięte",
+    22
+   ],
+   [
+    "powiąz",
+    4
+   ],
+   [
+    "zakres",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Bounds",
+    "Granice",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Zasięgi"
+   ],
+   [
+    "Bounds",
+    "Granice",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie → informacje o warstwie"
+   ],
+   [
+    "Lower bound",
+    "Dolna granica",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Rzeźba terenu"
+   ],
+   [
+    "Upper bound",
+    "Górna granica",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Raster — analiza terenu → Rzeźba terenu"
+   ],
+   [
+    "Bounding geometry",
+    "Geometria ograniczająca",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Minimalna geometria ograniczająca"
+   ],
+   [
+    "Envelope (Bounding Box)",
+    "Obwiednia (prostokąt ograniczający)",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Minimalna geometria ograniczająca"
+   ],
+   [
+    "Minimum bounding geometry",
+    "Minimalna geometria ograniczająca",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Minimalna geometria ograniczająca"
+   ],
+   [
+    "Oriented minimum bounding box",
+    "Najmniejsze zorientowane prostokąty ograniczające",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Najmniejsze zorientowane prostokąty ograniczające"
+   ],
+   [
+    "Bounding Box",
+    "Zasięg",
+    "Źródła danych → WMS, WMTS i XYZ → komunikaty i informacje o warstwie → informacje o warstwie"
+   ],
+   [
+    "Bounding boxes",
+    "Zasięgi",
+    "Przetwarzanie → Algorytmy → GRASS → Wektor (v.*) → v.patch"
+   ],
+   [
+    "Bounding boxes",
+    "Zasięgi",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Zasięgi"
+   ],
+   [
+    "Show Bounding Boxes",
+    "Pokaż zasięg",
+    "Projekt → (menu) → Układ wydruku → Widok"
+   ],
+   [
+    "bounds",
+    "bounds",
+    "Kreator wyrażeń → Geometria → $area"
+   ],
+   [
+    "bounds(@geometry)",
+    "bounds(@geometry)",
+    "Kreator wyrażeń → Geometria → bounds"
+   ],
+   [
+    "convex,hull,bounds,bounding",
+    "convex,hull,bounds,bounding",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Otoczka wypukła"
+   ],
+   [
+    "concave,hull,bounds,bounding",
+    "concave,hull,bounds,bounding",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Otoczka wklęsła (dla warstwy)"
+   ],
+   [
+    "Bound",
+    "Powiązane",
+    "Okno wyboru układu współrzędnych"
+   ],
+   [
+    "Bound",
+    "Powiązany",
+    "Okno wyboru układu współrzędnych → nazwy odwzorowań, osi i układów → nazwa"
+   ],
+   [
+    "Concentration sources and sinks bounded to a water source or sink in [kg/s]",
+    "Źródła i odbiorniki substancji rozpuszczonej powiązane ze źródłem lub odbiornikiem wody w [kg/s]",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.solute.transport"
+   ],
+   [
+    "When a feature is bound to this panel, dragging a rectangle to select vertices on the canvas will only select those of the bound feature.",
+    "Gdy obiekt jest powiązany z tym panelem, przeciągnięcie prostokątem w celu wybrania wierzchołków na obszarze mapy spowoduje wybranie tylko tych z powiązanego obiektu.",
+    "Widok → Panele → Edycja wierzchołków"
+   ]
+  ]
+ },
+ {
+  "en": "accuracy",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "dokładność",
+  "wstepna_definicja": "Do odróżnienia od „precision” (precyzja).",
+  "uzyc": 32,
+  "obecne_warianty_przyblizone": [
+   [
+    "dokładnoś",
+    32
+   ]
+  ],
+  "przyklady": [
+   [
+    "Accuracy",
+    "Dokładność",
+    "Warstwa → Właściwości warstwy → Styl → Renderowanie kanałów → panel „Ustawienia wartości minimalnej i maksymalnej, użytkownika”"
+   ],
+   [
+    "Accuracy",
+    "Dokładność",
+    "Warstwa → Właściwości warstwy → Informacje → informacje o warstwie"
+   ],
+   [
+    "H accuracy",
+    "Dokładność H",
+    "Widok → Panele → GPS"
+   ],
+   [
+    "V accuracy",
+    "Dokładność V",
+    "Widok → Panele → GPS"
+   ]
+  ]
+ },
+ {
+  "en": "triangle",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "trójkąt",
+  "wstepna_definicja": "",
+  "uzyc": 30,
+  "obecne_warianty_przyblizone": [
+   [
+    "trójkąt",
+    26
+   ],
+   [
+    "inaczej lub pominięte",
+    4
+   ]
+  ],
+  "przyklady": [
+   [
+    "Triangle",
+    "Trójkąt",
+    "Projekt → Układ wydruku → Właściwości elementu: Prostokąt"
+   ],
+   [
+    "Triangle",
+    "Trójkąt",
+    "Geometrie → nazwy typów i błędy geometrii"
+   ],
+   [
+    "Smooth triangles",
+    "Wygładzanie trójkątów",
+    "Warstwa → Właściwości warstwy (siatkowej) → Widok 3D"
+   ],
+   [
+    "Triangles Settings",
+    "Ustawienia trójkątów",
+    "Warstwa → Właściwości warstwy (siatkowej) → Widok 3D"
+   ],
+   [
+    "3d,triangle",
+    "3d,triangle",
+    "Przetwarzanie → Algorytmy → QGIS (3D) → Wektor — geometria → Mozaika"
+   ],
+   [
+    "triangle,polygon",
+    "triangle,polygon",
+    "Kreator wyrażeń → Geometria → make_triangle"
+   ],
+   [
+    "'Triangle ((0 0, 5 5, 0 10, 0 0))'",
+    "'Triangle ((0 0, 5 5, 0 10, 0 0))'",
+    "Kreator wyrażeń → Geometria → make_triangle"
+   ],
+   [
+    "PolyhedralSurface, TIN and Triangle are non-standard GeoPackage geometry types and may not be recognized by other software.\n\nDo you want to continue?",
+    "PolyhedralSurface, TIN i Triangle są niestandardowymi typami geometrii GeoPackage i mogą nie być rozpoznawane przez inne oprogramowanie.\n\nCzy chcesz kontynuować?",
+    "Bez ustalonego okna → Kontrolki wspólne"
+   ]
+  ]
+ },
+ {
+  "en": "corner",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "narożnik",
+  "wstepna_definicja": "",
+  "uzyc": 28,
+  "obecne_warianty_przyblizone": [
+   [
+    "narożn",
+    19
+   ],
+   [
+    "rog",
+    6
+   ],
+   [
+    "inaczej lub pominięte",
+    3
+   ]
+  ],
+  "przyklady": [
+   [
+    "Corner",
+    "Narożnik",
+    "Widok → Widok mapy 3D → Mapa 3D 1 → panel „Debugowanie mapy głębokości, Pokaż informacje o kamerze”"
+   ],
+   [
+    "Corner radius",
+    "Promień narożnika",
+    "Warstwa → Właściwości warstwy → Etykiety → narzędzia i ustawienia → nazwa właściwości definiowanej danymi"
+   ],
+   [
+    "Corner radius",
+    "Promień narożnika",
+    "Warstwa → Właściwości warstwy → Etykiety → Objaśnienia → panel „Marginesy, Styl”"
+   ],
+   [
+    "Corner radius",
+    "Promień narożnika",
+    "Projekt → Układ wydruku → Właściwości elementu: Prostokąt"
+   ],
+   [
+    "Margin from map corner",
+    "Margines od rogu mapy",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "Initial inset from corner (LH side)",
+    "Odstęp od lewego górnego rogu",
+    "Przetwarzanie → Algorytmy → QGIS → Wektor — tworzenie → Regularne punkty"
+   ],
+   [
+    "Tweak dash pattern at sharp corners",
+    "Popraw wzór kreski na ostrych rogach",
+    "Warstwa → Właściwości warstwy → Styl → warstwa symbolu (linia): zwykła linia → Wybór symbolu"
+   ],
+   [
+    "Outwards facing ticks closer to the corners than this margin will be ignored.",
+    "Kreski skierowane na zewnątrz, znajdujące się bliżej rogów niż ten margines, zostaną zignorowane.",
+    "Projekt → Układ wydruku → Właściwości elementu: Mapa → Właściwości siatki mapy → Mapa"
+   ],
+   [
+    "smooth,curve,generalize,round,bend,corners",
+    "smooth,curve,generalize,round,bend,corners",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Wygładź"
+   ],
+   [
+    "adding,corners,smoothed,dimensionality,round,output,contain,input,retain,extra,smooths,nodes,values,same",
+    "adding,corners,smoothed,dimensionality,round,output,contain,input,retain,extra,smooths,nodes,values,same",
+    "Kreator wyrażeń → Geometria → smooth"
+   ],
+   [
+    "This algorithm computes a buffer area for all the features in an input layer, using a fixed or dynamic distance.\n\nThe segments parameter controls the number of line segments to use to approximate a qu",
+    "Algorytm oblicza obszar bufora dla wszystkich obiektów warstwy wejściowej wykorzystując stałą lub zmienna szerokość bufora.\n\nParametr liczby odcinków określa stopień zaokrąglenia załamań bufora.\n\nPara",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor — geometria → Bufor"
+   ]
+  ]
+ },
+ {
+  "en": "floating point",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "liczba zmiennoprzecinkowa",
+  "wstepna_definicja": "",
+  "uzyc": 18,
+  "obecne_warianty_przyblizone": [
+   [
+    "zmiennoprzecin",
+    18
+   ]
+  ],
+  "przyklady": [
+   [
+    "Round floating point data",
+    "Zaokrąglij dane zmiennoprzecinkowe",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.quant"
+   ],
+   [
+    "Truncate floating point data",
+    "Obetnij dane zmiennoprzecinkowe",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.quant"
+   ],
+   [
+    "Floating point range: dmin,dmax",
+    "Zakres liczb zmiennoprzecinkowych: dmin,dmax",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.quant"
+   ],
+   [
+    "Float32 - Thirty two bit floating point ",
+    "Float32 - trzydziestodwubitowy zmiennoprzecinkowy",
+    "Warstwa → Właściwości warstwy (rastrowej) → Informacje"
+   ]
+  ]
+ },
+ {
+  "en": "integer value",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "wartość całkowita",
+  "wstepna_definicja": "",
+  "uzyc": 20,
+  "obecne_warianty_przyblizone": [
+   [
+    "całkowit",
+    19
+   ],
+   [
+    "inaczej lub pominięte",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Force output of integer values",
+    "Wymuś zapis wartości jako liczb całkowitych",
+    "Przetwarzanie → Algorytmy → GRASS → Raster (r.*) → r.out.ascii"
+   ],
+   [
+    "red component as an integer value from 0 to 255",
+    "składowa RED jako wartość całkowita w zakresie od 0 do 255",
+    "Kreator wyrażeń → Kolor → color_rgb"
+   ],
+   [
+    "blue component as an integer value from 0 to 255",
+    "składowa BLUE jako wartość całkowita w zakresie od 0 do 255",
+    "Kreator wyrażeń → Kolor → color_rgb"
+   ],
+   [
+    "green component as an integer value from 0 to 255",
+    "składowa GREEN jako wartość całkowita w zakresie od 0 do 255",
+    "Kreator wyrażeń → Kolor → color_rgb"
+   ],
+   [
+    "A numeric parameter, including float or integer values.",
+    "Parametr numeryczny (włącznie z typami float oraz integer).",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 1 z 4"
+   ]
+  ]
+ },
+ {
+  "en": "decimal number",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "liczba dziesiętna",
+  "wstepna_definicja": "",
+  "uzyc": 23,
+  "obecne_warianty_przyblizone": [
+   [
+    "dziesiętn",
+    23
+   ]
+  ],
+  "przyklady": [
+   [
+    "Decimal Number (real)",
+    "Liczba dziesiętna (real)",
+    "Źródła danych → Oracle → komunikaty → nazwa typu danych"
+   ],
+   [
+    "Decimal Number (REAL)",
+    "Liczba dziesiętna (REAL)",
+    "Źródła danych → SAP HANA → komunikaty"
+   ],
+   [
+    "Decimal number (real)",
+    "Liczby dziesiętne (real)",
+    "Wtyczki → GRASS → pozostałe teksty → część 1 z 2"
+   ],
+   [
+    "Decimal Number (real)",
+    "Liczba dziesiętna (real)",
+    "Źródła danych → PostgreSQL → komunikaty → nazwa typu danych"
+   ]
+  ]
+ },
+ {
+  "en": "key field",
+  "kategoria_robocza": "Dane i geometria",
+  "wstepna_propozycja": "pole klucza",
+  "wstepna_definicja": "",
+  "uzyc": 14,
+  "obecne_warianty_przyblizone": [
+   [
+    "klucz",
+    14
+   ]
+  ],
+  "przyklady": [
+   [
+    "Primary key field",
+    "Klucz główny",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Database → Export to PostgreSQL"
+   ],
+   [
+    "No key field for view/query given.",
+    "Nie podano pola klucza dla widoku/zapytania.",
+    "Źródła danych → PostgreSQL → komunikaty → wpis w dzienniku"
+   ],
+   [
+    "No key field for view/query given.",
+    "Brak klucza dla widoku/zapytania.",
+    "Źródła danych → Oracle → komunikaty → wpis w dzienniku"
+   ],
+   [
+    "No key field for view/query given.",
+    "Brak klucza dla widoku/zapytania.",
+    "Źródła danych → SAP HANA → komunikaty → wpis w dzienniku"
+   ]
+  ]
+ },
+ {
+  "en": "candidate",
+  "kategoria_robocza": "Etykiety",
+  "wstepna_propozycja": "kandydat (położenia etykiety)",
+  "wstepna_definicja": "Możliwe położenie etykiety.",
+  "uzyc": 25,
+  "obecne_warianty_przyblizone": [
+   [
+    "propozy",
+    14
+   ],
+   [
+    "kandydat",
+    6
+   ],
+   [
+    "inaczej lub pominięte",
+    5
+   ]
+  ],
+  "przyklady": [
+   [
+    "Number of Candidates",
+    "Liczba propozycji",
+    "Warstwa → Właściwości warstwy → Kartodiagram → Autorozmieszczanie"
+   ],
+   [
+    "Label candidates are arranged horizontally along the length of the feature.",
+    "Propozycje etykiet są rozmieszczane poziomo na całej długości obiektu.",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "Arranges label candidates directly over the feature or at a preset offset from the feature.",
+    "Rozmieszcza propozycje etykiet bezpośrednio nad obiektem lub z zadanym przesunięciem względem obiektu.",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "Arranges label candidates directly over the feature's centroid, or at a preset offset from the centroid.",
+    "Rozmieszcza propozycje etykiet bezpośrednio nad centroidem obiektu lub z zadanym przesunięciem względem centroidu obiektu.",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "Finalizing candidates",
+    "Finalizowanie kandydatów",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Wyodrębnij informacje o etykietach"
+   ],
+   [
+    "Generating label candidates",
+    "Generowanie kandydatów na etykiety",
+    "Główne okno QGIS → postęp rysowania mapy"
+   ],
+   [
+    "Show candidates (for debugging)",
+    "Wyświetl kandydatów (do debugowania)",
+    "Warstwa → Właściwości warstwy → Kartodiagram → Autorozmieszczanie"
+   ],
+   [
+    "Generating label placement candidates for %1",
+    "Generowanie kandydatów na położenia etykiet dla %1",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kartografia → Wyodrębnij informacje o etykietach"
+   ],
+   [
+    "CRS candidates",
+    "Potencjalne układy współrzędnych",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Znajdź odwzorowanie"
+   ],
+   [
+    "Found candidate CRS: %1.",
+    "Znaleziono potencjalny układ współrzędnych: %1.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Znajdź odwzorowanie"
+   ],
+   [
+    "Creates a list of possible candidate coordinate reference systems for a layer with an unknown projection.",
+    "Tworzy listę potencjalnych układów współrzędnych dla warstwy o nieznanym odwzorowaniu.",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Wektor → Znajdź odwzorowanie"
+   ],
+   [
+    "This specifies the maximum deviation allowed between the original location of vertices and where they would fall on the candidate curved geometry for a series of points to be converted to a curve.",
+    "Określa maksymalne dopuszczalne odchylenie między pierwotnym położeniem wierzchołków a miejscem, w którym padłyby one na kandydującą krzywą dla szeregu punktów, które mają zostać przekształcone w krzy",
+    "Ustawienia → Opcje → Digitalizacja"
+   ]
+  ]
+ },
+ {
+  "en": "label anchor",
+  "kategoria_robocza": "Etykiety",
+  "wstepna_propozycja": "punkt zakotwiczenia etykiety",
+  "wstepna_definicja": "",
+  "uzyc": 15,
+  "obecne_warianty_przyblizone": [
+   [
+    "zakotw",
+    9
+   ],
+   [
+    "kotw",
+    4
+   ],
+   [
+    "inaczej lub pominięte",
+    2
+   ]
+  ],
+  "przyklady": [
+   [
+    "Move label anchor percent",
+    "Zmień procentowe położenie punktu zakotwiczenia etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → narzędzia i ustawienia → komunikat na pasku"
+   ],
+   [
+    "Delete Label Anchor Percent",
+    "Usuń procentowe położenie punktu zakotwiczenia etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → narzędzia i ustawienia → komunikat na pasku"
+   ],
+   [
+    "Delete Label Anchor Percent '%1'",
+    "Usuń procentowe położenie punktu zakotwiczenia etykiety '%1'",
+    "Warstwa → Właściwości warstwy → Etykiety → narzędzia i ustawienia → nazwa operacji w historii"
+   ],
+   [
+    "Error encountered while removing stored label anchor percent",
+    "Napotkano błąd podczas usuwania zapisanego procentowego położenia punktu zakotwiczenia etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → narzędzia i ustawienia → komunikat na pasku"
+   ],
+   [
+    "Label Anchoring",
+    "Kotwiczenie etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → Line Anchor Settings"
+   ],
+   [
+    "Label Anchoring",
+    "Kotwiczenie etykiety",
+    "Przycisk „Czcionka” → okno formatu tekstu → Ustawienia tekstu → komunikaty i teksty bez obrazu → pozostałe teksty"
+   ],
+   [
+    "Labels are placed exactly on the label anchor only, and no other fallback placements are permitted.",
+    "Etykiety są umieszczane dokładnie tylko w miejscu kotwiczenia etykiety i żadne inne zastępcze miejsca docelowe nie są dozwolone.",
+    "Warstwa → Właściwości warstwy → Etykiety → panel „Kotwiczenie etykiety, Punkt wstawienia tekstu”"
+   ],
+   [
+    "The label anchor is treated as a hint for the preferred label placement, but other placements close to the anchor point are permitted.",
+    "Miejsce kotwiczenia etykiety jest traktowane jako wskazówka dotycząca preferowanego umieszczenia etykiety, ale możliwe jest rozmieszczenie również w pobliżu punktu kotwiczenia.",
+    "Warstwa → Właściwości warstwy → Etykiety → panel „Kotwiczenie etykiety, Punkt wstawienia tekstu”"
+   ],
+   [
+    "Label anchor point",
+    "Punkt odniesienia etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → Objaśnienia"
+   ],
+   [
+    "Label anchor point",
+    "Punkt odniesienia etykiety",
+    "Warstwa → Właściwości warstwy → Etykiety → linie odniesienia etykiet → panel „Rozmieszczenie oparte na danych, Styl linii”"
+   ]
+  ]
+ },
+ {
+  "en": "zoom level",
+  "kategoria_robocza": "Mapa",
+  "wstepna_propozycja": "poziom powiększenia",
+  "wstepna_definicja": "Poziom w schemacie kafli.",
+  "uzyc": 41,
+  "obecne_warianty_przyblizone": [
+   [
+    "zoom",
+    16
+   ],
+   [
+    "poziom powiększ",
+    16
+   ],
+   [
+    "inaczej lub pominięte",
+    8
+   ],
+   [
+    "przybliż",
+    1
+   ]
+  ],
+  "przyklady": [
+   [
+    "Zoom level",
+    "Poziom zoomu",
+    "Projekt → Układ wydruku → Okno układu wydruku"
+   ],
+   [
+    "Zoom levels",
+    "Poziomy zoomu",
+    "Widok → Widok mapy 3D → Konfiguruj → 3D Configuration - Mapa 3D 1 → Ustawienia zaawansowane"
+   ],
+   [
+    "Zoom levels",
+    "Poziomy zoomu",
+    "Warstwy kafelkowe → komunikaty wczytywania stylu → informacje o warstwie"
+   ],
+   [
+    "Zoom level: %1",
+    "Poziom zoomu: %1",
+    "Widok → Panele → Zoom warstwy kafli"
+   ],
+   [
+    "Maximum Zoom Level",
+    "Maksymalny poziom powiększenia",
+    "Przetwarzanie → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Maximum zoom level to download",
+    "Maksymalny poziom powiększenia do pobrania",
+    "Przetwarzanie → Algorytmy → QGIS (natywne c++) → Kafle wektorowe → Pobierz kafle wektorowe"
+   ],
+   [
+    "Enter maximum zoom level for region",
+    "Wprowadź maksymalny poziom powiększenia dla obszaru",
+    "Przetwarzanie → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "The maximum zoom level (%1) cannot be lower than the minimum zoom level (%2).",
+    "Maksymalny poziom powiększenia (%1) nie może być niższy niż minimalny poziom powiększenia (%2).",
+    "Warstwa → Zarządzanie źródłami danych → Kafle wektorowe → Połączenie ArcGIS Vector Tile Service"
+   ],
+   [
+    "Zoom levels to render",
+    "Zakresy powiększenia do renderowania",
+    "Przetwarzanie → Algorytmy → GDAL → Raster — różne → gdal2tiles"
+   ],
+   [
+    "Tile extent max zoom level definition",
+    "Definicja maksymalnego poziomu powiększenia dla zasięgu kafelków",
+    "Przetwarzanie → komunikaty i teksty bez obrazu"
+   ],
+   [
+    "Number of tile rows at zoom level 0 (matrix height).",
+    "Liczba wierszy kafelków na poziomie powiększenia 0 (wysokość macierzy).",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 3 z 4"
+   ],
+   [
+    "Number of tile columns at zoom level 0 (matrix width).",
+    "Liczba kolumn kafelków na poziomie powiększenia 0 (szerokość macierzy).",
+    "Przetwarzanie → Okno algorytmu → elementy wspólne → pozostałe teksty → część 3 z 4"
+   ],
+   [
+    "Specifies the change in zoom level with each move of the mouse wheel.\nThe bigger the number, the faster zooming with the mouse wheel will be.",
+    "Określa zmianę poziomu przybliżenia uzyskiwaną przy każdym poruszeniu kółkiem myszki.\nIm większa liczba, tym większy będzie skok przybliżenia.",
+    "Ustawienia → Opcje → Narzędzia mapy"
+   ]
+  ]
+ }
+]

@@ -94,10 +94,11 @@ def check(text, opis):
 
 
 jobs = []
-for f in sorted(glob.glob(os.path.join(RES, 'uzup_zrodla_*_wynik.json'))):
-    for e in json.load(open(f, encoding='utf-8')):
+for f in sorted(glob.glob(os.path.join(RES, 'uzup_zrodla_*_wynik.json')) + glob.glob(os.path.join(RES, 'kandydaci_*_wynik.json'))):
+    d = json.load(open(f, encoding='utf-8'))
+    for e in d['hasla'] if isinstance(d, dict) else d:
         for s in e.get('zrodla', []):
-            if s.get('otwarte') and s.get('url', '').startswith('http'):
+            if isinstance(s, dict) and s.get('otwarte') and s.get('url', '').startswith('http'):
                 jobs.append((os.path.basename(f), e['en'], s))
 urls = sorted({s['url'] for _, _, s in jobs})
 print('źródeł otwartych:', len(jobs), '; unikalnych URL:', len(urls))

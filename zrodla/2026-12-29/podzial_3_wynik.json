@@ -1,0 +1,1447 @@
+[
+ {
+  "en_stare": "word wrap / wrap text",
+  "decyzja": "zostaw",
+  "powod": "„word wrap” i „wrap text” to warianty tej samej funkcji o jednym polskim odpowiedniku (zawijanie tekstu).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "zebra frame / grid frame style",
+  "decyzja": "zostaw",
+  "powod": "Hasło dotyczy jednego stylu ramki („zebra”) i jego wariantu „Nautical”; brak ustalonego odpowiednika dla ogólnego „grid frame style”, więc rozdzielenie nic nie wniosłoby.",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "about / credits / contributors",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "about",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Okno „O QGIS” (karty: O programie, Współtwórcy, Tłumacze, Sponsorzy, Licencja).",
+    "propozycja_pl": "O QGIS / O programie",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Okno „O QGIS” i „O programie” spójnie („About QGIS” → „O QGIS”). „about:blank” → „informacja:brak” (błąd, adres techniczny).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "„about:blank” to adres URL – musi pozostać bez zmian (inaczej strona się nie załaduje). Brak źródła fachowego (nie znaleziono polskiego źródła po usunięciu źródeł komercyjnych).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "credits",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Credits warstwy/mapy – informacje o autorstwie danych (także karta podziękowań w oknie „O programie”).",
+    "propozycja_pl": "autorstwo danych / podziękowania",
+    "alternatywy": "informacje o autorach",
+    "obecnie_w_qgis": "„Layer Credits” → „Informacja dotycząca autorstwa warstw” (ok. 5 tekstów z „autorstw…”). Funkcja map_credits nietłumaczona (poprawnie).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "„Credits” zależnie od kontekstu: w oknie O programie – „Podziękowania”; w metadanych warstwy/mapy (map_credits) – „Autorstwo/źródło danych”. Brak źródła fachowego dla „credits” (wyszukiwanie po ISO 19115 nie dało potwierdzonego terminu).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "contributors",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Współtwórcy QGIS (karta w oknie „O programie”, mapa współtwórców).",
+    "propozycja_pl": "współtwórcy",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„QGIS Contributors” → „Współtwórcy QGIS” oraz „Contributors Map” → „Mapa współtwórców”, ale samodzielne „Contributors” → „Współpracownicy” (2×).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "„Contributors” ujednolicić do „Współtwórcy” (Mozilla/Wikipedia). Brak źródła fachowego.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "cancel / abort",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "cancel",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Anulowanie operacji lub zamknięcie okna bez zmian.",
+    "propozycja_pl": "Anuluj (przycisk); anulowano",
+    "alternatywy": "",
+    "obecnie_w_qgis": "54 teksty z „cancel”: „anul…” 48, „przerw…” 7. Przeważnie „Anuluj”, spójnie z propozycją.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Standard LibreOffice/Mozilla/Microsoft. Processing „Cancel” jako „Anuluj” jest poprawne; przy przerwaniu trwającego zadania dopuszczalne też „Przerwij” (zob. abort). Komunikat stanu: „Anulowano przez użytkownika”.",
+    "zrodla": [
+     "Pomoc LibreOffice PL – Często używane przyciski: „okno dialogowe”, „karta”, „pasek narzędzi”, „Anuluj”, „Pomoc”, „Podgląd”, „przycisk pokrętła”: https://help.libreoffice.org/latest/pl/text/shared/00/00000001.html",
+     "Mozilla Transvision (pamięć tłumaczeń Firefox/gecko-strings, en-US→pl) – zapytania API: Toolbars→Paski narzędzi; Customize Toolbar…→Dostosuj pasek narzędzi…; Keyboard Shortcuts→Skróty klawiaturowe; Crash Reports→Zgłoszenia awarii; New Tab→Nowa karta; Tags→Etykiety; Favorites→Ulubione; Experimental→Eksperymentalne; (deprecated)→(przestarzałe); Uninstall→Odinstaluj; Environment Variables→Zmienne środowiskowe; Task Manager→Menedżer zadań; Reload→Odśwież / Wczytaj ponownie; Sidebar→Panel boczny; Preview→Podgląd; History→Historia; Cancel→Anuluj: https://transvision.flod.org/api/v1/tm/gecko_strings/en-US/pl/Tags/",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "abort",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Przerwanie trwającego procesu.",
+    "propozycja_pl": "Przerwij",
+    "alternatywy": "anuluj",
+    "obecnie_w_qgis": "23 teksty z „abort”: „przerw…” 21, „anul…” 1. Przeważnie „Przerwij”, spójnie z propozycją.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Przerwij” rezerwować dla abort/stop/interrupt, ewentualnie dla przerwania trwającego zadania.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "conditional formatting / conditional styling",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "conditional formatting",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Formatowanie warunkowe komórek/wierszy tabeli atrybutów na podstawie reguł.",
+    "propozycja_pl": "formatowanie warunkowe",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Conditional formatting” → „Formatowanie warunkowe” (1). Spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Formatowanie warunkowe” to termin Excela/LibreOffice Calc, znany użytkownikom. „Conditionals” (grupa funkcji wyrażeń) → „Warunki”/„Wyrażenia warunkowe” – poprawne.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "conditional styles",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Style warunkowe: nazwa reguł warunkowego stylu komórek/wierszy tabeli atrybutów.",
+    "propozycja_pl": "style warunkowe",
+    "alternatywy": "stylizacja warunkowa",
+    "obecnie_w_qgis": "„Conditional Styles” → „Style warunkowe”, „Toggle Table Conditional Styling” → „Przełącz stylizację warunkową tabeli”, „stylizacja warunkowa” (4). Spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Dopuszczalne „style warunkowe” jako nazwa reguł (obok „formatowanie warunkowe” jako nazwy funkcji).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "crash / crash report",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "crash",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Awaria programu.",
+    "propozycja_pl": "awaria",
+    "alternatywy": "",
+    "obecnie_w_qgis": "17/17 tekstów: „awari…” („spowodowała awarię QGIS”, „zakończył się awarią”). „Module crashed or killed” → „Moduł uległ awarii” (zgubione „lub został zakończony”).",
+    "zmiana_w_qgis": "bez zmian (wcześniej 14/15)",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Unikać „crash/crashnął”. „Zgłoś awarię” dla czynności.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "crash report",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Okno raportu o awarii (z informacjami i śladem stosu) do zgłoszenia błędu.",
+    "propozycja_pl": "raport o awarii",
+    "alternatywy": "zgłoszenie awarii (Mozilla)",
+    "obecnie_w_qgis": "„Stack trace” → „Zrzut stosu” (1).",
+    "zmiana_w_qgis": "bez zmian (wcześniej 14/15)",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Firefox: „Zgłoszenia awarii”; Qt Creator: „raportowanie awarii”. „Raport o awarii” dla treści okna. „Stack trace” → „ślad stosu” lub „stos wywołań” – „zrzut stosu” sugeruje zrzut pamięci (dump).",
+    "zrodla": [
+     "Mozilla Transvision (pamięć tłumaczeń Firefox/gecko-strings, en-US→pl) – zapytania API: Toolbars→Paski narzędzi; Customize Toolbar…→Dostosuj pasek narzędzi…; Keyboard Shortcuts→Skróty klawiaturowe; Crash Reports→Zgłoszenia awarii; New Tab→Nowa karta; Tags→Etykiety; Favorites→Ulubione; Experimental→Eksperymentalne; (deprecated)→(przestarzałe); Uninstall→Odinstaluj; Environment Variables→Zmienne środowiskowe; Task Manager→Menedżer zadań; Reload→Odśwież / Wczytaj ponownie; Sidebar→Panel boczny; Preview→Podgląd; History→Historia; Cancel→Anuluj: https://transvision.flod.org/api/v1/tm/gecko_strings/en-US/pl/Tags/",
+     "Qt Creator – polski plik tłumaczenia qtcreator_pl.ts (Combo Box→Pole wyboru, Check Box→Przycisk wyboru, Tooltip→Podpowiedź, Close All Tabs→Zamknij wszystkie karty, Keyboard Shortcuts→Skróty klawiszowe, Deprecated→Przestarzałe, Enable crash reporting→Włącz raportowanie awarii): https://raw.githubusercontent.com/qt-creator/qt-creator/master/share/qtcreator/translations/qtcreator_pl.ts",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "dock / docked / undock",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "dock / docked",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Dokowanie: przyłączenie okna/panelu do krawędzi okna głównego.",
+    "propozycja_pl": "zadokuj / zadokowany",
+    "alternatywy": "przypnij, panel dokowalny",
+    "obecnie_w_qgis": "24 teksty z „dock”: „panel” 11 („panel zaawansowanej digitalizacji”, „panel przeglądarki”), „Dok …” 6 („Dok statystyk”, „Dok cofania”, „Widżet w docku”), „Przypnij” 5 („Przypnij widok 3D/2D”, „Przypnij edytor kodu”, „Przypnij tabelę atrybutów”), „zadokowane okno” 1, „panelu dokowalnym” 1. Niespójnie.",
+    "zmiana_w_qgis": "„Show Georeferencer window docked” → „Wyświetl Georeferencer jako panel” (wcześniej „Dokuj okno georeferencera”); „Dok …” (6×) nadal obecne; brak zmian co do „Przypnij”",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Microsoft (Visual Studio PL) używa „zadokowany”; „przypnij” w Windows oznacza pin (przypięcie do paska zadań/Start) – inna funkcja, grozi pomyleniem. Rzeczownik „dock” w nazwach paneli tłumaczyć jako „panel” („Statistics dock” → „panel Statystyki”), nigdy „dok”. „Minimizes the active window to the dock” (macOS) → „Minimalizuje aktywne okno do Docka” (Dock jako nazwa własna macOS) – obecnie fragment pominięty. Do decyzji: „Zadokuj” vs zachowanie „Przypnij”. „Przypnij” koliduje z „pin/unpin” (przypinanie etykiet i projektów, 12 tekstów). Kalka „dok” w nazwach paneli do usunięcia.",
+    "zrodla": [
+     "Microsoft Learn PL – Dodawanie paska narzędzi (VS): „pasek narzędzi”, „zadokowany”, okno „Dostosowywanie” (znane z fragmentu w wynikach wyszukiwania) [zweryfikowano 12.2026: potwierdza częściowo – „zadokowany” jest; „zadokuj” i „oddokuj” nie występują.]: https://learn.microsoft.com/pl-pl/visualstudio/extensibility/adding-a-toolbar?view=visualstudio",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "undock",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "„Undock/float” – odłączenie panelu lub okna jako okna pływającego.",
+    "propozycja_pl": "oddokuj (odłącz)",
+    "alternatywy": "okno pływające (floating)",
+    "obecnie_w_qgis": "Brak osobnych tekstów z „undock” w danych; przeciwieństwo „dock” (zob. hasło dock / docked), gdzie obecnie panuje niespójność („panel”, „Dok …”, „Przypnij”).",
+    "zmiana_w_qgis": "„Show Georeferencer window docked” → „Wyświetl Georeferencer jako panel” (wcześniej „Dokuj okno georeferencera”); „Dok …” (6×) nadal obecne; brak zmian co do „Przypnij”",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Czasownik „Oddokuj”/„Odłącz” jako przeciwieństwo „Zadokuj”. W źródle Microsoft nie występują „zadokuj” ani „oddokuj” (jest tylko „zadokowany”).",
+    "zrodla": [
+     "Microsoft Learn PL – Dodawanie paska narzędzi (VS): „pasek narzędzi”, „zadokowany”, okno „Dostosowywanie” (znane z fragmentu w wynikach wyszukiwania) [zweryfikowano 12.2026: potwierdza częściowo – „zadokowany” jest; „zadokuj” i „oddokuj” nie występują.]: https://learn.microsoft.com/pl-pl/visualstudio/extensibility/adding-a-toolbar?view=visualstudio",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "embedded form / relation editor",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "embedded form",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Formularz osadzony (podformularz relacji) do edycji obiektów powiązanych.",
+    "propozycja_pl": "formularz osadzony",
+    "alternatywy": "formularz wbudowany, podformularz",
+    "obecnie_w_qgis": "64 teksty z „embed…”: „osadz/osadź” 56, „zaszyty/zaszyte” 2, „wbudowany” 1. Spójnie z wyjątkami.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Osadzony/osadź” to standard (osadzone warstwy, osadzone czcionki – Microsoft/LibreOffice). Ujednolicić wyjątki: „osadzone skrypty”, „Widżety osadzone w legendzie” (obecnie zgubiony sens „embedded”).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "relation editor",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Widżet „Edytor relacji” do edycji obiektów powiązanych.",
+    "propozycja_pl": "edytor relacji",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Relation Editor” → „Edytor relacji” (2/3).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Ujednolicić pozostały tekst do „Edytor relacji”.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "GDAL/OGR options (dataset options / layer options)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "dataset options",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Opcje sterowników GDAL/OGR przekazywane przy zapisie: opcje zbioru danych (-dsco).",
+    "propozycja_pl": "opcje zbioru danych (dsco)",
+    "alternatywy": "opcje źródła danych",
+    "obecnie_w_qgis": "„GDAL dataset options” → „Opcje danych GDAL”; „Custom Options” → „Opcje danych” (błąd). Brak użycia „opcje zbioru danych”; w nowym pliku 9 tekstów z „dataset/layer options”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Dataset = zbiór danych (glosariusz), więc „opcje zbioru danych”. „Opcje danych” – zbyt ogólne. „Custom Options” → „Opcje niestandardowe”/„Własne opcje”. Nazwy opcji sterowników (COMPRESS=DEFLATE itp.) nie tłumaczyć.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "layer options",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Opcje sterowników GDAL/OGR przekazywane przy zapisie: opcje warstwy (-lco).",
+    "propozycja_pl": "opcje warstwy (lco)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Layer Options” → „Opcje warstwy”. W nowym pliku 9 tekstów z „dataset/layer options”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Nazwy opcji sterowników (COMPRESS=DEFLATE itp.) nie tłumaczyć.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "global settings / master password",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "global settings",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Ustawienia globalne (dla całej aplikacji/profilu, w odróżnieniu od projektu; plik qgis_global_settings.ini).",
+    "propozycja_pl": "ustawienia globalne",
+    "alternatywy": "ustawienia ogólne",
+    "obecnie_w_qgis": "„global settings” → „ustawienia globalne” (2).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Odróżnić od ustawień projektu.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "master password",
+    "dopisek": "Obecnie w QGIS 41 tekstów: „hasło główne” 26, „główne hasło” 15 (np. „Resetuj główne hasło”, „Resetowanie hasła głównego”) – zmiana na korzyść propozycji. Mozilla/Firefox używa „hasło główne” (Primary Password) – ujednolicić szyk „hasło główne”. „Master” w znaczeniu „nadrzędny/główny” (master map w atlasie → „mapa główna”); „master unit” (DGN) → „jednostka bazowa/podstawowa”. Unikać „master” bez tłumaczenia. Alternatywa: „główne hasło”."
+   }
+  ]
+ },
+ {
+  "en_stare": "help / user manual",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "help",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Pomoc: pomoc kontekstowa okien i menu Pomoc.",
+    "propozycja_pl": "Pomoc",
+    "alternatywy": "",
+    "obecnie_w_qgis": "50 tekstów z „help”: „pomoc” 43 („Otwórz pomoc”, „Pomoc QGIS”).",
+    "zmiana_w_qgis": "bez zmian (zmieniono „Brak dostępnej pomocy”, „przycisk Pomoc”)",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Zgodne z LibreOffice („Pomoc”).",
+    "zrodla": [
+     "Pomoc LibreOffice PL – Często używane przyciski: „okno dialogowe”, „karta”, „pasek narzędzi”, „Anuluj”, „Pomoc”, „Podgląd”, „przycisk pokrętła”: https://help.libreoffice.org/latest/pl/text/shared/00/00000001.html",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "user manual",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Podręcznik użytkownika online.",
+    "propozycja_pl": "Podręcznik użytkownika",
+    "alternatywy": "Spis treści pomocy",
+    "obecnie_w_qgis": "„Help Contents” → „Podręcznik użytkownika (ang.)” (nadal z dopiskiem).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Dopisek „(ang.)” w „Help Contents” jest mylący, jeśli QGIS otwiera dokumentację w języku interfejsu (polska wersja istnieje, choć niepełna) – do weryfikacji i usunięcia dopisku.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "API documentation",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Dokumentacja API (PyQGIS, C++).",
+    "propozycja_pl": "Dokumentacja API",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„PyQGIS API Documentation” → „Dokumentacja API PyQGIS” (3×).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Nazwę PyQGIS zachować bez tłumaczenia.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "import / export styles",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "load style",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Wczytanie stylu z pliku QML/SLD dla warstwy.",
+    "propozycja_pl": "Wczytaj styl…",
+    "alternatywy": "Załaduj styl",
+    "obecnie_w_qgis": "Load/save style → „Wczytaj styl”/„Zapisz styl”; „wczyt/załad…” 8 tekstów.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Zgodne z glosariuszem (load = Wczytaj). „Załaduj” – unikać (kalka „load”).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "save style",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Zapis stylu warstwy do pliku QML/SLD.",
+    "propozycja_pl": "Zapisz styl…",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Load/save style → „Wczytaj styl”/„Zapisz styl”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Zgodne z glosariuszem (save = Zapisz).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "export / import",
+    "dopisek": "Dotyczy też stylów (plik XML biblioteki w Menedżerze stylów): „Importuj” / „Eksportuj” (style). W QGIS 243 teksty z „import”: „import…” 235, „wczyt/załad…” 8; „Importuj” (6 samodzielnych), „Import” (2) – spójnie. Zgodne z glosariuszem."
+   }
+  ]
+ },
+ {
+  "en_stare": "install / uninstall (plugin)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "install",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Instalacja wtyczki w profilu użytkownika.",
+    "propozycja_pl": "zainstaluj; rzecz.: instalacja",
+    "alternatywy": "",
+    "obecnie_w_qgis": "118 tekstów z „install”: „instal…” 116. „Manage and Install Plugins…” → „Zarządzanie wtyczkami…” (zgubione „instalacja”), „…widzę w sieci pierwszy raz” (personifikacja) nadal.",
+    "zmiana_w_qgis": "zmiana: „Install Grid…” → „Zainstaluj plik siatki…”, „Install … from Folder…” → „Zainstaluj plik siatki … z folderu…” (wcześniej „Instaluj…”); błędy w „Manage and Install Plugins…” bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia w trybie rozkazującym dokonanym („Zainstaluj”), opisy w 3. os. („Instaluje…”). „Manage and Install Plugins…” → „Zarządzaj wtyczkami i instaluj je…” lub „Zarządzanie wtyczkami i ich instalacja…”. Źródło Mozilla na liście dotyczy „Uninstall”; dla „Install” brak osobnego potwierdzenia.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "uninstall",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Usunięcie wtyczki z profilu użytkownika.",
+    "propozycja_pl": "odinstaluj; rzecz.: odinstalowanie",
+    "alternatywy": "deinstalacja, dezinstalacja",
+    "obecnie_w_qgis": "„odinstal…” 12 (bez „dezinstal”).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Mozilla: Uninstall → Odinstaluj. Rzeczownik: „odinstalowanie” (Qt Creator stosuje też „dezinstalacja/deinstalacja” – niekonsekwentnie; nie zalecane).",
+    "zrodla": [
+     "Mozilla Transvision (pamięć tłumaczeń Firefox/gecko-strings, en-US→pl) – zapytania API: Toolbars→Paski narzędzi; Customize Toolbar…→Dostosuj pasek narzędzi…; Keyboard Shortcuts→Skróty klawiaturowe; Crash Reports→Zgłoszenia awarii; New Tab→Nowa karta; Tags→Etykiety; Favorites→Ulubione; Experimental→Eksperymentalne; (deprecated)→(przestarzałe); Uninstall→Odinstaluj; Environment Variables→Zmienne środowiskowe; Task Manager→Menedżer zadań; Reload→Odśwież / Wczytaj ponownie; Sidebar→Panel boczny; Preview→Podgląd; History→Historia; Cancel→Anuluj: https://transvision.flod.org/api/v1/tm/gecko_strings/en-US/pl/Tags/",
+     "Qt Creator – polski plik tłumaczenia qtcreator_pl.ts (Combo Box→Pole wyboru, Check Box→Przycisk wyboru, Tooltip→Podpowiedź, Close All Tabs→Zamknij wszystkie karty, Keyboard Shortcuts→Skróty klawiszowe, Deprecated→Przestarzałe, Enable crash reporting→Włącz raportowanie awarii): https://raw.githubusercontent.com/qt-creator/qt-creator/master/share/qtcreator/translations/qtcreator_pl.ts",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "layer order / render order",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "layer order",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Kolejność warstw (panel Kolejność warstw, niezależna od drzewa).",
+    "propozycja_pl": "kolejność warstw",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Layer Order” → „Kolejność warstw” (3×).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Panel „Kolejność warstw” jest niezależny od drzewa warstw.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "rendering order",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Kolejność renderowania obiektów w warstwie (lub warstw).",
+    "propozycja_pl": "kolejność renderowania",
+    "alternatywy": "kolejność rysowania",
+    "obecnie_w_qgis": "„Control rendering order” → „Kontroluj kolejność renderowania warstw”, „Control feature rendering order” → „Kontroluj kolejność renderowania obiektów”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Rendering” = „renderowanie” (glosariusz). „Control … order” jako etykieta pola wyboru lepiej „Określ kolejność renderowania” / „Własna kolejność renderowania”; „kontroluj” – kalka (control = sterować/określać).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "locale / override system locale",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "locale",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Ustawienia regionalne (format liczb, dat, walut).",
+    "propozycja_pl": "ustawienia regionalne",
+    "alternatywy": "ustawienia lokalne (LibreOffice)",
+    "obecnie_w_qgis": "33 teksty z „locale”: „regional…” 19, „lokaln…/lokalizac…” 9, „język” 8. „Locale” → „Język”. Niespójnie.",
+    "zmiana_w_qgis": "bez zmian (przewaga „ustawienia regionalne” wzrosła: 19 vs 6)",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Windows używa „ustawienia regionalne” (Region), LibreOffice „ustawienia lokalne”. Wybrać jedno: „ustawienia regionalne” (bardziej rozpowszechnione). Nie tłumaczyć locale jako „Język” (to tylko część locale). „User interface translation” → „Język interfejsu użytkownika” (LibreOffice). „Two letter identifier for current QGIS locale” → „…bieżących ustawień regionalnych QGIS”.",
+    "zrodla": [
+     "Pomoc LibreOffice PL – Języki (opcje): „Język interfejsu użytkownika”, „Ustawienia lokalne”, „Waluta domyślna”: https://help.libreoffice.org/latest/pl/text/shared/optionen/01140000.html",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "override system locale",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Opcja wymuszenia innego języka/regionu niż systemowy.",
+    "propozycja_pl": "Zastąp systemowe ustawienia regionalne",
+    "alternatywy": "nadpisz",
+    "obecnie_w_qgis": "„Override System Locale” → „Nadpisz systemowe ustawienia regionalne”.",
+    "zmiana_w_qgis": "bez zmian (przewaga „ustawienia regionalne” wzrosła: 19 vs 6)",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "„Override” → „Zastąp” (bardziej naturalne niż kalka „nadpisz”, które sugeruje zapis pliku). Ustawienia regionalne – zob. hasło locale.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "project file / .qgz / .qgs",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": ".qgz",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Plik .qgz – archiwum ZIP z plikiem .qgs i danymi pomocniczymi projektu QGIS.",
+    "propozycja_pl": "spakowany plik projektu (QGZ)",
+    "alternatywy": "plik projektu QGZ, skompresowany plik projektu",
+    "obecnie_w_qgis": "„QGZ Bundled project format” → „Spakowany format QGZ”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Dla formatu .qgz w opisach opcji („Compressed into a single zip file, embeds auxiliary data”) używać „spakowany”/„skompresowany do pliku ZIP”. Obecnie „embeds auxiliary data” → „zawiera dane pomocnicze” – dopuszczalne, lecz precyzyjniej „osadza dane pomocnicze” (zob. embedded). Nie tłumaczyć rozszerzeń.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": ".qgs",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Plik .qgs – plik projektu QGIS w formacie XML.",
+    "propozycja_pl": "plik projektu QGS (XML)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„plik… projekt…” 40 tekstów (np. „Dodaj plik projektu…”, „Wszystkie pliki projektów”).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Nie tłumaczyć rozszerzeń.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "project file",
+    "dopisek": "41 tekstów w QGIS: „plik… projekt…” 40 (np. „Dodaj plik projektu…”, „Wszystkie pliki projektów”). Termin bezsporny. Formaty: .qgs (XML) i .qgz (spakowany plik projektu, archiwum ZIP) – zob. hasła .qgz i .qgs. Nie tłumaczyć rozszerzeń."
+   }
+  ]
+ },
+ {
+  "en_stare": "recent projects / open recent",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "recent projects",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Lista ostatnio otwieranych projektów (strona powitalna).",
+    "propozycja_pl": "ostatnie projekty",
+    "alternatywy": "ostatnio używane projekty, ostatnio otwierane",
+    "obecnie_w_qgis": "26 tekstów z „recent”: „Ostatnie projekty”, „Ostatnio użyte (%1)” (5×), „Ostatnio używane” (np. wyrażenia); „Ostatnie kolory”, „Ostatnio użyte czcionki”. Niejednolite użyte/używane.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Zgodne z GTK („Recent” → „Ostatnio używane”). Ujednolicić aspekt: „Ostatnio używane” (lista) zamiast mieszania „użyte/używane”. „Recenter” (Wyśrodkuj) to inne słowo – nie mylić przy wyszukiwaniu.",
+    "zrodla": [
+     "GTK 3 – polskie tłumaczenie interfejsu (po/pl.po): Customize→Dostosowanie, Recent→Ostatnio używane, Shortcuts→Skróty: https://gitlab.gnome.org/GNOME/gtk/-/raw/gtk-3-24/po/pl.po",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "open recent",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Polecenie w menu Projekt > Otwórz ostatnie.",
+    "propozycja_pl": "menu: Otwórz ostatnie",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Otwórz ostatnie” (menu).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Zgodne z GTK („Recent” → „Ostatnio używane”).",
+    "zrodla": [
+     "GTK 3 – polskie tłumaczenie interfejsu (po/pl.po): Customize→Dostosowanie, Recent→Ostatnio używane, Shortcuts→Skróty: https://gitlab.gnome.org/GNOME/gtk/-/raw/gtk-3-24/po/pl.po",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "refresh / reload",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "refresh",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Odświeżenie widoku (ponowne narysowanie, ponowne odczytanie listy).",
+    "propozycja_pl": "Odśwież",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„refresh” → „odśwież” 54/54.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Mozilla: Reload → „Odśwież” lub „Wczytaj ponownie” (zob. reload).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "reload",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Ponowne wczytanie warstwy/danych.",
+    "propozycja_pl": "Wczytaj ponownie",
+    "alternatywy": "Przeładuj",
+    "obecnie_w_qgis": "„reload” (19 tekstów): „wczytaj ponownie” 8, „Uruchom ponownie” („Reload QGIS”), „Ponów” 1 (błąd, = Redo).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 1,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Mozilla: Reload → „Odśwież” lub „Wczytaj ponownie”. „Przeładuj” (Qt Creator) – kalka, unikać. „Reload → Ponów” jest błędem (Ponów = Redo w glosariuszu!). „Reload QGIS” w kontekście wtyczek oznacza ponowne uruchomienie – „Uruchom ponownie QGIS” poprawne.",
+    "zrodla": [
+     "Mozilla Transvision (pamięć tłumaczeń Firefox/gecko-strings, en-US→pl) – zapytania API: Toolbars→Paski narzędzi; Customize Toolbar…→Dostosuj pasek narzędzi…; Keyboard Shortcuts→Skróty klawiaturowe; Crash Reports→Zgłoszenia awarii; New Tab→Nowa karta; Tags→Etykiety; Favorites→Ulubione; Experimental→Eksperymentalne; (deprecated)→(przestarzałe); Uninstall→Odinstaluj; Environment Variables→Zmienne środowiskowe; Task Manager→Menedżer zadań; Reload→Odśwież / Wczytaj ponownie; Sidebar→Panel boczny; Preview→Podgląd; History→Historia; Cancel→Anuluj: https://transvision.flod.org/api/v1/tm/gecko_strings/en-US/pl/Tags/",
+     "Qt Creator – polski plik tłumaczenia qtcreator_pl.ts (Combo Box→Pole wyboru, Check Box→Przycisk wyboru, Tooltip→Podpowiedź, Close All Tabs→Zamknij wszystkie karty, Keyboard Shortcuts→Skróty klawiszowe, Deprecated→Przestarzałe, Enable crash reporting→Włącz raportowanie awarii): https://raw.githubusercontent.com/qt-creator/qt-creator/master/share/qtcreator/translations/qtcreator_pl.ts",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "script / script editor",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "script",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Skrypt (Python/Processing).",
+    "propozycja_pl": "skrypt",
+    "alternatywy": "",
+    "obecnie_w_qgis": "100 tekstów ze „script”: „skrypt…” 97; „Open Script” → „Otwórz skrypt” i „Open Script…” → „Wczytaj skrypt…”; „embedded script” → „zaszyty” (2×) i „osadzony” (1×); „Add Script to Toolbox…” → „Dodaj skrypt do Panelu algorytmów…”.",
+    "zmiana_w_qgis": "zmiana: „Generate GDAL script” → „Utwórz skrypt GDAL” → „Stwórz skrypt GDAL”; „Open Script” ma teraz dwie formy (Otwórz/Wczytaj); reszta bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Termin bezsporny. Niespójności: Toolbox w glosariuszu = „Przybornik algorytmów”, a tu „Panel algorytmów” – ujednolicić. „Open Script…” → raczej „Otwórz skrypt…” (open = Otwórz w glosariuszu; „Wczytaj” dla load). „zaszyte skrypty” → „osadzone skrypty” (embedded = osadzony).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "script editor",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Edytor skryptów (konsola Pythona, Edytor skryptów przetwarzania).",
+    "propozycja_pl": "edytor skryptów",
+    "alternatywy": "edytor kodu",
+    "obecnie_w_qgis": "Występuje w 100 tekstach ze „script” razem z terminem „skrypt” (dokładna liczba dla edytora nieustalona).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Termin bezsporny. Zob. hasło script.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "style library / style database",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "style library",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Biblioteka stylów (symbole, skale barw itd.).",
+    "propozycja_pl": "biblioteka stylów",
+    "alternatywy": "baza stylów",
+    "obecnie_w_qgis": "„biblioteka” 3 z 29 tekstów.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Spójne. „Download new styles from the online QGIS style repository” → „…z internetowego repozytorium stylów QGIS” – poprawne (dziś: QGIS Hub).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "style database",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Baza danych stylów (symbology-style.db lub plik .xml/.db).",
+    "propozycja_pl": "baza danych stylów",
+    "alternatywy": "baza stylów",
+    "obecnie_w_qgis": "29 tekstów: „baza danych stylów” 23; „Create Style Database” → „Stwórz bazę danych stylów” (2×) obok „Utwórz bazę danych stylu z projektu”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 2,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "W poleceniach „Utwórz” zamiast „Stwórz” (Microsoft/LibreOffice: Utwórz).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "tab / group / container (form layout)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "container",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Kontener – ogólny element struktury formularza atrybutów (obok karty i grupy); także wiersz/kolumna.",
+    "propozycja_pl": "kontener",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Container” → „kontener”.",
+    "zmiana_w_qgis": "bez zmian co do kart/zakładek; w „group box” zob. hasło „group box”",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Zachować „kontener” jako termin ogólny. Zob. hasła tab (karta) i group box (grupa).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "tab (karta w oknie / formularzu)",
+    "dopisek": "W układzie formularza: „Add a new tab or group to the form layout” → „Dodaj nową kartę lub grupę do układu formularza”, ale „Tab” (typ kontenera) → „Zakładka” (2×) – ujednolicić do „karta” (zależne od decyzji tab = karta). Alternatywa: „zakładka”."
+   },
+   {
+    "en": "group box",
+    "dopisek": "W układzie formularza: „Group Box” → „Ramka grupy” (4×), „Dodaj pudełko grupy” (2×, błąd – usunąć „pudełko grupy”); proponowane „grupa”."
+   }
+  ]
+ },
+ {
+  "en_stare": "task manager / background task",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "task manager",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Widżet menedżera zadań na pasku stanu.",
+    "propozycja_pl": "menedżer zadań",
+    "alternatywy": "zarządzanie zadaniami",
+    "obecnie_w_qgis": "„menedżer zadań” (1×, „Konfigurowanie menedżera zadań”).",
+    "zmiana_w_qgis": "zmiana: uzupełniono formy liczby mnogiej „%n działające zadanie / działających zadań”",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Mozilla/Windows: „Menedżer zadań”. Decyzja o „Manager” (Menedżer vs Zarządzanie) jest wspólna dla całego glosariusza – obecnie QGIS ma 41× „Zarządzanie …” wobec 3× „Menedżer”, 1× „menadżer” (forma niepoprawna).",
+    "zrodla": [
+     "Mozilla Transvision (pamięć tłumaczeń Firefox/gecko-strings, en-US→pl) – zapytania API: Toolbars→Paski narzędzi; Customize Toolbar…→Dostosuj pasek narzędzi…; Keyboard Shortcuts→Skróty klawiaturowe; Crash Reports→Zgłoszenia awarii; New Tab→Nowa karta; Tags→Etykiety; Favorites→Ulubione; Experimental→Eksperymentalne; (deprecated)→(przestarzałe); Uninstall→Odinstaluj; Environment Variables→Zmienne środowiskowe; Task Manager→Menedżer zadań; Reload→Odśwież / Wczytaj ponownie; Sidebar→Panel boczny; Preview→Podgląd; History→Historia; Cancel→Anuluj: https://transvision.flod.org/api/v1/tm/gecko_strings/en-US/pl/Tags/",
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "background task",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Zadania w tle (QgsTask) – np. zapisywanie, indeksowanie.",
+    "propozycja_pl": "zadanie (w tle)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„zadanie”; „%n active task(s) running” → „%n działające zadanie | …” (formy liczby mnogiej uzupełnione).",
+    "zmiana_w_qgis": "zmiana: uzupełniono formy liczby mnogiej „%n działające zadanie / działających zadań”",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Uzupełnić formy liczby mnogiej (%n): „Trwa %n aktywne zadanie / aktywne zadania / aktywnych zadań”.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "units: metric / imperial / nautical",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "metric",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Metryczny system jednostek.",
+    "propozycja_pl": "metryczne",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Brak osobnych tekstów w danych.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Nazwy jednostek pisane małą literą – zgodnie z obecną praktyką QGIS.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "imperial",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Imperialny system jednostek (stopy, mile, jardy).",
+    "propozycja_pl": "imperialne",
+    "alternatywy": "anglosaskie (imperial), brytyjskie",
+    "obecnie_w_qgis": "„imperial” → „imperialny” (1 tekst, „imperialnych czy metrycznych wzorów”).",
+    "zmiana_w_qgis": "zmiana: „imperial” przetłumaczono jako „imperialny”",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "„Imperialny” jest dziś powszechny (np. ustawienia jednostek w aplikacjach), „anglosaski” – w tradycyjnej literaturze metrologicznej; do decyzji. Nazwy jednostek pisane małą literą („stopy”) – zgodnie z obecną praktyką QGIS.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "nautical",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Morski system jednostek (mile morskie); także styl ramki siatki z kartografii morskiej.",
+    "propozycja_pl": "morskie",
+    "alternatywy": "",
+    "obecnie_w_qgis": "10 tekstów z „nautical”: „mile morskie” (kwadratowe), „Zebra (morska)”, „Obramowanie liniowe (morskie)” – bez „nautical”.",
+    "zmiana_w_qgis": "zmiana: „Zebra (Nautical)” → „Zebra (morska)” i „Line Border (Nautical)” → „Obramowanie liniowe (morskie)” (wcześniej nieprzetłumaczone „nautical”)",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "W ramkach siatki (Line Border/Zebra Nautical) „(morska)” – styl ramki z kartografii morskiej. Nazwy jednostek pisane małą literą („mile morskie kwadratowe”) – zgodnie z obecną praktyką QGIS.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "upgrade / reinstall / downgrade (plugin)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "upgrade",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Aktualizacja wtyczki do nowszej wersji.",
+    "propozycja_pl": "aktualizuj (zaktualizuj)",
+    "alternatywy": "uaktualnij",
+    "obecnie_w_qgis": "„Aktualizuj”, „Dostępne do aktualizacji” (w 21 tekstach z upgrade/reinstall/downgrade).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Mozilla stosuje wymiennie Aktualizuj/Uaktualnij/Zaktualizuj – w QGIS trzymać się „Aktualizuj” (polecenie) i „aktualizacja”. Dla „Upgradeable” jedna forma: „Z dostępną aktualizacją” lub „Do aktualizacji”; „Aktualizowalne” brzmi sztucznie.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "reinstall",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Ponowna instalacja tej samej wersji wtyczki.",
+    "propozycja_pl": "zainstaluj ponownie",
+    "alternatywy": "przeinstaluj",
+    "obecnie_w_qgis": "„Przeinstaluj wtyczkę”, „Dostępne do reinstalacji” (w 21 tekstach z upgrade/reinstall/downgrade).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "„Zainstaluj ponownie” (wzorzec Microsoft/Mozilla „Uruchom ponownie”) – „Przeinstaluj” dopuszczalne potocznie. „Reinstallable” → „Do ponownej instalacji”.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "downgrade",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Instalacja starszej wersji wtyczki.",
+    "propozycja_pl": "zainstaluj starszą wersję",
+    "alternatywy": "przywróć poprzednią wersję",
+    "obecnie_w_qgis": "„Downgrade Plugin” → „Zainstaluj starszą wersję wtyczki”, „Dostępna starsza wersja”; „Downgrades … to the experimental version” → „Instaluje eksperymentalną wersję…” (zgubiony sens).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Opis „Downgrades … to the experimental version” powinien zachować sens przejścia na wcześniejszą wersję.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet: zrodla/2026-12-07/qgis_pl_transifex_2026-12-07.ts (w tym repozytorium)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "majority / minority",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "majority",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Najczęstsza wartość w komórkach rastra (statystyki strefowe).",
+    "propozycja_pl": "większość",
+    "alternatywy": "dominanta / wartość najczęstsza",
+    "obecnie_w_qgis": "„Większość” (samodzielny tekst).",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Znaczenie jest zrozumiałe, ale w statystyce lepsze „wartość najczęstsza”; ujednolicić z „dominanta”. Rozważyć „najczęstsza wartość” (URK).",
+    "zrodla": [
+     "URK Kraków, „GIS w badaniach przyrodniczych” – statystyki strefowe: średnia, mediana, odchylenie standardowe, najczęstsza/najrzadsza wartość (widziane w wynikach wyszukiwania, nie otwierano) [zweryfikowano 12.2026: potwierdza częściowo – Źródło używa „najczęstsza/najrzadsza wartość”, nie „większość/mniejszość”.]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "minority",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Najrzadsza wartość w komórkach rastra (statystyki strefowe).",
+    "propozycja_pl": "mniejszość",
+    "alternatywy": "wartość najrzadsza",
+    "obecnie_w_qgis": "„Mniejszość” (samodzielny tekst).",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Znaczenie jest zrozumiałe, ale w statystyce lepsze „wartość najrzadsza”. Rozważyć „najrzadsza wartość” (URK).",
+    "zrodla": [
+     "URK Kraków, „GIS w badaniach przyrodniczych” – statystyki strefowe: średnia, mediana, odchylenie standardowe, najczęstsza/najrzadsza wartość (widziane w wynikach wyszukiwania, nie otwierano) [zweryfikowano 12.2026: potwierdza częściowo – Źródło używa „najczęstsza/najrzadsza wartość”, nie „większość/mniejszość”.]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "invalid geometry / valid geometry",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "invalid geometry",
+    "kategoria": "Dane i geometria",
+    "definicja": "Geometria niespełniająca reguł poprawności OGC/ISO 19107 (np. samoprzecięcia, niedomknięte pierścienie).",
+    "propozycja_pl": "nieprawidłowa geometria",
+    "alternatywy": "niepoprawna geometria (rzadziej)",
+    "obecnie_w_qgis": "„nieprawidłowy” (ok. 239 z 369 tekstów z invalid), „niepoprawny” (ok. 65), „błędny” (ok. 10), „nieważny” (3, tylko certyfikaty).",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "Dwa synonimy używane równolegle (np. „niepoprawna geometria” obok „nieprawidłowe geometrie”). Proponuje się „prawidłowy” (zgodnie z przewagą), „nieważny” zostawić dla certyfikatów (not valid after). [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „do kontroli poprawności geometrycznej obiektów lub kontroli spójności dziedziny” [otwarto i sprawdzono cytat 28.12.2026]: http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+     "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty) (wykaz kontroli): „Kontrole prawidłowości geometrii i topologii” [otwarto i sprawdzono cytat 28.12.2026]: http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "valid geometry",
+    "kategoria": "Dane i geometria",
+    "definicja": "Geometria spełniająca reguły poprawności OGC/ISO 19107.",
+    "propozycja_pl": "prawidłowa geometria",
+    "alternatywy": "poprawna geometria",
+    "obecnie_w_qgis": "„valid” = „prawidłowy” 68 / „poprawny” 57.",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "Dwa synonimy używane równolegle (np. „niepoprawna geometria” obok „nieprawidłowe geometrie”). Proponuje się „prawidłowy” (zgodnie z przewagą), „nieważny” zostawić dla certyfikatów (not valid after). [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „do kontroli poprawności geometrycznej obiektów lub kontroli spójności dziedziny” [otwarto i sprawdzono cytat 28.12.2026]: http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+     "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty) (wykaz kontroli): „Kontrole prawidłowości geometrii i topologii” [otwarto i sprawdzono cytat 28.12.2026]: http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "empty geometry / null geometry",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "empty geometry",
+    "kategoria": "Dane i geometria",
+    "definicja": "Geometria o zerowej liczbie elementów (empty).",
+    "propozycja_pl": "pusta geometria (empty)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„pusta geometria” (11 z 15); „Non null geometries” = „Niepuste geometrie”.",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "Rozróżnienie empty/null nie jest zachowane w tłumaczeniu (obie to „pusta”); do decyzji, czy rozróżniać. Zob. hasło null geometry.",
+    "zrodla": [
+     "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład „Standaryzacja modeli danych przestrzennych” (bez daty): „IsEmpty( ):Integer – zwraca wartość 1, jeśli obiekt nie posiada geometrii” [otwarto i sprawdzono cytat 28.12.2026]: https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "null geometry",
+    "kategoria": "Dane i geometria",
+    "definicja": "Obiekt bez geometrii (null).",
+    "propozycja_pl": "brak geometrii (null)",
+    "alternatywy": "geometria NULL",
+    "obecnie_w_qgis": "„geometria NULL” (3), „brak geometrii” (2); „Feature geometry is null” = „Obiekt nie ma geometrii”.",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "Rozróżnienie empty/null nie jest zachowane w tłumaczeniu (obie to „pusta”); do decyzji, czy rozróżniać. Zob. hasło empty geometry. Cytat z Izdebskiego („IsEmpty… nie posiada geometrii”) dotyczy raczej empty.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": [
+   {
+    "en": "NULL",
+    "dopisek": "W odniesieniu do geometrii: „geometria NULL” (3 teksty), „brak geometrii” (2), „Feature geometry is null” → „Obiekt nie ma geometrii” – zob. hasło null geometry."
+   }
+  ]
+ },
+ {
+  "en_stare": "parent / child (relacje i hierarchia)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "parent",
+    "kategoria": "Dane i geometria",
+    "definicja": "Obiekt/warstwa/tabela nadrzędna w relacji lub hierarchii.",
+    "propozycja_pl": "nadrzędny (relacje)",
+    "alternatywy": "rodzic (nie stosować)",
+    "obecnie_w_qgis": "„parent” = „nadrzędny” (ok. 36 z 42): „Tabela nadrzędna”.",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "W relacjach parent = nadrzędny. Brak źródła fachowego dla całej pary.",
+    "zrodla": [
+     "Microsoft Learn, Ograniczenia klucza podstawowego i obcego, pl-pl: „akcja usuwania lub aktualizacji w wierszu tabeli nadrzędnej jest cofana” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/primary-and-foreign-key-constraints"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "child",
+    "kategoria": "Dane i geometria",
+    "definicja": "Obiekt/warstwa/tabela podrzędna w relacji; elementy zagnieżdżone (algorytm potomny, ustawienie potomne).",
+    "propozycja_pl": "podrzędny (relacje); potomny (hierarchia węzłów i algorytmów)",
+    "alternatywy": "dziecko (nie stosować)",
+    "obecnie_w_qgis": "„child” = „potomny” (ok. 56 z 68) i „podrzędny” (ok. 8): „tabela potomna”, „obiekt potomny”, „funkcje podrzędne” (błąd).",
+    "zmiana_w_qgis": "nowe",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "W relacjach child bywa „potomny” albo „podrzędny”; wypada ujednolicić parę: nadrzędny/podrzędny (relacje, formularze) i nadrzędny/potomny (drzewa).",
+    "zrodla": [
+     "Microsoft Learn, Określanie obliczonych kolumn w tabeli, pl-pl: „W podrzędnej właściwości (Formuła) wprowadź wyrażenie tej kolumny” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/relational-databases/tables/specify-computed-columns-in-a-table"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "pin / unpin",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "pin",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Przypinanie etykiet i diagramów na mapie, projektów na liście i pól do listy w interfejsie.",
+    "propozycja_pl": "przypnij; przypięty",
+    "alternatywy": "przytwierdź, zablokuj (etykiety)",
+    "obecnie_w_qgis": "16 tekstów: „Przypnij etykiety i kartodiagramy”, „przypięte etykiety”, „Przypnij do listy”, „przypięte projekty”, „przycisk z pinezką”. Spójnie. Kolizja: „Przypnij” używane też jako „Dock” (5 tekstów).",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Jeżeli „dock” zostanie oddane jako „zadokuj”, „przypnij” pozostaje wyłącznie dla pin. W języku UI „pin” jako rzeczownik (ikona) → „pinezka”.",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "unpin",
+    "kategoria": "Projekt i aplikacja",
+    "definicja": "Odpinanie etykiet i diagramów na mapie, projektów na liście i pól z listy w interfejsie.",
+    "propozycja_pl": "odepnij; odpięty",
+    "alternatywy": "odblokuj (etykiety)",
+    "obecnie_w_qgis": "„Odepnij etykiety i kartodiagramy”, „Odepnij z listy”. Spójnie.",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Przeciwieństwo „pin” (zob. to hasło).",
+    "zrodla": [
+     "Polskie tłumaczenie QGIS (Transifex, stan z 7.12.2026) – analiza własna jako opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "easting / northing",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "easting",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Współrzędna wschodnia płaskiej prostokątnej (w geodezji PL: Y).",
+    "propozycja_pl": "współrzędna wschodnia",
+    "alternatywy": "współrzędna Y (geodezja)",
+    "obecnie_w_qgis": "„współrzędna wschód-zachód” (GRASS, ok. 8 z 12 tekstów dla easting/northing łącznie), „wschód”.",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do dyskusji",
+    "uwagi": "W polskiej geodezji X to współrzędna północna, Y – wschodnia (odwrotnie niż w GIS); w opisach warto zaznaczyć.",
+    "zrodla": [
+     "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Osie układów współrzędnych płaskich prostokątnych ... oznacza się literami: oś północną - literą x, a oś wschodnią - literą y” [otwarto i sprawdzono cytat 28.12.2026]: https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   },
+   {
+    "en": "northing",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Współrzędna północna płaskiej prostokątnej (w geodezji PL: X).",
+    "propozycja_pl": "współrzędna północna",
+    "alternatywy": "współrzędna X (geodezja)",
+    "obecnie_w_qgis": "„współrzędna północ-południe” (GRASS, ok. 8 z 12 tekstów dla easting/northing łącznie), „północ”.",
+    "zmiana_w_qgis": "nowe hasło",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do dyskusji",
+    "uwagi": "W polskiej geodezji X to współrzędna północna, Y – wschodnia (odwrotnie niż w GIS); w opisach warto zaznaczyć.",
+    "zrodla": [
+     "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „Osie układów współrzędnych płaskich prostokątnych ... oznacza się literami: oś północną - literą x, a oś wschodnią - literą y” [otwarto i sprawdzono cytat 28.12.2026]: https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+     "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „x i oznacza współrzędną północną dowolnego punktu z pasa południkowego” [otwarto i sprawdzono cytat 28.12.2026]: https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": true
+   }
+  ],
+  "scalic": []
+ }
+]

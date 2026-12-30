@@ -1,0 +1,664 @@
+{
+ "hasla": [
+  {
+   "en": "scale dependent",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Cecha (widoczność, rozmiar, etykiety) włączana lub zmieniana w zależności od bieżącej skali mapy.",
+   "propozycja_pl": "zależny od skali",
+   "alternatywy": "zależna od skali (w rodzaju żeńskim); „zakres skal” przy ustawieniach min/maks.",
+   "obecnie_w_qgis": "Spójnie „zależny od skali” (11 z 11 tekstów ze „scale dependent”; „Widoczność zależna od skali”, „rozmiar zależny od skali”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Hasło spójne z użyciem w QGIS; brak otwartego polskiego źródła fachowego z tą dokładną formą (znalezione wyniki to dokumentacja komercyjnego dostawcy, pominięta zgodnie z zakazem).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "annotation layer",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Warstwa przechowująca adnotacje (teksty, kształty, symbole) rysowane na mapie niezależnie od obiektów warstw danych.",
+   "propozycja_pl": "warstwa adnotacji",
+   "alternatywy": "",
+   "obecnie_w_qgis": "Spójnie „warstwa adnotacji” (15 z 15 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Powiązane z istniejącym hasłem „annotation” = adnotacja oraz „layer” = warstwa; hasło jest złożeniem obu i nie koliduje. Brak polskiego źródła dla całego terminu.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "time range",
+   "kategoria": "Sieci, GPS i czas",
+   "definicja": "Przedział czasu ograniczony datą/czasem początku i końca, np. do filtrowania danych czasowych.",
+   "propozycja_pl": "zakres czasowy",
+   "alternatywy": "zakres czasu; przedział czasu",
+   "obecnie_w_qgis": "„zakres czasu/czasowy” w 12 z 12 tekstów dopasowanych do „zakres… czas…”.",
+   "zmiana_w_qgis": "nowe hasło (szkic „zakres czasu” zmieniony na „zakres czasowy” wg źródła)",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Szkic „zakres czasu” zmieniony na „zakres czasowy”: tak nazywa się element metadanych INSPIRE 5.1 w materiale szkoleniowym na ekoportal.gov.pl (rozporządzenie 1205/2008 używa tej samej nazwy, ale EUR-Lex był niedostępny, więc go nie cytuję).",
+   "zrodla": [
+    {
+     "opis": "S. Bury (Wrocławski Instytut Zastosowań Informacji Przestrzennej), Metadane – poziom podstawowy, materiał szkoleniowy na ekoportal.gov.pl (schemat elementów metadanych INSPIRE; cytat z PDF, znaki polskie odtworzone): „5.1. Zakres czasowy”",
+     "url": "https://www.ekoportal.gov.pl/fileadmin/Ekoportal/Geoinformacja/materialy_szkoleniowe/Metadane_poziom_podstawowy.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "deselect",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Usunięcie obiektów z bieżącego zaznaczenia.",
+   "propozycja_pl": "odznacz",
+   "alternatywy": "usuń zaznaczenie",
+   "obecnie_w_qgis": "„odznacz” (28 z 28 tekstów; w ok. 30 wystąpieniach także „Odznacz wszystko”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Spójne z przyjętą decyzją select = zaznacz. Brak otwartego źródła fachowego dla formy „odznacz”. Ta sama strona używa też opisowo „usuń zaznaczenie”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania, tabela: „Rekursywnie … | Zaznacz lub odznacz | Nie. | recursive”",
+     "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "unit",
+   "kategoria": "Dane i geometria",
+   "definicja": "Wielkość przyjęta za wzorzec przy pomiarze (np. metr, stopień); także jednostka mapy lub warstwy.",
+   "propozycja_pl": "jednostka",
+   "alternatywy": "jednostka miary (przy pełnym wyrażeniu)",
+   "obecnie_w_qgis": "„jednostka” (236 z 253 tekstów); w 25 tekstach pojawia się także „miara” (np. „jednostki miary”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Kolizja z istniejącymi hasłami zawierającymi „units” (map units = jednostki mapy; units: metric/imperial/nautical). Hasło dotyczy samego słowa „unit” poza tymi złożeniami. Możliwe znaczenie „unit” = jednostka administracyjna/obiekt rozdzielane w nawiasie, jeśli grupa chce. Ustawa potwierdza „jednostka (miary)”; kopia ustawy nie jest oficjalnym tekstem jednolitym, wersję z ISAP warto zweryfikować.",
+   "zrodla": [
+    {
+     "opis": "Ustawa z 11 maja 2001 r. Prawo o miarach, art. 4 (kopia tekstu ustawy na emd.net.pl; cytat z PDF, znaki polskie odtworzone): „legalna jednostka miary – jednostkę miary, której stosowanie jest nakazane lub dozwolone przepisem prawnym”",
+     "url": "https://www.emd.net.pl/Prawo_o_miarach.pdf",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "version",
+   "kategoria": "Projekt i aplikacja",
+   "definicja": "Numer lub odmiana wydania programu, pliku lub standardu.",
+   "propozycja_pl": "wersja",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„wersja” (193 z 201 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasła nie zawierają „version” jako osobnego terminu. W przewodniku Microsoft jest przykład „IP Version 6 → Protokół IP w wersji 6” (tekst PDF z uszkodzonymi znakami po ekstrakcji), co potwierdza „wersja”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „IP Version 6 Protok… IP w wersji 6”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "directory",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Element struktury systemu plików zawierający pliki i inne katalogi.",
+   "propozycja_pl": "katalog",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„katalog” (137 z 143 tekstów); „folder” w 3.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Powiązane z hasłem „folder”: Wikipedia PL odróżnia katalog (struktura fizyczna systemu plików) od folderu (pojęcie interfejsu, może być wirtualne). Spójność directory = katalog dobrze współgra z tym rozróżnieniem.",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, „Katalog (informatyka)”: „Katalog jest nieodłącznie związany z systemem plików i jest on fizycznie przechowywany na dysku.”",
+     "url": "https://pl.wikipedia.org/wiki/Katalog_(informatyka)",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "folder",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Pojemnik na pliki widziany w interfejsie użytkownika (także wirtualny, np. w przeglądarce lub bazie danych).",
+   "propozycja_pl": "folder",
+   "alternatywy": "katalog (gdy oryginał mówi „directory”)",
+   "obecnie_w_qgis": "„katalog” w 59 z 78 tekstów, „folder” w 18, 1 inaczej.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": "ok. 59 tekstów ze „folder” tłumaczonych jako „katalog”",
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Szkic miał „folder / katalog”; proponuję jeden termin „folder”, bo „directory” ma już „katalog”, a źródła odróżniają oba pojęcia. Do rozstrzygnięcia: czy grupa chce rozróżniać, czy ujednolicić jako „katalog”. Przewodnik Microsoft używa formy „folderu” w komunikatach (np. „utworzenia folderu”).",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, „Katalog (informatyka)”: „Folder natomiast może być wirtualny i istnieć tylko w obrębie danego systemu operacyjnego.”",
+     "url": "https://pl.wikipedia.org/wiki/Katalog_(informatyka)",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    },
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Wystąpił błąd podczas próby utworzenia folderu.”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "level",
+   "kategoria": "Dane i geometria",
+   "definicja": "Stopień lub warstwa w hierarchii (poziom przybliżenia, poziom szczegółowości, poziom dziennika).",
+   "propozycja_pl": "poziom",
+   "alternatywy": "stopień (w kontekście skali/hierarchii)",
+   "obecnie_w_qgis": "„poziom” (102 z 123 tekstów); 19 tekstów z „warstw…” (inne znaczenia, np. „level” = warstwa w kontekście 3D/kafelków).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Hasło wieloznaczne: ewentualnie rozdzielić np. „level (zoom)”, „level (log)”. Brak źródła fachowego.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "character",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Pojedynczy znak tekstu (litera, cyfra, symbol).",
+   "propozycja_pl": "znak",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„znak” (92 z 116 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Hasło oczywiste w informatyce; brak szczegółowo sprawdzonego źródła. Uwaga na kolizję słowa „znak” z „sign/mark/symbol” (znak kartograficzny).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "title",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Nazwa nadawana mapie, układowi lub wykresowi, wyświetlana jako nagłówek.",
+   "propozycja_pl": "tytuł",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„tytuł” (95 z 114 tekstów), „nazwa” w 15.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Źródło potwierdza „tytuł” tylko jako część nazwy elementu metadanych „tytuł zasobu”; w interfejsie (mapa, układ wydruku) znaczenie jest to samo.",
+   "zrodla": [
+    {
+     "opis": "S. Bury (Wrocławski Instytut Zastosowań Informacji Przestrzennej), Metadane – poziom podstawowy, materiał szkoleniowy na ekoportal.gov.pl (schemat elementów metadanych INSPIRE; cytat z PDF, znaki polskie odtworzone): „1.1. Tytuł zasobu”",
+     "url": "https://www.ekoportal.gov.pl/fileadmin/Ekoportal/Geoinformacja/materialy_szkoleniowe/Metadane_poziom_podstawowy.pdf",
+     "otwarte": true,
+     "rodzaj": "podręcznik/skrypt"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "target",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Obiekt, warstwa lub układ, do którego coś jest przekazywane lub stosowane (w odróżnieniu od źródła).",
+   "propozycja_pl": "docelowy",
+   "alternatywy": "cel",
+   "obecnie_w_qgis": "„docelow-” w 79 ze 102 tekstów, „cel”/„Cel” w kilku, „przeznaczenie” w 1.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Koliduje semantycznie z „destination”; proponuję rozróżnienie: target = docelowy (np. warstwa docelowa), destination = cel / miejsce docelowe. Brak źródła fachowego.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania: „Ścieżka pliku danych docelowych.”",
+     "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "destination",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Miejsce, do którego trafia wynik lub plik (np. folder docelowy, współrzędne docelowe).",
+   "propozycja_pl": "docelowy",
+   "alternatywy": "miejsce docelowe; cel",
+   "obecnie_w_qgis": "„docelow-” w 98 ze 118 tekstów, „cel” w 103 (często w złożeniach), „wynikowy” w 9.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Zob. „target”. Rozdzielenie obu terminów wymaga decyzji grupy; w QGIS oba często mają „docelowy”. Microsoft używa „docelowy” także dla „destination”, bez rozróżnienia.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania: „Zachowaj hierarchię: zachowuje hierarchię plików w folderze docelowym.”",
+     "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "component",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Część składowa większej całości (np. składowa koloru, składnik wyrażenia, komponent sieci).",
+   "propozycja_pl": "składowa",
+   "alternatywy": "składnik; komponent",
+   "obecnie_w_qgis": "„składow-” 62, „komponent” 9, „składnik” 3, „element” 7 (ze 95 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": "ok. 20 tekstów z „komponent”/„element” zamiast „składowa/składnik”",
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Kolizja z hasłem „element” (item = element). Rozważyć: składowa koloru/wektora, składnik systemu/wtyczki.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "download",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Pobranie pliku lub danych z serwera na komputer użytkownika.",
+   "propozycja_pl": "pobierz",
+   "alternatywy": "pobieranie; pobrany",
+   "obecnie_w_qgis": "„pobier-” 66, „pobra-” 41 (112 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Wprowadzono też formę rzeczownikową „pobieranie”. Brak otwartego źródła z dokładną formą w tej paczce.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Przekazywanie lub pobieranie treści – obraz i plik, Power Automate: „Wykonaj te kroki, aby dodać do przepływu akcję Pobieranie pliku lub obrazu.”",
+     "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "upload",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Przesłanie pliku lub danych z komputera użytkownika na serwer.",
+   "propozycja_pl": "prześlij",
+   "alternatywy": "przesyłanie; przekaż / przekazywanie (Microsoft); wyślij / wysyłanie",
+   "obecnie_w_qgis": "„przesył-” 17, „wysył-” 3, „prześl-” 2, „wczyt-” 2, pozostałe inaczej/pominięte 15 (ze 37 tekstów).",
+   "zmiana_w_qgis": "nowe hasło (szkic „wyślij” zmieniony na „prześlij”)",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": "ok. 20 tekstów (wszystkie niezgodne z „wyślij”; zgodne z „prześlij” ok. 19)",
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Szkic „wyślij / wysyłanie” zmieniony na „prześlij / przesyłanie”: w QGIS przeważa „przesyłanie” (17 z 37 tekstów) i ta forma pojawia się w polskiej dokumentacji Microsoft w tym samym znaczeniu, ale Microsoft nazwę akcji oddaje jako „Przekaż”. Wybór prześlij vs przekaż zostaje grupie.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Przekazywanie lub pobieranie treści – obraz i plik, Power Automate: „W tym przykładzie pliki do przesłania to zawartość załączników z wiadomości e-mail zarejestrowanej wcześniej w przepływie.”",
+     "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Microsoft Learn, ta sama strona: „Wykonaj te kroki, aby dodać do przepływu akcję Przekaż plik lub obraz.”",
+     "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "element",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Składowa struktury (np. element układu wydruku, węzeł dokumentu XML).",
+   "propozycja_pl": "element",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„element” (71 z 83 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Zgodne z przyjętą decyzją item = element; „element” tłumaczy też „element” w XML/układzie. Przewodnik Microsoft używa „element” w komunikatach (np. „ten element nie może być pusty”), co jest zgodne.",
+   "zrodla": [
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Niestety, ten element nie może być pusty...”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "factor",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Liczba mnożona przez inną wielkość (np. współczynnik skali).",
+   "propozycja_pl": "współczynnik",
+   "alternatywy": "czynnik (matematyka); mnożnik",
+   "obecnie_w_qgis": "„współczynnik” (68 z 69 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Brak sprawdzonego źródła; Wikipedia PL „Współczynnik” to tylko strona ujednoznaczniająca.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "sort",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Uporządkowanie elementów według wybranego klucza.",
+   "propozycja_pl": "sortuj",
+   "alternatywy": "sortowanie; porządkuj",
+   "obecnie_w_qgis": "„sortuj”/„sortow-” (68 z 74 tekstów), „porząd-” 4.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Źródło pomocnicze potwierdza czasownik/rzeczownik „sortowanie”, ale samo nie rozstrzyga formy rozkazującej.",
+   "zrodla": [
+    {
+     "opis": "Wikipedia PL, „Sortowanie”: „Sortowanie – jeden z podstawowych problemów informatyki, polegający na uporządkowaniu zbioru danych względem pewnych cech”",
+     "url": "https://pl.wikipedia.org/wiki/Sortowanie",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "exception",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Zdarzenie przerywające normalny przebieg programu (np. wyjątek Pythona).",
+   "propozycja_pl": "wyjątek",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„wyjątek/wyjątk-” (34 z 38 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Znaczenie informatyczne (wyjątek Pythona) i ogólne („wyjątek od reguły”) pokrywają się w polskim słowie.",
+   "zrodla": [
+    {
+     "opis": "Dokumentacja Pythona po polsku, Błędy i wyjątki: „Błędy zauważone podczas wykonania programu są nazywane wyjątkami i nie zawsze są niedopuszczalne”",
+     "url": "https://docs.python.org/pl/3/tutorial/errors.html",
+     "otwarte": true,
+     "rodzaj": "wolne oprogramowanie"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "registry",
+   "kategoria": "Projekt i aplikacja",
+   "definicja": "Rejestr systemu lub aplikacji z ustawieniami (np. rejestr Windows, rejestr typów).",
+   "propozycja_pl": "rejestr",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„rejestr” (39 z 39 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Brak sprawdzonego źródła w tej paczce; przy „registry” w kontekście QGIS (rejestr typów, rejestr wtyczek) „rejestr” jest oczywisty.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "prefix",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Ciąg znaków dołączany na początku nazwy (np. prefiks nazwy pliku, tabeli).",
+   "propozycja_pl": "przedrostek",
+   "alternatywy": "prefiks",
+   "obecnie_w_qgis": "„przedrostek” (26 z 33 tekstów), „prefix” pozostawiono w 5.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": "ok. 5 tekstów z nieprzetłumaczonym „prefix”",
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Wybór między „przedrostek” (polskie) a „prefiks” (zapożyczenie, często w informatyce) wymaga decyzji; w kontekście nazw plików obie formy występują. Ten sam artykuł Microsoftu używa obu form (prefiks i przedrostek), więc źródło nie rozstrzyga.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania, Microsoft Fabric: „Prefiks nazwy obiektu blob w danym kontenerze skonfigurowanym do filtrowania źródłowych obiektów blob.”",
+     "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Ta sama strona, w tabeli podsumowania: „• Ścieżka pliku •Przedrostek• Ścieżka folderu z symbolami wieloznacznymi”",
+     "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "clipboard",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Obszar pamięci przechowujący tymczasowo skopiowane lub wycięte dane.",
+   "propozycja_pl": "schowek",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„schowek” (26 z 26 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Istniejące hasło „clip” nie koliduje. Przewodnik Microsoft potwierdza „Schowek”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „image to the clipboard … do Schowka”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Wikipedia PL, „Schowek”: „część pamięci komputera (specjalnie wydzielona), zarezerwowana w systemach operacyjnych”",
+     "url": "https://pl.wikipedia.org/wiki/Schowek",
+     "otwarte": true,
+     "rodzaj": "pomocnicze"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "blank",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Bez zawartości (puste pole, pusty dokument lub wartość).",
+   "propozycja_pl": "pusty",
+   "alternatywy": "",
+   "obecnie_w_qgis": "„pusty” (25 z 27 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Przewodnik Microsoft: „ten element nie może być pusty”. Uwaga: „blank” (puste) ≠ „NULL” (wartość pusta); sprawdzić wobec pojęcia NULL.",
+   "zrodla": [
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Niestety, ten element nie może być pusty...”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "close",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Zamknięcie okna, projektu, pliku lub wielokąta.",
+   "propozycja_pl": "zamknij",
+   "alternatywy": "zamykanie; zamknięty (przy poligonach); bliski (dla „close to”)",
+   "obecnie_w_qgis": "„zamk-/zamyk-” w ok. 48 z 72 tekstów (wg wstępnej analizy; mój licznik: 55 tekstów ze słowem „close”, z czego „Zamknij” 9 dokładnych), „bliski/bliż-” 8 (znaczenie „close to”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Przewodnik Microsoft: polecenie „Zamknij” (File Close = Zamknij). Znaczenie „close” = zamknięta linia / „close to” = blisko wymaga osobnych haseł z nawiasem, jeśli grupa zechce.",
+   "zrodla": [
+    {
+     "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „File Close Ctrl+F4 Zamknij Ctrl+F4”",
+     "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "discard",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Odrzucenie zmian lub wyniku bez zapisu.",
+   "propozycja_pl": "odrzuć",
+   "alternatywy": "porzuć",
+   "obecnie_w_qgis": "„odrzu-” 21, „pomi-” 3 (30 tekstów).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Zob. decyzję commit / rollback (nierozstrzygnięta); „odrzuć zmiany” spójne z praktyką, ale brak źródła. Microsoft używa „odrzuć” dla zmian; nie rozstrzyga to decyzji commit / rollback.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Akceptowanie lub odrzucanie prześledzonych zmian w Word: „Naciśnij pozycję Odrzuć wszystko, aby odrzucić wszystkie zmiany w dokumencie.”",
+     "url": "https://support.microsoft.com/pl-pl/word/accept-or-reject-tracked-changes-in-word",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "rename",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Zmiana nazwy pliku, warstwy lub pola.",
+   "propozycja_pl": "zmień nazwę",
+   "alternatywy": "zmiana nazwy; przemianuj",
+   "obecnie_w_qgis": "„zmień nazwę” 58, „zmiana nazwy” 18 (110 tekstów, 37 innych/pominiętych).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasła nie zawierają „rename”. Forma rozkazująca vs rzeczownik zależy od decyzji o formach poleceń.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  }
+ ],
+ "odrzucone": []
+}

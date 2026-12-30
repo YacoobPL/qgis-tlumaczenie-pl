@@ -1,0 +1,1492 @@
+[
+ {
+  "en_stare": "open / save / save as / export / import",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "open",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Polecenie otwarcia pliku lub danych.",
+    "propozycja_pl": "Otwórz",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Spójnie w trybie rozkazującym: „Otwórz”.",
+    "zmiana_w_qgis": "„Otwórz wektor” → „Otwórz dane wektorowe”.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia (przyciski, menu): tryb rozkazujący 2. os. lp. – zgodnie z Microsoft Style Guide i praktyką Qt/KDE.",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "save",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Polecenie zapisania pliku lub danych.",
+    "propozycja_pl": "Zapisz",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Spójnie w trybie rozkazującym: „Zapisz” (7).",
+    "zmiana_w_qgis": "Część komunikatów „Zapisz plik … jako” zmieniona na „Zapisywanie pliku …” (rzeczownik odczasownikowy).",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia (przyciski, menu): tryb rozkazujący 2. os. lp. – zgodnie z Microsoft Style Guide i praktyką Qt/KDE. Komunikaty postępu: rzeczownik odczasownikowy („Zapisywanie…”).",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "save as",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Polecenie zapisania pliku lub danych pod nową nazwą lub w innym formacie.",
+    "propozycja_pl": "Zapisz jako…",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Spójnie w trybie rozkazującym: „Zapisz jako” (34).",
+    "zmiana_w_qgis": "Część komunikatów „Zapisz plik … jako” zmieniona na „Zapisywanie pliku …” (rzeczownik odczasownikowy).",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia (przyciski, menu): tryb rozkazujący 2. os. lp. – zgodnie z Microsoft Style Guide i praktyką Qt/KDE. Komunikaty postępu: rzeczownik odczasownikowy („Zapisywanie…”).",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "export / import",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "export",
+    "kategoria": "Bazy danych, formaty i usługi",
+    "definicja": "Zapis danych/ustawień z QGIS do pliku lub innego systemu.",
+    "propozycja_pl": "Eksportuj (polecenie); eksport (rzeczownik)",
+    "alternatywy": "eksportowanie; Eksport (rzeczownik – nazwa menu)",
+    "obecnie_w_qgis": "„Eksportuj” (206); eksport ok. 419 tekstów, „eksport…” 392; spójnie; rzeczownik „Eksport” w nazwach menu.",
+    "zmiana_w_qgis": "Błąd zamiany import/eksport utrzymany. W „Import Item(s)” użyto „Eksportuj”.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia w trybie rozkazującym („Eksportuj”), nagłówki rzeczownikowo; nazwy menu mogą być rzeczownikami („Eksport”). Komunikaty postępu: rzeczownik odczasownikowy („Eksportowanie…”). Tryb rozkazujący 2. os. lp. – zgodnie z Microsoft Style Guide i praktyką Qt/KDE. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Microsoft, Importowanie lub eksportowanie plików tekstowych (txt lub csv): „Istnieją dwa sposoby importowania danych z pliku tekstowego za pomocą programu Excel”; „Można zaimportować lub wyeksportować maksymalnie 1 048 576 wierszy i 16 384 kolumn.” [otwarto i sprawdzono cytat 28.12.2026]: https://support.microsoft.com/pl-pl/excel/get-started/import-or-export-text-txt-or-csv-files",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "import",
+    "kategoria": "Bazy danych, formaty i usługi",
+    "definicja": "Wczytanie danych/ustawień do QGIS lub bazy.",
+    "propozycja_pl": "Importuj (polecenie); import (rzeczownik)",
+    "alternatywy": "importowanie; Import (rzeczownik – nazwa menu)",
+    "obecnie_w_qgis": "„Importuj” (130); import ok. 203, „import…” 195; spójnie; rzeczownik „Import” w nazwach menu. Błąd „Import Item(s)” → „Eksportuj element(y)” nadal w 2 tekstach (zwykły i z „…”).",
+    "zmiana_w_qgis": "Błąd zamiany import/eksport utrzymany.",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 2,
+    "pewnosc": "średnia",
+    "status": "do potwierdzenia",
+    "uwagi": "Polecenia w trybie rozkazującym („Importuj”), nagłówki rzeczownikowo; nazwy menu mogą być rzeczownikami („Import”). Komunikaty postępu: rzeczownik odczasownikowy („Importowanie…”). Poprawić „Import Item(s)” → „Importuj element(y)”. Tryb rozkazujący 2. os. lp. – zgodnie z Microsoft Style Guide i praktyką Qt/KDE. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Microsoft, Importowanie lub eksportowanie plików tekstowych (txt lub csv): „Istnieją dwa sposoby importowania danych z pliku tekstowego za pomocą programu Excel”; „Można zaimportować lub wyeksportować maksymalnie 1 048 576 wierszy i 16 384 kolumn.” [otwarto i sprawdzono cytat 28.12.2026]: https://support.microsoft.com/pl-pl/excel/get-started/import-or-export-text-txt-or-csv-files",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "data provider / provider",
+  "decyzja": "zostaw",
+  "powod": "„data provider” i „provider” to ten sam termin (dostawca danych / dostawca); skrót i rozwinięcie.",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "multipart / single part / part",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "multipart",
+    "kategoria": "Dane i geometria",
+    "definicja": "Geometria wieloczęściowa składa się z kilku rozłącznych części (np. wyspy archipelagu) zapisanych jako jeden obiekt.",
+    "propozycja_pl": "wieloczęściowy",
+    "alternatywy": "multigeometria (potocznie, tylko w objaśnieniach), typy OGC pozostawić bez tłumaczenia: MultiPolygon, MultiLineString, MultiPoint (ewentualnie „multipoligon”)",
+    "obecnie_w_qgis": "„wieloczęściowy” (ok. 74).",
+    "zmiana_w_qgis": "bez zmian; „geometry collection” = „kolekcja geometrii” (zob. osobne hasło)",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Multipart feature = obiekt wieloczęściowy; multipart geometry = geometria wieloczęściowa; Multipart to singleparts = Z wieloczęściowych na jednoczęściowe / Rozbij geometrie wieloczęściowe; Promote to multipart = Przekształć w wieloczęściowe; Collect geometries = Zbierz geometrie. Nie mylić z „geometria złożona” – w pliku QGIS „geometry collection” tłumaczone jako „geometria złożona”, co koliduje z compound curve (krzywa złożona); dla geometry collection przyjęto już w nowym pliku „kolekcja geometrii”. Nie znaleziono polskiego źródła normatywnego – pewność średnia. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+    "zrodla": [
+     "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026). Materiały pomocnicze:",
+     "Waldemar Izdebski, Wykłady z przedmiotu SIT, wykład 4: „MultiPoint jest klasą geometryczną złożoną z wielu punktów. Znaczy to, że jeden obiekt jest reprezentowany przez zbiór punktów.” [otwarto i sprawdzono cytat 28.12.2026]: https://izdebski.edu.pl/WykladySIT/WykladSIT_04.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "single part",
+    "kategoria": "Dane i geometria",
+    "definicja": "Geometria jednoczęściowa ma tylko jedną część.",
+    "propozycja_pl": "jednoczęściowy",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„jednoczęściowy” (17). Pozostaje błąd „Single parts → Warstwa z wyodrębnionymi obiektami”.",
+    "zmiana_w_qgis": "bez zmian; „geometry collection” = „kolekcja geometrii” (zob. osobne hasło)",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Multipart to singleparts = Z wieloczęściowych na jednoczęściowe / Rozbij geometrie wieloczęściowe. Nie znaleziono polskiego źródła normatywnego – pewność średnia. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "part",
+    "kategoria": "Dane i geometria",
+    "definicja": "Pojedyncza część geometrii wieloczęściowej.",
+    "propozycja_pl": "część",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„część” dla part.",
+    "zmiana_w_qgis": "bez zmian; „geometry collection” = „kolekcja geometrii” (zob. osobne hasło)",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "add part / delete part = dodaj część / usuń część. Nie znaleziono polskiego źródła normatywnego – pewność średnia. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "record / row",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "record",
+    "kategoria": "Dane i geometria",
+    "definicja": "Pojedynczy wiersz tabeli zawierający wartości wszystkich pól (w terminologii baz danych: rekord).",
+    "propozycja_pl": "rekord",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„rekord” (ok. 27) i „wiersz” (ok. 14: „Dodaj wiersz” dla Add Record).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "W tabeli atrybutów wiersz odpowiada obiektowi – nie zamieniać „feature” na „rekord” bez potrzeby. Tłumaczyć zgodnie z oryginałem. Record = rekord. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: źródło uzupełniono – potwierdza propozycję.]",
+    "zrodla": [
+     "GUGiK, Baza danych obiektów topograficznych. Podręcznik dla uczestników szkolenia (bez daty): „usunąć z nich powtarzające się rekordy.” [otwarto i sprawdzono cytat 28.12.2026]: http://www.gugik.gov.pl/__data/assets/pdf_file/0020/23609/Podrecznik-do-szkolen.pdf",
+     "Wikipedia PL, Rekord (informatyka): „jeden wiersz w tabeli, czyli jedna krotka w relacji” [otwarto i sprawdzono cytat 28.12.2026] [źródło pomocnicze]: https://pl.wikipedia.org/wiki/Rekord_(informatyka)"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "row",
+    "kategoria": "Dane i geometria",
+    "definicja": "Pojedynczy wiersz tabeli zawierający wartości wszystkich pól.",
+    "propozycja_pl": "wiersz",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„row” → „wiersz” (ok. 152, spójnie); także „odczytano %L1 wierszy”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "W tabeli atrybutów wiersz odpowiada obiektowi – nie zamieniać „feature” na „rekord” bez potrzeby. Tłumaczyć zgodnie z oryginałem. Row = wiersz. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: źródło uzupełniono – potwierdza propozycję.]",
+    "zrodla": [
+     "Microsoft Learn, Sprzężenia (SQL Server), pl-pl: „Pętla zewnętrzna przetwarza zewnętrzną tabelę wejściową wiersz po wierszu.” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/relational-databases/performance/joins"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "spatial / spatial data",
+  "decyzja": "zostaw",
+  "powod": "Przymiotnik i rzeczownik tego samego rdzenia („przestrzenny” / „dane przestrzenne”).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "coordinate transformation / coordinate operation / coordinate conversion",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "coordinate transformation",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Operacja na współrzędnych (ISO 19111) zmieniająca układ odniesienia; parametry wyznaczane empirycznie.",
+    "propozycja_pl": "transformacja współrzędnych",
+    "alternatywy": "przekształcenie współrzędnych",
+    "obecnie_w_qgis": "Mieszanie: „transformacja współrzędnych” (4), „przekształcenie współrzędnych” (4–5, głównie w opisach algorytmów).",
+    "zmiana_w_qgis": "„Transformacje i operacje układów współrzędnych” → „Transformacje i operacje współrzędnych” (poprawka zgodna z propozycją).",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "'Transformacja współrzędnych' — termin z rozporządzenia (§ 15 ust. 5), wysoka pewność. Rozróżnienie konwersja/transformacja za ISO 19111 nie ma potwierdzonego polskiego brzmienia normowego (PN-EN ISO 19111:2020 wydana prawdopodobnie tylko po angielsku — niezweryfikowane). Ujednolicić: 'transform' = 'transformacja', nie mieszać z 'przekształcenie'. Błąd w pliku: 'Transforms are not installed' → 'Układy odniesienia nie są zainstalowane' (powinno być 'Transformacje nie są zainstalowane').",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "coordinate operation",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Operacja na współrzędnych (ISO 19111): ogólnie transformacja lub konwersja współrzędnych.",
+    "propozycja_pl": "operacja na współrzędnych",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„operacje na współrzędnych” (8 z 9); „Coordinate Operation” → „operacje na współrzędnych” spójnie. Błąd „Opis układu współrzędnych dla Proj” (powinno być: ciąg operacji PROJ) nadal obecny w kilku tekstach.",
+    "zmiana_w_qgis": "„Transformacje i operacje układów współrzędnych” → „Transformacje i operacje współrzędnych” (poprawka zgodna z propozycją).",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Rozróżnienie konwersja/transformacja za ISO 19111 nie ma potwierdzonego polskiego brzmienia normowego (PN-EN ISO 19111:2020 wydana prawdopodobnie tylko po angielsku — niezweryfikowane). Błąd w pliku: 'Proj coordinate operation string' → 'Opis układu współrzędnych dla Proj' (powinno być 'Ciąg operacji na współrzędnych PROJ').",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "coordinate conversion",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Operacja na współrzędnych (ISO 19111) w obrębie tego samego układu odniesienia (np. odwzorowanie).",
+    "propozycja_pl": "konwersja (przeliczenie) współrzędnych",
+    "alternatywy": "przeliczenie współrzędnych",
+    "obecnie_w_qgis": "Brak osobnych danych o wystąpieniach w tłumaczeniu QGIS.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Rozróżnienie konwersja/transformacja za ISO 19111 nie ma potwierdzonego polskiego brzmienia normowego (PN-EN ISO 19111:2020 wydana prawdopodobnie tylko po angielsku — niezweryfikowane).",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "dynamic / static CRS (plate-fixed)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "dynamic CRS",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Układ dynamiczny nie jest związany z płytą tektoniczną – współrzędne zmieniają się z epoką.",
+    "propozycja_pl": "dynamiczny (niezwiązany z płytą tektoniczną)",
+    "alternatywy": "układ kinematyczny",
+    "obecnie_w_qgis": "Nowa wersja: „Dynamiczny (układ odniesienia nie jest związany na stałe z płytą tektoniczną)”; „dynamiczny układ współrzędnych” (spójnie). Stara, błędna wersja („ustalony na płaszczyźnie”) pozostała w drugim wystąpieniu.",
+    "zmiana_w_qgis": "Błąd „plate” = płaszczyzna poprawiony w jednej wersji tekstu (3 zmiany).",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 2,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "'Plate' oznacza tu płytę tektoniczną, nie płaszczyznę. Rozporządzenie nazywa EVRS 'kinematycznym' systemem. Poprawić oba ciągi.",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "static CRS",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Układ statyczny jest związany z płytą tektoniczną – współrzędne stałe w czasie.",
+    "propozycja_pl": "statyczny (związany z płytą tektoniczną)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Nowa wersja: „Statyczny (…związany na stałe z płytą tektoniczną)”. Stara, błędna wersja („ustalony na płaszczyźnie”) pozostała w drugim wystąpieniu.",
+    "zmiana_w_qgis": "Błąd „plate” = płaszczyzna poprawiony w jednej wersji tekstu (3 zmiany).",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 2,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "'Plate' oznacza tu płytę tektoniczną, nie płaszczyznę. ETRS89/ETRF2000 jest związany ze stabilną częścią płyty euroazjatyckiej. Poprawić oba ciągi.",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "geoid / geoidal separation (undulation)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "geoid",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Geoida — ekwipotencjalna powierzchnia pola siły ciężkości zbliżona do średniego poziomu mórz.",
+    "propozycja_pl": "geoida",
+    "alternatywy": "quasi-geoida (w Polsce dla wysokości normalnych), model quasi-geoidy",
+    "obecnie_w_qgis": "„wysokość względem geoidy” (5 z 6 tekstów).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "W Polsce oficjalnie stosuje się wysokości normalne i model quasi-geoidy (rozporządzenie § 2: 'quasi-geoida', 'model quasi-geoidy'; zał. 3 'Model quasi-geoidy (geoida)'). W UI QGIS (NMEA/GNSS) zostawić 'geoida' — dane GPS odnoszą się do modelu geoidy EGM.",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "geoidal separation",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Odstęp geoidy od elipsoidy, czyli undulacja (wysokość geoidy).",
+    "propozycja_pl": "undulacja geoidy (odstęp geoidy od elipsoidy)",
+    "alternatywy": "wysokość geoidy, undulacja",
+    "obecnie_w_qgis": "„Geoidal separation” → „Undulacja” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 1,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "'Undulacja' bez dopełnienia jest niejasne — zalecane 'undulacja geoidy'.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "north: true north / grid north",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "true north",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Północ geograficzna — kierunek południka.",
+    "propozycja_pl": "północ geograficzna",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„północ geograficzna” (3 teksty ze „true north”); niewiele wystąpień, spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "Brak źródła po usunięciu odwołań. Zbieżność południków różni północ geograficzną od północy topograficznej (siatki).",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "grid north",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Północ topograficzna (siatki) — kierunek osi X / linii siatki kilometrowej.",
+    "propozycja_pl": "północ topograficzna (siatki)",
+    "alternatywy": "północ siatki, północ kartograficzna",
+    "obecnie_w_qgis": "„północ siatki” (2 teksty); niewiele wystąpień, spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "W polskiej literaturze geodezyjnej i topograficznej (wojskowej) używa się 'północ topograficzna' i 'zbieżność południków'; nie znaleziono źródła online w czasie badania — pewność obniżona. Obecne 'północ siatki' jest zrozumiałe i dopuszczalne. Brak źródła po usunięciu odwołań. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "Zasoby Pedagogiczne ZPE, e-book „Metody i technologie wykorzystywane w pomiarach sytuacyjnych i wysokościowych”: „Kąt utworzony między kierunkiem równoległym do południka osiowego obszaru odwzorowywanego i danym kierunkiem nazywa się azymutem” [otwarto i sprawdzono cytat 28.12.2026]: https://zpe.gov.pl/pdf/P8uRYWHUs"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "RMSE / mean error",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "RMSE",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Pierwiastek ze średniej kwadratów odchyłek — miara dokładności dopasowania transformacji.",
+    "propozycja_pl": "błąd średni kwadratowy (RMSE)",
+    "alternatywy": "błąd RMS, średni błąd transformacji",
+    "obecnie_w_qgis": "RMSE bez wystąpień w tłumaczeniu.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Lorek (2017): 'błąd średni kwadratowy (Root Mean Square – RMS lub RMSE)'. W polskiej geodezji 'błąd średni' rozumie się jako średni błąd kwadratowy.",
+    "zrodla": [
+     "D. Lorek (2017), Ocena doboru metod implementacji XIX-wiecznych map topograficznych do współczesnego układu współrzędnych w aplikacji Qgis, Badania Fizjograficzne R. VIII A68, UAM — 'georeferencja, kalibracja, wpasowanie rastra', 'punkty kontrolne (GCP)', 'punkty dostosowania', 'odchyłki', 'błąd średni kwadratowy (RMSE)', 'funkcja sklejana (TPS)', 'rzutowe': https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "mean error",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Błąd średni — miara dokładności dopasowania transformacji.",
+    "propozycja_pl": "błąd średni",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Błąd średni” (2 teksty „Mean error”).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "W polskiej geodezji 'błąd średni' rozumie się jako średni błąd kwadratowy, więc obecne 'Błąd średni' dla 'Mean error' jest poprawne. Nie tłumaczyć na 'błąd przeciętny' (to inne pojęcie — średnia wartości bezwzględnych).",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "transformation types (georeferencer): Linear, Helmert, Polynomial 1/2/3, Thin Plate Spline, Projective",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "Linear (georeferencer transformation)",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Transformacja liniowa w georeferencerze: przesunięcie i skala.",
+    "propozycja_pl": "liniowa",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„liniowa”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "'Linear' w QGIS nie jest transformacją afiniczną (tylko przesunięcie i skala dla pliku world) — 'liniowa' dopuszczalne, ale warto wyjaśnić w podpowiedzi.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Helmert",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Transformacja Helmerta w georeferencerze (przez podobieństwo).",
+    "propozycja_pl": "Helmerta",
+    "alternatywy": "przez podobieństwo",
+    "obecnie_w_qgis": "„Helmerta”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Helmerta — utrwalone w geodezji i u Lorka (2017).",
+    "zrodla": [
+     "D. Lorek (2017), Ocena doboru metod implementacji XIX-wiecznych map topograficznych do współczesnego układu współrzędnych w aplikacji Qgis, Badania Fizjograficzne R. VIII A68, UAM — 'georeferencja, kalibracja, wpasowanie rastra', 'punkty kontrolne (GCP)', 'punkty dostosowania', 'odchyłki', 'błąd średni kwadratowy (RMSE)', 'funkcja sklejana (TPS)', 'rzutowe': https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Polynomial 1 / Polynomial 2 / Polynomial 3",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Transformacje wielomianowe 1–3 stopnia w georeferencerze (1. stopień = afiniczna).",
+    "propozycja_pl": "wielomianowa 1./2./3. stopnia",
+    "alternatywy": "wielomian 1. stopnia (afiniczna)",
+    "obecnie_w_qgis": "„Wielomianowa 1./3. stopnia”; błąd: „Polynomial 2” → „Wielomianowa 1. stopnia” (powinno być 2.).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Wielomiany — utrwalone w geodezji i u Lorka (2017). Trzy stopnie traktować jako jedną rodzinę; stopień zawsze zgodny z oryginałem.",
+    "zrodla": [
+     "D. Lorek (2017), Ocena doboru metod implementacji XIX-wiecznych map topograficznych do współczesnego układu współrzędnych w aplikacji Qgis, Badania Fizjograficzne R. VIII A68, UAM — 'georeferencja, kalibracja, wpasowanie rastra', 'punkty kontrolne (GCP)', 'punkty dostosowania', 'odchyłki', 'błąd średni kwadratowy (RMSE)', 'funkcja sklejana (TPS)', 'rzutowe': https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Thin Plate Spline",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Funkcja sklejana cienkiej płyty (TPS) w georeferencerze: transformacja lokalna, przez punkty.",
+    "propozycja_pl": "funkcja sklejana cienkiej płyty (TPS)",
+    "alternatywy": "funkcja sklejana (TPS), splajn cienkiej płyty",
+    "obecnie_w_qgis": "TPS niespójnie: „Funkcja sklejana (TPS)” i „Funkcja cienkiej płytki (TPS)”; w interpolacji: „splajn cienkiej płyty”, „cienkopłytowy”, „cienkościenny”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "TPS: ujednolicić; 'funkcja sklejana' jest polskim terminem matematycznym dla 'spline', 'cienka płyta' (nie 'płytka') — proponowane 'Funkcja sklejana cienkiej płyty (TPS)', w ciasnym miejscu 'TPS'.",
+    "zrodla": [
+     "D. Lorek (2017), Ocena doboru metod implementacji XIX-wiecznych map topograficznych do współczesnego układu współrzędnych w aplikacji Qgis, Badania Fizjograficzne R. VIII A68, UAM — 'georeferencja, kalibracja, wpasowanie rastra', 'punkty kontrolne (GCP)', 'punkty dostosowania', 'odchyłki', 'błąd średni kwadratowy (RMSE)', 'funkcja sklejana (TPS)', 'rzutowe': https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Projective",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Transformacja rzutowa (homografia) w georeferencerze.",
+    "propozycja_pl": "rzutowa",
+    "alternatywy": "projekcyjna",
+    "obecnie_w_qgis": "„Rzutowa”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Projective: 'rzutowa' (Lorek: 'rzutowe'); w matematyce 'przekształcenie rzutowe'.",
+    "zrodla": [
+     "D. Lorek (2017), Ocena doboru metod implementacji XIX-wiecznych map topograficznych do współczesnego układu współrzędnych w aplikacji Qgis, Badania Fizjograficzne R. VIII A68, UAM — 'georeferencja, kalibracja, wpasowanie rastra', 'punkty kontrolne (GCP)', 'punkty dostosowania', 'odchyłki', 'błąd średni kwadratowy (RMSE)', 'funkcja sklejana (TPS)', 'rzutowe': https://repozytorium.amu.edu.pl/bitstream/10593/23650/1/04_Lorek.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "vertical CRS / vertical datum",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "vertical CRS",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Pionowy układ współrzędnych (jedna oś — wysokość lub głębokość).",
+    "propozycja_pl": "pionowy układ współrzędnych",
+    "alternatywy": "układ wysokościowy (także dla vertical CRS)",
+    "obecnie_w_qgis": "Spójnie „pionowy układ współrzędnych” (24 z 24 tekstów).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Rozporządzenie: SOP_UklWspPion 'układ pionowy' (vertical coordinate system). Dla polskiego geodety najnaturalniejszy jest 'układ wysokościowy', ale skoro CRS = 'układ współrzędnych', dla spójności UI zalecane 'pionowy układ współrzędnych'.",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "vertical datum",
+    "kategoria": "Układy odniesienia i georeferencja",
+    "definicja": "Układ odniesienia wysokości, np. PL-EVRF2007-NH.",
+    "propozycja_pl": "układ wysokościowy",
+    "alternatywy": "wysokościowy układ odniesienia, pionowy układ odniesienia",
+    "obecnie_w_qgis": "„układ wysokościowy” – 3 z 161 tekstów o wysokości.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Rozporządzenie: 'układy wysokościowe PL-KRON86-NH i PL-EVRF2007-NH' (§ 3), SOP_UkladWysokosciowy (vertical datum). 'układ wysokościowy' — dla vertical datum i w objaśnieniach. 'Pionowy układ odniesienia' to kalka bez źródła.",
+    "zrodla": [
+     "Rozporządzenie RM z 15.10.2012 w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 2, § 3, § 15, § 17, zał. 3 (katalog obiektów SOP_*): https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "cell size / resolution",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "cell size",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Wymiar komórki rastra w jednostkach mapy.",
+    "propozycja_pl": "rozmiar komórki",
+    "alternatywy": "wielkość piksela",
+    "obecnie_w_qgis": "Mieszanie: „rozmiar komórki” (ok. 15, przeważnie w algorytmach wyrównania), „rozmiar piksela” (ok. 18; heatmap, interpolacja), „wielkość komórki”.",
+    "zmiana_w_qgis": "„Rozmiar komórki” stabilny.",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": 18,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "W nowym pliku oba warianty („rozmiar komórki”, „rozmiar piksela”) współistnieją. Warto ujednolicić zgodnie z hasłem „pixel / cell” (piksel w obrazie, komórka w analizie). Brak źródła zewnętrznego; opieram się na praktyce QGIS. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+    "zrodla": [
+     "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), tekst w ELI/Sejm: „stosuje się kod komórki, który zawiera wielkość komórki” [otwarto i sprawdzono cytat 28.12.2026]: https://api.sejm.gov.pl/eli/acts/DU/2012/1247/text.html",
+     "Artykuł w czasopiśmie PAN o wykorzystaniu danych teledetekcyjnych (czasopisma.pan.pl/Content/82752): „najmniejszą wielkością zobrazowanej powierzchni, czyli wielkością piksela” [otwarto i sprawdzono cytat 28.12.2026]: https://czasopisma.pan.pl/Content/82752",
+     "Osińska-Skotak K., preskrypt „Przetwarzanie i interpretacja zdjęć satelitarnych”, UJK: „wielkość obrazu, format zapisu, wielkość piksela” [otwarto i sprawdzono cytat 28.12.2026]: https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "resolution",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Rozdzielczość rastra (przestrzenna) – pojęcie pokrewne rozmiarowi komórki.",
+    "propozycja_pl": "rozdzielczość (przestrzenna)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„rozdzielczość” (ok. 80) dla resolution.",
+    "zmiana_w_qgis": "Część tekstów „Resolution” zmieniono z „Rozdzielczość” na „Wymiary rastra”.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "„Rozdzielczość” to pojęcie pokrewne rozmiarowi komórki. Rozdzielczość w DPI (wydruk, eksport) – zob. osobne hasło „resolution (DPI)”. Brak źródła zewnętrznego; opieram się na praktyce QGIS.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "cubic / cubic spline (B-spline)",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "cubic",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Interpolacja sześcienna (splot sześcienny, jądro 4×4).",
+    "propozycja_pl": "sześcienna (jądro 4×4)",
+    "alternatywy": "dwusześcienna, splot sześcienny",
+    "obecnie_w_qgis": "Mieszany rodzaj: „sześcienny (jądro 4x4)” (ok. 7), „sześcienna (jądro 4x4)” (2).",
+    "zmiana_w_qgis": "Poprawki w toku: pojawiła się forma żeńska „sześcienna (jądro 4x4)” (wcześniej tylko męska).",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Rodzaj żeński spójny z „dwuliniowa”. Brak pewnego źródła polskiego dla „cubic convolution” (splot sześcienny). Metoda sześcienna w teledetekcji bywa nazywana „splotem sześciennym” (cubic convolution), ale polskiego źródła nie otwarto, więc nie rozstrzygam.",
+    "zrodla": [
+     "UAM, materiały „Przetwarzanie obrazów, zajęcia 4” – metody przepróbkowania: najbliższy sąsiad, dwuliniowa, sześcienna (widziane w wynikach wyszukiwania, nie otwierano) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: http://www.geoinfo.amu.edu.pl/geoinf/m/Przet4.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "cubic spline (B-spline)",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Interpolacja sześcienna z funkcją B-sklejaną (jądro 4×4).",
+    "propozycja_pl": "sześcienna funkcja B-sklejana (jądro 4×4)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„sześcienny krzywą B-sklejaną” (ok. 6) vs „sześcienna funkcja B-sklejana” (2).",
+    "zmiana_w_qgis": "Poprawki w toku: pojawiła się forma żeńska „sześcienna funkcja B-sklejana (jądro 4x4)” (wcześniej tylko męska, z „sześcienny krzywą”).",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Nowa forma społeczności „sześcienna funkcja B-sklejana” jest poprawna gramatycznie i lepsza od wcześniejszej „sześcienna B-sklejana”, więc ją przyjmuję. Rodzaj żeński (spójny z „dwuliniowa”) jest ten sam w obu wersjach.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "DEM / DTM / DSM",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "DEM",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Ogólnie model wysokościowy.",
+    "propozycja_pl": "NMT (numeryczny model terenu)",
+    "alternatywy": "numeryczny model wysokościowy (NMW), cyfrowy model terenu",
+    "obecnie_w_qgis": "„NMT” (ok. 64 użycia) i rozwinięcie „numeryczny model terenu” (ok. 20); „DEM” nieprzetłumaczone (część z ok. 25), „model wysokościowy” (ok. 4).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Terminologia GUGiK: NMT i NMPT. Nazwy parametrów/słów kluczowych (dem, dsm, dtm) zostawić. Nadal 3 formy: „model terenu”, „model wysokościowy”, „NMT”. „NMT” dominuje w QGIS spójnie.",
+    "zrodla": [
+     "Geoportal (GUGiK) – „Analiza widoczności wzdłuż zadanej linii (wykorzystuje dane NMPT); narzędzia bazujące na danych NMT” [zweryfikowano 12.2026]: https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-analizy-nmt-w-module-geodezja-i-kartografia-oraz-planowanie-przestrzenne/"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "DTM",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Model terenu (grunt).",
+    "propozycja_pl": "NMT (numeryczny model terenu)",
+    "alternatywy": "cyfrowy model terenu",
+    "obecnie_w_qgis": "„NMT” (ok. 64 użycia) i rozwinięcie „numeryczny model terenu” (ok. 20); „DTM” nieprzetłumaczone (część z ok. 25), „Numeryczny Model Terenu (DTM)”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Terminologia GUGiK: NMT i NMPT. Nazwy parametrów/słów kluczowych (dem, dsm, dtm) zostawić. Nadal 3 formy: „model terenu”, „model wysokościowy”, „NMT”. „NMT” dominuje w QGIS spójnie.",
+    "zrodla": [
+     "Geoportal (GUGiK) – „Analiza widoczności wzdłuż zadanej linii (wykorzystuje dane NMPT); narzędzia bazujące na danych NMT” [zweryfikowano 12.2026]: https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-analizy-nmt-w-module-geodezja-i-kartografia-oraz-planowanie-przestrzenne/"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "DSM",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Model pokrycia terenu (z budynkami, roślinnością).",
+    "propozycja_pl": "NMPT (numeryczny model pokrycia terenu)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„DSM” nieprzetłumaczone (część z ok. 25); DSM nie występuje jako NMPT.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Terminologia GUGiK: NMPT; DSM zawsze → NMPT. Nazwy parametrów/słów kluczowych (dsm) zostawić.",
+    "zrodla": [
+     "GUGiK / Geoportal – Numeryczny model pokrycia terenu (NMPT): reprezentacja powierzchni terenu wraz z obiektami wystającymi ponad nią: https://www.geoportal.gov.pl/pl/dane/numeryczny-model-pokrycia-terenu",
+     "Geoportal (GUGiK) – „Analiza widoczności wzdłuż zadanej linii (wykorzystuje dane NMPT); narzędzia bazujące na danych NMT” [zweryfikowano 12.2026]: https://www.geoportal.gov.pl/aktualnosci/nowa-funkcjonalnosc-analizy-nmt-w-module-geodezja-i-kartografia-oraz-planowanie-przestrzenne/"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "fill sinks / depressions",
+  "decyzja": "zostaw",
+  "powod": "Warianty nazwy tego samego algorytmu o tym samym polskim odpowiedniku („Wypełnij zagłębienia”).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "heatmap / kernel density estimation",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "kernel density estimation",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Estymacja gęstości estymatorem jądrowym (funkcja jądra, promień/szerokość pasma).",
+    "propozycja_pl": "estymacja jądrowa (estymacja gęstości jądrowej)",
+    "alternatywy": "estymator jądrowy",
+    "obecnie_w_qgis": "„Estymacja gęstości jądrowej” spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "niska",
+    "status": "do dyskusji",
+    "uwagi": "KDE: „estymacja gęstości jądrowej” (estymator jądrowy – Kulczycki, WNT 2005). Rozstrzygnięcie nazwy powinno być spójne z hasłem „heatmap”.",
+    "zrodla": [
+     "P. Kulczycki, „Estymatory jądrowe w analizie systemowej”, WNT 2005 (cytowanie bibliograficzne widziane w wynikach wyszukiwania) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://bulletin.pan.pl/(56-4)347.html"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "heatmap",
+    "dopisek": "Raster gęstości obiektów punktowych obliczany estymatorem jądrowym. Alternatywy do ujęcia: Mapa gęstości (estymacja jądrowa), Mapa cieplna (estymacja gęstości jądrowej) – praktyka Transifex; „Mapa skupień” niezalecane. W QGIS większość tekstów to „mapa cieplna” (ok. 11: „mapy cieplne”, „Rozmiar piksela mapy cieplnej”); pozostały resztki „mapa skupień” (algorytm Heatmap i wyświetlanie, ok. 2 teksty do poprawy); poprzednio „Mapa skupień”. Społeczność przyjęła „mapa cieplna” konsekwentnie (kalka od heat map; „mapa skupień” sugeruje klasteryzację / hot spots). WERYFIKACJA 12.2026: Autorzy z UW (Polish Cartographical Review 2021) definiują heat map jako rastrową prezentację gęstości uzyskaną przez estymację jądrową, więc „mapa gęstości” i „mapa cieplna” opisują ten sam wynik. Pewność niska, status do dyskusji. Źródło: Pokojski, Panecki, Słomska-Przech, Polish Cartographical Review 2021 – strona wydawcy otwarta, tylko angielskie streszczenie: „Heat Maps (HM)”; polskiej nazwy brak: https://reference-global.com/article/10.2478/pcr-2021-0003"
+   }
+  ]
+ },
+ {
+  "en_stare": "model / Graphical Modeler / Model Designer",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "model",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Model przetwarzania: przepływ pracy łączący algorytmy.",
+    "propozycja_pl": "model",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„model/modele” (ok. 190, spójnie).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Same wyniki: „model” – spójnie. Brak polskiego źródła fachowego. Brak źródła zewnętrznego; opieram się na praktyce QGIS. [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+    "zrodla": [
+     "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Model Designer",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Okno graficznego środowiska tworzenia modeli przetwarzania.",
+    "propozycja_pl": "Edytor modeli",
+    "alternatywy": "Projektant modeli, Kreator modeli, Konstruktor modeli",
+    "obecnie_w_qgis": "„Projekt modelu” (Model Designer, 2) i „&Projektowanie modelu…”; „Projektant modeli” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "„Projekt modelu” jest błędem znaczeniowym (designer = narzędzie/okno, nie projekt .qgz). Propozycja „Edytor modeli” lub „Projektant modeli”. Brak polskiego źródła fachowego dla nazwy okna. Brak źródła zewnętrznego; opieram się na praktyce QGIS. [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+    "zrodla": [
+     "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Graphical Modeler",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Starsza nazwa graficznego środowiska tworzenia modeli przetwarzania.",
+    "propozycja_pl": "modeler graficzny",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Narzędzia modelarza” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Brak polskiego źródła fachowego dla nazwy okna. Brak źródła zewnętrznego; opieram się na praktyce QGIS. [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+    "zrodla": [
+     "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "pixel / cell",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "pixel",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Elementarna komórka siatki rastra – w kontekście obrazu i wyświetlania.",
+    "propozycja_pl": "piksel (obraz)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Spójnie „piksel” w UI (ok. 160 tekstów: „pikseli” 70, „piksela” 45, „piksele”); „px” sporadycznie.",
+    "zmiana_w_qgis": "„pixels” → „px” w jednym miejscu; reszta bez zmian.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Piksel” w kontekście obrazu i wyświetlania. Źródło: GRASS PL. Praktyka zgodna.",
+    "zrodla": [
+     "GRASS GIS – polski plik tłumaczeń modułów (grassmods_pl.po; jakość nierówna): przepróbkowanie, izolinie, podzlewnie, spadek, ekspozycja, cieniowany relief, strefy buforowe, pasmo/kanał, kierunki spływu: https://raw.githubusercontent.com/OSGeo/grass/main/locale/po/grassmods_pl.po"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "cell",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Elementarna komórka siatki rastra – w analizach rastrowych.",
+    "propozycja_pl": "komórka (rastra)",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„komórka/rozmiar komórki” w algorytmach rastrowych (ok. 240 źródeł z „cell”, przeważnie w opisach).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Komórka” w analizach (cell size, cell value). Źródło: GRASS PL. Praktyka zgodna.",
+    "zrodla": [
+     "GRASS GIS – polski plik tłumaczeń modułów (grassmods_pl.po; jakość nierówna): przepróbkowanie, izolinie, podzlewnie, spadek, ekspozycja, cieniowany relief, strefy buforowe, pasmo/kanał, kierunki spływu: https://raw.githubusercontent.com/OSGeo/grass/main/locale/po/grassmods_pl.po"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "statistics / mean / median / standard deviation",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "statistics",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Podstawowe miary statystyki opisowej.",
+    "propozycja_pl": "statystyki",
+    "alternatywy": "dominanta (mode), rozstęp (range), różnorodność (variety), większość/mniejszość (majority/minority)",
+    "obecnie_w_qgis": "Spójnie: „statystyki” (ok. 95), „Zakres”, „Większość/Mniejszość”; „Dominanta” i „Tryb” dla mode.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Tłumaczenia poprawne. Majority/minority: w QGIS „Większość/Mniejszość”, w moim wpisie „dominanta”; mode: „Tryb” vs „Dominanta”.",
+    "zrodla": [
+     "URK Kraków, „GIS w badaniach przyrodniczych” – „średnia, mediana, odchylenie standardowe, zakres, minimum, maksimum, suma, najczęstsza wartość, najrzadsza wartość” [zweryfikowano 12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "mean",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Średnia arytmetyczna.",
+    "propozycja_pl": "średnia",
+    "alternatywy": "wartość średnia",
+    "obecnie_w_qgis": "„średnia” (kilka samodzielnych).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Tłumaczenia poprawne. Dopiski „mean (średnia)” zostawić tylko tam, gdzie EN to identyfikator funkcji wyrażeń.",
+    "zrodla": [
+     "URK Kraków, „GIS w badaniach przyrodniczych” – „średnia, mediana, odchylenie standardowe, zakres, minimum, maksimum, suma, najczęstsza wartość, najrzadsza wartość” [zweryfikowano 12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "median",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Mediana.",
+    "propozycja_pl": "mediana",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„mediana” (ok. 20); miejscami „median (mediana)”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Tłumaczenia poprawne. Dopiski „median (mediana)” zostawić tylko tam, gdzie EN to identyfikator funkcji wyrażeń.",
+    "zrodla": [
+     "URK Kraków, „GIS w badaniach przyrodniczych” – „średnia, mediana, odchylenie standardowe, zakres, minimum, maksimum, suma, najczęstsza wartość, najrzadsza wartość” [zweryfikowano 12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": [
+   {
+    "en": "standard deviation",
+    "dopisek": "„odchylenie standardowe” (ok. 30 tekstów), spójnie; tłumaczenie poprawne. Źródło: URK Kraków, „GIS w badaniach przyrodniczych” – „średnia, mediana, odchylenie standardowe, zakres, minimum, maksimum, suma, najczęstsza wartość, najrzadsza wartość” [zweryfikowano 12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+   }
+  ]
+ },
+ {
+  "en_stare": "watershed / basin / subbasin",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "watershed / basin",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Zlewnia – obszar, z którego woda spływa do punktu lub odcinka.",
+    "propozycja_pl": "zlewnia",
+    "alternatywy": "dorzecze (basin – duża skala), dział wodny (watershed w sensie brytyjskim)",
+    "obecnie_w_qgis": "„zlewnia” (ok. 40: „Zlewnie”, „zlewni”, „zlewnia obszaru bezodpływowego”, „obszar zasilania” (catchment, 2)); błędne „zlewania” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": 2,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Basin” → zlewnia. Poprawić literówkę „zlewania”; catchment: „zlewnia”/„obszar zasilania” ujednolicić.",
+    "zrodla": [
+     "GRASS GIS – polski plik tłumaczeń modułów (grassmods_pl.po; jakość nierówna): przepróbkowanie, izolinie, podzlewnie, spadek, ekspozycja, cieniowany relief, strefy buforowe, pasmo/kanał, kierunki spływu: https://raw.githubusercontent.com/OSGeo/grass/main/locale/po/grassmods_pl.po",
+     "Wałek – wyznaczanie zlewni z NMT: metoda D8, „modelowanie kierunków spływu”, „wypełnienie zagłębień bezodpływowych” (fragment w wynikach wyszukiwania; PDF zwrócił 403) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://agro.icm.edu.pl/agro/element/bwmeta1.element.agro-5e6615f8-c135-4ea1-b85f-8a6668c8cd6b/c/art5Wykorzystanie_metod.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "subbasin",
+    "kategoria": "Analizy i Processing",
+    "definicja": "Zlewnia cząstkowa.",
+    "propozycja_pl": "zlewnia cząstkowa / podzlewnia",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Brak osobnych danych o wystąpieniach w tłumaczeniu QGIS.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "GRASS PL: „podzlewnie”, „zlewnie cząstkowe”.",
+    "zrodla": [
+     "GRASS GIS – polski plik tłumaczeń modułów (grassmods_pl.po; jakość nierówna): przepróbkowanie, izolinie, podzlewnie, spadek, ekspozycja, cieniowany relief, strefy buforowe, pasmo/kanał, kierunki spływu: https://raw.githubusercontent.com/OSGeo/grass/main/locale/po/grassmods_pl.po"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "layout / print layout",
+  "decyzja": "zostaw",
+  "powod": "„layout” i „print layout” to warianty nazwy tego samego pojęcia (Układ wydruku / Układ).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "layout item / map item",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "layout item",
+    "kategoria": "Kartografia i wizualizacja",
+    "definicja": "Element umieszczony na stronie układu wydruku (mapa, legenda, etykieta tekstowa, podziałka, obraz, tabela…).",
+    "propozycja_pl": "Element układu (wydruku)",
+    "alternatywy": "Element wydruku",
+    "obecnie_w_qgis": "„Element układu wydruku” (3), „Element wydruku” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "„Obiekt” zarezerwowany jest dla feature. „Element” jest poprawny i neutralny.",
+    "zrodla": [
+     "Głażewski A., Kałamucki K., Kowalski P.J., Stankiewicz M., Podstawy wizualizacji kartograficznej, UMCS/PW, Lublin 2015 (podręcznik akademicki): https://phavi.umcs.pl/at/attachments/2020/0826/072207-podstawy-wizualizacji-kartograficznej-2015.pdf"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "map item",
+    "kategoria": "Kartografia i wizualizacja",
+    "definicja": "Element układu wyświetlający mapę.",
+    "propozycja_pl": "Element mapy",
+    "alternatywy": "Ramka mapy (dla map item), Mapa",
+    "obecnie_w_qgis": "„Map item” → „Mapa” (1), „Map Item CRS” → „Układ współrzędnych obiektu mapy” (błąd).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "„Obiekt” zarezerwowany jest dla feature – nie używać „obiekt mapy” dla map item. Map item: „element mapy”. „Ramka” tylko dla frame (obramowania).",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "attribute form / form",
+  "decyzja": "zostaw",
+  "powod": "„attribute form” i „form” to nazwa pełna i skrócona tego samego pojęcia (formularz atrybutów / formularz).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "Layers panel / layer tree",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "Layers panel",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Panel z listą warstw i grup projektu.",
+    "propozycja_pl": "panel Warstwy",
+    "alternatywy": "panel warstw",
+    "obecnie_w_qgis": "„panel warstw” (4), „Pokaż panel Warstw” (wielka litera).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "W UI = „panel Warstwy”. Unikać wielkiej litery w środku zdania („panel Warstw”) – pisać „panel warstw”.",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "layer tree",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Struktura warstw i grup projektu (drzewo warstw).",
+    "propozycja_pl": "drzewo warstw",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„drzewo/drzewa warstw” (7).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Layer tree” w opisach technicznych = „drzewo warstw”.",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "mesh / mesh layer",
+  "decyzja": "zostaw",
+  "powod": "„mesh” i „mesh layer” to termin i nazwa jego warstwy (siatka / warstwa siatki), wspólna decyzja siatka/siatkowa.",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "plugin / Plugin Manager",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "plugin",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Rozszerzenie dodające funkcje do QGIS.",
+    "propozycja_pl": "wtyczka",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Wtyczka” – spójnie (ok. 155 wystąpień; 3 pozostawione „plugin”).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Wtyczka” – ustalone (nie „rozszerzenie”, nie „plugin”).",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "Plugin Manager",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Okno instalacji i zarządzania wtyczkami.",
+    "propozycja_pl": "Menedżer wtyczek",
+    "alternatywy": "Zarządzanie wtyczkami (obecne), Zarządzaj wtyczkami i instaluj je… (polecenie menu)",
+    "obecnie_w_qgis": "„Zarządzanie wtyczkami” (okno, 2×), „Zarządzanie wtyczkami QGIS”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "Okno nazywa się w praktyce „Zarządzanie wtyczkami” (spójnie z innymi „Manager”); decyzja globalna dla „Manager” – patrz Data Source Manager.",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "point cloud / point cloud layer",
+  "decyzja": "zostaw",
+  "powod": "„point cloud” i „point cloud layer” to termin i nazwa jego warstwy (chmura punktów / warstwa chmury punktów).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "undo / redo",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "undo",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Cofnięcie ostatniej operacji.",
+    "propozycja_pl": "Cofnij",
+    "alternatywy": "",
+    "obecnie_w_qgis": "„Cofnij” (11) – spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Historia cofania” (Undo History); panel: „Dok cofania”.",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "redo",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Ponowne wykonanie cofniętej operacji.",
+    "propozycja_pl": "Ponów",
+    "alternatywy": "Wykonaj ponownie (MS Office), Powtórz (Microsoft Style Guide – Edit Repeat)",
+    "obecnie_w_qgis": "„Ponów” (11) – spójnie.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do potwierdzenia",
+    "uwagi": "„Ponów” jest stosowane w Microsoft .NET PL. „Powtórz” to w MS osobne polecenie (Repeat) – nie używać dla Redo.",
+    "zrodla": [
+     "Microsoft Polish Localization Style Guide (PDF przeczytany): tabela skrótów – Edit Undo = „Cofnij”, Edit Repeat = „Powtórz”, Delete = „Usuń”; komunikaty z instrukcją w trybie rozkazującym, 2. os.: https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+     "Microsoft Learn PL – ApplicationCommands.Redo: polecenie „Ponów” (tylko wynik wyszukiwania) [zweryfikowano 12.2026: potwierdza częściowo – Jest tylko „Ponów” (Redo); „Cofnij” nie występuje na tej stronie.]: https://learn.microsoft.com/pl-pl/dotnet/api/system.windows.input.applicationcommands.redo",
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "vector tiles / vector tile layer",
+  "decyzja": "zostaw",
+  "powod": "„vector tiles” i „vector tile layer” to termin i nazwa jego warstwy (kafle wektorowe / warstwa kafli wektorowych).",
+  "hasla": [],
+  "scalic": []
+ },
+ {
+  "en_stare": "zoom in / zoom out",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "zoom in",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Zwiększenie skali widoku mapy.",
+    "propozycja_pl": "Powiększ",
+    "alternatywy": "Przybliż",
+    "obecnie_w_qgis": "„Powiększ” (9) przeważa; „Przybliż” (4); „zoom to…”: „powiększ” 27, „przybliż” 8.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Przeważająca część pliku: „Powiększ”. Ujednolicić – „przybliż” zamienić. „Zoom to Layer” itp. → „Powiększ do warstwy” mimo że czasem efekt to pomniejszenie – utrwalona konwencja. Brak źródła po usunięciu źródeł komercyjnych.",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "zoom out",
+    "kategoria": "Edycja i interfejs",
+    "definicja": "Zmniejszenie skali widoku mapy.",
+    "propozycja_pl": "Pomniejsz",
+    "alternatywy": "Oddal",
+    "obecnie_w_qgis": "„Pomniejsz” (6) przeważa; „Oddal” (1).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": true,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Przeważająca część pliku: „Pomniejsz”. Ujednolicić – „oddal” zamienić. Brak źródła po usunięciu źródeł komercyjnych.",
+    "zrodla": [
+     "Tłumaczenie QGIS PL z Transifex (7.12.2026) – policzone warianty; opis praktyki, nie autorytet"
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "cartesian / ellipsoidal (calculations)",
+  "decyzja": "rozdziel",
+  "powod": "Źródła pominięte (nie dotyczą tych terminów): https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/spatial-data-types-overview | http://www.gis-support.pl/wp-content/uploads/Analiza-funkcjonalno%C5%9Bci-oprogramowania-QuantumGIS-w-zakresie-analiz-przestrzennych-na-podstawie-danych-topograficznych..pdf",
+  "hasla": [
+   {
+    "en": "cartesian",
+    "kategoria": "Geometria i wyrażenia",
+    "definicja": "Obliczenia kartezjańskie (planarne): w jednostkach układu współrzędnych na płaszczyźnie.",
+    "propozycja_pl": "kartezjański",
+    "alternatywy": "planarny, płaski",
+    "obecnie_w_qgis": "Spójnie: „kartezjański/-a/-e” (ok. 23), „na płaszczyźnie” (6).",
+    "zmiana_w_qgis": "W opisach opcji układu: „Kartezjańskie” → „na płaszczyźnie”; „traktować jako kartezjańskie” wprowadzone zamiast „potraktować”. Część nazw dalej „(kartezjańska)”.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Spójnie z glosariuszem (ellipsoidal distance = odległość elipsoidalna). Nowa praktyka „na płaszczyźnie / na elipsoidzie” jest poprawna w zdaniach; w nawiasach przy nazwach algorytmów zostaje „kartezjański/elipsoidalny”. „Project points (Cartesian)” → „Rzutuj punkty (kartezjańskie)”; sens to przesunięcie o odległość i azymut – lepiej „Przesuń punkty (kartezjańsko)”.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "ellipsoidal",
+    "kategoria": "Geometria i wyrażenia",
+    "definicja": "Obliczenia elipsoidalne: na elipsoidzie odniesienia projektu.",
+    "propozycja_pl": "elipsoidalny",
+    "alternatywy": "na elipsoidzie",
+    "obecnie_w_qgis": "Spójnie: „elipsoidalny/-a/-e” (ok. 20), „na elipsoidzie” (2).",
+    "zmiana_w_qgis": "W opisach opcji układu: „Elipsoidalne” → „na elipsoidzie”. Część nazw dalej „(elipsoidalna)”.",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "średnia",
+    "status": "do dyskusji",
+    "uwagi": "Spójnie z glosariuszem (ellipsoidal distance = odległość elipsoidalna). Nowa praktyka „na płaszczyźnie / na elipsoidzie” jest poprawna w zdaniach; w nawiasach przy nazwach algorytmów zostaje „kartezjański/elipsoidalny”.",
+    "zrodla": [
+     "Brak zweryfikowanego źródła dla tego terminu po rozdzieleniu hasła 29.12.2026."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ },
+ {
+  "en_stare": "closest point / shortest line",
+  "decyzja": "rozdziel",
+  "powod": "",
+  "hasla": [
+   {
+    "en": "closest point",
+    "kategoria": "Geometria i wyrażenia",
+    "definicja": "Funkcja: najbliższy punkt jednej geometrii względem drugiej.",
+    "propozycja_pl": "najbliższy punkt",
+    "alternatywy": "",
+    "obecnie_w_qgis": "Spójnie: „najbliższy punkt” (4).",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do dyskusji",
+    "uwagi": "Bez zmian. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.] [29.12.2026: przeniesione z „ustalone” do „do dyskusji” – poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”.]",
+    "zrodla": [
+     "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026)."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   },
+   {
+    "en": "shortest line",
+    "kategoria": "Geometria i wyrażenia",
+    "definicja": "Funkcja: najkrótszy odcinek łączący dwie geometrie.",
+    "propozycja_pl": "najkrótsza linia",
+    "alternatywy": "najkrótszy odcinek",
+    "obecnie_w_qgis": "Spójnie: „najkrótsza linia” (6), np. „Najkrótsze linie”, „długość najkrótszej linii”.",
+    "zmiana_w_qgis": "bez zmian",
+    "rozbieznosc": false,
+    "teksty_do_poprawy": null,
+    "pewnosc": "wysoka",
+    "status": "do dyskusji",
+    "uwagi": "Bez zmian. Wynikiem shortest_line jest zawsze odcinek (dwa wierzchołki), więc w opisach można pisać „najkrótszy odcinek”, ale nazwę „najkrótsza linia” warto zachować dla spójności z nazwą funkcji. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.] [29.12.2026: przeniesione z „ustalone” do „do dyskusji” – poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”.]",
+    "zrodla": [
+     "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026)."
+    ],
+    "decyzja_grupy": "",
+    "uwagi_grupy": "",
+    "nowe": false
+   }
+  ],
+  "scalic": []
+ }
+]

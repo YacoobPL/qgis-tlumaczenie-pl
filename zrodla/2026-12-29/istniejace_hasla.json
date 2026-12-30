@@ -1,0 +1,2542 @@
+[
+[
+"attribute",
+"atrybut"
+],
+[
+"attribute table",
+"tabela atrybutów"
+],
+[
+"bounding box",
+"prostokąt ograniczający"
+],
+[
+"centroid",
+"centroid"
+],
+[
+"constraint",
+"ograniczenie"
+],
+[
+"data provider / provider",
+"dostawca danych / dostawca"
+],
+[
+"data source",
+"źródło danych"
+],
+[
+"dataset",
+"zbiór danych"
+],
+[
+"default value",
+"wartość domyślna"
+],
+[
+"edge",
+"krawędź"
+],
+[
+"extent",
+"zasięg"
+],
+[
+"feature",
+"obiekt"
+],
+[
+"field",
+"pole"
+],
+[
+"foreign key",
+"klucz obcy"
+],
+[
+"geometry",
+"geometria"
+],
+[
+"geometry collection",
+"kolekcja geometrii"
+],
+[
+"hole",
+"otwór"
+],
+[
+"item",
+"element"
+],
+[
+"join",
+"złączenie (rzecz.) / złącz (czas.)"
+],
+[
+"layer",
+"warstwa"
+],
+[
+"multipart / single part / part",
+"wieloczęściowy / jednoczęściowy / część"
+],
+[
+"NoData / no data",
+"brak danych; NoData value = wartość braku danych"
+],
+[
+"node",
+"węzeł"
+],
+[
+"NULL",
+"NULL / wartość NULL"
+],
+[
+"primary key",
+"klucz główny"
+],
+[
+"record / row",
+"rekord (record) / wiersz (row)"
+],
+[
+"relation / relationship",
+"relacja"
+],
+[
+"ring (exterior ring, interior ring)",
+"pierścień (zewnętrzny / wewnętrzny)"
+],
+[
+"segment",
+"odcinek"
+],
+[
+"select / selection / selected",
+"zaznacz / zaznaczenie / zaznaczone (dla obiektów i elementów); wybierz / wybór / wybrany (dla opcji, plików, wartości)"
+],
+[
+"spatial / spatial data",
+"przestrzenny / dane przestrzenne"
+],
+[
+"spatial index",
+"indeks przestrzenny"
+],
+[
+"topology",
+"topologia"
+],
+[
+"vertex / vertices",
+"wierzchołek / wierzchołki"
+],
+[
+"virtual field",
+"pole wirtualne"
+],
+[
+"azimuth",
+"azymut"
+],
+[
+"bearing",
+"azymut"
+],
+[
+"compound CRS",
+"złożony układ współrzędnych"
+],
+[
+"coordinate transformation / coordinate operation / coordinate conversion",
+"transformacja współrzędnych / operacja na współrzędnych / konwersja (przeliczenie) współrzędnych"
+],
+[
+"CRS / coordinate reference system",
+"układ współrzędnych"
+],
+[
+"datum / geodetic datum",
+"układ odniesienia; geodezyjny układ odniesienia (geodetic datum)"
+],
+[
+"datum transformation",
+"transformacja współrzędnych (w oknach wyboru transformacji); transformacja między układami odniesienia (w opisach)"
+],
+[
+"dynamic / static CRS (plate-fixed)",
+"statyczny (związany z płytą tektoniczną) / dynamiczny (niezwiązany z płytą tektoniczną)"
+],
+[
+"ellipsoid",
+"elipsoida (odniesienia)"
+],
+[
+"ellipsoidal distance / ellipsoidal measurement",
+"odległość elipsoidalna (na elipsoidzie)"
+],
+[
+"GCP / ground control point",
+"punkt dostosowania (GCP); punkt kontrolny (check point) – tylko dla punktów do kontroli"
+],
+[
+"geodesic / geodesic line",
+"linia geodezyjna"
+],
+[
+"geographic CRS",
+"geograficzny układ współrzędnych"
+],
+[
+"geoid / geoidal separation (undulation)",
+"geoida; undulacja geoidy (odstęp geoidy od elipsoidy)"
+],
+[
+"Georeferencer (narzędzie)",
+"Georeferencer (nazwa własna narzędzia)"
+],
+[
+"georeferencing / georeference",
+"georeferencja (rzecz.); nadać georeferencję (czas.); z georeferencją / z nadaną georeferencją (przym.)"
+],
+[
+"graticule",
+"siatka kartograficzna"
+],
+[
+"grid (map grid in layout)",
+"siatka (współrzędnych); konkretnie: siatka kilometrowa (układ odwzorowany) lub siatka kartograficzna (układ geograficzny)"
+],
+[
+"map units",
+"jednostki mapy"
+],
+[
+"north arrow",
+"strzałka północy"
+],
+[
+"north: true north / grid north",
+"północ geograficzna / północ topograficzna (siatki)"
+],
+[
+"on-the-fly reprojection",
+"przeliczanie (transformacja) układu współrzędnych w locie"
+],
+[
+"projected CRS",
+"odwzorowany układ współrzędnych"
+],
+[
+"projection / map projection",
+"odwzorowanie (kartograficzne)"
+],
+[
+"reproject / reprojection",
+"zmiana układu współrzędnych (rzecz.); przeliczyć do (innego) układu współrzędnych (czas.)"
+],
+[
+"residual",
+"odchyłka"
+],
+[
+"RMSE / mean error",
+"błąd średni kwadratowy (RMSE); błąd średni (mean error)"
+],
+[
+"scale / map scale",
+"skala; skala mapy"
+],
+[
+"scale bar",
+"podziałka (liniowa)"
+],
+[
+"transformation types (georeferencer): Linear, Helmert, Polynomial 1/2/3, Thin Plate Spline, Projective",
+"liniowa; Helmerta; wielomianowa 1./2./3. stopnia; funkcja sklejana cienkiej płyty (TPS); rzutowa"
+],
+[
+"vertical CRS / vertical datum",
+"pionowy układ współrzędnych (vertical CRS); układ wysokościowy (vertical datum)"
+],
+[
+"algorithm",
+"algorytm"
+],
+[
+"aspect",
+"ekspozycja"
+],
+[
+"band",
+"kanał"
+],
+[
+"batch processing",
+"przetwarzanie wsadowe"
+],
+[
+"bilinear",
+"dwuliniowa (interpolacja dwuliniowa)"
+],
+[
+"buffer",
+"bufor (algorytm i wynik); buforowanie (operacja)"
+],
+[
+"cell size / resolution",
+"rozmiar komórki"
+],
+[
+"clip",
+"Przytnij (algorytm); przycinanie (operacja)"
+],
+[
+"contour",
+"warstwica (dla wysokości); izolinia (ogólnie)"
+],
+[
+"convex hull",
+"Otoczka wypukła"
+],
+[
+"cubic / cubic spline (B-spline)",
+"sześcienna (jądro 4×4); sześcienna funkcja B-sklejana (jądro 4×4)"
+],
+[
+"DEM / DTM / DSM",
+"DEM → NMT (numeryczny model terenu); DTM → NMT; DSM → NMPT (numeryczny model pokrycia terenu)"
+],
+[
+"densify",
+"Zagęść (algorytm); zagęszczanie wierzchołków"
+],
+[
+"difference",
+"Różnica"
+],
+[
+"dissolve",
+"Agreguj (algorytm); agregacja (operacja)"
+],
+[
+"fill sinks / depressions",
+"wypełnianie zagłębień bezodpływowych; algorytm: „Wypełnij zagłębienia”"
+],
+[
+"flow accumulation",
+"akumulacja spływu"
+],
+[
+"flow direction",
+"kierunek spływu"
+],
+[
+"generalization",
+"generalizacja"
+],
+[
+"heatmap / kernel density estimation",
+"Mapa gęstości (estymacja jądrowa)"
+],
+[
+"hillshade",
+"cieniowanie rzeźby terenu"
+],
+[
+"IDW (inverse distance weighting)",
+"interpolacja IDW (metoda odwrotnych odległości)"
+],
+[
+"interpolation",
+"interpolacja"
+],
+[
+"intersection",
+"Iloczyn (algorytm); część wspólna"
+],
+[
+"Lanczos",
+"Lanczosa (jądro 6×6)"
+],
+[
+"model / Graphical Modeler / Model Designer",
+"model; Edytor modeli (Model Designer); modeler graficzny"
+],
+[
+"nearest neighbour (resampling)",
+"najbliższy sąsiad (metoda najbliższego sąsiada)"
+],
+[
+"overlay / vector overlay",
+"nakładanie warstw; grupa algorytmów: „Nakładanie warstw wektorowych”"
+],
+[
+"pixel / cell",
+"piksel (obraz); komórka (rastra)"
+],
+[
+"processing",
+"przetwarzanie"
+],
+[
+"Processing Toolbox",
+"Przybornik algorytmów"
+],
+[
+"raster calculator / map algebra",
+"Kalkulator rastrów"
+],
+[
+"reclassify",
+"Reklasyfikuj (algorytm); reklasyfikacja"
+],
+[
+"resampling",
+"przepróbkowanie"
+],
+[
+"ruggedness index (TRI)",
+"wskaźnik urozmaicenia terenu (TRI)"
+],
+[
+"simplify",
+"Uprość (algorytm); upraszczanie"
+],
+[
+"slope",
+"nachylenie"
+],
+[
+"smooth",
+"Wygładź (algorytm); wygładzanie"
+],
+[
+"spatial join / join attributes by location",
+"złączenie przestrzenne; algorytm: „Złącz atrybuty według położenia”"
+],
+[
+"statistics / mean / median / standard deviation",
+"statystyki; średnia; mediana; odchylenie standardowe"
+],
+[
+"symmetrical difference",
+"Różnica symetryczna"
+],
+[
+"temporal",
+"czasowy (przymiotnik); zakładka/sekcja: „Czas”"
+],
+[
+"TIN (triangulated irregular network)",
+"TIN (nieregularna sieć trójkątów)"
+],
+[
+"union",
+"Suma"
+],
+[
+"viewshed",
+"obszar widoczności; algorytm: analiza widoczności"
+],
+[
+"watershed / basin / subbasin",
+"zlewnia; zlewnia cząstkowa / podzlewnia"
+],
+[
+"zonal statistics",
+"statystyki strefowe"
+],
+[
+"2.5D",
+"2,5D"
+],
+[
+"annotation",
+"Adnotacja"
+],
+[
+"atlas",
+"Atlas"
+],
+[
+"blending mode / blend mode",
+"Tryb mieszania"
+],
+[
+"buffer (label/text)",
+"Obwódka"
+],
+[
+"callout",
+"Odnośnik"
+],
+[
+"categorized",
+"Kategoryzowany"
+],
+[
+"classification mode / method",
+"Metoda podziału na klasy"
+],
+[
+"color ramp",
+"Skala barw"
+],
+[
+"contrast enhancement",
+"Wzmocnienie kontrastu"
+],
+[
+"decorations",
+"Dekoracje"
+],
+[
+"diagram",
+"Diagram"
+],
+[
+"draw effects / paint effects",
+"Efekty rysowania"
+],
+[
+"equal interval",
+"Równe przedziały"
+],
+[
+"frame",
+"Ramka"
+],
+[
+"graduated",
+"Stopniowany"
+],
+[
+"grid (layout map grid)",
+"Siatka"
+],
+[
+"halo",
+"Halo"
+],
+[
+"heatmap",
+"Mapa ciepła"
+],
+[
+"hillshade (renderer)",
+"Cieniowanie rzeźby"
+],
+[
+"inverted polygons",
+"Odwrócone poligony"
+],
+[
+"label",
+"Etykieta"
+],
+[
+"labeling",
+"Etykietowanie"
+],
+[
+"layout / print layout",
+"Układ wydruku (print layout); Układ (layout, gdy kontekst jasny)"
+],
+[
+"layout item / map item",
+"Element układu (wydruku); Element mapy"
+],
+[
+"layout manager",
+"Menedżer układów wydruku"
+],
+[
+"legend",
+"Legenda"
+],
+[
+"map canvas",
+"Obszar mapy"
+],
+[
+"map theme",
+"Motyw mapy"
+],
+[
+"map view",
+"Widok mapy"
+],
+[
+"multiband color",
+"Wielokanałowy kolorowy (RGB)"
+],
+[
+"multiframe",
+"Element wieloramkowy"
+],
+[
+"natural breaks (Jenks)",
+"Naturalne przerwy (Jenks)"
+],
+[
+"opacity",
+"Krycie"
+],
+[
+"overview",
+"Mapa przeglądowa (panel/element); Piramidy (raster)"
+],
+[
+"page",
+"Strona"
+],
+[
+"paletted / unique values",
+"Paletowy / wartości unikalne"
+],
+[
+"point cluster",
+"Grupowanie punktów"
+],
+[
+"point displacement",
+"Rozsunięcie punktów"
+],
+[
+"pretty breaks",
+"Zaokrąglone granice"
+],
+[
+"quantile",
+"Kwantyle (równa liczebność)"
+],
+[
+"renderer",
+"Typ symbolizacji (w UI); renderer (w komunikatach technicznych/API)"
+],
+[
+"rendering",
+"Renderowanie"
+],
+[
+"report",
+"Raport"
+],
+[
+"rule-based",
+"Oparty na regułach"
+],
+[
+"scale-dependent visibility",
+"Widoczność zależna od skali"
+],
+[
+"single symbol",
+"Pojedynczy symbol"
+],
+[
+"singleband gray",
+"Jednokanałowy w skali szarości"
+],
+[
+"singleband pseudocolor",
+"Jednokanałowy pseudokolor"
+],
+[
+"standard deviation",
+"Odchylenie standardowe"
+],
+[
+"stretch",
+"Rozciągnięcie (kontrastu/histogramu)"
+],
+[
+"style",
+"Styl"
+],
+[
+"symbol",
+"Symbol"
+],
+[
+"symbol layer",
+"Warstwa symbolu"
+],
+[
+"symbology",
+"Symbolizacja"
+],
+[
+"transparency",
+"Przezroczystość"
+],
+[
+"3D map view",
+"widok mapy 3D"
+],
+[
+"advanced digitizing",
+"zaawansowana digitalizacja"
+],
+[
+"apply",
+"Zastosuj"
+],
+[
+"attribute form / form",
+"formularz atrybutów / formularz"
+],
+[
+"auxiliary storage",
+"magazyn danych pomocniczych"
+],
+[
+"browse",
+"Przeglądaj…"
+],
+[
+"browser panel",
+"panel Przeglądarka"
+],
+[
+"Data Source Manager",
+"Menedżer źródeł danych"
+],
+[
+"delete part",
+"Usuń część"
+],
+[
+"digitizing / digitize",
+"digitalizacja / digitalizuj"
+],
+[
+"Drag and Drop Designer",
+"Projektant „przeciągnij i upuść”"
+],
+[
+"elevation profile",
+"profil wysokościowy"
+],
+[
+"expression",
+"wyrażenie"
+],
+[
+"Expression Builder",
+"Kreator wyrażeń"
+],
+[
+"feature (w kontekście edycji)",
+"obiekt"
+],
+[
+"Field Calculator",
+"Kalkulator pól"
+],
+[
+"fill ring",
+"Wypełnij pierścień"
+],
+[
+"function",
+"funkcja"
+],
+[
+"group (layer group)",
+"grupa"
+],
+[
+"identify (features)",
+"Identyfikuj obiekty"
+],
+[
+"Layers panel / layer tree",
+"panel Warstwy / drzewo warstw"
+],
+[
+"locator (locator bar)",
+"pasek wyszukiwania"
+],
+[
+"map tips",
+"podpowiedzi mapy"
+],
+[
+"measure / measure tool",
+"Pomiar (rzeczownik) / Zmierz (polecenie)"
+],
+[
+"merge features",
+"Połącz obiekty"
+],
+[
+"mesh / mesh layer",
+"siatka / warstwa siatki"
+],
+[
+"offset curve",
+"Odsuń krzywą"
+],
+[
+"open / save / save as / export / import",
+"Otwórz / Zapisz / Zapisz jako… / Eksportuj / Importuj"
+],
+[
+"pan / pan map",
+"Przesuń mapę"
+],
+[
+"plugin / Plugin Manager",
+"wtyczka / Menedżer wtyczek"
+],
+[
+"point cloud / point cloud layer",
+"chmura punktów / warstwa chmury punktów"
+],
+[
+"properties",
+"Właściwości"
+],
+[
+"remove vs delete",
+"Remove → „Usuń” (z doprecyzowaniem: „Usuń z projektu”); Delete → „Usuń” (z doprecyzowaniem: „Usuń trwale”, „Usuń z dysku”)"
+],
+[
+"reshape features",
+"Zmień kształt obiektów"
+],
+[
+"rotate feature(s)",
+"Obróć obiekty"
+],
+[
+"Settings vs Options",
+"Ustawienia / Opcje"
+],
+[
+"snapping",
+"przyciąganie"
+],
+[
+"snapping tolerance",
+"tolerancja przyciągania"
+],
+[
+"spatial bookmarks / bookmarks",
+"zakładki przestrzenne"
+],
+[
+"split features",
+"Podziel obiekty"
+],
+[
+"Temporal Controller",
+"Panel sterowania czasem"
+],
+[
+"terrain",
+"teren"
+],
+[
+"tile",
+"kafel"
+],
+[
+"toggle",
+"Przełącz… / Włącz/wyłącz…"
+],
+[
+"toggle editing",
+"Przełącz tryb edycji"
+],
+[
+"topological editing",
+"edycja topologiczna"
+],
+[
+"tracing",
+"śledzenie"
+],
+[
+"undo / redo",
+"Cofnij / Ponów"
+],
+[
+"Value Map (widget)",
+"Mapa wartości"
+],
+[
+"Value Relation (widget)",
+"Relacja wartości"
+],
+[
+"variable",
+"zmienna"
+],
+[
+"vector tiles / vector tile layer",
+"kafle wektorowe / warstwa kafli wektorowych"
+],
+[
+"vertex tool",
+"Narzędzie wierzchołków"
+],
+[
+"widget (form widget / editor widget)",
+"widżet"
+],
+[
+"zoom full",
+"Pełny zasięg"
+],
+[
+"zoom in / zoom out",
+"Powiększ / Pomniejsz"
+],
+[
+"zoom to layer",
+"Powiększ do warstwy"
+],
+[
+"aggregate (funkcja agregująca)",
+"funkcja agregująca; agregat (rzecz.) → wartość zagregowana / agregacja"
+],
+[
+"alias",
+"alias"
+],
+[
+"angle",
+"kąt"
+],
+[
+"area",
+"powierzchnia (jako miara); pole powierzchni (w opisach ścisłych)"
+],
+[
+"argument",
+"argument"
+],
+[
+"array",
+"tablica"
+],
+[
+"boolean",
+"wartość logiczna; przym.: logiczny"
+],
+[
+"boundary",
+"granica"
+],
+[
+"cartesian / ellipsoidal (calculations)",
+"kartezjański / elipsoidalny"
+],
+[
+"circle",
+"okrąg (linia, brzeg); koło (obszar)"
+],
+[
+"circular string",
+"łuk kołowy (CircularString)"
+],
+[
+"closest point / shortest line",
+"najbliższy punkt; najkrótsza linia"
+],
+[
+"compound curve",
+"krzywa złożona (CompoundCurve)"
+],
+[
+"concatenation",
+"łączenie (ciągów znaków); konkatenacja (termin techniczny)"
+],
+[
+"concave hull",
+"otoczka wklęsła"
+],
+[
+"contains",
+"zawiera"
+],
+[
+"crosses",
+"krzyżuje się z (rel.: krzyżują się)"
+],
+[
+"curve",
+"krzywa"
+],
+[
+"curved geometry / curve polygon",
+"geometria krzywoliniowa; poligon krzywoliniowy (CurvePolygon)"
+],
+[
+"date / datetime / time",
+"data / data i godzina / czas (godzina)"
+],
+[
+"DE-9IM",
+"model DE-9IM (macierz dziewięciu przecięć)"
+],
+[
+"decimal / double / float",
+"liczba dziesiętna (double) – w etykietach typów pól; liczba zmiennoprzecinkowa podwójnej precyzji (double) / pojedynczej precyzji (float) – w opisach technicznych"
+],
+[
+"decimal places",
+"liczba miejsc po przecinku"
+],
+[
+"disjoint",
+"jest rozłączny z (rel.: są rozłączne)"
+],
+[
+"display expression",
+"wyrażenie wyświetlane"
+],
+[
+"distance",
+"odległość"
+],
+[
+"envelope",
+"prostokąt ograniczający"
+],
+[
+"equals (exact / fuzzy / topological)",
+"są równe; dokładnie równe / równe z tolerancją / równe topologicznie"
+],
+[
+"eval",
+"eval (nazwa funkcji bez tłumaczenia); w komunikatach: obliczanie wartości wyrażenia"
+],
+[
+"feature ID",
+"identyfikator obiektu (ID obiektu)"
+],
+[
+"hash",
+"skrót (wartość skrótu); funkcja skrótu; obliczać skrót"
+],
+[
+"integer",
+"liczba całkowita"
+],
+[
+"interior / exterior",
+"wnętrze / zewnętrze; przym.: wewnętrzny / zewnętrzny"
+],
+[
+"intersects",
+"przecina się z (rel.: przecinają się)"
+],
+[
+"JSON",
+"JSON (bez tłumaczenia)"
+],
+[
+"leading zero",
+"zero wiodące (lm. zera wiodące)"
+],
+[
+"length",
+"długość"
+],
+[
+"line / linestring",
+"linia; typ OGC: „Linia (LineString)”"
+],
+[
+"map (typ danych w wyrażeniach)",
+"mapa (klucz–wartość)"
+],
+[
+"multicurve / multisurface",
+"multikrzywa / multipowierzchnia"
+],
+[
+"multilinestring",
+"multilinia"
+],
+[
+"multipoint",
+"multipunkt"
+],
+[
+"multipolygon",
+"multipoligon"
+],
+[
+"operator",
+"operator; operand – argument operatora"
+],
+[
+"oriented minimum bounding box",
+"minimalny zorientowany prostokąt ograniczający"
+],
+[
+"overlaps",
+"nachodzi na (rel.: nachodzą na siebie)"
+],
+[
+"perimeter",
+"obwód"
+],
+[
+"point",
+"punkt"
+],
+[
+"point on surface",
+"punkt na powierzchni"
+],
+[
+"pole of inaccessibility",
+"biegun niedostępności"
+],
+[
+"polygon",
+"poligon"
+],
+[
+"precision",
+"precyzja"
+],
+[
+"radians / degrees",
+"radiany / stopnie"
+],
+[
+"rectangle",
+"prostokąt"
+],
+[
+"regular expression",
+"wyrażenie regularne"
+],
+[
+"regular polygon",
+"wielokąt foremny"
+],
+[
+"rounding",
+"zaokrąglanie"
+],
+[
+"string",
+"ciąg znaków; typ pola: tekst"
+],
+[
+"substring",
+"podciąg"
+],
+[
+"timezone",
+"strefa czasowa"
+],
+[
+"touches",
+"styka się z (rel.: stykają się)"
+],
+[
+"true / false",
+"prawda / fałsz (w zwykłym tekście); TRUE / FALSE bez tłumaczenia (literały w wyrażeniach)"
+],
+[
+"unique ID",
+"unikatowy identyfikator (ID)"
+],
+[
+"wildcard",
+"symbol wieloznaczny"
+],
+[
+"within",
+"znajduje się wewnątrz (rel.: znajdują się wewnątrz)"
+],
+[
+"WKT / WKB",
+"WKT / WKB (skróty bez tłumaczenia); opisowo: format/reprezentacja WKT (tekstowa), WKB (binarna)"
+],
+[
+"append",
+"dołącz (do warstwy/tabeli); dołączanie"
+],
+[
+"ArcGIS REST",
+"ArcGIS REST (nazwa własna); „serwer ArcGIS REST”, „połączenie ArcGIS REST”"
+],
+[
+"authentication",
+"uwierzytelnianie"
+],
+[
+"authentication configuration",
+"konfiguracja uwierzytelniania"
+],
+[
+"cache",
+"pamięć podręczna; (czas.) zapisywać w pamięci podręcznej / buforować"
+],
+[
+"capabilities / GetCapabilities",
+"GetCapabilities (nazwa żądania bez tłumaczenia); capabilities usługi → „dokument GetCapabilities” / „opis usługi (GetCapabilities)”; capabilities dostawcy/warstwy → „możliwości”"
+],
+[
+"certificate",
+"certyfikat"
+],
+[
+"certificate authority (CA)",
+"urząd certyfikacji (CA)"
+],
+[
+"certificate identity",
+"tożsamość (certyfikat tożsamości)"
+],
+[
+"column",
+"kolumna"
+],
+[
+"commit / rollback",
+"zatwierdź / zatwierdzenie; wycofaj / wycofanie"
+],
+[
+"connection",
+"połączenie"
+],
+[
+"connection string",
+"parametry połączenia"
+],
+[
+"credentials",
+"dane uwierzytelniające"
+],
+[
+"database",
+"baza danych"
+],
+[
+"delimited text / comma separated values (CSV)",
+"tekst rozdzielany (separatorami); warstwa tekstu rozdzielanego; CSV (wartości rozdzielane przecinkami)"
+],
+[
+"driver",
+"sterownik"
+],
+[
+"editable",
+"edytowalny; (o warstwie w trybie edycji) w trybie edycji"
+],
+[
+"editing buffer / edit buffer",
+"bufor edycji"
+],
+[
+"embedded layers",
+"warstwy osadzone; osadź (warstwy i grupy)"
+],
+[
+"encoding",
+"kodowanie (znaków)"
+],
+[
+"endpoint",
+"punkt końcowy"
+],
+[
+"execute SQL",
+"Wykonaj SQL"
+],
+[
+"expiration period (cache / capabilities)",
+"okres ważności"
+],
+[
+"export / import",
+"Eksportuj / Importuj (polecenia); eksport / import (rzeczowniki)"
+],
+[
+"field domain",
+"domena pola"
+],
+[
+"field length / precision",
+"długość pola; precyzja pola (liczba miejsc dziesiętnych)"
+],
+[
+"GetFeatureInfo",
+"GetFeatureInfo (bez tłumaczenia)"
+],
+[
+"header",
+"nagłówek; wiersz nagłówka"
+],
+[
+"layer definition file (.qlr)",
+"plik definicji warstwy (.qlr)"
+],
+[
+"master password",
+"hasło główne"
+],
+[
+"materialized view",
+"widok zmaterializowany"
+],
+[
+"network request",
+"żądanie sieciowe"
+],
+[
+"network service / spatial data service",
+"usługa danych przestrzennych; usługa sieciowa"
+],
+[
+"offline editing",
+"edycja offline"
+],
+[
+"OGC API – Features",
+"OGC API – Features (nazwa własna, bez tłumaczenia)"
+],
+[
+"overwrite",
+"zastąp (polecenie/przycisk); nadpisać / nadpisywanie (w opisach i pytaniach)"
+],
+[
+"plain text",
+"zwykły tekst; (dla haseł) jawny tekst / postać niezaszyfrowana"
+],
+[
+"project file",
+"plik projektu"
+],
+[
+"proxy",
+"serwer proxy; proxy (w zwięzłych etykietach)"
+],
+[
+"read-only",
+"tylko do odczytu"
+],
+[
+"request (HTTP/OGC)",
+"żądanie"
+],
+[
+"save edits / unsaved changes",
+"Zapisz zmiany; niezapisane zmiany"
+],
+[
+"schema",
+"schemat"
+],
+[
+"separator / delimiter",
+"separator"
+],
+[
+"server",
+"serwer"
+],
+[
+"SQL query / SQL statement",
+"zapytanie SQL (query); instrukcja SQL (statement)"
+],
+[
+"SSL / TLS",
+"SSL / TLS (skróty bez tłumaczenia)"
+],
+[
+"subset string / provider filter",
+"filtr dostawcy (danych); wyrażenie filtru warstwy"
+],
+[
+"table",
+"tabela"
+],
+[
+"temporary scratch layer / memory layer",
+"warstwa tymczasowa"
+],
+[
+"timeout",
+"limit czasu"
+],
+[
+"transaction / transaction group",
+"transakcja; grupa transakcji"
+],
+[
+"trust policy",
+"zasady zaufania"
+],
+[
+"URI / URL",
+"adres URL; URI (identyfikator URI)"
+],
+[
+"view",
+"widok"
+],
+[
+"WMS / WMTS / WFS / WCS",
+"WMS, WMTS, WFS, WCS (skróty bez tłumaczenia); w opisach: usługa przeglądania (WMS/WMTS), usługa pobierania (WFS/WCS)"
+],
+[
+"alpha",
+"alfa; kanał alfa"
+],
+[
+"brightness",
+"jasność"
+],
+[
+"building (point class 6)",
+"budynek"
+],
+[
+"cell-by-cell evaluation (local operations)",
+"obliczenia komórka po komórce"
+],
+[
+"classification (point cloud)",
+"klasyfikacja"
+],
+[
+"clip to min/max",
+"przytnij do min./maks."
+],
+[
+"color table",
+"tabela kolorów"
+],
+[
+"colorize",
+"barwienie"
+],
+[
+"compression",
+"kompresja"
+],
+[
+"contrast",
+"kontrast"
+],
+[
+"COPC",
+"COPC"
+],
+[
+"cost distance / cumulative cost raster",
+"odległość kosztowa; raster skumulowanego kosztu"
+],
+[
+"cumulative count cut",
+"odcięcie wg skumulowanej liczebności"
+],
+[
+"curvature",
+"krzywizna"
+],
+[
+"data type (Byte, Int8, Int16, UInt16, Int32, UInt32, Float32, Float64)",
+"typ danych"
+],
+[
+"Delaunay triangulation",
+"triangulacja Delaunaya"
+],
+[
+"density (point cloud)",
+"gęstość punktów"
+],
+[
+"extract by mask / clip raster by mask layer / mask layer",
+"Przytnij raster do warstwy maski; maska; warstwa maski"
+],
+[
+"fishnet",
+"siatka prostokątna"
+],
+[
+"fuzzy logic / fuzzify",
+"logika rozmyta; Rozmyj raster (fuzyfikacja)"
+],
+[
+"gamma",
+"gamma; współczynnik gamma"
+],
+[
+"grayscale",
+"skala szarości"
+],
+[
+"ground (point class 2)",
+"grunt"
+],
+[
+"histogram",
+"histogram"
+],
+[
+"hue",
+"odcień"
+],
+[
+"intensity",
+"intensywność"
+],
+[
+"least cost path",
+"ścieżka najmniejszego kosztu"
+],
+[
+"LiDAR",
+"LiDAR"
+],
+[
+"lightness / luminosity",
+"jasność (lightness); luminancja (luminosity)"
+],
+[
+"low / medium / high vegetation (point classes 3–5)",
+"niska roślinność; średnia roślinność; wysoka roślinność"
+],
+[
+"membership function",
+"funkcja przynależności"
+],
+[
+"merge (rasters)",
+"scal; scalanie rastrów"
+],
+[
+"min / max",
+"min./maks."
+],
+[
+"mosaic",
+"mozaika (wynik); mozaikowanie (operacja)"
+],
+[
+"NDVI / vegetation index / spectral index",
+"NDVI (znormalizowany różnicowy wskaźnik roślinności); wskaźnik roślinności; wskaźnik spektralny"
+],
+[
+"noise: low point (noise) / high noise (point classes 7, 18)",
+"punkt niski (szum); szum wysoki"
+],
+[
+"other ASPRS classes: rail, road surface, wire – guard (shield), wire – conductor (phase), transmission tower, wire-structure connector (insulator), bridge deck, overlap, model key-point, reserved",
+"tory kolejowe; nawierzchnia drogi; przewód odgromowy; przewód fazowy; słup linii przesyłowej; łącznik przewodu z konstrukcją (izolator); pomost mostu; wielokrotne pokrycie; punkt kluczowy modelu; zarezerwowane"
+],
+[
+"palette",
+"paleta"
+],
+[
+"PDAL",
+"PDAL"
+],
+[
+"plan curvature",
+"krzywizna planarna"
+],
+[
+"polygonize",
+"poligonizacja (rzecz.); Poligonizuj (polecenie)"
+],
+[
+"profile curvature",
+"krzywizna profilowa"
+],
+[
+"proximity (raster distance)",
+"Mapa odległości (raster odległości)"
+],
+[
+"random points",
+"losowe punkty"
+],
+[
+"raster attribute table (RAT)",
+"tabela atrybutów rastra"
+],
+[
+"raster calculator (virtual) i pokrewne",
+"Kalkulator rastrów (wirtualny)"
+],
+[
+"rasterize",
+"rasteryzacja (rzecz.); Rasteryzuj (polecenie)"
+],
+[
+"reclassify by table / reclassify by layer",
+"Reklasyfikuj według tabeli; Reklasyfikuj według warstwy"
+],
+[
+"regular points",
+"punkty regularne"
+],
+[
+"return number / number of returns",
+"numer odbicia; liczba odbić"
+],
+[
+"RGB",
+"RGB"
+],
+[
+"roughness",
+"szorstkość"
+],
+[
+"sample raster values / sampling",
+"Próbkuj wartości rastra; próbkowanie"
+],
+[
+"saturation",
+"nasycenie"
+],
+[
+"sieve",
+"Filtr sitowy"
+],
+[
+"supervised / unsupervised classification",
+"klasyfikacja nadzorowana; klasyfikacja nienadzorowana"
+],
+[
+"thinning (point cloud) / decimation",
+"przerzedzanie (rzecz.); Przerzedź (polecenie); decymacja"
+],
+[
+"TPI (topographic position index)",
+"wskaźnik pozycji topograficznej (TPI)"
+],
+[
+"translate (convert format)",
+"Konwertuj format"
+],
+[
+"unclassified / created, never classified (point classes 1, 0)",
+"niesklasyfikowane; utworzone, nigdy niesklasyfikowane"
+],
+[
+"vector grid: rectangle / hexagon / diamond grid",
+"siatka (prostokątna / sześciokątna / rombowa)"
+],
+[
+"virtual point cloud (VPC)",
+"wirtualna chmura punktów (VPC)"
+],
+[
+"virtual raster (VRT)",
+"raster wirtualny (VRT)"
+],
+[
+"Voronoi polygons / Voronoi diagram",
+"poligony Woronoja; diagram Woronoja"
+],
+[
+"warp (reproject)",
+"Zmień układ współrzędnych (warp)"
+],
+[
+"water (point class 9)",
+"woda"
+],
+[
+"zonal histogram",
+"histogram strefowy"
+],
+[
+"animation",
+"animacja"
+],
+[
+"cluster / clustering",
+"grupowanie (clustering); skupienie lub klaster (cluster)"
+],
+[
+"cost / travel cost",
+"koszt / koszt przejazdu"
+],
+[
+"count points in polygon",
+"Policz punkty w poligonie"
+],
+[
+"cumulative cost",
+"koszt skumulowany"
+],
+[
+"cumulative range",
+"zakres skumulowany"
+],
+[
+"date format",
+"format daty"
+],
+[
+"DBSCAN / K-means clustering",
+"Grupowanie metodą DBSCAN; Grupowanie metodą k-średnich"
+],
+[
+"direction field",
+"pole kierunku"
+],
+[
+"distance matrix",
+"macierz odległości"
+],
+[
+"distance to nearest hub",
+"odległość do najbliższego centrum (huba)"
+],
+[
+"event layer / event",
+"warstwa zdarzeń / zdarzenie"
+],
+[
+"fix / position fix / fix quality",
+"wyznaczenie pozycji (wyznaczona pozycja); jakość rozwiązania"
+],
+[
+"fixed range",
+"stały zakres czasu"
+],
+[
+"frame rate",
+"liczba klatek na sekundę"
+],
+[
+"GNSS precision (PDOP, HDOP, VDOP)",
+"PDOP, HDOP, VDOP (pozycyjny / horyzontalny / wertykalny współczynnik geometryczny)"
+],
+[
+"GPS / GNSS",
+"GPS / GNSS (globalny system nawigacji satelitarnej)"
+],
+[
+"GPS device / GPS receiver",
+"odbiornik GPS"
+],
+[
+"GPX",
+"GPX (format GPS Exchange)"
+],
+[
+"hub / hub lines / join by lines (hub lines)",
+"Połącz liniami (linie gwiaździste); hub → punkt docelowy (centrum), spoke → punkt źródłowy (szprycha)"
+],
+[
+"interpolate point on line",
+"Interpoluj punkt na linii"
+],
+[
+"isochrone",
+"izochrona"
+],
+[
+"isoline (cost isoline)",
+"izolinia (kosztu)"
+],
+[
+"k-nearest neighbours",
+"k najbliższych sąsiadów"
+],
+[
+"line intersections",
+"Przecięcia linii"
+],
+[
+"linear referencing",
+"odniesienie liniowe"
+],
+[
+"lines to points / points to path",
+"linie na punkty; punkty na ścieżkę (linię)"
+],
+[
+"mean coordinates",
+"Średnie współrzędne"
+],
+[
+"measure (M value) / Z value",
+"wartość M (miara) / wartość Z"
+],
+[
+"nearest neighbour analysis",
+"analiza najbliższego sąsiada"
+],
+[
+"network analysis",
+"analiza sieciowa"
+],
+[
+"network layer",
+"warstwa sieci"
+],
+[
+"NMEA (NMEA sentence)",
+"NMEA; zdanie NMEA (komunikat NMEA)"
+],
+[
+"one-way / forward direction / backward direction / both directions",
+"jednokierunkowy; kierunek zgodny (z kierunkiem digitalizacji); kierunek przeciwny; oba kierunki (dwukierunkowy)"
+],
+[
+"path type (shortest / fastest)",
+"typ ścieżki: najkrótsza / najszybsza"
+],
+[
+"playback / loop",
+"odtwarzanie / powtarzaj w pętli"
+],
+[
+"points along geometry",
+"punkty wzdłuż geometrii"
+],
+[
+"rate of change",
+"tempo zmian"
+],
+[
+"real-time GPS tracking",
+"śledzenie pozycji GPS w czasie rzeczywistym"
+],
+[
+"satellites used / satellites in view",
+"satelity użyte / satelity widoczne"
+],
+[
+"service area",
+"obszar obsługi"
+],
+[
+"shortest path",
+"najkrótsza ścieżka"
+],
+[
+"shortest path (point to point / point to layer / layer to point)",
+"najkrótsza ścieżka (z punktu do punktu) / (z punktu do warstwy) / (z warstwy do punktu)"
+],
+[
+"snap geometries to layer",
+"Przyciągnij geometrie do warstwy"
+],
+[
+"space-time dataset (GRASS STRDS / STVDS / STR3DS)",
+"czasoprzestrzenny zbiór danych (rastrowych / wektorowych / rastrowych 3D)"
+],
+[
+"spatial autocorrelation",
+"autokorelacja przestrzenna"
+],
+[
+"speed field",
+"pole prędkości"
+],
+[
+"speed over ground",
+"prędkość względem ziemi (SOG); w kontekście morskim także „prędkość nad dnem”"
+],
+[
+"standard distance",
+"odległość standardowa"
+],
+[
+"temporal range",
+"zakres czasowy"
+],
+[
+"time series",
+"szereg czasowy"
+],
+[
+"time step",
+"krok czasowy"
+],
+[
+"time zone",
+"strefa czasowa"
+],
+[
+"topology tolerance",
+"tolerancja topologii"
+],
+[
+"track / route / waypoint",
+"ślad / trasa / punkt nawigacyjny"
+],
+[
+"track points / route points",
+"punkty śladu / punkty trasy"
+],
+[
+"ambient occlusion (SSAO)",
+"okluzja otoczenia"
+],
+[
+"anchor point",
+"punkt zakotwiczenia"
+],
+[
+"around point / offset from point",
+"wokół punktu; odsunięcie od punktu"
+],
+[
+"arrow (symbol layer)",
+"strzałka; arrow head = grot"
+],
+[
+"atlas: coverage layer / page name / export atlas",
+"warstwa zasięgu atlasu; nazwa strony; Eksportuj atlas jako…"
+],
+[
+"attribute table item",
+"tabela atrybutów (element układu)"
+],
+[
+"background shape (label background)",
+"tło (kształt tła)"
+],
+[
+"camera",
+"kamera"
+],
+[
+"cap style (flat / square / round)",
+"styl zakończenia: płaski / kwadratowy / zaokrąglony"
+],
+[
+"CMYK",
+"CMYK"
+],
+[
+"dash pattern / custom dash pattern",
+"wzór kresek; własny wzór kresek"
+],
+[
+"data-defined override",
+"nadpisanie wartością z danych; przymiotnik: definiowany danymi"
+],
+[
+"ellipse marker",
+"znacznik eliptyczny"
+],
+[
+"export (as image / PDF / SVG)",
+"Eksportuj jako obraz… / Eksportuj jako PDF… / Eksportuj jako SVG…"
+],
+[
+"extrusion",
+"wyniesienie"
+],
+[
+"eye dome lighting (EDL)",
+"oświetlenie EDL (eye-dome lighting)"
+],
+[
+"fill",
+"wypełnienie"
+],
+[
+"font / font family",
+"czcionka; font family = krój pisma (rodzina czcionek); font style = odmiana (styl czcionki)"
+],
+[
+"font marker",
+"znacznik z czcionki"
+],
+[
+"free (angled) / horizontal (polygon label placement)",
+"dowolnie (pod kątem)"
+],
+[
+"geometry generator",
+"generator geometrii"
+],
+[
+"geospatial PDF / GeoPDF (georeferenced PDF)",
+"PDF z georeferencją (Geospatial PDF)"
+],
+[
+"gradient fill",
+"wypełnienie gradientowe"
+],
+[
+"grid annotation",
+"opis siatki (opisy współrzędnych)"
+],
+[
+"guides / snap to guides",
+"prowadnice; przyciągaj do prowadnic"
+],
+[
+"hashed line",
+"linia kresek poprzecznych"
+],
+[
+"hatching",
+"kreskowanie"
+],
+[
+"HTML frame",
+"ramka HTML"
+],
+[
+"ICC profile",
+"profil ICC"
+],
+[
+"interval (grid interval)",
+"odstęp siatki"
+],
+[
+"join style (bevel / miter / round)",
+"styl połączenia: ścięty / zaostrzony / zaokrąglony"
+],
+[
+"label candidates",
+"pozycje kandydujące"
+],
+[
+"legend patch / legend patch shape",
+"kształt symbolu w legendzie"
+],
+[
+"legend symbol",
+"symbol legendy"
+],
+[
+"letter spacing",
+"odstęp między literami"
+],
+[
+"light (point light / directional light)",
+"światło; światło punktowe; światło kierunkowe"
+],
+[
+"line height",
+"interlinia"
+],
+[
+"line pattern fill",
+"wypełnienie deseniem liniowym"
+],
+[
+"lock aspect ratio",
+"zablokuj proporcje"
+],
+[
+"map extent / map scale lock (layout map item)",
+"zasięg mapy; skala; zablokuj warstwy; zablokuj style warstw"
+],
+[
+"map frame / frame",
+"ramka mapy; ramka"
+],
+[
+"margin",
+"margines"
+],
+[
+"marker",
+"znacznik"
+],
+[
+"marker line",
+"linia znaczników"
+],
+[
+"miter limit",
+"limit zaostrzenia"
+],
+[
+"obstacle",
+"przeszkoda"
+],
+[
+"outer glow / inner glow",
+"blask zewnętrzny; blask wewnętrzny"
+],
+[
+"page size / orientation (portrait / landscape)",
+"rozmiar strony; orientacja: pionowa / pozioma"
+],
+[
+"parallel / curved / horizontal (line label placement)",
+"równolegle; krzywoliniowo (wzdłuż linii); poziomo"
+],
+[
+"picture item",
+"obraz"
+],
+[
+"placement (label placement)",
+"rozmieszczenie"
+],
+[
+"point pattern fill",
+"wypełnienie deseniem punktowym"
+],
+[
+"priority (label priority)",
+"priorytet"
+],
+[
+"raster image fill",
+"wypełnienie obrazem rastrowym"
+],
+[
+"raster image marker",
+"znacznik z obrazu rastrowego"
+],
+[
+"resolution (DPI) / export resolution",
+"rozdzielczość (DPI); rozdzielczość eksportu"
+],
+[
+"scene (3D scene)",
+"scena (3D)"
+],
+[
+"shading",
+"cieniowanie"
+],
+[
+"shadow (drop shadow / inner shadow)",
+"cień; drop shadow = cień zewnętrzny (cień rzucony); inner shadow = cień wewnętrzny"
+],
+[
+"shapeburst fill",
+"wypełnienie gradientem od krawędzi"
+],
+[
+"show all labels / overlapping labels / allow overlaps",
+"pokaż wszystkie etykiety (również kolidujące); nakładające się etykiety; zezwalaj na nakładanie się"
+],
+[
+"simple fill",
+"zwykłe wypełnienie"
+],
+[
+"simple marker",
+"zwykły znacznik"
+],
+[
+"stroke",
+"obrys"
+],
+[
+"stroke color",
+"kolor obrysu"
+],
+[
+"stroke style / pen style",
+"styl obrysu (wartości: linia ciągła, linia kreskowa, linia kropkowa, linia kreska-kropka, linia kreska-kropka-kropka, bez linii)"
+],
+[
+"stroke width",
+"szerokość obrysu"
+],
+[
+"SVG marker",
+"znacznik SVG"
+],
+[
+"terrain shading",
+"cieniowanie terenu"
+],
+[
+"text format",
+"format tekstu"
+],
+[
+"texture",
+"tekstura"
+],
+[
+"ticks (grid frame)",
+"kreski (wyloty linii siatki)"
+],
+[
+"word spacing",
+"odstęp między wyrazami"
+],
+[
+"word wrap / wrap text",
+"zawijanie tekstu (wierszy); wrap on character = zawijaj przy znaku"
+],
+[
+"zebra frame / grid frame style",
+"zebra (ramka naprzemienna); Zebra (Nautical) = zebra (morska)"
+],
+[
+"about / credits / contributors",
+"O QGIS / O programie; contributors → współtwórcy; credits (warstwy) → autorstwo danych / podziękowania"
+],
+[
+"action types",
+"Ogólna, Python, macOS, Windows, Unix, Otwórz, Wyślij URL (urlencoded lub JSON), Wyślij URL (multipart)"
+],
+[
+"actions (layer actions)",
+"akcje (akcja)"
+],
+[
+"auto-save",
+"automatyczne zapisywanie; polecenie/opcja: Zapisuj automatycznie…"
+],
+[
+"backup",
+"kopia zapasowa"
+],
+[
+"cancel / abort",
+"Anuluj (przycisk); anulowano; abort → Przerwij"
+],
+[
+"check box",
+"pole wyboru"
+],
+[
+"combo box",
+"lista rozwijana"
+],
+[
+"conditional formatting / conditional styling",
+"formatowanie warunkowe; style warunkowe"
+],
+[
+"crash / crash report",
+"awaria; raport o awarii"
+],
+[
+"creation options",
+"opcje tworzenia"
+],
+[
+"decimal separator",
+"separator dziesiętny"
+],
+[
+"deprecated",
+"przestarzały (przestarzała wtyczka)"
+],
+[
+"dialog",
+"okno dialogowe (w krótkich etykietach: okno)"
+],
+[
+"dock / docked / undock",
+"zadokuj / zadokowany / oddokuj (odłącz)"
+],
+[
+"drag and drop designer (attribute form)",
+"projektant „przeciągnij i upuść”"
+],
+[
+"embedded form / relation editor",
+"formularz osadzony; edytor relacji"
+],
+[
+"environment variables",
+"zmienne środowiskowe"
+],
+[
+"experimental plugin",
+"wtyczka eksperymentalna"
+],
+[
+"favorites",
+"Ulubione; dodaj do ulubionych / usuń z ulubionych"
+],
+[
+"GDAL/OGR options (dataset options / layer options)",
+"opcje zbioru danych (dsco); opcje warstwy (lco)"
+],
+[
+"global settings / master password",
+"ustawienia globalne; hasło główne"
+],
+[
+"group box",
+"grupa (w formularzach i UI); pole grupy (opis techniczny widżetu)"
+],
+[
+"help / user manual",
+"Pomoc; Podręcznik użytkownika; Dokumentacja API"
+],
+[
+"hidden (widget)",
+"Ukryte (pole) / Ukryty (widżet)"
+],
+[
+"history",
+"historia"
+],
+[
+"import / export styles",
+"Importuj / Eksportuj (style); dla warstwy: Wczytaj styl… / Zapisz styl…"
+],
+[
+"install / uninstall (plugin)",
+"zainstaluj / odinstaluj; rzecz.: instalacja / odinstalowanie"
+],
+[
+"interface customization",
+"dostosowywanie interfejsu; polecenie: Dostosuj interfejs…"
+],
+[
+"keyboard shortcuts",
+"skróty klawiaturowe"
+],
+[
+"layer notes",
+"notatki warstwy"
+],
+[
+"layer order / render order",
+"kolejność warstw; kolejność renderowania"
+],
+[
+"layer visibility",
+"widoczność warstwy"
+],
+[
+"legend filter",
+"filtrowanie legendy; Filtruj legendę według zawartości mapy"
+],
+[
+"locale / override system locale",
+"ustawienia regionalne; Zastąp systemowe ustawienia regionalne"
+],
+[
+"Manager (w nazwach okien)",
+"Menedżer … (do decyzji wspólnej dla glosariusza)"
+],
+[
+"map units vs layer units (measuring units)",
+"jednostki mapy / jednostki warstwy; jednostki odległości / jednostki powierzchni"
+],
+[
+"message bar",
+"pasek komunikatów"
+],
+[
+"message log / log messages",
+"dziennik komunikatów (panel: Dziennik komunikatów)"
+],
+[
+"open options",
+"opcje otwierania"
+],
+[
+"panel (dock widget)",
+"panel"
+],
+[
+"plugin repository",
+"repozytorium wtyczek"
+],
+[
+"preview",
+"podgląd"
+],
+[
+"project file / .qgz / .qgs",
+"plik projektu; .qgz – spakowany plik projektu (QGZ); .qgs – plik projektu QGS (XML)"
+],
+[
+"project home",
+"katalog projektu"
+],
+[
+"project template",
+"szablon projektu"
+],
+[
+"Python console",
+"konsola Pythona"
+],
+[
+"quick access",
+"szybki dostęp; „naciśnij D, aby uzyskać szybki dostęp”"
+],
+[
+"read-only field",
+"pole tylko do odczytu; opcja: Edytowalne"
+],
+[
+"recent projects / open recent",
+"ostatnie projekty; menu: Otwórz ostatnie"
+],
+[
+"refresh / reload",
+"Odśwież (refresh); Wczytaj ponownie (reload)"
+],
+[
+"revert (project)",
+"Przywróć (zapisaną wersję)"
+],
+[
+"script / script editor",
+"skrypt; edytor skryptów"
+],
+[
+"session (restore session / remember windows between sessions)",
+"sesja"
+],
+[
+"smart group (Style Manager)",
+"inteligentna grupa"
+],
+[
+"spin box",
+"pole liczbowe (z pokrętłem)"
+],
+[
+"status bar",
+"pasek stanu"
+],
+[
+"style categories (map layer style categories)",
+"kategorie stylu"
+],
+[
+"style library / style database",
+"biblioteka stylów; baza danych stylów"
+],
+[
+"style manager",
+"Menedżer stylów"
+],
+[
+"tab (karta w oknie / formularzu)",
+"karta"
+],
+[
+"tab / group / container (form layout)",
+"karta / grupa / kontener"
+],
+[
+"tags",
+"znaczniki (znacznik)"
+],
+[
+"task manager / background task",
+"zadanie (w tle); menedżer zadań"
+],
+[
+"toolbar",
+"pasek narzędzi"
+],
+[
+"tooltip",
+"podpowiedź"
+],
+[
+"UI theme",
+"motyw interfejsu"
+],
+[
+"units: metric / imperial / nautical",
+"metryczne / imperialne / morskie"
+],
+[
+"upgrade / reinstall / downgrade (plugin)",
+"aktualizuj (zaktualizuj) / zainstaluj ponownie / zainstaluj starszą wersję"
+],
+[
+"user profile",
+"profil użytkownika"
+],
+[
+"mode (statystyka)",
+"dominanta"
+],
+[
+"majority / minority",
+"większość / mniejszość"
+],
+[
+"clump",
+"skupisko"
+],
+[
+"truncate (table)",
+"opróżnij tabelę"
+],
+[
+"invalid geometry / valid geometry",
+"nieprawidłowa / prawidłowa geometria"
+],
+[
+"empty geometry / null geometry",
+"pusta geometria (empty) / brak geometrii (null)"
+],
+[
+"duplicate",
+"duplikat / zduplikowany; duplikuj (czasownik)"
+],
+[
+"unique value",
+"unikalna wartość"
+],
+[
+"parent / child (relacje i hierarchia)",
+"nadrzędny / podrzędny (relacje); potomny (hierarchia węzłów i algorytmów)"
+],
+[
+"attribute field",
+"pole atrybutu"
+],
+[
+"rubber band",
+"linia podglądu"
+],
+[
+"pin / unpin",
+"przypnij / odepnij; przypięty / odpięty"
+],
+[
+"notification",
+"powiadomienie (notification); komunikat tylko dla message"
+],
+[
+"welcome page / welcome screen",
+"strona powitalna"
+],
+[
+"world file",
+"plik georeferencji (world file)"
+],
+[
+"antimeridian",
+"antypołudnik (południk 180°)"
+],
+[
+"easting / northing",
+"współrzędna wschodnia / współrzędna północna"
+],
+[
+"spatial reference system (SRS)",
+"układ współrzędnych"
+]
+]

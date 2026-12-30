@@ -1,0 +1,681 @@
+{
+ "hasla": [
+  {
+   "en": "average",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Wartość średnia zbioru liczb; w QGIS tryb resamplingu rastra (GDAL), statystyka w algorytmach i wyrażeniach.",
+   "propozycja_pl": "średnia",
+   "alternatywy": "średnia arytmetyczna (gdy trzeba doprecyzować)",
+   "obecnie_w_qgis": "Ok. 45 tekstów ze słowem „average”: 37 przekłada jako „średnia/średni” (np. „Średnia” w trybach resamplingu GDAL, „ruchoma średnia”), ok. 8 to słowa kluczowe wyszukiwarki bez tłumaczenia (nie do poprawy).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne z istniejącym hasłem „statistics / mean / median…” (mean = średnia). „Average” i „mean” w QGIS oznaczają to samo i oba przekładamy „średnia”; w funkcjach agregujących nazwy funkcji (mean, average) zostają bez tłumaczenia. Przymiotnik: „średni” (np. średnia temperatura).",
+   "zrodla": [
+    {
+     "opis": "Główny Urząd Statystyczny, Portal edukacyjny, Średnie i inne: „Najpopularniejszą średnią jest średnia arytmetyczna.”; „Taka średnia to średnia ważona.”",
+     "url": "https://stat.gov.pl/portal-edukacyjny/co-uczen-wiedziec-powinien/srednie-i-inne/",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "quartile",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Kwartyl: wartość dzieląca uporządkowany zbiór na cztery części po 25% obserwacji (Q1, Q2 = mediana, Q3).",
+   "propozycja_pl": "kwartyl",
+   "alternatywy": "ćwiartka (nie zalecane); „inter quartile range” = rozstęp kwartylowy / międzykwartylowy",
+   "obecnie_w_qgis": "28 tekstów: „kwartyl” 18, „rozstęp ćwiartkowy” (dla inter quartile range) 3, pozostałe ok. 7 to słowa kluczowe bez tłumaczenia.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 3,
+   "pewnosc": "wysoka",
+   "status": "do dyskusji",
+   "uwagi": "Rozbieżność dotyczy „inter quartile range”: QGIS ma „rozstęp ćwiartkowy”, a polska statystyka rozróżnia rozstęp kwartylowy/międzykwartylowy (Q3−Q1) od odchylenia ćwiartkowego (połowa tej różnicy), więc „ćwiartkowy” sugeruje inną miarę. Proponowane: „rozstęp międzykwartylowy” (w QGIS 3 teksty: opis i przykład funkcji iqr).",
+   "zrodla": [
+    {
+     "opis": "Główny Urząd Statystyczny, Podstawy statystyki opisowej, cz. III Miary rozproszenia (materiały do Europejskiego Konkursu Statystycznego): „Różnicę Q3 − Q1 określa się mianem rozstępu kwartylowego lub rozstępu międzykwartylowego”",
+     "url": "https://eks.stat.gov.pl/materialy/podstawy_statystyki/III_Miary_rozproszenia.pdf",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "weight",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Waga: liczba określająca względne znaczenie obserwacji lub warstwy w obliczeniach (średnia ważona, interpolacja, indeksy).",
+   "propozycja_pl": "waga",
+   "alternatywy": "współczynnik wagowy; „weighted” = ważony",
+   "obecnie_w_qgis": "Ok. 31 tekstów z „weight” w sensie statystycznym: „waga/wagi” 27, czasownik „waż” (Weight according to area) 4. Pozostałe trafienia to HTML „font-weight” (grubość czcionki, nie dotyczy).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Nie mylić z „font weight” (grubość czcionki: „pogrubienie”, osobne znaczenie). „Weight” w sensie wag warstw/indeksów w analizie wielokryterialnej też = waga.",
+   "zrodla": [
+    {
+     "opis": "Główny Urząd Statystyczny, Portal edukacyjny, Średnie i inne: „Liczby owoców w tym wzorze to wagi naszych wartości.”",
+     "url": "https://stat.gov.pl/portal-edukacyjny/co-uczen-wiedziec-powinien/srednie-i-inne/",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "category",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Kategoria: wartość lub klasa jakościowa (np. w symbolice kategoryzowanej, w polu wyliczeniowym).",
+   "propozycja_pl": "kategoria",
+   "alternatywy": "klasa (dla klasyfikacji liczbowej: osobne hasło „class”)",
+   "obecnie_w_qgis": "151 tekstów: „kategoria” (147), 4 to słowa kluczowe bez tłumaczenia. Spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Spójne z istniejącym „categorized” = Kategoryzowany. Odróżniać od „class” (klasa, klasyfikacja ilościowa/zgrupowana). Nie znaleziono źródła fachowego definiującego dokładnie to użycie (termin ogólny).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "rotation",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Obrót: zmiana orientacji obiektu, symbolu lub etykiety o kąt wokół punktu; także parametr kąta obrotu.",
+   "propozycja_pl": "obrót",
+   "alternatywy": "rotacja (tylko w opisach matematycznych, np. macierz rotacji)",
+   "obecnie_w_qgis": "109 tekstów: „obrót” ok. 104 (także „kąt obrotu”), brak wariantów „rotacja”; ok. 5 to słowa kluczowe bez tłumaczenia.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne z istniejącym „rotate feature(s)” = Obróć obiekty. Źródła akademickie używają zamiennie „obrót” i „rotacja obrazu/macierz rotacji”; „obrót” jest utrwalony w QGIS i w wyliczeniu przekształceń geometrycznych (AGH).",
+   "zrodla": [
+    {
+     "opis": "M. Dwornik (AGH), Analiza i przetwarzanie obrazów cyfrowych 2025/2026, Przekształcenia punktowe i geometryczne: „Do przekształceń geometrycznych zaliczamy między innymi: przesunięcie, obrót, zniekształcenie, odbicia symetryczne”; „Przekształcenie afiniczne to każde różnowartościowe przekształcenie geometryczne”",
+     "url": "https://www.home.agh.edu.pl/~dwornik/2026_IAD_Obrazy/AiPOC_02_Punktowe.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "border (frame)",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Obramowanie: linia otaczająca element (legendę, wykres, symbol), w odróżnieniu od granicy obszaru.",
+   "propozycja_pl": "obramowanie",
+   "alternatywy": "ramka (tylko dla ramki elementu układu: „frame”)",
+   "obecnie_w_qgis": "Ok. 12 tekstów: „obramowanie/obram-” 6 oraz „ramka” 6 (np. „Border” = „Ramka”, „Kolor obramowania wykresu”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 6,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasło „frame” = ramka (ramka mapy, ramka elementu), a „map frame” w uwagach zaleca „Border” = obramowanie, żeby nie dublować. Szkic „ramka / krawędź” zmieniony: „krawędź” = edge. ZPE: „Dodaj obramowanie do ilustracji” (LibreOffice/PowerPoint).",
+   "zrodla": [
+    {
+     "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”",
+     "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "border (boundary)",
+   "kategoria": "Dane i geometria",
+   "definicja": "Granica: linia oddzielająca dwa obszary (np. granica poligonu, regionu, jednostki).",
+   "propozycja_pl": "granica",
+   "alternatywy": "granica obszaru",
+   "obecnie_w_qgis": "Ok. 15 tekstów: „granica” (Najdłuższa granica, Granica regionu, Pomiń krawędzie granic); w tym samym znaczeniu zdarza się „obramowanie” (długość obramowania poligonu).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 2,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Odróżnić od „boundary” i od „edge” (krawędź). Grupa może zadecydować, czy rozdzielać „border (frame)” i „border (boundary)” także w interfejsie. Nie znaleziono dedykowanego źródła fachowego dla samego słowa „border”.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "transparent",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Przezroczysty: nieprzesłaniający tego, co leży pod spodem (krycie 0%); przeciwieństwo „opaque”.",
+   "propozycja_pl": "przezroczysty",
+   "alternatywy": "półprzezroczysty (semi-transparent)",
+   "obecnie_w_qgis": "Ok. 53 teksty z „transparent/opaque”, z czego „przezroczysty” 25 oraz 1 raz błędnie „Przeźroczyste komórki o wartości NULL”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 1,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasła: transparency = Przezroczystość, opacity = Krycie. Pisownia poprawna: „przezroczysty” (nie „przeźroczysty”). Źródło potwierdza tylko rzeczownik „przezroczystość”, nie przymiotnik, więc potwierdzenie częściowe.",
+   "zrodla": [
+    {
+     "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”",
+     "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "opaque",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Nieprzezroczysty: całkowicie kryjący (krycie 100%).",
+   "propozycja_pl": "nieprzezroczysty",
+   "alternatywy": "kryjący (w kontekście opacity = krycie)",
+   "obecnie_w_qgis": "Ok. 27 tekstów: „nieprzezroczysty” 27, spójnie.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Spójne z istniejącymi hasłami transparency (przezroczystość) i opacity (krycie). Nie znaleziono polskiego źródła fachowego dla „nieprzezroczysty” w tym sensie (GIS/grafika).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "strength",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Siła (natężenie) działania efektu, filtru lub światła wyrażona liczbą (np. siła cieniowania, rozmycia, oświetlenia).",
+   "propozycja_pl": "siła",
+   "alternatywy": "intensywność (3D: materiały), natężenie (światło)",
+   "obecnie_w_qgis": "Ok. 26 tekstów: „siła” 13, „intensywność” 8, „natężenie” 2, inne 3. Niespójne.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 10,
+   "pewnosc": "niska",
+   "status": "do dyskusji",
+   "uwagi": "Rozbieżne tłumaczenia tego samego pojęcia. „Siła” nie jest utrwalonym terminem fachowym; „intensywność” lepiej pasuje do materiałów 3D (Emission strength = Intensywność emisji). Do decyzji grupy: jedna forma albo rozdzielenie wg kontekstu (efekty 2D: siła; światło i materiały 3D: intensywność).",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "data defined",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Definiowany danymi: o wartości właściwości wyznaczanej z pola lub wyrażenia dla każdego obiektu, a nie z ustawienia stałego.",
+   "propozycja_pl": "definiowany danymi",
+   "alternatywy": "oparty na danych, zdefiniowany na podstawie danych",
+   "obecnie_w_qgis": "Ok. 37 tekstów: „oparte/oparty na danych” 14, „definiowany/zdefiniowany” 10, „na podstawie danych” 2, „zależny od danych” i inne ok. 11.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 25,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Hasło objęte otwartą decyzją przekrojową (data-defined). Zgodne z istniejącym „data-defined override” = nadpisanie wartością z danych; przymiotnik „definiowany danymi”. W QGIS nazwa zakładki „Ustawienia definiowane danymi” i „oparte na danych” współistnieją.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "dash",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Kreska: pojedynczy odcinek linii przerywanej (długość kreski; odstęp to „space”).",
+   "propozycja_pl": "kreska",
+   "alternatywy": "kreskowanie (dla hatch/pattern, osobne znaczenie)",
+   "obecnie_w_qgis": "Ok. 23 teksty: „kreska” 11, „Własny styl linii” (Custom dash pattern) kilka, inne ok. 11 (głównie myślniki w opisach).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 4,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Istniejące hasło „dash pattern” = wzór kresek. „Kreskowanie” oznacza hatching (wypełnienie), więc nie używać dla „dash”. W QGIS „Custom dash pattern” bywa przekładane jako „Własny styl linii” (niezgodne z „wzór kresek”). ZPE: „styl linii obramowania”, „podwójna kreska”.",
+   "zrodla": [
+    {
+     "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”",
+     "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "align",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Wyrównaj: ustawić elementy względem wspólnej krawędzi lub osi albo dopasować siatkę/zasięg do wzorca.",
+   "propozycja_pl": "wyrównaj",
+   "alternatywy": "dopasuj (dla rastrów: Align rasters), wyrównaj do",
+   "obecnie_w_qgis": "96 trafień: „wyrównaj” 74, „dopasuj” 6 (głównie „Align rasters” = Dopasuj rastry), reszta słowa kluczowe bez tłumaczenia.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 6,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Rozbieżność: Align rasters = „Dopasuj rastry” (6 tekstów); zalecane „wyrównaj rastry” (wspólna siatka komórek). Zgodne z „wyrównanie” w programach biurowych (Microsoft: „zmienić wyrównanie tekstu”).",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Wyrównywanie lub obracanie tekstu w komórce: „Jeśli chcesz zmienić sposób wyświetlania danych w komórce, możesz obrócić kąt czcionki lub zmienić wyrównanie tekstu.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/get-started/align-or-rotate-text-in-a-cell",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "alignment",
+   "kategoria": "Symbole, etykiety i wydruk",
+   "definicja": "Wyrównanie: sposób ułożenia elementów lub tekstu względem krawędzi/osi (lewo, środek, prawo).",
+   "propozycja_pl": "wyrównanie",
+   "alternatywy": "położenie (nie zalecane)",
+   "obecnie_w_qgis": "42 teksty: „wyrównanie” 39; 1 raz „Zmień położenie etykiety” (Change Label Alignment) i 1 „zgodne z kolumną”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 2,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Para z „align” = wyrównaj. Microsoft: „Wyrównanie kolumny lub wiersza”, „zmienić wyrównanie tekstu”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Wyrównywanie lub obracanie tekstu w komórce: „Jeśli chcesz zmienić sposób wyświetlania danych w komórce, możesz obrócić kąt czcionki lub zmienić wyrównanie tekstu.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/get-started/align-or-rotate-text-in-a-cell",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "transform (coordinates)",
+   "kategoria": "Układy odniesienia i georeferencja",
+   "definicja": "Transformacja: przeliczenie współrzędnych między układami lub układami odniesienia (z użyciem parametrów transformacji).",
+   "propozycja_pl": "transformacja (współrzędnych)",
+   "alternatywy": "transformuj; przeliczenie (gdy chodzi o konwersję bez zmiany datum)",
+   "obecnie_w_qgis": "Dla „transform/transformation” ogółem 216 tekstów: „transformacja/transformuj” 147, „przekształcenie” 66. Dla układów współrzędnych przeważa „transformacja”.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do dyskusji",
+   "uwagi": "Zgodne z istniejącym „datum transformation” = transformacja współrzędnych. Rozporządzenie o PSOP rozróżnia „przeliczenia lub transformacje współrzędnych”. Szkic „przekształcenie / przekształć” rozdzielono: w kontekście CRS „transformacja”, w kontekście geometrii/obrazu „przekształcenie” (następne hasło).",
+   "zrodla": [
+    {
+     "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 24 ust. 2: „wykonanie przeliczeń lub transformacji współrzędnych”",
+     "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "transform (geometry)",
+   "kategoria": "Geometria i wyrażenia",
+   "definicja": "Przekształcenie: operacja geometryczna na obiektach lub obrazie (przesunięcie, obrót, skalowanie, przekształcenie afiniczne).",
+   "propozycja_pl": "przekształcenie (przekształć)",
+   "alternatywy": "transformacja (dla Widoku 3D i funkcji affine_transform, o ile grupa zdecyduje inaczej)",
+   "obecnie_w_qgis": "Ok. 66 tekstów „przekształcenie/przekształć” (m.in. „Przekształca obiekty 2D na 3D”, „szybkie przekształcenie Fouriera”), ale w innych miejscach „Transformacja” (zakładka Widoku 3D, „Transformuj chmurę punktów”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 50,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Źródło akademickie (AGH) używa „przekształcenie geometryczne/afiniczne”, co potwierdza szkic „przekształcenie”. Rozbieżność w QGIS: „transformacja” w tym samym znaczeniu w Widoku 3D. Do decyzji grupy, czy rozdzielać znaczenia, czy używać jednego słowa.",
+   "zrodla": [
+    {
+     "opis": "M. Dwornik (AGH), Analiza i przetwarzanie obrazów cyfrowych 2025/2026, Przekształcenia punktowe i geometryczne: „Do przekształceń geometrycznych zaliczamy między innymi: przesunięcie, obrót, zniekształcenie, odbicia symetryczne”; „Przekształcenie afiniczne to każde różnowartościowe przekształcenie geometryczne”",
+     "url": "https://www.home.agh.edu.pl/~dwornik/2026_IAD_Obrazy/AiPOC_02_Punktowe.pdf",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "coordinate system",
+   "kategoria": "Układy odniesienia i georeferencja",
+   "definicja": "Układ współrzędnych: zbiór reguł określających sposób przypisania współrzędnych punktom (osie, jednostki); w QGIS także potocznie CRS.",
+   "propozycja_pl": "układ współrzędnych",
+   "alternatywy": "system współrzędnych (nie zalecane)",
+   "obecnie_w_qgis": "26 tekstów: „układ współrzędnych” w 7 przykładach dosłownie, w pozostałych „układ” w pełnych frazach (np. „wyjątek układu współrzędnych”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do dyskusji",
+   "uwagi": "Hasło dotyczy otwartej decyzji przekrojowej (CRS: układ współrzędnych / system odniesienia). Istniejące hasło CRS = układ współrzędnych; „coordinate system” w ISO 19111 to oddzielne pojęcie od „system odniesienia” (rozporządzenie PSOP: „Układ współrzędnych płaskich prostokątnych PL-LCC”).",
+   "zrodla": [
+    {
+     "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 10 ust. 1: „Układ współrzędnych płaskich prostokątnych PL-LCC jest utworzony”",
+     "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "scale factor",
+   "kategoria": "Układy odniesienia i georeferencja",
+   "definicja": "Współczynnik skali: liczba, przez którą mnoży się długość (np. na południku osiowym odwzorowania, jednostki wysokości, rozmiar).",
+   "propozycja_pl": "współczynnik skali",
+   "alternatywy": "współczynnik skalowania (dla operacji skalowania geometrii, 1 tekst)",
+   "obecnie_w_qgis": "17 tekstów: „współczynnik skali” 16, „współczynnik skalowania” 1.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": 1,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Rozporządzenie PSOP używa terminu w tym samym sensie (0,9993 dla PL-1992; 0,9996 dla UTM). Nie mylić z „scale” = skala mapy (istniejące hasło).",
+   "zrodla": [
+    {
+     "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), zał. 1, tab. 10: „Współczynnik skali na południku osiowym” (0,9993, PL-1992)",
+     "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "axis",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Oś: prosta o ustalonym kierunku (oś wykresu X/Y, oś układu współrzędnych, oś elipsy).",
+   "propozycja_pl": "oś",
+   "alternatywy": "półoś (semi-major axis), oś współrzędnych",
+   "obecnie_w_qgis": "155 trafień: „oś/osi/osie” ok. 151, 4 inne (np. „półoś”, słowa kluczowe).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne w interfejsie i w literaturze (Microsoft: „oś pionowa lub poziomą”; rozporządzenie PSOP: „oś północną … oś wschodnią”). „Semi-major/minor axis” = półoś wielka/mała.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    },
+    {
+     "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 16 ust. 3: „oś północną - literą x, a oś wschodnią - literą y”",
+     "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+     "otwarte": true,
+     "rodzaj": "akt prawny"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "chart",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Wykres: graficzne przedstawienie danych liczbowych (słupkowy, liniowy, kołowy); w układzie wydruku element „Wykres”.",
+   "propozycja_pl": "wykres",
+   "alternatywy": "diagram (dla diagramów kołowych na mapie: osobne hasło)",
+   "obecnie_w_qgis": "91 tekstów: „wykres” 89, 2 razy „przekrój” (Profile Chart).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": 2,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Para z „plot” = wykres (oba tłumaczone tak samo). Nie mylić z „diagram” (diagramy na mapie). Dwa teksty z „przekrój” dla profile chart do ujednolicenia z „wykres przekroju wysokościowego”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "plot",
+   "kategoria": "Kartografia i wizualizacja",
+   "definicja": "Wykres lub rysunek wygenerowany z danych (algorytmy w grupie Wykresy, np. wykres słupkowy/pudełkowy).",
+   "propozycja_pl": "wykres",
+   "alternatywy": "rysunek (Save plot; nie zalecane), wykreśl (czasownik)",
+   "obecnie_w_qgis": "39 tekstów: „wykres” 37, „rysunek” 1, 1 inne.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": 1,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Para z „chart”. W QGIS „plot” i „chart” oba = wykres; różnica leży po stronie angielskiego, nie polskiego. „Zapisz rysunek” (Save plot) do poprawy na „Zapisz wykres”.",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "evaluate",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Obliczyć (ewaluować) wyrażenie: wyznaczyć jego wartość dla danych.",
+   "propozycja_pl": "oblicz (wyrażenie)",
+   "alternatywy": "ewaluuj, wyznacz wartość, oceń (nie zalecane)",
+   "obecnie_w_qgis": "116 trafień (wiele to słowa kluczowe bez tłumaczenia): „oblicz/oblicza” 45, „oceń/ocena” 9, „wykonaj” 9, inne ok. 53.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 15,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Dokumentacja Pythona po polsku używa „ewaluowany jako wyrażenie”, więc „ewaluuj” jest zrozumiałe dla programistów, ale „oblicz” jest naturalniejsze w interfejsie. Istniejące hasło „eval” = eval (bez tłumaczenia). Do decyzji grupy.",
+   "zrodla": [
+    {
+     "opis": "Python Software Foundation, Dokumentacja Pythona (tłumaczenie polskie), Funkcje wbudowane (eval, repr): „Argument source jest analizowany i ewaluowany jako wyrażenie Python”; „Zwraca napis zawierający nadającą się do druku reprezentację obiektu.”",
+     "url": "https://docs.python.org/pl/3.13/library/functions.html",
+     "otwarte": true,
+     "rodzaj": "wolne oprogramowanie"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "condition",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Warunek: wyrażenie logiczne, którego prawdziwość steruje działaniem (filtr, operator, wyrażenie warunkowe).",
+   "propozycja_pl": "warunek",
+   "alternatywy": "warunki (liczba mnoga)",
+   "obecnie_w_qgis": "52 teksty: „warunek/warunki” 48, 4 słowa kluczowe bez tłumaczenia.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Spójne z istniejącym „conditional formatting” = formatowanie warunkowe. Microsoft: „Warunek, który ma zostać sprawdzony.”",
+   "zrodla": [
+    {
+     "opis": "Microsoft Support, JEŻELI, funkcja (opis argumentu test_logiczny): „Warunek, który ma zostać sprawdzony.”",
+     "url": "https://support.microsoft.com/pl-pl/Excel/functions/if-function",
+     "otwarte": true,
+     "rodzaj": "Microsoft"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "string representation",
+   "kategoria": "Bazy danych, formaty i usługi",
+   "definicja": "Reprezentacja tekstowa: zapis wartości lub obiektu w postaci ciągu znaków (np. daty, koloru, operacji układu).",
+   "propozycja_pl": "reprezentacja tekstowa",
+   "alternatywy": "tekst reprezentujący …",
+   "obecnie_w_qgis": "26 tekstów: „reprezentujący/reprezentacja” 17, „tekstowa” 8, 1 inne („zapisana jako string”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 5,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Dokumentacja Pythona po polsku: „nadającą się do druku reprezentację obiektu” (repr). Istniejące hasło „string” = ciąg znaków; „reprezentacja tekstowa” krótsza niż „ciąg znaków reprezentujący”. QGIS miesza oba i anglicyzm „string”.",
+   "zrodla": [
+    {
+     "opis": "Python Software Foundation, Dokumentacja Pythona (tłumaczenie polskie), Funkcje wbudowane (eval, repr): „Argument source jest analizowany i ewaluowany jako wyrażenie Python”; „Zwraca napis zawierający nadającą się do druku reprezentację obiektu.”",
+     "url": "https://docs.python.org/pl/3.13/library/functions.html",
+     "otwarte": true,
+     "rodzaj": "wolne oprogramowanie"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "altitude",
+   "kategoria": "Układy odniesienia i georeferencja",
+   "definicja": "Wysokość bezwzględna: wysokość punktu nad poziomem morza (nad powierzchnią odniesienia); w QGIS także pionowe położenie obiektu 3D i kąt Słońca nad horyzontem.",
+   "propozycja_pl": "wysokość bezwzględna",
+   "alternatywy": "wysokość (skrót w UI), wysokość n.p.m.",
+   "obecnie_w_qgis": "25 tekstów: „wysokość” 22 (bez „bezwzględna”), 2 razy nieprzetłumaczone, 1 inne.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 3,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "W UI wystarcza „wysokość”, ale w literaturze rozróżnia się wysokość bezwzględną (n.p.m.) i względną. Kolizja z „elevation” i „height”, które też są „wysokość”; „sun altitude” = wysokość Słońca nad horyzontem (kąt).",
+   "zrodla": [
+    {
+     "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Wysokości na mapie: „Oznacza ona, jak wysoko nad poziomem morza znajduje się dane miejsce.” (o wysokości bezwzględnej; wysokość względna to wysokość od podnóża do szczytu)",
+     "url": "https://zpe.gov.pl/a/wysokosci-na-mapie/D12z11fQa",
+     "otwarte": true,
+     "rodzaj": "dydaktyka uczelni"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "relief",
+   "kategoria": "Raster i chmury punktów",
+   "definicja": "Rzeźba terenu: ukształtowanie powierzchni ziemi; w algorytmach rastrowych „cieniowana/barwna rzeźba terenu”.",
+   "propozycja_pl": "rzeźba terenu",
+   "alternatywy": "ukształtowanie terenu, relief (cieniowanie: „cieniowanie rzeźby”)",
+   "obecnie_w_qgis": "26 tekstów: „rzeźba terenu” 25, 1 inne.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": false,
+   "teksty_do_poprawy": null,
+   "pewnosc": "wysoka",
+   "status": "do potwierdzenia",
+   "uwagi": "Zgodne z kategorią BDOT10k „rzeźba terenu” (rozporządzenie z 2021). Istniejące hasło „elevation profile” = profil wysokościowy.",
+   "zrodla": [
+    {
+     "opis": "Geoportal.gov.pl, Rzeźba terenu w BDOT10k dla wszystkich powiatów województwa śląskiego: „obiekty z kategorii rzeźba terenu dla wszystkich powiatów województwa śląskiego”",
+     "url": "https://www.geoportal.gov.pl/aktualnosci/rzezba-terenu-w-bdot10k-dla-wszystkich-powiatow-wojewodztwa-slaskiego/",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "stream (hydrology)",
+   "kategoria": "Analizy i Processing",
+   "definicja": "Ciek: naturalny lub sztuczny przepływ wody w korycie (potok, struga, rzeka); sieć cieków wyznaczana z NMT (GRASS r.stream.*).",
+   "propozycja_pl": "ciek",
+   "alternatywy": "strumień (nie zalecane), struga, potok",
+   "obecnie_w_qgis": "Ok. 28 tekstów w tym znaczeniu: „strumień/strumienie” 16, „ciek/cieki” 10, 2 inne. Niespójne w obrębie tego samego algorytmu (r.stream.extract: „strumieni” i „cieków”).",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 16,
+   "pewnosc": "średnia",
+   "status": "do potwierdzenia",
+   "uwagi": "Wody Polskie: „W hydrologii za ciek naturalny uznaje się rzekę, potok lub strugę”. „Strumień” w polskiej hydrologii to konkretny rodzaj małego cieku, nie termin ogólny.",
+   "zrodla": [
+    {
+     "opis": "Państwowe Gospodarstwo Wodne Wody Polskie, Czy to ciek czy nie ciek?: „W hydrologii za ciek naturalny uznaje się rzekę, potok lub strugę, które posiadają wyraźny początek w postaci źródła”",
+     "url": "https://www.gov.pl/web/wody-polskie/powody-do-rozmowy-10",
+     "otwarte": true,
+     "rodzaj": "GUGiK/urząd"
+    }
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  },
+  {
+   "en": "stream (digitizing)",
+   "kategoria": "Edycja i interfejs",
+   "definicja": "Tryb digitalizacji, w którym wierzchołki są dodawane automatycznie w trakcie ruchu myszy (streaming mode).",
+   "propozycja_pl": "strumieniowy (tryb strumieniowy)",
+   "alternatywy": "swobodny (obecnie w QGIS), „ciągły”",
+   "obecnie_w_qgis": "Ok. 2-3 teksty: „Digitalizacja swobodna” (Stream Digitizing), „Tolerancja digitalizacji strumieniowej” (Streaming Tolerance). Niespójne w sąsiednich etykietach.",
+   "zmiana_w_qgis": "nowe hasło",
+   "rozbieznosc": true,
+   "teksty_do_poprawy": 3,
+   "pewnosc": "średnia",
+   "status": "do dyskusji",
+   "uwagi": "Termin własny QGIS (digitizing) – literatura fachowa go nie zna. Istniejące hasło „digitizing” = digitalizacja. „Strumieniowy” pasuje do „przesyłanie strumieniowe” (streaming), a „swobodny” jest opisowy. Do decyzji grupy.",
+   "zrodla": [
+    "Nie znaleziono polskiego źródła fachowego (29.12.2026)."
+   ],
+   "decyzja_grupy": "",
+   "uwagi_grupy": "",
+   "nowe": true
+  }
+ ],
+ "odrzucone": []
+}

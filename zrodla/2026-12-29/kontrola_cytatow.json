@@ -1,0 +1,875 @@
+[
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "tiled scene",
+  "url": "https://nsisplatforma.polsa.gov.pl/cms_data/szkolenia_admin_pub_2024_nsis/Gospodarka_przestrzenna/Specjalistyczne/6_produkty_NSIS_cz1_2g.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Państwowa Agencja Kosmiczna (POLSA), platforma NSIS, materiały szkoleniowe „Produkty NSIS”, 2024: „WMTS dzieli mapę na mniejsze kawałki (kafelki) o stałej wielkości, które są przechowywane na serwerze w różnych skalach i rozdzielczościach.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "permission",
+  "url": "https://support.microsoft.com/pl-pl/windows/uprawnienia-aplikacji-aea98a7c-b61a-1930-6ed0-47f0ed2ee15c",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Uprawnienia aplikacji (Windows 10/11): „Jak zarządzać uprawnieniami aplikacji w systemie Windows?”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "port",
+  "url": "https://learn.microsoft.com/pl-pl/azure/azure-arc/servers/managed-identity-authentication",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Uzyskiwanie dostępu do zasobów platformy Azure przy użyciu tożsamości zarządzanej na serwerach z obsługą usługi Azure Arc: „pobiera token z hosta lokalnego na określonym porcie”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "port",
+  "url": "https://pl.wikipedia.org/wiki/Port_sieciowy",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Port protokołu: „Port protokołu lub numer portu protokołu – liczba, która pozwala unikalnie identyfikować różne, specyficzne procesy wymiany danych pomiędzy różnymi komputerami za pośrednictwem Internetu.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "host",
+  "url": "https://learn.microsoft.com/pl-pl/azure/azure-arc/servers/managed-identity-authentication",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Uzyskiwanie dostępu do zasobów platformy Azure przy użyciu tożsamości zarządzanej na serwerach z obsługą usługi Azure Arc: „pobiera token z hosta lokalnego na określonym porcie”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "sensor",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "E. Osińska-Skotak, Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt), Uniwersytet Jana Kochanowskiego: „Wybór sensora satelitarnego.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "sensor",
+  "url": "https://pl.wikipedia.org/wiki/Czujnik",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Czujnik: „Czujnik, sensor – fizyczne bądź biologiczne narzędzie będące najczęściej elementem składowym większego układu, którego zadaniem jest wychwytywanie sygnałów z otaczającego środowiska, rozpoznawanie i rejestrowanie ich.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "bundle",
+  "url": "https://learn.microsoft.com/pl-pl/azure/iot-edge/how-to-manage-device-certificates",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Zarządzanie certyfikatami IoT Edge: „Użyj pliku PEM jako pakietu zaufania.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "geometry column",
+  "url": "https://www.ekoportal.gov.pl/fileadmin/user_upload/04_CWICZENIA_Jezyk_SQL_w_praktyce_w_PostgreSQL_z_PostGIS_poziom_sredniozaawansowany.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Szkolenie „Język SQL w praktyce w PostgreSQL z PostGIS”, ćwiczenia, ekoportal.gov.pl: „Aktualizuje SRID wszystkich elementów w kolumnie geometrii”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "geometry column",
+  "url": "https://home.agh.edu.pl/~wojnicki/wiki/_media/pl:ztb:ztb-gis-2016.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "S. Ernst, GIS i dane geograficzne w bazach relacyjnych, AGH, 2016: „Kolumnę przestrzenną dodajemy do tabeli przy pomocy polecenia AddGeometryColumn”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "token",
+  "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Żądany token dostępu. Aplikacja może używać tego tokenu do uwierzytelniania w zabezpieczonym zasobie, takim jak internetowy interfejs API.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "response",
+  "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Platforma tożsamości Microsoft zwraca odpowiedź do aplikacji pod wskazanym redirect_uri adresem”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "radius",
+  "url": "https://pl.wikipedia.org/wiki/Promie%C5%84_(geometria)",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Promień (geometria): „Promień (oznaczany literą r od łac. radius) – odcinek łączący środek koła, okręgu, kuli lub sfery z dowolnym punktem położonym na jej brzegu, a także długość tego odcinka”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "face",
+  "url": "https://pl.wikipedia.org/wiki/Wielo%C5%9Bcian",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Wielościan: „ścian – wielokątów, które razem tworzą powierzchnię wielościanu”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "identifier",
+  "url": "https://www.dziennikustaw.gov.pl/D2013000038301.pdf",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Ministra Administracji i Cyfryzacji z 12.02.2013 r. w sprawie bazy danych geodezyjnej ewidencji sieci uzbrojenia terenu, bazy danych obiektów topograficznych oraz mapy zasadniczej (Dz.U. 2013 poz. 383): „identyfikator infrastruktury informacji przestrzennej, zwany dalej „IdIIP””"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "identifier",
+  "url": "https://learn.microsoft.com/pl-pl/entra/identity-platform/v2-oauth2-auth-code-flow",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Platforma tożsamości Microsoft a przepływ kodu autoryzacji OAuth 2.0: „Identyfikator aplikacji (klienta) przypisany do Twojej aplikacji przez Microsoft Entra admin center”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "dimension",
+  "url": "https://pl.wikipedia.org/wiki/Wymiar_(matematyka)",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Wymiar (matematyka): „Wymiar – minimalna liczba niezależnych parametrów potrzebnych do opisania jakiegoś zbioru.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "binary",
+  "url": "https://zhig.ujk.edu.pl/ts/PRESKRYPT_Osinska-Skotak.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "E. Osińska-Skotak, Przetwarzanie i interpretacja zdjęć satelitarnych (preskrypt), Uniwersytet Jana Kochanowskiego: „Dane cyfrowe zapisywane są w formacie binarnym.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "accuracy",
+  "url": "https://zpe.gov.pl/a/przeczytaj/DLVqPCbY8",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "zpe.gov.pl, Dokładność i precyzja podczas dokonywania pomiarów (Fizyka, liceum i technikum): „Dokładność pomiaru to stopień zgodności między wynikiem pomiaru a wartością prawdziwą wielkości mierzonej.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "accuracy",
+  "url": "https://zpe.gov.pl/a/przeczytaj/DLVqPCbY8",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "zpe.gov.pl, Dokładność i precyzja podczas dokonywania pomiarów (Fizyka, liceum i technikum): „Precyzja pomiarów to stopień zgodności pomiędzy wynikami pomiarów wykonanych w tych samych warunkach pomiarowych.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "triangle",
+  "url": "https://pl.wikipedia.org/wiki/Numeryczny_model_terenu",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Numeryczny model terenu: „Powierzchnia terenu jest dzielona na trójkąty elementarne, których wierzchołki odpowiadają punktom wysokościowym.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "triangle",
+  "url": "https://pl.wikipedia.org/wiki/Tr%C3%B3jk%C4%85t",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Trójkąt: „Trójkąt – rodzaj figury geometrycznej definiowany dwojako: zbiór punktów ograniczony łamaną zamkniętą złożoną z trzech odcinków”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "floating point",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/float-and-real-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, float i real (Transact-SQL): „Dane zmiennoprzecinkowe są przybliżone; dlatego nie wszystkie wartości w zakresie typów danych mogą być reprezentowane dokładnie.”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "floating point",
+  "url": "https://docs.python.org/pl/3.11/tutorial/floatingpoint.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Dokumentacja Pythona (wersja polska), rozdział o liczbach zmiennoprzecinkowych: „15. Arytmetyka liczb zmiennoprzecinkowych: Problemy i ograniczenia”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "integer value",
+  "url": "https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/int-bigint-smallint-and-tinyint-transact-sql",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, int, bigint, smallint i tinyint (Transact-SQL): „bigint jest przeznaczony do użycia, gdy wartości całkowite mogą przekraczać zakres obsługiwany przez typ danych int”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "key field",
+  "url": "https://zpe.gov.pl/watek/LP6PNCMD3B/6/a/budowanie-relacji-w-relacyjnej-bazie-danych/DCOZ44LSR",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "zpe.gov.pl, Budowanie relacji w relacyjnej bazie danych: „Klucz występujący w różnych aplikacjach pod nazwą klucza podstawowego lub klucza głównego traktujemy jako ten sam typ klucza”"
+ },
+ {
+  "plik": "kandydaci_0_wynik.json",
+  "en": "zoom level",
+  "url": "https://nsisplatforma.polsa.gov.pl/cms_data/szkolenia_admin_pub_2024_nsis/Gospodarka_przestrzenna/Specjalistyczne/6_produkty_NSIS_cz1_2g.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Państwowa Agencja Kosmiczna (POLSA), platforma NSIS, materiały szkoleniowe „Produkty NSIS”, 2024: „Każdy kafelek jest identyfikowany przez swój unikalny indeks (koordynaty X i Y) oraz poziom powiększenia (zoom level).”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "time range",
+  "url": "https://www.ekoportal.gov.pl/fileadmin/Ekoportal/Geoinformacja/materialy_szkoleniowe/Metadane_poziom_podstawowy.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "S. Bury (Wrocławski Instytut Zastosowań Informacji Przestrzennej), Metadane – poziom podstawowy, materiał szkoleniowy na ekoportal.gov.pl (schemat elementów metadanych INSPIRE; cytat z PDF, znaki polskie odtworzone): „5.1. Zakres czasowy”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "deselect",
+  "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania, tabela: „Rekursywnie … | Zaznacz lub odznacz | Nie. | recursive”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "unit",
+  "url": "https://www.emd.net.pl/Prawo_o_miarach.pdf",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Ustawa z 11 maja 2001 r. Prawo o miarach, art. 4 (kopia tekstu ustawy na emd.net.pl; cytat z PDF, znaki polskie odtworzone): „legalna jednostka miary – jednostkę miary, której stosowanie jest nakazane lub dozwolone przepisem prawnym”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "version",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „IP Version 6 Protok… IP w wersji 6”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "directory",
+  "url": "https://pl.wikipedia.org/wiki/Katalog_(informatyka)",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, „Katalog (informatyka)”: „Katalog jest nieodłącznie związany z systemem plików i jest on fizycznie przechowywany na dysku.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "folder",
+  "url": "https://pl.wikipedia.org/wiki/Katalog_(informatyka)",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, „Katalog (informatyka)”: „Folder natomiast może być wirtualny i istnieć tylko w obrębie danego systemu operacyjnego.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "folder",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Wystąpił błąd podczas próby utworzenia folderu.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "title",
+  "url": "https://www.ekoportal.gov.pl/fileadmin/Ekoportal/Geoinformacja/materialy_szkoleniowe/Metadane_poziom_podstawowy.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "S. Bury (Wrocławski Instytut Zastosowań Informacji Przestrzennej), Metadane – poziom podstawowy, materiał szkoleniowy na ekoportal.gov.pl (schemat elementów metadanych INSPIRE; cytat z PDF, znaki polskie odtworzone): „1.1. Tytuł zasobu”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "target",
+  "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania: „Ścieżka pliku danych docelowych.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "destination",
+  "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania: „Zachowaj hierarchię: zachowuje hierarchię plików w folderze docelowym.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "download",
+  "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Przekazywanie lub pobieranie treści – obraz i plik, Power Automate: „Wykonaj te kroki, aby dodać do przepływu akcję Pobieranie pliku lub obrazu.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "upload",
+  "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Przekazywanie lub pobieranie treści – obraz i plik, Power Automate: „W tym przykładzie pliki do przesłania to zawartość załączników z wiadomości e-mail zarejestrowanej wcześniej w przepływie.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "upload",
+  "url": "https://learn.microsoft.com/pl-pl/power-automate/dataverse/upload-download-file",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, ta sama strona: „Wykonaj te kroki, aby dodać do przepływu akcję Przekaż plik lub obraz.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "element",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Niestety, ten element nie może być pusty...”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "sort",
+  "url": "https://pl.wikipedia.org/wiki/Sortowanie",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, „Sortowanie”: „Sortowanie – jeden z podstawowych problemów informatyki, polegający na uporządkowaniu zbioru danych względem pewnych cech”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "exception",
+  "url": "https://docs.python.org/pl/3/tutorial/errors.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Dokumentacja Pythona po polsku, Błędy i wyjątki: „Błędy zauważone podczas wykonania programu są nazywane wyjątkami i nie zawsze są niedopuszczalne”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "prefix",
+  "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Konfigurowanie usługi Azure Blob Storage w działaniu kopiowania, Microsoft Fabric: „Prefiks nazwy obiektu blob w danym kontenerze skonfigurowanym do filtrowania źródłowych obiektów blob.”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "prefix",
+  "url": "https://learn.microsoft.com/pl-pl/fabric/data-factory/connector-azure-blob-storage-copy-activity",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Ta sama strona, w tabeli podsumowania: „• Ścieżka pliku •Przedrostek• Ścieżka folderu z symbolami wieloznacznymi”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "clipboard",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „image to the clipboard … do Schowka”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "clipboard",
+  "url": "https://pl.wikipedia.org/wiki/Schowek",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, „Schowek”: „część pamięci komputera (specjalnie wydzielona), zarezerwowana w systemach operacyjnych”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "blank",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „Niestety, ten element nie może być pusty...”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "close",
+  "url": "https://download.microsoft.com/download/b/d/c/bdc253ac-dbf3-4261-86a2-ffedfa718425/pol-pol-StyleGuide.pdf",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft, Polish Style Guide (przewodnik stylu języka polskiego), PDF (cytat z PDF, znaki polskie odtworzone): „File Close Ctrl+F4 Zamknij Ctrl+F4”"
+ },
+ {
+  "plik": "kandydaci_1_wynik.json",
+  "en": "discard",
+  "url": "https://support.microsoft.com/pl-pl/word/accept-or-reject-tracked-changes-in-word",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Akceptowanie lub odrzucanie prześledzonych zmian w Word: „Naciśnij pozycję Odrzuć wszystko, aby odrzucić wszystkie zmiany w dokumencie.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "expand",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/ctrl-tree-views",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Widoki drzewa: „Użytkownicy mogą rozwijać i zwijać węzły kontenera, klikając przyciski plusa i minus ekspandera.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "retry",
+  "url": "https://learn.microsoft.com/pl-pl/azure/architecture/patterns/retry",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wzorzec ponawiania prób, Azure Architecture Center: „Zapewnij możliwość obsługi błędów przejściowych w aplikacji podczas próby nawiązania połączenia z usługą lub zasobem sieciowym poprzez niewidoczne ponawianie operacji, która zakończyła się niepowodzeniem.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "warning",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Niektóre problemy można przedstawić jako błąd, ostrzeżenie lub informacje”; „jeśli użytkownik może kontynuować, przedstawić go jako ostrzeżenie.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "error",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Błędy nie są ostrzeżeniami.”; „Obsługa nieznanych błędów”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "failed",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach: „Zadanie zostało ukończone pomyślnie z punktu widzenia użytkownika, ale nie powiodło się z punktu widzenia programu dezinstalacji.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "invalid",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Nieprawidłowy schemat, błąd formatu komunikatu z serwera.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "unknown",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Nieznany błąd serwera.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "unsupported",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/mdmreg/mdm-registration-constants",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Windows, Wartości błędów rejestracji MDM: „Określona platforma (np. Windows) lub wersja nie jest obsługiwana.”; „Na serwerze wystąpił nieobsługiwany wyjątek.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "missing",
+  "url": "https://learn.microsoft.com/pl-pl/windows/win32/uxguide/mess-error",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Wytyczne interfejsu Windows, Komunikaty o błędach (forma pokrewna): „problem jest naprawdę nieznany, ponieważ brakuje obsługi błędów programu”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "required",
+  "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Programowanie w C#, Argumenty nazwane i opcjonalne: „Każde wywołanie musi podać argumenty dla wszystkich wymaganych parametrów, ale może pominąć argumenty dla parametrów opcjonalnych.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "optional",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Parameters: „Parametry opcjonalne mają wartość domyślną, czyli wartość, która jest używana lub zakładana, gdy parametr nie jest określony w poleceniu.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "custom",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Parameters: „Można również ustawić niestandardową wartość domyślną dla dowolnego parametru polecenia cmdlet lub funkcji zaawansowanej.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "automatic",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.4",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Functions_Advanced_Parameters (forma pokrewna): „program PowerShell automatycznie dodaje parametry wspólne.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "input",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Parameters: „polega na parametrach, aby umożliwić użytkownikom wybieranie opcji lub podawanie danych wejściowych”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "output",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_redirection?view=powershell-7.4",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Redirection: „Domyślnie program PowerShell wysyła dane wyjściowe do hosta programu PowerShell.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "parameter",
+  "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Programowanie w C#, Argumenty nazwane i opcjonalne: „Definicja metody, konstruktora, indeksatora lub delegata może określać, czy jej parametry są wymagane lub opcjonalne.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "parameter",
+  "url": "https://learn.microsoft.com/pl-pl/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.6",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, PowerShell, about_Parameters: „Typ parametrów i wymagania dotyczące tych parametrów różnią się.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "threshold",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jacek Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „wartości stanowiących bariery (progi) pomiędzy klasami”; „reklasyfikacji w oparciu o wybraną wartość progową” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "seed (random)",
+  "url": "https://pl.wikipedia.org/wiki/Generator_liczb_pseudolosowych",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Generator liczb pseudolosowych: „który na podstawie niewielkiej ilości informacji (ziarno, zarodek, ang. seed) generuje deterministycznie ciąg bitów”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "iteration",
+  "url": "https://learn.microsoft.com/pl-pl/dotnet/csharp/language-reference/statements/jump-statements",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Learn, Programowanie w C#, Instrukcje skoku: „Instrukcja continue rozpoczyna nową iterację najbliższej otaczającej instrukcji iteracji”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "iteration",
+  "url": "https://pl.wikipedia.org/wiki/Iteracja",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Iteracja: „czynność powtarzania tej samej operacji w pętli z góry określoną liczbę razy lub aż do spełnienia określonego warunku.”"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "channel",
+  "url": "https://home.agh.edu.pl/~zfiit/mat_dydaktyczne_pliki/Zarys%20teledetekcji.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytatu nie znaleziono",
+  "zgodnosc": 0.3125,
+  "opis": "Wojciech Drzewiecki (AGH), Teledetekcja, materiał dydaktyczny: „Poszczególne obrazy składające się na obraz wielospektralny, jak również zakresy promieniowania, w których zostały one zarejestrowane, noszą nazwę kanałów.” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "raster map",
+  "url": "https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+  "rodzaj": "podręcznik/skrypt",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Jacek Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Mapy rastrowe obiektów mogą być uzyskane w procesie rasteryzacji danych wektorowych” [warstwa tekstowa PDF bez znaków diakrytycznych; cytat uzupełniony o ogonki, otwarto i sprawdzono 29.12.2026]"
+ },
+ {
+  "plik": "kandydaci_2_wynik.json",
+  "en": "raster map",
+  "url": "https://pl.wikipedia.org/wiki/Mapa_rastrowa",
+  "rodzaj": "pomocnicze",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Wikipedia PL, Mapa rastrowa: „bitmapa będąca cyfrową reprezentacją mapy wykonanej w konkretnej skali i odwzorowaniu kartograficznym”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "average",
+  "url": "https://stat.gov.pl/portal-edukacyjny/co-uczen-wiedziec-powinien/srednie-i-inne/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Główny Urząd Statystyczny, Portal edukacyjny, Średnie i inne: „Najpopularniejszą średnią jest średnia arytmetyczna.”; „Taka średnia to średnia ważona.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "quartile",
+  "url": "https://eks.stat.gov.pl/materialy/podstawy_statystyki/III_Miary_rozproszenia.pdf",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Główny Urząd Statystyczny, Podstawy statystyki opisowej, cz. III Miary rozproszenia (materiały do Europejskiego Konkursu Statystycznego): „Różnicę Q3 − Q1 określa się mianem rozstępu kwartylowego lub rozstępu międzykwartylowego”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "weight",
+  "url": "https://stat.gov.pl/portal-edukacyjny/co-uczen-wiedziec-powinien/srednie-i-inne/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Główny Urząd Statystyczny, Portal edukacyjny, Średnie i inne: „Liczby owoców w tym wzorze to wagi naszych wartości.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "rotation",
+  "url": "https://www.home.agh.edu.pl/~dwornik/2026_IAD_Obrazy/AiPOC_02_Punktowe.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "M. Dwornik (AGH), Analiza i przetwarzanie obrazów cyfrowych 2025/2026, Przekształcenia punktowe i geometryczne: „Do przekształceń geometrycznych zaliczamy między innymi: przesunięcie, obrót, zniekształcenie, odbicia symetryczne”; „Przekształcenie afiniczne to każde różnowartościowe przekształcenie geometryczne”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "border (frame)",
+  "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "transparent",
+  "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "dash",
+  "url": "https://zpe.gov.pl/a/formatowanie-obiektow-w-prezentacji-multimedialnej/D1F4eUE5k",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Formatowanie obiektów w prezentacji multimedialnej: „Obszar - wypełnienie i przezroczystość.” (LibreOffice Impress); „Dodaj obramowanie do ilustracji w twojej prezentacji”; „W oknie Linia możesz wybrać styl linii obramowania, jej kolor oraz szerokość”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "align",
+  "url": "https://support.microsoft.com/pl-pl/Excel/get-started/align-or-rotate-text-in-a-cell",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Wyrównywanie lub obracanie tekstu w komórce: „Jeśli chcesz zmienić sposób wyświetlania danych w komórce, możesz obrócić kąt czcionki lub zmienić wyrównanie tekstu.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "alignment",
+  "url": "https://support.microsoft.com/pl-pl/Excel/get-started/align-or-rotate-text-in-a-cell",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Wyrównywanie lub obracanie tekstu w komórce: „Jeśli chcesz zmienić sposób wyświetlania danych w komórce, możesz obrócić kąt czcionki lub zmienić wyrównanie tekstu.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "transform (coordinates)",
+  "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 24 ust. 2: „wykonanie przeliczeń lub transformacji współrzędnych”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "transform (geometry)",
+  "url": "https://www.home.agh.edu.pl/~dwornik/2026_IAD_Obrazy/AiPOC_02_Punktowe.pdf",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "M. Dwornik (AGH), Analiza i przetwarzanie obrazów cyfrowych 2025/2026, Przekształcenia punktowe i geometryczne: „Do przekształceń geometrycznych zaliczamy między innymi: przesunięcie, obrót, zniekształcenie, odbicia symetryczne”; „Przekształcenie afiniczne to każde różnowartościowe przekształcenie geometryczne”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "coordinate system",
+  "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 10 ust. 1: „Układ współrzędnych płaskich prostokątnych PL-LCC jest utworzony”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "scale factor",
+  "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), zał. 1, tab. 10: „Współczynnik skali na południku osiowym” (0,9993, PL-1992)"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "axis",
+  "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "axis",
+  "url": "https://eli.gov.pl/api/acts/DU/2012/1247/text.html",
+  "rodzaj": "akt prawny",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Rozporządzenie Rady Ministrów z 15 października 2012 r. w sprawie państwowego systemu odniesień przestrzennych (Dz.U. 2012 poz. 1247), § 16 ust. 3: „oś północną - literą x, a oś wschodnią - literą y”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "chart",
+  "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "plot",
+  "url": "https://support.microsoft.com/pl-pl/Excel/get-started/create-a-chart-from-start-to-finish",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, Tworzenie wykresu od początku do samego końca: „Wybierz oś pionową lub poziomą, aby wyświetlić odpowiednie opcje w okienku zadań.”; „Po utworzeniu wykresu możesz go dostosować, stosując szybkie układy i style wykresów.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "evaluate",
+  "url": "https://docs.python.org/pl/3.13/library/functions.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Python Software Foundation, Dokumentacja Pythona (tłumaczenie polskie), Funkcje wbudowane (eval, repr): „Argument source jest analizowany i ewaluowany jako wyrażenie Python”; „Zwraca napis zawierający nadającą się do druku reprezentację obiektu.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "condition",
+  "url": "https://support.microsoft.com/pl-pl/Excel/functions/if-function",
+  "rodzaj": "Microsoft",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Microsoft Support, JEŻELI, funkcja (opis argumentu test_logiczny): „Warunek, który ma zostać sprawdzony.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "string representation",
+  "url": "https://docs.python.org/pl/3.13/library/functions.html",
+  "rodzaj": "wolne oprogramowanie",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Python Software Foundation, Dokumentacja Pythona (tłumaczenie polskie), Funkcje wbudowane (eval, repr): „Argument source jest analizowany i ewaluowany jako wyrażenie Python”; „Zwraca napis zawierający nadającą się do druku reprezentację obiektu.”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "altitude",
+  "url": "https://zpe.gov.pl/a/wysokosci-na-mapie/D12z11fQa",
+  "rodzaj": "dydaktyka uczelni",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), Wysokości na mapie: „Oznacza ona, jak wysoko nad poziomem morza znajduje się dane miejsce.” (o wysokości bezwzględnej; wysokość względna to wysokość od podnóża do szczytu)"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "relief",
+  "url": "https://www.geoportal.gov.pl/aktualnosci/rzezba-terenu-w-bdot10k-dla-wszystkich-powiatow-wojewodztwa-slaskiego/",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Geoportal.gov.pl, Rzeźba terenu w BDOT10k dla wszystkich powiatów województwa śląskiego: „obiekty z kategorii rzeźba terenu dla wszystkich powiatów województwa śląskiego”"
+ },
+ {
+  "plik": "kandydaci_3_wynik.json",
+  "en": "stream (hydrology)",
+  "url": "https://www.gov.pl/web/wody-polskie/powody-do-rozmowy-10",
+  "rodzaj": "GUGiK/urząd",
+  "kontrola": "cytat znaleziony",
+  "zgodnosc": 1.0,
+  "opis": "Państwowe Gospodarstwo Wodne Wody Polskie, Czy to ciek czy nie ciek?: „W hydrologii za ciek naturalny uznaje się rzekę, potok lub strugę, które posiadają wyraźny początek w postaci źródła”"
+ }
+]

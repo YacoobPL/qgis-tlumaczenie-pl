@@ -1,0 +1,660 @@
+[
+ {
+  "en": "curved geometry / curve polygon",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Geometria krzywoliniowa: zawiera segmenty łukowe (CircularString, CompoundCurve). CurvePolygon to poligon, którego pierścienie mogą być krzywymi.",
+  "propozycja_pl": "geometria krzywoliniowa; poligon krzywoliniowy (CurvePolygon)",
+  "alternatywy": "poligon zakrzywiony (obecnie), geometria z łukami",
+  "obecnie_w_qgis": "Praktyka: „zakrzywiony/-a/-e” ok. 22 teksty (13 „zakrzywione”), „krzywoliniowy/-e” 3 (m.in. „Przekształca geometrię w jej krzywoliniowy odpowiednik” – zgodnie z propozycją), „krzywa/krzywe” 7. CurvePolygon wciąż „Poligon zakrzywiony”.",
+  "zmiana_w_qgis": "bez zmian; pojawiły się pierwsze użycia „krzywoliniowy”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 22,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Zakrzywiony” sugeruje deformację; „krzywoliniowy” to termin geometryczny. Brak polskiego źródła normowego dla nazwy typu. W etykietowaniu „Curved” lepiej „Wzdłuż krzywej” niż „elastycznie”.",
+  "zrodla": [
+   "Microsoft Learn PL – Omówienie typów danych przestrzennych (SQL Server; tłumaczenie maszynowe, źródło słabe): nazwy typów Point/LineString/CircularString/CompoundCurve/CurvePolygon pozostawione po angielsku, „segmenty łuku okręgu”, „pierścienie zewnętrzne i wewnętrzne”, „wnętrze wielokąta”: https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/spatial-data-types-overview"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "date / datetime / time",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Typy danych czasowych: data (dzień), data i godzina (znacznik czasu), godzina (pora dnia); także w funkcjach wyrażeń.",
+  "propozycja_pl": "data / data i godzina / czas (godzina)",
+  "alternatywy": "data/czas (obecnie), znacznik czasu (timestamp), DateTime (bez tłumaczenia – niezalecane)",
+  "obecnie_w_qgis": "Niespójnie: „data/czas” 17, „data i czas” 11, „czas” 9, gołe „datetime” 8, „data i godzina” 1 (74 teksty). „Time” → „Czas”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 25,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Najjaśniejsze dla użytkownika: „data i godzina” (datetime), „data” (date), „godzina” albo „czas” (time). Przy „time” uwaga na kolizję z „czas” jako „temporal” i „interval”. Z opisów usunąć gołe „DateTime”, chyba że to nazwa typu w kodzie. Brak źródła po usunięciu źródeł komercyjnych – decyzja redakcyjna: „data i godzina” czy obecne „data/czas”. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Microsoft Learn, datetime (Transact-SQL), pl-pl: „Definiuje datę, która jest połączona z godziną dnia z ułamkami sekund” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/datetime-transact-sql"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "decimal / double / float",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Typy liczb niecałkowitych: double – liczba zmiennoprzecinkowa podwójnej precyzji (64 bity), float/real – pojedynczej precyzji; „Decimal (double)” to przyjazna nazwa typu pola w QGIS. W bazach danych DECIMAL/NUMERIC to typ stałoprzecinkowy.",
+  "propozycja_pl": "liczba dziesiętna (double) – w etykietach typów pól; liczba zmiennoprzecinkowa podwójnej precyzji (double) / pojedynczej precyzji (float) – w opisach technicznych",
+  "alternatywy": "liczba rzeczywista (double)",
+  "obecnie_w_qgis": "„liczba zmiennoprzecinkowa” (ok. 20, także „Tekst na liczbę zmiennoprzecinkową”), „dziesiętna” 9 („Liczba dziesiętna (double)”), „rzeczywista” 5, gołe „double” 23 (głównie kod). „Decimal places” → „cyfry po przecinku”.",
+  "zmiana_w_qgis": "„decimal places”: „cyfr po przecinku” → „cyfry po przecinku”; „Latitude and Longitude… decimal form” – „postaci dziesiętnej” (bez zmian znaczeniowych).",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Wikipedia PL: precyzja pojedyncza/podwójna. „Liczba dziesiętna (double)” wiernie oddaje etykietę QGIS i jest zrozumiała, ale w SQL „decimal” to inny typ (stałoprzecinkowy) – dlatego zawsze zostawiać nazwę techniczną w nawiasie. W opisach parametrów Processing zamiast gołego „double” pisać „liczba zmiennoprzecinkowa (double)”.",
+  "zrodla": [
+   "Wikipedia PL – Liczba zmiennoprzecinkowa (precyzja pojedyncza / podwójna) – źródło pomocnicze: https://pl.wikipedia.org/wiki/Liczba_zmiennoprzecinkowa",
+   "Microsoft Learn PL – Precyzja, skala i długość (Transact-SQL): „Precyzja to liczba cyfr w liczbie. Skala to liczba cyfr po prawej stronie przecinka dziesiętnego” (tłumaczenie maszynowe): https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/precision-scale-and-length-transact-sql"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "interior / exterior",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Pojęcia topologiczne (DE-9IM): wnętrze geometrii (bez granicy) i zewnętrze (wszystko poza geometrią i jej granicą); także pierścień zewnętrzny/wewnętrzny poligonu.",
+  "propozycja_pl": "wnętrze / zewnętrze; przym.: wewnętrzny / zewnętrzny",
+  "alternatywy": "obszar zewnętrzny (opisowo)",
+  "obecnie_w_qgis": "Pierścienie: „pierścień zewnętrzny/wewnętrzny” poprawnie; siatka: „kreski na zewnątrz / wewnątrz”; błąd „Wnętrze nie jest ciągłe” (disconnected → niespójne) utrzymany (31 tekstów zawierających).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Spójnie z glosariuszem (ring exterior/interior = pierścień zewnętrzny/wewnętrzny). W komunikacie walidacji geometrii poprawić na „Wnętrze jest niespójne”. W ustawieniach siatki „Interior/Exterior Ticks” → „kreski wewnątrz/na zewnątrz” – poprawnie.",
+  "zrodla": [
+   "Wikipedia PL – Brzeg (matematyka): „zbiór punktów granicznych”, „wnętrze” (int A), „zewnętrze” – źródło pomocnicze: https://pl.wikipedia.org/wiki/Brzeg_(topologia)",
+   "Microsoft Learn PL – Omówienie typów danych przestrzennych (SQL Server; tłumaczenie maszynowe, źródło słabe): nazwy typów Point/LineString/CircularString/CompoundCurve/CurvePolygon pozostawione po angielsku, „segmenty łuku okręgu”, „pierścienie zewnętrzne i wewnętrzne”, „wnętrze wielokąta”: https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/spatial-data-types-overview"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "line / linestring",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Geometria jednowymiarowa: ciąg co najmniej dwóch wierzchołków połączonych odcinkami (linia łamana). W QGIS „line” to ogólny typ geometrii liniowej, „LineString” – konkretny typ OGC/WKT.",
+  "propozycja_pl": "linia; typ OGC: „Linia (LineString)”",
+  "alternatywy": "linia łamana, geometria liniowa",
+  "obecnie_w_qgis": "„linia” (709 tekstów zawierających); LineString → „Linia (LineString)”, LineStringZ → „LiniaZ”; ok. 140 wystąpień to kod/słowa kluczowe. Zapis wariantów Z/M nadal niejednolity.",
+  "zmiana_w_qgis": "Redakcyjne zmiany opisu algorytmu wykrywającego „wiszące końce” linii (bez wpływu na termin).",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Akty prawne (BDOT500, GESUT) używają „linia łamana”, standard LP – „linia”. W interfejsie wystarczy „linia”; „linia łamana” w definicjach, gdy trzeba odróżnić od krzywej lub łuku. Ujednolicić zapis wariantów Z/M, np. „Linia Z (LineStringZ)” lub konsekwentnie „LiniaZ”.",
+  "zrodla": [
+   "Rozporządzenie MRPiT z 23.07.2021 w sprawie bazy danych obiektów topograficznych oraz mapy zasadniczej (Dz.U. 2021 poz. 1385), § 3 ust. 3: „punkt, zbiór punktów (multipunkt), linia łamana, zbiór linii łamanych (multilinia) wielokąt (poligon) oraz zbiór wielokątów (multipoligon)”; w regułach OCL także „multipowierzchnia”: https://eli.gov.pl/api/acts/DU/2021/1385/text.pdf",
+   "Rozporządzenie MRPiT z 23.07.2021 w sprawie geodezyjnej ewidencji sieci uzbrojenia terenu (Dz.U. 2021 poz. 1374), § 3 ust. 3: „punkt, linia łamana, zbiór linii (multilinia), wielokąt (poligon), zbiór punktów (multipunkt)”: https://eli.gov.pl/api/acts/DU/2021/1374/text.pdf",
+   "Lasy Państwowe – Standard Leśnej Mapy Numerycznej (IUL), § 140 i § 150: ST_Point – punkt, ST_LineString – linia, ST_Polygon – poligon; MultiPunkt, MultiLinia, MultiPoligon; „nakładanie poligonów”: https://www.geomatyka.lasy.gov.pl/documents/25999395/0/IUL+SLMP.pdf/cf1ff373-8ad3-4b50-96be-1c63c1c97c96"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "multicurve / multisurface",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Kolekcje krzywych (MultiCurve) i powierzchni (MultiSurface), mogące zawierać segmenty łukowe.",
+  "propozycja_pl": "multikrzywa / multipowierzchnia",
+  "alternatywy": "wielokrzywa / wielopowierzchnia (obecnie w QGIS)",
+  "obecnie_w_qgis": "„Wielokrzywa (MultiCurve)”, „Wielopowierzchnia (MultiSurface)” – spójnie (0 samodzielnych tekstów w wyciągu; potwierdzone brakiem wariantów).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 2,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Rozporządzenie BDOT500 w regułach OCL używa „multipowierzchnia” (GM_MultiSurface). Przedrostek spójny z decyzją dla multipunktu/multilinii/multipoligonu – decyzja zbiorcza.",
+  "zrodla": [
+   "Rozporządzenie MRPiT z 23.07.2021 w sprawie bazy danych obiektów topograficznych oraz mapy zasadniczej (Dz.U. 2021 poz. 1385), § 3 ust. 3: „punkt, zbiór punktów (multipunkt), linia łamana, zbiór linii łamanych (multilinia) wielokąt (poligon) oraz zbiór wielokątów (multipoligon)”; w regułach OCL także „multipowierzchnia”: https://eli.gov.pl/api/acts/DU/2021/1385/text.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "radians / degrees",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Jednostki miary kąta: radian (rad) i stopień (°).",
+  "propozycja_pl": "radiany / stopnie",
+  "alternatywy": "rad / °",
+  "obecnie_w_qgis": "Spójnie: „radiany” (ok. 27), „stopnie” ok. 80; „stopnie kwadratowe/sześcienne”.",
+  "zmiana_w_qgis": "Opisy: „obrót mapy … w stopniach zgodnie z ruchem wskazówek” – redakcyjne.",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do dyskusji",
+  "uwagi": "Bez zmian. „Degrees” jako jednostka współrzędnych geograficznych → „stopnie”; DMS → „stopnie, minuty, sekundy”. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.] [29.12.2026: przeniesione z „ustalone” do „do dyskusji” – poszukiwanie źródeł z 28.12.2026 zakończone wynikiem „nie znaleziono”.]",
+  "zrodla": [
+   "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026).",
+   "Wikipedia PL, Radian: „Aby zamienić stopnie na radiany, wystarczy pomnożyć wartość kąta w stopniach przez π/180.” [NIEZWERYFIKOWANE: cytatu nie odnaleziono w dokumencie 28.12.2026]: https://pl.wikipedia.org/wiki/Radian"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "true / false",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Wartości logiczne; w wyrażeniach QGIS literały TRUE i FALSE.",
+  "propozycja_pl": "prawda / fałsz (w zwykłym tekście); TRUE / FALSE bez tłumaczenia (literały w wyrażeniach)",
+  "alternatywy": "wartość TRUE",
+  "obecnie_w_qgis": "Mieszane: „true” 107 i „false” 29 zostawione (kod, TRUE/FALSE w opisach), „prawda/Prawda” 11, „fałsz/Fałsz” 11, „jest PRAWDĄ” 3.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "Reguła: gdy tekst odnosi się do wartości zwracanej przez funkcję wyrażenia (QGIS pisze ją wersalikami), zostawić TRUE/FALSE, np. „Zwraca TRUE, jeśli…”, tak jak NULL w glosariuszu. W etykietach UI i ogólnych opisach – „prawda/fałsz”. Nie pisać „PRAWDĄ” wersalikami (to sugeruje literał, który w QGIS nie działa). Brak zewnętrznego źródła dla tej reguły – to konwencja do zatwierdzenia przez grupę.",
+  "zrodla": [
+   "Wikipedia PL – Logiczny typ danych (typ logiczny, boolowski; wartości prawda/fałsz) – źródło pomocnicze: https://pl.wikipedia.org/wiki/Typ_logiczny"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "WKT / WKB",
+  "kategoria": "Geometria i wyrażenia",
+  "definicja": "Well-Known Text / Well-Known Binary – standardowe (OGC/ISO) tekstowe i binarne kodowanie geometrii; WKT także dla definicji układów współrzędnych.",
+  "propozycja_pl": "WKT / WKB (skróty bez tłumaczenia); opisowo: format/reprezentacja WKT (tekstowa), WKB (binarna)",
+  "alternatywy": "Well-Known Text (WKT), znana reprezentacja tekstowa (dosłowne, niezalecane)",
+  "obecnie_w_qgis": "Skróty zostawione (WKT 288, WKB 10 w 297 tekstach); „WKT (zalecany)”; „Definicja układu współrzędnych w formacie WKT”. Błąd „Należy wybrać plik WKT” (field) do sprawdzenia.",
+  "zmiana_w_qgis": "„WKT (rekomendowane)” → „WKT (zalecany)”; „definicja odwzorowania WKT” → „definicja układu współrzędnych w formacie WKT”.",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Nie tłumaczyć skrótów ani rozwinięć; w razie potrzeby dodać „format WKT”. Skrypt GDOŚ używa dosłownego „zapis znanych reprezentacji tekstowych (WKT)” – nie polecam. Poprawić „plik WKT” na „pole WKT”.",
+  "zrodla": [
+   "Ekoportal (GDOŚ), skrypt szkoleniowy 2025 „Analizy i wizualizacja danych w QGIS – poziom średnio zaawansowany”: „punkt, linię, wielokąt, wielopunkt, wielolinię, wielopoligon”, „Nakładanie się poligonów”, „miejsc po przecinku”: https://www.ekoportal.gov.pl/fileadmin/Ekoportal/materialy_szkoleniowe_2025/SKRYPT_01_Analizy_i_wizualizacja_danych_w_QGIS_srednio_zaawansowany.pdf",
+   "Microsoft Learn PL – Omówienie typów danych przestrzennych (SQL Server; tłumaczenie maszynowe, źródło słabe): nazwy typów Point/LineString/CircularString/CompoundCurve/CurvePolygon pozostawione po angielsku, „segmenty łuku okręgu”, „pierścienie zewnętrzne i wewnętrzne”, „wnętrze wielokąta”: https://learn.microsoft.com/pl-pl/sql/relational-databases/spatial/spatial-data-types-overview"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "capabilities / GetCapabilities",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "GetCapabilities – żądanie OGC zwracające dokument opisujący usługę (warstwy, układy, formaty, operacje); capabilities – ten dokument; także ogólnie „możliwości” dostawcy/warstwy.",
+  "propozycja_pl": "GetCapabilities (nazwa żądania bez tłumaczenia); capabilities usługi → „dokument GetCapabilities” / „opis usługi (GetCapabilities)”; capabilities dostawcy/warstwy → „możliwości”",
+  "alternatywy": "metadane usługi, możliwości (provider/layer capabilities)",
+  "obecnie_w_qgis": "70 tekstów z „capabilit…”; ok. 42 z nieprzetłumaczonym „Capabilities” (np. „Capabilities WMS”, „Dokument Capabilities jest nieprawidłowy”, literówka „Capabilitities WMS”), ~15 „możliwo…”, 1× „dokument GetCapabilities”. Dla provider/layer capabilities: „możliwość/funkcja”, „ustawienia czasu rastra”. Niespójnie.",
+  "zmiana_w_qgis": "Bez zmian; część komunikatów („Pobranie możliwości usługi nie powiodło się”) pokazuje tłumaczenie „możliwości usługi”, ale dominuje „Capabilities”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 42,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Nazwy operacji OGC (GetCapabilities, GetMap, GetFeatureInfo) zostawić. Samo „Capabilities” wtrącone w polskie zdanie to makaronizm: „dokument GetCapabilities”, „opis usługi”. Literówka „Capabilitities WMS” do poprawy. „Expiration period” zob. osobne hasło.",
+  "zrodla": [
+   "Geoportal (GUGiK), strona Usługi: nagłówki „Usługi przeglądania WMS i WMTS”, „Usługi pobierania” (WFS, WCS, ATOM, OGC API Features); „Usługa WFS (Web Feature Service) – jest usługą służącą do pobierania danych w postaci wektorowej”; przykład „https://adres_usługi?Service=WMTS&Request=GetCapabilities”: https://www.geoportal.gov.pl/pl/usluga/"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "commit / rollback",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Commit – zatwierdzenie (trwałe zapisanie) zmian transakcji lub bufora edycji; rollback – wycofanie (odrzucenie) niezatwierdzonych zmian.",
+  "propozycja_pl": "zatwierdź / zatwierdzenie; wycofaj / wycofanie",
+  "alternatywy": "cofnij zmiany (rollback, w kontekście bufora edycji – język potoczniejszy), odrzuć zmiany (rollback edycji warstwy)",
+  "obecnie_w_qgis": "commit: 18 tekstów – „zatwierdz…” 14, „przesyłania” 3 („Błędy przesyłania” nadal w „Commit Errors/errors”). rollback: 11 tekstów – „cofnij/cofnięcie/cofanie” ~10, „wycofanie/wycofać” 3 (np. „Wycofanie zmian w DB uwierzytelniania”). Niespójnie.",
+  "zmiana_w_qgis": "Bez zmian; błąd „Błędy przesyłania” nadal obecny, „Rollback” → „Cofnij” (menu) kontra „wycofać” w komunikatach.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 10,
+  "pewnosc": "wysoka",
+  "status": "do dyskusji",
+  "uwagi": "COMMIT = zatwierdzenie, ROLLBACK = wycofanie (transakcji). „Przesyłanie” jest błędem (3 teksty). „Cofnij” zarezerwować dla Undo; menu edycji: „Rollback for All Layers” = „Wycofaj dla wszystkich warstw”. Źródło DataCamp potwierdza „Zatwierdź transakcję” i wycofywanie.",
+  "zrodla": [
+   "DataCamp (pl), Transakcje SQL: COMMIT „finalizuje transakcję, utrwalając wszystkie zmiany”, „Zatwierdź transakcję”, transakcja „jest wycofywana”: https://www.datacamp.com/pl/tutorial/sql-transactions"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "delimited text / comma separated values (CSV)",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Plik tekstowy, w którym wartości kolumn rozdzielone są znakiem separatora (przecinek, średnik, tabulator); CSV – wariant z przecinkiem.",
+  "propozycja_pl": "tekst rozdzielany (separatorami); warstwa tekstu rozdzielanego; CSV (wartości rozdzielane przecinkami)",
+  "alternatywy": "plik tekstowy rozdzielany separatorami, plik CSV/TXT",
+  "obecnie_w_qgis": "„delimited text”: „Dodaj warstwę tekstową CSV…” (nowa praktyka), „Wartości rozdzielone przecinkami [CSV]”, „pliki CSV” (22). Dla „comma separated list” spójnie „lista rozdzielona/oddzielona przecinkami”. Dostawca „Delimited Text” bywa oddany jako „CSV”.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Zawężenie do „CSV” jest mylące (dostawca obsługuje dowolny separator). Propozycja: „Dodaj warstwę tekstu rozdzielanego…”, dostawca: „Tekst rozdzielany”. Do decyzji długość etykiety. Źródła Microsoft Excel PL potwierdzają „rozdzielane pliki tekstowe”.",
+  "zrodla": [
+   "Microsoft Support (pl-pl), Excel – Importowanie lub eksportowanie plików tekstowych: „Rozdzielane pliki tekstowe (.txt)”, „CSV (rozdzielany przecinkami)”, obszar „Ogranicznik”, „znak separatora”: https://support.microsoft.com/pl-pl/Excel/get-started/import-or-export-text-txt-or-csv-files",
+   "Dokumentacja QGIS 2.8 PL (źródło słabe): import „tekstu rozdzielanego separatorami” (np. CSV), plik musi mieć nagłówek z nazwami pól (znane z fragmentu w wynikach wyszukiwania) [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://api.qgis.org/qgisdata/2.8/pl/docs/user_manual/working_with_vector/supported_data.html"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "field length / precision",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Length – maksymalna długość pola (liczba znaków lub cyfr); precision – w QGIS liczba miejsc po przecinku pola liczbowego (w SQL: precyzja = łączna liczba cyfr, skala = cyfry po przecinku).",
+  "propozycja_pl": "długość pola; precyzja pola (liczba miejsc dziesiętnych)",
+  "alternatywy": "dokładność – NIE dla precision pola, liczba miejsc po przecinku (opisowo), szerokość (width – synonim length w DBF)",
+  "obecnie_w_qgis": "precision: 35 tekstów – „dokładność” 23, „precyzja” 6 (floating point), „liczba cyfr” 3. „Field precision” → „Liczba cyfr”; „Keep width and precision…” → „Zachowaj wielkość i dokładność pól źródłowych”. length: „Długość pola” 7 – spójnie.",
+  "zmiana_w_qgis": "Bez zmian; dominuje „dokładność”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 25,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Dokładność” = accuracy; „precyzja” (SQL NUMERIC) właściwsza dla precision pola, ale praktyka QGIS to „dokładność”. Do decyzji, czy zmiana warta zachodu (~25 tekstów). „Width” = „szerokość pola”. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Microsoft Learn, dziesiętne i liczbowe (Transact-SQL): „p (precyzja) Maksymalna całkowita liczba cyfr dziesiętnych do przechowywania.”; „s (skala) Liczba cyfr dziesiętnych przechowywanych po prawej stronie przecinka dziesiętnego.” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/t-sql/data-types/decimal-and-numeric-transact-sql"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "network service / spatial data service",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Usługa sieciowa udostępniająca dane przestrzenne (w rozumieniu INSPIRE i ustawy o IIP).",
+  "propozycja_pl": "usługa danych przestrzennych; usługa sieciowa",
+  "alternatywy": "usługa, serwis – NIE",
+  "obecnie_w_qgis": "68 tekstów z „service”; „usług…” 51, brak „serwis”.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Ustawa o IIP: „usługi danych przestrzennych”. „Service area” = „obszar obsługi” (inne znaczenie).",
+  "zrodla": [
+   "Ustawa o infrastrukturze informacji przestrzennej, art. 9 ust. 1 (tekst jedn., arslege.pl): usługi „wyszukiwania”, „przeglądania”, „pobierania”, „przekształcania”, „umożliwiające uruchamianie usług danych przestrzennych”: https://arslege.pl/ustawa-o-infrastrukturze-informacji-przestrzennej/k177/a17029/",
+   "Geoportal (GUGiK), strona Usługi: nagłówki „Usługi przeglądania WMS i WMTS”, „Usługi pobierania” (WFS, WCS, ATOM, OGC API Features); „Usługa WFS (Web Feature Service) – jest usługą służącą do pobierania danych w postaci wektorowej”; przykład „https://adres_usługi?Service=WMTS&Request=GetCapabilities”: https://www.geoportal.gov.pl/pl/usluga/"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "save edits / unsaved changes",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Zapisanie zmian z bufora edycji do źródła danych; zmiany jeszcze niezapisane.",
+  "propozycja_pl": "Zapisz zmiany; niezapisane zmiany",
+  "alternatywy": "Zapisz edycję – NIE (mniej naturalne), zmiany niezatwierdzone (gdy chodzi o transakcję)",
+  "obecnie_w_qgis": "24 teksty: „Zapisz zmiany” 5, „Zapisz edycję” 1 („Save Layer Edits” w jednej wersji), „niezapisane zmiany” 13. „Unsaved Changes” → „Niezapisane zmiany” (błąd „Nie zapisuj zmian?” nie występuje). „Czy chcesz zachować?” bez dopełnienia nadal w 2 tekstach.",
+  "zmiana_w_qgis": "Poprawiono „Unsaved Changes”; pozostał 1 wariant „Zapisz edycję”.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do potwierdzenia",
+  "uwagi": "„Save Layer Edits” = „Zapisz zmiany warstwy”. Utrzymać „zmiany” (nie „edycje”).. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Microsoft Learn, Zapisz zmiany (SSMS): „Czy zapisać zmiany w następujących elementach?” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/ssms/menu-help/save-changes"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "SQL query / SQL statement",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Query – zapytanie (zwykle SELECT) zwracające dane; statement – dowolna instrukcja SQL (SELECT, INSERT, CREATE, DROP…).",
+  "propozycja_pl": "zapytanie SQL (query); instrukcja SQL (statement)",
+  "alternatywy": "polecenie SQL (statement), wyrażenie SQL – NIE dla statement",
+  "obecnie_w_qgis": "query: ok. 178 tekstów, „zapytani…” 119; statement: 37 tekstów – „instrukcj…” 19, „wyrażeni…” 11 (m.in. „Błąd wykonywania wyrażenia SQL”), „zapytani…” 6, „polecen…” 3. Przewaga „instrukcja SQL”.",
+  "zmiana_w_qgis": "Praktyka dla statement przesunęła się na „instrukcja SQL” (19) – zgodna z propozycją.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 12,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "„Wyrażenie” zarezerwować dla expression. „Nieudane uruchomienie trybu wsadowego” (batch statement) – nadal błędne. Nie używać „kwerenda”.",
+  "zrodla": [
+   "DataCamp (pl), Transakcje SQL: COMMIT „finalizuje transakcję, utrwalając wszystkie zmiany”, „Zatwierdź transakcję”, transakcja „jest wycofywana”: https://www.datacamp.com/pl/tutorial/sql-transactions"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "SSL / TLS",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Protokoły szyfrowania połączeń sieciowych (TLS jest następcą SSL); w QGIS: konfiguracje SSL serwerów, błędy SSL, weryfikacja SSL.",
+  "propozycja_pl": "SSL / TLS (skróty bez tłumaczenia)",
+  "alternatywy": "szyfrowanie TLS/SSL, błędy SSL",
+  "obecnie_w_qgis": "44 teksty; skróty SSL/TLS zostawione. „SSL Server Configurations” → „Konfiguracja serwera SSL” (l. poj.), „Konfiguracje SSL uwierzytelniania”.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "„SSL Server Configurations” = „Konfiguracje SSL serwerów”. [28.12.2026: nazwa własna lub skrót – nie wymaga źródła.]",
+  "zrodla": [
+   "Nazwa własna lub skrót – nie wymaga źródła (sprawdzono 28.12.2026). Materiały pomocnicze:",
+   "Microsoft Learn, TDS 8.0 – SQL Server: „program SQL Server używa protokołu TDS 7.x z szyfrowaniem TLS/SSL dla wszystkich danych wysyłanych między klientem a serwerem” [otwarto i sprawdzono cytat 28.12.2026]: https://learn.microsoft.com/pl-pl/sql/relational-databases/security/networking/tds-8?view=sql-server-ver17"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "subset string / provider filter",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Warunek (fragment klauzuli WHERE) przekazywany do dostawcy danych, ograniczający widoczne obiekty warstwy – ustawiany w Kreatorze zapytań („Filtruj…”).",
+  "propozycja_pl": "filtr dostawcy (danych); wyrażenie filtru warstwy",
+  "alternatywy": "filtr podzbioru, warunek filtrowania, filtr obiektów po stronie dostawcy danych (opisowo)",
+  "obecnie_w_qgis": "Ok. 4 teksty: „Ustaw filtr dostawcy danych na %1”, „Niepoprawny ciąg znaków %1dla %2” (brak spacji), „Nie można użyć podrzędnego ciągu znaków”. Algebraiczne „subset” → „podzbiór” (27) poprawnie.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 3,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Proponowane: „Nieprawidłowy filtr warstwy %1 dla %2”, „Nie można ustawić filtru warstwy”. Nie tłumaczyć dosłownie „ciąg podzbioru”. [28.12.2026: termin własny QGIS – literatura fachowa go nie zna.]",
+  "zrodla": [
+   "Termin własny QGIS – literatura fachowa go nie zna (sprawdzono 28.12.2026)."
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "transaction / transaction group",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Transakcja – niepodzielna jednostka pracy w bazie (wszystkie zmiany albo żadna). Grupa transakcji – tryb QGIS, w którym warstwy z tej samej bazy są edytowane w jednej wspólnej transakcji.",
+  "propozycja_pl": "transakcja; grupa transakcji",
+  "alternatywy": "tryb transakcyjny (opis trybu)",
+  "obecnie_w_qgis": "34 teksty; „transakcj…” 32. Spójnie.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Nazwy trybów: „Lokalny bufor edycji”, „Automatyczne grupy transakcji”, „Buforowane grupy transakcji”.",
+  "zrodla": [
+   "DataCamp (pl), Transakcje SQL: COMMIT „finalizuje transakcję, utrwalając wszystkie zmiany”, „Zatwierdź transakcję”, transakcja „jest wycofywana”: https://www.datacamp.com/pl/tutorial/sql-transactions"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "URI / URL",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "URL – adres zasobu w sieci (http/https). URI – ogólniejszy identyfikator zasobu; w QGIS także tekstowy opis źródła danych warstwy (data source URI).",
+  "propozycja_pl": "adres URL; URI (identyfikator URI)",
+  "alternatywy": "adres, URI źródła danych (data source URI)",
+  "obecnie_w_qgis": "URL: 138 tekstów, „adres URL” 46; URI: 44, zawsze „URI”, „adres URI” 4.",
+  "zmiana_w_qgis": "Bez zmian.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 4,
+  "pewnosc": "wysoka",
+  "status": "do dyskusji",
+  "uwagi": "W QGIS „URI” warstwy nie jest adresem sieciowym, więc „adres URI” mylące. Decyzja: „URL” czy „adres URL” w etykietach.",
+  "zrodla": [
+   "Microsoft Learn (pl-pl), klasa System.Uri – „Używanie interfejsów IRI umożliwia adresowi URL zawieranie znaków Unicode.” [zweryfikowano 12.2026]: https://learn.microsoft.com/pl-pl/dotnet/fundamentals/runtime-libraries/system-uri"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "WMS / WMTS / WFS / WCS",
+  "kategoria": "Bazy danych, formaty i usługi",
+  "definicja": "Standardy usług sieciowych OGC: WMS – mapy jako obrazy; WMTS – mapy kafelkowe; WFS – obiekty wektorowe; WCS – pokrycia (rastry).",
+  "propozycja_pl": "WMS, WMTS, WFS, WCS (skróty bez tłumaczenia); w opisach: usługa przeglądania (WMS/WMTS), usługa pobierania (WFS/WCS)",
+  "alternatywy": "usługa WMS (Web Map Service), usługa sieciowa (network service – ogólnie)",
+  "obecnie_w_qgis": "WMS 50, WFS 34, WCS 14, WMTS 9 tekstów; skróty zostawione. Błędy: „Dodaj warstwę obiektów WFS / OGC API…”, „Dostarczyciel WCS/WMS przekazuje również” (2), „Resize WMS Height”.",
+  "zmiana_w_qgis": "Bez zmian; „Dostarczyciel” nadal.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 2,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Skróty zostawić; „usługa przeglądania/pobierania” w opisach (kategorie z ustawy o IIP). „Dostarczyciel” → „Dostawca usługi”.",
+  "zrodla": [
+   "Ustawa o infrastrukturze informacji przestrzennej, art. 9 ust. 1 (tekst jedn., arslege.pl): usługi „wyszukiwania”, „przeglądania”, „pobierania”, „przekształcania”, „umożliwiające uruchamianie usług danych przestrzennych”: https://arslege.pl/ustawa-o-infrastrukturze-informacji-przestrzennej/k177/a17029/",
+   "Geoportal (GUGiK), strona Usługi: nagłówki „Usługi przeglądania WMS i WMTS”, „Usługi pobierania” (WFS, WCS, ATOM, OGC API Features); „Usługa WFS (Web Feature Service) – jest usługą służącą do pobierania danych w postaci wektorowej”; przykład „https://adres_usługi?Service=WMTS&Request=GetCapabilities”: https://www.geoportal.gov.pl/pl/usluga/",
+   "Geoportal (GUGiK), Urzędowy walidator usług WMS/WFS: „Usługi przeglądania WMS i WMTS”, „Usługi pobierania WFS”, „usług WMS/WFS dla zbiorów danych”: https://www.geoportal.gov.pl/pl/aplikacje/walidator-uslug-i-danych/",
+   "GUGiK, platforma szkoleniowa CAPAP – ćwiczenie QGIS (znane tylko z fragmentu w wynikach wyszukiwania): „Warstwa > Dodaj warstwę > Dodaj warstwę WMS/WMTS”, nowe połączenie, nazwa i adres URL usługi [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://capap.gugik.gov.pl/app/edu/mod/resource/view.php?id=291"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "cost distance / cumulative cost raster",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Odległość kosztowa – skumulowany koszt przemieszczenia od źródeł do każdej komórki po rastrze kosztów (oporu); raster skumulowanego kosztu – wynik takiej analizy.",
+  "propozycja_pl": "odległość kosztowa; raster skumulowanego kosztu",
+  "alternatywy": "powierzchnia skumulowanego kosztu, raster kosztów (cost raster), mapa alokacji kosztowej",
+  "obecnie_w_qgis": "„Cumulative cost” → „Koszt skumulowany”, „Maximum cumulative cost” → „Maksymalny koszt skumulowany”, „Cost allocation map” → „Mapa alokacji kosztowej”, „Least cost path” → „Ścieżka najmniejszego kosztu”, „Travel cost” → „Koszt podróży”; opisy r.walk: „skumulowany koszt”. Spójnie „skumulowany”.",
+  "zmiana_w_qgis": "Moduły GRASS (r.cost, r.walk) są teraz przetłumaczone (wcześniej ok. 20 komunikatów bez tłumaczenia); praktyka zgodna z propozycją („skumulowany”).",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Praktyka QGIS: „koszt skumulowany”, „mapa alokacji kosztowej” – zgodne z propozycją. „Skumulowany” (nie „akumulowany”) – spójne z „cumulative”. Cost raster = raster kosztów (oporu, tarcia – friction); least cost path = ścieżka najmniejszego kosztu; cost allocation = alokacja kosztowa (obecnie w QGIS) lub przydział kosztowy. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: ponowne poszukiwanie – nie znaleziono źródła fachowego.]",
+  "zrodla": [
+   "Nie znaleziono polskiego źródła fachowego (ponowne poszukiwanie 28.12.2026). Materiały pomocnicze:",
+   "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Z innych rozwiązań można wspomnieć funkcję kosztów, która wiąże obliczanie odległości z mapą szorstkości. Odległość opisuje tutaj bardziej pracę, jaka musi być wykonana na przemieszczenie się z jednego punktu do drugiego.” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+   "Przegląd Geograficzny 91(2), 2019, Dostępność rolnicza Beskidów (wynik wyszukiwania; PDF z rcin.org.pl nie pobrał się, dokument nieotwarty; opis wyniku wskazuje użycie narzędzia cost distance i rastra skumulowanego kosztu) [NIEZWERYFIKOWANE: tylko wynik wyszukiwania, nie otwarto]: https://rcin.org.pl/igipz/Content/76542/WA51_98522_r2019-t91-z2_Przeg-Geogr-Jabs.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "extract by mask / clip raster by mask layer / mask layer",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Wycięcie rastra (lub wektora) do obszaru wyznaczonego przez warstwę maski (poligony); maska – warstwa ograniczająca obszar przetwarzania lub wyświetlania.",
+  "propozycja_pl": "Przytnij raster do warstwy maski; maska; warstwa maski",
+  "alternatywy": "Przytnij raster do maski",
+  "obecnie_w_qgis": "„Clip raster by mask layer” → „Przytnij raster do maski”, „Clip vector by mask layer” → „Przytnij wektor do maski”, „Mask layer” → „Warstwa maski” (3×), „Mask” → „Maska”/„maska”. BŁĄD: „Label mask” → „Warstwa etykiet” (2×); „Raster extraction” → „Raster — przetwarzanie” (2×).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Spójne z glosariuszem clip = Przytnij. Grupa algorytmów „Raster extraction” → „Raster — wyodrębnianie” (lub „wycinanie”), nie „przetwarzanie”. „Extract” w ogólności → „Wyodrębnij”. Poprawić „Maska etykiet”. Brak źródła po usunięciu źródeł komercyjnych – termin wynika z praktyki QGIS. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "J. Urbański, GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008: „Korzystając z tej możliwości utworzono maskę ląd-woda.” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "fuzzy logic / fuzzify",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Logika rozmyta; fuzzify (fuzyfikacja, rozmywanie) – przekształcenie wartości rastra w stopień przynależności do zbioru rozmytego (0–1).",
+  "propozycja_pl": "logika rozmyta; Rozmyj raster (fuzyfikacja)",
+  "alternatywy": "fuzyfikacja, rozmywanie, przekształcenie do przynależności rozmytej",
+  "obecnie_w_qgis": "„Fuzzify raster (…)” → „Rozmyj raster (…)” (6 wariantów: przynależność liniowa, potęgowa, dużych/małych wartości, gaussowska, bliskich wartości), „Fuzzified raster” → „Rozmyty raster”; słowa kluczowe po angielsku. Spójnie „rozmyj / rozmyty”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "W polskiej literaturze logiki rozmytej fuzzification = fuzyfikacja/rozmywanie (defuzyfikacja = wyostrzanie), więc „Rozmyj” jest poprawne merytorycznie, ale w kontekście rastrów może być mylone z rozmyciem obrazu (blur). Rozważyć dopisek w opisie. „Fuzzy comparisons” → „porównania przybliżone (rozmyte)”. Źródło ogólne (logika rozmyta), nie z GIS.",
+  "zrodla": [
+   "ZUT – Elementy sztucznej inteligencji, wykład 9 (fuzyfikacja jako pierwszy etap modelu rozmytego; funkcje przynależności); ogólne, nie z GIS; znane z fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: http://www.wikizmsi.zut.edu.pl/uploads/3/3d/EsiStWyklad9.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "lightness / luminosity",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Lightness – jasność w modelu HSL; luminosity – luminancja (jasność postrzegana, ważona składowymi RGB), używana m.in. w trybach konwersji do skali szarości i w trybie mieszania.",
+  "propozycja_pl": "jasność (lightness); luminancja (luminosity)",
+  "alternatywy": "jasność (dla obu), luminacja",
+  "obecnie_w_qgis": "„Lightness” → „Jasność” (3×); „By Lightness” → „Przez jasność”, „By Luminosity” → „Przez jasność” (obie takie same); „By lightness” → „przez nasycenie” (błąd, 2×); „By luminosity” → „przez jasność”.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 6,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "W opcjach konwersji do skali szarości (By lightness / By luminosity / By average) potrzebne są trzy różne nazwy: „wg jasności”, „wg luminancji”, „wg średniej”. „Przez jasność” to kalka. Błędne „przez nasycenie” poprawić (2 teksty). „Luminacja” – forma błędna, nie stosować.",
+  "zrodla": [
+   "Podręcznik GIMP 2.6 PL – narzędzie „Odcień i nasycenie” (odcień, nasycenie, jasność); strona przeczytana: https://docs.gimp.org/2.6/pl/gimp-tool-hue-saturation.html"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "low / medium / high vegetation (point classes 3–5)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Klasy 3, 4, 5 LAS – punkty niskiej, średniej i wysokiej roślinności (GUGiK: 0–0,40 m, 0,40–2,00 m, powyżej 2,00 m).",
+  "propozycja_pl": "niska roślinność; średnia roślinność; wysoka roślinność",
+  "alternatywy": "roślinność niska / średnia / wysoka",
+  "obecnie_w_qgis": "„Low/Medium/High Vegetation” → „Niska/Średnia/Wysoka roślinność” (po 1×, spójnie).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "Zgodne z Geoportalem GUGiK. Nie używać „wegetacja” w nazwach klas.",
+  "zrodla": [
+   "Geoportal GUGiK – Dane pomiarowe LiDAR (klasy punktów LAS po polsku: grunt, niska/średnia/wysoka roślinność, budynki i budowle, szum, woda, wielokrotne pokrycie; intensywność odbicia, echo); strona przeczytana: https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "NDVI / vegetation index / spectral index",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "NDVI = (NIR − R)/(NIR + R) – znormalizowany różnicowy wskaźnik roślinności; wskaźnik spektralny – wyrażenie z wartości kanałów służące do wyróżnienia cech pokrycia.",
+  "propozycja_pl": "NDVI (znormalizowany różnicowy wskaźnik roślinności); wskaźnik roślinności; wskaźnik spektralny",
+  "alternatywy": "znormalizowany różnicowy wskaźnik roślinności, wskaźnik roślinności; praktyka Transifex: NDVI (znormalizowany różnicowy wskaźnik wegetacji); wskaźnik wegetacji; wskaźnik spektralny",
+  "obecnie_w_qgis": "„Vegetation Index” → „Wskaźnik wegetacji” (3×), „Type of vegetation index” → „Rodzaj wskaźnika wegetacji”, „vegetation indices” → „wskaźniki wegetacji”; NDVI bez zmian. Spójnie „wegetacji”.",
+  "zmiana_w_qgis": "Przeważnie bez zmian; spójnie „wskaźnik wegetacji” (ok. 5×).",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Propozycja zmieniona z „roślinności” na „wegetacji”: zgodnie z praktyką QGIS (spójną) i polskim hasłem Wikipedii; polskie źródła teledetekcyjne używają obu form. „Wskaźnik” zamiast „indeks”. NIR → bliska podczerwień; red → kanał czerwony (band = kanał). WERYFIKACJA 12.2026: Otwarty scenariusz ESA/ATG (Polska Agencja Kosmiczna/LSA) używa obu form: pełna nazwa NDVI to „znormalizowany różnicowy wskaźnik wegetacji”, a ogólnie „wskaźniki roślinności”. Obie mają oparcie; nowa jest spójna z praktyką QGIS i z rozwinięciem NDVI w tym źródle. „Wskaźnik” zamiast „indeks”.",
+  "zrodla": [
+   "Wikipedia PL – „wskaźnik stosowany w pomiarach teledetekcyjnych, pozwalający określić stan rozwojowy oraz kondycję roślinności” [zweryfikowano 12.2026]: https://pl.wikipedia.org/wiki/Znormalizowany_r%C3%B3%C5%BCnicowy_wska%C5%BAnik_wegetacji",
+   "AGH – „NDVI - Znormalizowany różnicowy wskaźnik wegetacji (Normalized Difference Vegetation Index)” [zweryfikowano 12.2026]: https://home.agh.edu.pl/~galia/dyda_2020/img/TELE_PS_lab2.pdf",
+   "ESA/ATG/LSA, scenariusz warsztatowy „Wskaźniki roślinności” (PDF otwarty, tekst wyodrębniony): „znormalizowanego różnicowego wskaźnika wegetacji NDVI”; „najczęściej wykorzystywanym wskaźnikiem wegetacji”; w tym samym dokumencie: „inne wskaźniki roślinności”, tytuł „WSKAŹNIKI ROŚLINNOŚCI”: https://sat4envi.imgw.pl/elearning/pluginfile.php/2374/mod_resource/content/1/MD_2_2_%5BOZ_2%5D%20WSKA%C5%B9NIKI%20RO%C5%9ALINNO%C5%9ACI.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "noise: low point (noise) / high noise (point classes 7, 18)",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Klasa 7 – szum niski (punkty poniżej powierzchni, błędne odbicia); klasa 18 – szum wysoki (np. ptaki, chmury).",
+  "propozycja_pl": "punkt niski (szum); szum wysoki",
+  "alternatywy": "szum niski, szum",
+  "obecnie_w_qgis": "„Low Point (Noise)” → „Niski punkt (hałas)” – BŁĄD (1×); „High Noise” → „Wysoki szum” (1×).",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 1,
+  "pewnosc": "wysoka",
+  "status": "do potwierdzenia",
+  "uwagi": "GUGiK: klasa 7 = „szum”. Proponowane etykiety: „Punkt niski (szum)” i „Szum wysoki” (szyk terminologiczny, analogicznie: „szum niski”). Nigdy „hałas”.",
+  "zrodla": [
+   "Geoportal GUGiK – Dane pomiarowe LiDAR (klasy punktów LAS po polsku: grunt, niska/średnia/wysoka roślinność, budynki i budowle, szum, woda, wielokrotne pokrycie; intensywność odbicia, echo); strona przeczytana: https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "other ASPRS classes: rail, road surface, wire – guard (shield), wire – conductor (phase), transmission tower, wire-structure connector (insulator), bridge deck, overlap, model key-point, reserved",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Klasy 10–17 LAS 1.4 i klasy specjalne: tory, nawierzchnia drogi, przewody linii energetycznych, słupy, izolatory, pomost mostu; punkty z obszaru pokrycia; punkty kluczowe modelu; zarezerwowane.",
+  "propozycja_pl": "tory kolejowe; nawierzchnia drogi; przewód odgromowy; przewód fazowy; słup linii przesyłowej; łącznik przewodu z konstrukcją (izolator); pomost mostu; wielokrotne pokrycie; punkt kluczowy modelu; zarezerwowane",
+  "alternatywy": "szyna (rail), przewód – osłona (guard), przewód roboczy (conductor), konstrukcja wsporcza linii (tower), płyta pomostu, nakładanie się szeregów",
+  "obecnie_w_qgis": "„Rail” → „Szyna”; „Road Surface” → „Nawierzchnia drogi”; „Wire - Guard (Shield)” → „Drut - osłona (Tarcza)”; „Wire - Conductor (Phase)” → „Drut - przewodnik (faza)”; „Transmission Tower” → „Wieża transmisyjna”; „Wire-Structure Connector (Insulator)” → „Łącznik przewodu z konstrukcją (izolator)”; „Bridge Deck” → „Pomost mostu”; „Reserved” → „Zarezerwowane”.",
+  "zmiana_w_qgis": "Przetłumaczone teraz: łącznik przewodu z konstrukcją (izolator), pomost mostu, zarezerwowane (wcześniej bez tłumaczenia). Błędne nadal: Drut, Wieża transmisyjna, Szyna.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 4,
+  "pewnosc": "niska",
+  "status": "do dyskusji",
+  "uwagi": "Klasy te nie występują w opisie danych GUGiK – brak polskiego wzorca urzędowego; propozycje wg terminologii elektroenergetycznej i drogowo-mostowej. „Drut”, „tarcza”, „wieża transmisyjna” – nie stosować. Do konsultacji z kimś z branży.",
+  "zrodla": [
+   "Geoportal GUGiK – Dane pomiarowe LiDAR (klasy punktów LAS po polsku: grunt, niska/średnia/wysoka roślinność, budynki i budowle, szum, woda, wielokrotne pokrycie; intensywność odbicia, echo); strona przeczytana: https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "reclassify by table / reclassify by layer",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Reklasyfikacja wartości rastra według przedziałów podanych w tabeli (lub w tabeli warstwy).",
+  "propozycja_pl": "Reklasyfikuj według tabeli; Reklasyfikuj według warstwy",
+  "alternatywy": "Reklasyfikacja wg tabeli",
+  "obecnie_w_qgis": "„Reclassify by table” → „Reklasyfikacja (wg tabeli)”, „Reclassify by layer” → „Reklasyfikacja (wg warstwy)”; GRASS: „Reklasyfikuj raster…”. Nazwy algorytmów QGIS w formie rzeczownikowej z nawiasem.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 2,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Glosariusz: reclassify = Reklasyfikuj (algorytm). Nawiasy są zbędne, a skrót „wg” w nazwie algorytmu lepiej rozwinąć. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: znalezione źródło potwierdza propozycję tylko częściowo – szczegóły w arkuszu „Uzupełnienie źródeł”.]",
+  "zrodla": [
+   "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „Reklasyfikacja polega na przypisaniu komórkom mapy rastrowej nowych wartości (na nowej mapie).” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "return number / number of returns",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Numer odbicia (echa) danego punktu w ramach impulsu (1 = pierwsze) / łączna liczba odbić zarejestrowanych dla impulsu.",
+  "propozycja_pl": "numer odbicia; liczba odbić",
+  "alternatywy": "numer echa; liczba ech, pierwsze / ostatnie odbicie (first / last return)",
+  "obecnie_w_qgis": "Brak krótkich komunikatów UI z tymi frazami; nazw wymiarów PDAL nie tłumaczono.",
+  "zmiana_w_qgis": "bez zmian",
+  "rozbieznosc": false,
+  "teksty_do_poprawy": null,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Literatura PL (Adamczyk, Będkowski) używa „pierwsze/ostatnie odbicie”; Geoportal mówi o „echu”. „Odbicie” jest częstsze w polskich publikacjach o ALS, „echo” – w opisie sprzętu i pełnej fali (full-waveform). Nazw wymiarów PDAL (ReturnNumber itp.) nie tłumaczyć, jeśli są identyfikatorami.",
+  "zrodla": [
+   "Adamczyk J., Będkowski K. – artykuł o chmurach punktów pierwszego i ostatniego odbicia (Baztech); znane tylko z fragmentu w wynikach wyszukiwania [NIEZWERYFIKOWANE: strona niedostępna 12.2026]: https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-0d0bdce0-b899-4c79-94c6-1a56121c525a/c/Adamczyk.pdf",
+   "Geoportal GUGiK – Dane pomiarowe LiDAR (klasy punktów LAS po polsku: grunt, niska/średnia/wysoka roślinność, budynki i budowle, szum, woda, wielokrotne pokrycie; intensywność odbicia, echo); strona przeczytana: https://www.geoportal.gov.pl/pl/dane/dane-pomiarowe-lidar"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ },
+ {
+  "en": "sample raster values / sampling",
+  "kategoria": "Raster i chmury punktów",
+  "definicja": "Próbkowanie – odczyt wartości rastra w zadanych lokalizacjach (np. w punktach); sampling w ogólności – pobieranie próbek.",
+  "propozycja_pl": "Próbkuj wartości rastra; próbkowanie",
+  "alternatywy": "pobieranie wartości rastra",
+  "obecnie_w_qgis": "„Sample raster values” → „Próbkuj wartości rastra”; „Sampled” → „Próbkowane”; „Sampling method” → „Metoda próbkowania”; „Sampling intervals” → „Okres próbkowania” (nietrafne); resampling niespójnie: „Ponownie próbkowane NN”, „Wykonuje resampling”, „Przepróbkowuje”, „Próbkuje ponownie”.",
+  "zmiana_w_qgis": "Moduły GRASS przetłumaczone; resampling nadal niespójny.",
+  "rozbieznosc": true,
+  "teksty_do_poprawy": 8,
+  "pewnosc": "średnia",
+  "status": "do dyskusji",
+  "uwagi": "Odróżniać: sampling = próbkowanie, resampling = przepróbkowanie (glosariusz); poprawić „Ponownie próbkowane”, „Wykonuje resampling”, „Próbkuje ponownie”. „Sample” w znaczeniu „przykład” → „przykładowe” – inne znaczenie. Brak źródła po usunięciu źródeł komercyjnych. [28.12.2026: źródło uzupełniono – potwierdza propozycję.]",
+  "zrodla": [
+   "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „właściwy dla danego projektu schemat próbkowania, czyli sposób rozmieszczenia w przestrzeni punktów pomiarowych” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf",
+   "Urbański J., GIS w badaniach przyrodniczych, Uniwersytet Gdański, 2008 (wersja elektroniczna): „nosi nazwę resamplingu (w polskiej literaturze używa się terminu przepróbkowania)” [otwarto i sprawdzono cytat 28.12.2026]: https://kzzl.urk.edu.pl/d/kDHEGWDgnZwM-Sm07BEJRG0o8RygjBlIPfQlJamcXPQYTcU8CYmAJRHhEdTwEQRYNSgpHGCQWUhluVVJ8ZwoOTVtxBWw4MxpJf1oq/gis_w_badaniach_przyrodniczych.pdf"
+  ],
+  "decyzja_grupy": "",
+  "uwagi_grupy": "",
+  "nowe": false
+ }
+]

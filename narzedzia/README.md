@@ -17,6 +17,7 @@ Python 3 z pakietem `openpyxl`; do kontroli cytatów także `curl` i `pdftotext`
 | `uzycia.py <plik.ts> [katalog_zrodel_QGIS]` | Buduje `uzycie/*.md`, `docs/dane/uzycie/*.json` (listy użyć na stronie) i `dane/uzycia_indeks.json`: gdzie każdy termin występuje w QGIS. Uruchamiać `python -I`, a po nim `buduj.py` (kolumna z linkami w arkuszu). Ścieżki w interfejsie pochodzą z plików `.ui`; wystarczy rzadki klon: `git clone --depth 1 --filter=blob:none --sparse https://github.com/qgis/QGIS && git -C QGIS sparse-checkout set src/ui src/plugins python/plugins/processing/ui python/plugins/db_manager python/plugins/MetaSearch/ui python/console` (poza tym repozytorium). Ręczne poprawki wzorców: `dane/wzorce_uzyc.json`. |
 | `lista_robot.py <plik.ts> <wyjscie.csv>` | Teksty z eksportu Transifex łamiące przyjęte reguły (item, constraint, join, datum, projection, feature). Reguły są na górze pliku. |
 | `sprawdz_cytaty.py <katalog_wynikow> <katalog_pobran> [wyjscie.json]` | Pobiera każde źródło oznaczone jako otwarte i sprawdza, czy cytat występuje w dokumencie. Uruchamiać `python -I`; katalog pobrań poza repozytorium (pliki z sieci są niezaufane). |
+| `rozdziel_i_dodaj.py [--zapisz]` | Jednorazowe (29.12.2026): rozdzieliło zlepione hasła i dodało kandydatów z `zrodla/2026-12-29/`. Nie uruchamiać ponownie na zmienionym glosariuszu. |
 
 ## Skrypty jednorazowe (zapis tego, jak powstało uzupełnienie źródeł z 28.12.2026)
 
