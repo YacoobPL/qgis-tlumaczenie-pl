@@ -1,0 +1,22 @@
+# time range → zakres czasowy
+
+Status: **do potwierdzenia**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **12** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\btime[\s\-]*range(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Fixed Time Range | stały zakres czasu | kod: klasa `QgsRasterLayerTemporalPropertiesWidget` | [qgsrasterlayertemporalpropertieswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/raster/qgsrasterlayertemporalpropertieswidget.cpp#L61) |
+| Fixed Time Range | stały zakres czasu | kod: klasa `QgsVectorLayerTemporalPropertiesWidget` | [qgsvectorlayertemporalpropertieswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsvectorlayertemporalpropertieswidget.cpp#L36) |
+| Fixed Time Range Per Band | stały zakres czasu na kanał | kod: klasa `QgsRasterLayerTemporalPropertiesWidget` | [qgsrasterlayertemporalpropertieswidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/raster/qgsrasterlayertemporalpropertieswidget.cpp#L62) |
+| End of the map's temporal time range (as a datetime value) | Koniec zakresu czasowego mapy (jako wartość daty i czasu) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L867) |
+| Could not interpret TIME dimension value %1 as a time range | Nie udało się zinterpretować wartości %1 wymiaru TIME jako zakresu czasu | kod programu (bez przypisanej klasy) | [qgswmscapabilities.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/wms/qgswmscapabilities.cpp#L2218) |
+| Start of the map's temporal time range (as a datetime value) | Początek zakresu czasowego mapy (jako wartość daty i czasu) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L866) |
+| Duration of the map's temporal time range (as an interval value) | Czas trwania zakresu czasowego mapy (jako wartość typu interwał) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L868) |
+| End of the animation's overall temporal time range (as a datetime value) | Koniec całkowitego zakresu czasowego animacji (jako wartość daty i czasu) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L879) |
+| Start of the animation's overall temporal time range (as a datetime value) | Początek całkowitego zakresu czasowego animacji (jako wartość daty i czasu) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L878) |
+| Duration of the animation's overall temporal time range (as an interval value) | Czas trwania całkowitego zakresu czasowego animacji (jako wartość typu interwał) | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L880) |
+| If the capabilities of this layer move out of this time range the range will be reset to layer's advertised default layer time range. | Jeśli zakres czasu określony w możliwościach tej warstwy wykroczy poza ten zakres, zostanie przywrócony domyślny zakres czasu deklarowany przez warstwę. | okno „Ustawienia WMS-T” → grupa „Statyczny zakres czasowy WMS-T” | [qgswmstsettingswidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgswmstsettingswidgetbase.ui) |
+| Each band in the raster layer is associated with a fixed time range. This mode can be used when a layer has temporal data exposed through different raster bands. | Każdy kanał w warstwie rastrowej jest powiązany z konkretnym zakresem czasowym. Ten tryb może być używany, gdy warstwa zawiera dane czasowe eksponowane poprzez różne kanały rastra. | panel `QgsRasterLayerTemporalPropertiesWidgetBase` → grupa „Dynamiczna kontrola czasu” | [qgsrasterlayertemporalpropertieswidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/raster/qgsrasterlayertemporalpropertieswidgetbase.ui) |

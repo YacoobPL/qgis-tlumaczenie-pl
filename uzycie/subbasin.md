@@ -1,0 +1,16 @@
+# subbasin → zlewnia cząstkowa / podzlewnia
+
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **6** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bsubbasin(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Delineate subbasins | Wyznacz zlewnie cząstkowe | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmchannelnetwork.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmchannelnetwork.cpp#L50) |
+| Create watershed subbasins raster | Generuj zlewnie cząstkowe | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Generates watershed subbasins raster map. | Generuj mapę rastrową zlewania cząstkowego | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| If checked, individual subbasins will be delineated for every channel junction and tributary confluence. If unchecked, only major drainage basins for outer outlet nodes will be generated. | Jeśli opcja jest zaznaczona, dla każdego węzła kanałów i każdego połączenia dopływów zostaną wyznaczone oddzielne zlewnie cząstkowe. Jeśli opcja nie jest zaznaczona, zostaną wygenerowane tylko główne zlewnie dla zewnętrznych węzłów odpływu. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmchannelnetwork.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmchannelnetwork.cpp#L52) |
+| This algorithm extracts vector channel network lines, drainage basin polygons, and topological junction node points using pre-computed elevation (DEM), D8 flow direction, and Strahler stream order rasters. This variant bypasses internal raster flow routing and… | Ten algorytm wyodrębnia wektorowe linie sieci kanałów, poligony zlewni oraz topologiczne punkty węzłowe połączeń z wcześniej obliczonych rastrów: wysokościowego (NMT), kierunku spływu D8 i rzędu cieków Strahlera. Ten wariant pomija wewnętrzne wyznaczanie spływ… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmchannelnetwork.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmchannelnetwork.cpp#L723) |
+| This algorithm extracts vector channel network lines, drainage basin polygons, and topological junction node points directly from an elevation raster (DEM). The analysis executes a 3-step pipeline: 1. D8 Flow Routing: Computes single-direction steepest descent… | Ten algorytm wyodrębnia wektorowe linie sieci kanałów, poligony zlewni i punkty topologicznych węzłów połączeń bezpośrednio na podstawie rastra wysokościowego (NMT). Analiza przebiega w 3 etapach: 1. Wyznaczanie spływu metodą D8: Oblicza kierunki spływu wzdłuż… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmchannelnetwork.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmchannelnetwork.cpp#L557) |

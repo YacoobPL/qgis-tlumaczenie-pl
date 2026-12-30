@@ -27,7 +27,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Attribute | Atrybut | kod: klasa `VectorLayerHistogram` | — |
 | Attributes | Atrybuty | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Attributes | Atrybuty | panel `QgsBrowserLayerPropertiesBase` | [qgsbrowserlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsbrowserlayerpropertiesbase.ui) |
-| Attributes | Atrybuty | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Attributes | Atrybuty | okno „Importuj warstwę wektorową” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Attributes | Atrybuty | kod: klasa `QgsDiagramProperties` | [qgsdiagramproperties.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/vector/qgsdiagramproperties.cpp#L350) |
 | Attributes | Atrybuty | panel `QgsDiagramPropertiesBase` | [qgsdiagrampropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdiagrampropertiesbase.ui) |
 | Attributes | Atrybuty | kod: klasa `QgsPointCloudLayer` | [qgspointcloudlayer.cpp](https://github.com/qgis/QGIS/blob/master/src/core/pointcloud/qgspointcloudlayer.cpp#L680) |

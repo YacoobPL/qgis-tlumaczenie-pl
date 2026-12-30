@@ -1,0 +1,25 @@
+# annotation layer → warstwa adnotacji
+
+Status: **do dyskusji**, pewność: średnia. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **15** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bannotation[\s\-]*layer(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Annotation Layer | Warstwa adnotacji | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingparametertypeimpl.h](https://github.com/qgis/QGIS/blob/master/src/core/processing/qgsprocessingparametertypeimpl.h#L1817) |
+| New Annotation Layer | Nowa warstwa adnotacji | Okno główne QGIS | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
+| New annotation layer | Nowa warstwa adnotacji | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmannotations.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmannotations.cpp#L77) |
+| Annotation Layer Properties | Właściwości warstwy adnotacji | okno „Właściwości warstwy adnotacji” | [qgsannotationlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/annotations/qgsannotationlayerpropertiesbase.ui) |
+| Annotation Layer 3D Renderer | Moduł renderujący 3D warstwy adnotacji | okno „Moduł renderujący 3D warstwy adnotacji” | [qgsannotationlayer3drendererwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/qgsannotationlayer3drendererwidget.ui) |
+| An annotation layer parameter. | Parametr warstwy adnotacji. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingparametertypeimpl.h](https://github.com/qgis/QGIS/blob/master/src/core/processing/qgsprocessingparametertypeimpl.h#L1815) |
+| Main Annotation Layer Properties… | Właściwości głównej warstwy adnotacji… | Okno główne QGIS | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
+| "main": main annotation layer for a project | "main": główna warstwa adnotacji projektu | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingparametertypeimpl.h](https://github.com/qgis/QGIS/blob/master/src/core/processing/qgsprocessingparametertypeimpl.h#L1827) |
+| Packaging annotation layers is not supported. | Pakowanie warstw adnotacji nie jest obsługiwane. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmpackage.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmpackage.cpp#L415) |
+| Could not load main annotation layer for project. | Nie udało się wczytać głównej warstwy adnotacji projektu. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmannotations.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmannotations.cpp#L89) |
+| name of an annotation layer, or "main" for the main annotation layer | nazwa warstwy adnotacji lub "main" dla głównej warstwy adnotacji | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingwidgetwrapperimpl.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp#L7859) |
+| Layer ID for an annotation layer, or "main" for the main annotation layer in a project. | ID warstwy adnotacji lub "main" dla głównej warstwy adnotacji projektu. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingparametertypeimpl.h](https://github.com/qgis/QGIS/blob/master/src/core/processing/qgsprocessingparametertypeimpl.h#L1830) |
+| Transfers all annotations from the main annotation layer in a project to a new annotation layer. | Przenosi wszystkie adnotacje z głównej warstwy adnotacji w projekcie do nowej warstwy adnotacji. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmannotations.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmannotations.cpp#L65) |
+| This algorithm transfers all annotations from the main annotation layer in a project to a new annotation layer. | Algorytm przenosi wszystkie adnotacje z głównej warstwy adnotacji w projekcie do nowej warstwy adnotacji. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmannotations.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmannotations.cpp#L60) |
+| Allows the annotation layer to be associated with a map layer. If set, the annotations will only be visible when the layer is visible. | Umożliwia powiązanie warstwy adnotacji z warstwą mapy. Po ustawieniu tego powiązania adnotacje będą widoczne tylko wtedy, gdy powiązana warstwa jest widoczna. | okno „Właściwości warstwy adnotacji” → grupa „Wyświetlanie warstwy” | [qgsannotationlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/annotations/qgsannotationlayerpropertiesbase.ui) |

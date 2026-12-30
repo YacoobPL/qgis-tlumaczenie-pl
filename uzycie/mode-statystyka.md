@@ -43,7 +43,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Blend mode | Tryb | panel `WidgetSimpleLineCallout` | [widget_simplelinecallout.ui](https://github.com/qgis/QGIS/blob/master/src/ui/callouts/widget_simplelinecallout.ui) |
 | Coord mode | Tryb współrzędnych | panel `WidgetGradientFill` | [widget_gradientfill.ui](https://github.com/qgis/QGIS/blob/master/src/ui/symbollayer/widget_gradientfill.ui) |
 | Coord mode | Tryb współrzędnych | panel `WidgetRasterFill` | [widget_rasterfill.ui](https://github.com/qgis/QGIS/blob/master/src/ui/symbollayer/widget_rasterfill.ui) |
-| Debug mode | Tryb debugowania | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
+| Debug mode | Tryb debugowania | okno „Opcje GRASS” | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
 | Mode value | Wartość modalna | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassmapcalc.cpp](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassmapcalc.cpp#L191) |
 | Legend mode | Tryb legendy | okno „Opcje” → grupa „Domyślne ustawienia układów wydruku” | [qgsoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoptionsbase.ui) |
 | Output mode | Tryb zapisu | okno „Zapisz warstwę rastrową jako” | [qgsrasterlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsrasterlayersaveasdialogbase.ui) |

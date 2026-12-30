@@ -23,7 +23,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Node method | Metoda węzłowa | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Count method | Metoda zliczania | panel `WidgetRandomMarkerFill` | [widget_randommarkerfill.ui](https://github.com/qgis/QGIS/blob/master/src/ui/symbollayer/widget_randommarkerfill.ui) |
 | Scale method | Metoda skalowania | panel `PropertySizeAssistant` | [qgspropertysizeassistantwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgspropertysizeassistantwidget.ui) |
-| Access method | Metoda dostępu | kod: klasa `QgsAuthOAuth2Edit` | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
+| Access method | Metoda dostępu | panel `QgsAuthOAuth2Edit` → karta „Konfiguruj” → grupa „Zaawansowane” | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
 | Repair method | Metoda naprawy | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmfixgeometries.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmfixgeometries.cpp#L103) |
 | Select Method | Metoda wybierania | kod: klasa `QgsGraduatedSymbolRendererWidget` | [qgsgraduatedsymbolrendererwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/symbology/qgsgraduatedsymbolrendererwidget.cpp#L873) |
 | Unknown method | Nieznana metoda | kod: klasa `QgsGeometryAngleCheck` | [qgsgeometryanglecheck.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/vector/geometry_checker/qgsgeometryanglecheck.cpp#L179) |
@@ -81,7 +81,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Interpolation method to use | Metoda interpolacji do użycia | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Unsupported HTTP method: %1 | Nieobsługiwana metoda HTTP: %1 | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmhttprequest.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmhttprequest.cpp#L148) |
 | Provider %1 has no %2 method | Dostawca %1 nie posiada metody %2 | kod programu (bez przypisanej klasy) | [qgsabstractdatabaseproviderconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/core/providers/qgsabstractdatabaseproviderconnection.cpp#L1148) |
-| Resource access token method | Metoda użycia tokenu dostępu do zasobu | kod: klasa `QgsAuthOAuth2Edit` | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
+| Resource access token method | Metoda użycia tokenu dostępu do zasobu | panel `QgsAuthOAuth2Edit` → karta „Konfiguruj” → grupa „Zaawansowane” | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
 | Atmospheric correction method | Metoda korekcji atmosferycznej | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Sampling interpolation method | Metoda interpolacji przy próbkowaniu | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Similarity calculation method | Metoda obliczania podobieństwa | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |

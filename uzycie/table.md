@@ -32,7 +32,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | New Table | Nowa tabela | kod programu (bez przypisanej klasy) | [qgsinbuiltdataitemproviders.cpp](https://github.com/qgis/QGIS/blob/master/src/app/browser/qgsinbuiltdataitemproviders.cpp#L1717) |
 | New Table | Nowa tabela | okno „Twórz tabelę” (tekst ustawiany w kodzie) | [qgsnewvectortabledialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsnewvectortabledialog.cpp#L61) |
 | New Table… | Nowa tabela… | kod programu (bez przypisanej klasy) | [qgsinbuiltdataitemproviders.cpp](https://github.com/qgis/QGIS/blob/master/src/app/browser/qgsinbuiltdataitemproviders.cpp#L1676) |
-| Table name | Nazwa tabeli | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Table name | Nazwa tabeli | okno „Importuj warstwę wektorową” → grupa „Wyjście” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Table name | Nazwa tabeli | okno „Nowa warstwa GeoPackage” | [qgsnewgeopackagelayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewgeopackagelayerdialogbase.ui) |
 | Table View | Widok tabeli | okno „Tabela atrybutów” | [qgsattributetabledialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsattributetabledialog.ui) |
 | Table View | widok tabeli | okno „Opcje” (tekst ustawiany w kodzie) | [qgsoptions.cpp](https://github.com/qgis/QGIS/blob/master/src/app/options/qgsoptions.cpp#L555) |

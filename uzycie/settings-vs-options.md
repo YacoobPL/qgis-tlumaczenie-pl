@@ -4,7 +4,7 @@ Status: **do potwierdzenia**, pewność: wysoka. Rozbieżność z obecnym tłuma
 
 Tekstów QGIS zawierających termin: **526** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bSettings(?:s|es|ed|d|ing)?\b|\bOptions(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
 
-Tabela pokazuje 150 najkrótszych z 514 różnych tekstów.
+Tabela pokazuje 150 najkrótszych z 515 różnych tekstów.
 
 Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
 
@@ -15,7 +15,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Options | Opcje | kod: klasa `QgsColorRampShaderWidget` | [qgscolorrampshaderwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/raster/qgscolorrampshaderwidget.cpp#L66) |
 | Options | Opcje | okno „Rozmiar legendy oparty na danych” | [qgsdatadefinedsizelegendwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdatadefinedsizelegendwidget.ui) |
 | Options | Opcje | panel `QgsDataSourceSelectDialog` | [qgsdatasourceselectdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdatasourceselectdialog.ui) |
-| Options | Opcje | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Options | Opcje | okno „Importuj warstwę wektorową” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Options | Opcje | kod: klasa `QgsDiagramProperties` | [qgsdiagramproperties.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/vector/qgsdiagramproperties.cpp#L354) |
 | Options | Opcje | panel `QgsDiagramPropertiesBase` | [qgsdiagrampropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdiagrampropertiesbase.ui) |
 | Options | Opcje | kod: klasa `QgsElevationProfileWidget` | [qgselevationprofilewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/elevation/qgselevationprofilewidget.cpp#L508) |
@@ -66,7 +66,8 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Chart Options | Ustawienia wykresu | okno „Ustawienia wykresu” | [qgslayoutchartwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutchartwidgetbase.ui) |
 | Copy Settings | Kopiuj ustawienia | okno „Opcje” → grupa „Narzędzie pomiaru” | [qgsoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoptionsbase.ui) |
 | GPS Settings… | Ustawienia GPS… | kod: klasa `QgsAppGpsSettingsMenu` | [qgsappgpssettingsmenu.cpp](https://github.com/qgis/QGIS/blob/master/src/app/gps/qgsappgpssettingsmenu.cpp#L283) |
-| GRASS Options (×2) | Opcje GRASS | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
+| GRASS Options | Opcje GRASS | okno „Opcje GRASS” | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
+| GRASS Options | Opcje GRASS | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassplugin.cpp](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassplugin.cpp#L151) |
 | Label Options | Opcje etykiety | okno „Opcje etykiety” | [qgslayoutlabelwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutlabelwidgetbase.ui) |
 | Label options | Opcje etykiety | okno „Ustawienia etykietowania warstw” | [qgstextformatwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgstextformatwidgetbase.ui) |
 | Layer Options | Opcje warstwy | okno „Zapisz warstwę wektorową jako” | [qgsvectorlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayersaveasdialogbase.ui) |
@@ -159,4 +160,3 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Renderer Options | Opcje renderowania | kod: klasa `QgsRendererWidget` | [qgsrendererwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/symbology/qgsrendererwidget.cpp#L46) |
 | Report &Settings | &Ustawienia raportu | okno układu wydruku → menu „Raport” (także pasek narzędzi „Raport”) | [qgslayoutdesignerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutdesignerbase.ui) |
 | Scalebar Options | Opcje podziałki | okno „Opcje podziałki” | [qgslayoutscalebarwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutscalebarwidgetbase.ui) |
-| Temporal Options | Opcje czasu | okno „Właściwości projektu” | [qgsprojectpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsprojectpropertiesbase.ui) |

@@ -1,0 +1,22 @@
+# closest point → najbliższy punkt
+
+Status: **do dyskusji**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **12** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bclosest[\s\-]*point(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| Closest Point | najbliższy punkt | kod: klasa `QgsCurvedLineCalloutWidget` | [qgscalloutwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/callouts/qgscalloutwidget.cpp#L391) |
+| Closest Point | najbliższy punkt | kod: klasa `QgsSimpleLineCalloutWidget` | [qgscalloutwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/callouts/qgscalloutwidget.cpp#L177) |
+| geometry to find closest point on | geometria, w obrębie której będzie poszukiwany najbliższy punkt | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| geometry to find closest point to | geometria, względem której będzie poszukiwany najbliższy punkt | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
+| Move end points only, prefer closest point | przesuwaj tylko punkty końcowe, preferuj najbliższy punkt | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsnapgeometries.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsnapgeometries.cpp#L122) |
+| Prefer closest point, don't insert new vertices | preferuj najbliższy punkt, nie wstawiaj nowych wierzchołków | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsnapgeometries.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsnapgeometries.cpp#L120) |
+| Prefer closest point, insert extra vertices where required | preferuj najbliższy punkt, w razie potrzeby wstaw dodatkowe wierzchołki | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsnapgeometries.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsnapgeometries.cpp#L118) |
+| Locate the closest points between objects in two raster maps | Odszukaj najbliższe punkty dla obiektów z dwóch map rastrowych | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Locates the closest points between objects in two raster maps. | Lokalizuje najbliższe sobie punkty obiektów na dwóch mapach rastrowych. | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
+| Modifies the coordinates of geometries in a vector layer, so that all points or vertices are snapped to the closest point of a grid. | Modyfikuje współrzędne geometrii w warstwie wektorowej tak, aby wszystkie punkty lub wierzchołki zostały przyciągnięte do najbliższego punktu siatki. | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsnaptogrid.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsnaptogrid.cpp#L71) |
+| This algorithm modifies the coordinates of geometries in a vector layer, so that all points or vertices are snapped to the closest point of the grid. If the snapped geometry cannot be calculated (or is totally collapsed) the feature's geometry will be cleared.… | Algorytm modyfikuje współrzędne geometrii w warstwie wektorowej tak, aby wszystkie punkty lub wierzchołki zostały przyciągnięte do najbliższego punktu siatki. Jeśli nie można wyliczyć przyciągniętej geometrii (lub jest ona całkowicie zwinięta), geometria obiek… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmsnaptogrid.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmsnaptogrid.cpp#L58) |
+| This algorithm takes an input vector layer and creates a new vector layer that is an extended version of the input one, with additional attributes in its attribute table. The additional attributes and their values are taken from a second vector layer, where fe… | Algorytm przetwarza wejściową warstwę wektorową w nową warstwę wektorową, będącą rozszerzoną o dodatkowe atrybuty pochodzące z warstwy wejściowej. Dodatkowe atrybuty i ich wartości są przyjmowane z drugiej warstwy wektorowej, w której obiekty są łączone poprze… | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmjoinbynearest.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmjoinbynearest.cpp#L88) |

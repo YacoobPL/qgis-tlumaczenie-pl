@@ -24,7 +24,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | New Report | Nowy raport | Okno główne QGIS → menu „Projekt” | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
 | New report | Nowy raport | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4802) |
 | PDF Report | Raport PDF | okno „Konfiguracja georeferencji” | [qgsgeorefconfigdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/georeferencer/qgsgeorefconfigdialogbase.ui) |
-| Copy Report | Kopiuj raport | kod: klasa `QgsCrashDialog` | [qgscrashdialog.ui](https://github.com/qgis/QGIS/blob/master/src/crashhandler/qgscrashdialog.ui) |
+| Copy Report | Kopiuj raport | panel `QgsCrashDialog` | [qgscrashdialog.ui](https://github.com/qgis/QGIS/blob/master/src/crashhandler/qgscrashdialog.ui) |
 | HTML report | Raport HTML | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmuniquevalues.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmuniquevalues.cpp#L71) |
 | New Report… | Nowy raport… | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4801) |
 | Empty Report | Pusty raport | kod: klasa `QgsLayoutManagerDialog` | [qgslayoutmanagerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutmanagerdialog.cpp#L102) |
@@ -42,7 +42,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | &Print Report… | &Drukuj raport… | okno układu wydruku → menu „Raport” (także pasek narzędzi „Raport”) | [qgslayoutdesignerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutdesignerbase.ui) |
 | Delete Report… | Usuń raport… | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4797) |
 | Rename Report… | Zmień nazwę raportu… | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L4799) |
-| Report details | Szczegóły raportu | kod: klasa `QgsCrashDialog` | [qgscrashdialog.ui](https://github.com/qgis/QGIS/blob/master/src/crashhandler/qgscrashdialog.ui) |
+| Report details | Szczegóły raportu | panel `QgsCrashDialog` | [qgscrashdialog.ui](https://github.com/qgis/QGIS/blob/master/src/crashhandler/qgscrashdialog.ui) |
 | Report Section | Sekcja raportu | kod programu (bez przypisanej klasy) | [qgsabstractreportsection.cpp](https://github.com/qgis/QGIS/blob/master/src/core/layout/qgsabstractreportsection.cpp#L181) |
 | Report Toolbar | Raport | okno układu wydruku | [qgslayoutdesignerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutdesignerbase.ui) |
 | Save Report As | Zapisz raport jako | kod: klasa `QgsLayoutDesignerDialog` | [qgslayoutdesignerdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/layout/qgslayoutdesignerdialog.cpp#L3395) |

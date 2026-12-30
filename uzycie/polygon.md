@@ -19,7 +19,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Polygon | Poligon | okno „QgsSensorThingsSourceWidgetBase” (tekst ustawiany w kodzie) | [qgssensorthingssourcewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/providers/sensorthings/qgssensorthingssourcewidget.cpp#L370) |
 | POLYGON | poligon | kod: klasa `QgsSpatiaLiteConnection` | [qgsspatialiteconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialiteconnection.cpp#L320) |
 | Polygon | Poligon | kod: klasa `QgsSpatiaLiteTableModel` | [qgsspatialitetablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialitetablemodel.cpp#L218) |
-| Polygon | Poligon | kod: klasa `QgsVirtualLayerSourceSelect` | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L87) |
+| Polygon | Poligon | okno „Twórz warstwę wirtualną” (tekst ustawiany w kodzie) | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L87) |
 | Polygons | Poligony | kod: klasa `LinesToPolygons` | — |
 | Polygons | Poligony | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmconvertgeometrytype.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmconvertgeometrytype.cpp#L75) |
 | Polygons | Poligony | kod: klasa `QgsSensorThingsEntityContainerItem` | [qgssensorthingsdataitems.cpp](https://github.com/qgis/QGIS/blob/master/src/core/providers/sensorthings/qgssensorthingsdataitems.cpp#L183) |

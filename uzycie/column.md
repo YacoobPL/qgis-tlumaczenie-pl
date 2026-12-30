@@ -59,7 +59,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Column spanning | Podział na kolumny | panel `QgsLayoutLegendNodeWidgetBase` → grupa „Kolumny” | [qgslayoutlegendnodewidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutlegendnodewidgetbase.ui) |
 | Columns' values | Wartości kolumn | okno „Kreator zapytań SQL” | [qgssqlcomposerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgssqlcomposerdialogbase.ui) |
 | Geometry column | Pole geometrii | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmexporttopostgresql.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmexporttopostgresql.cpp#L63) |
-| Geometry column | Kolumna geometrii | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Geometry column | Kolumna geometrii | okno „Importuj warstwę wektorową” → grupa „Opcje” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsMssqlTableModel` | [qgsmssqltablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/mssql/qgsmssqltablemodel.cpp#L35) |
 | Geometry column | Pole geometrii | okno „Nowa warstwa GeoPackage” → grupa „Zaawansowane” | [qgsnewgeopackagelayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewgeopackagelayerdialogbase.ui) |
 | Geometry column | Kolumna geometrii | okno „Nowa warstwa SpatiaLite” → grupa „Zaawansowane” | [qgsnewspatialitelayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewspatialitelayerdialogbase.ui) |
@@ -68,7 +68,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Geometry column | Kolumna geometrii | panel `QgsQueryResultPanelWidgetBase` → grupa „Wczytaj jako nową warstwę” | [qgsqueryresultpanelwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsqueryresultpanelwidgetbase.ui) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsSpatiaLiteTableModel` | [qgsspatialitetablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialitetablemodel.cpp#L31) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsVectorLayer` | [qgsvectorlayer.cpp](https://github.com/qgis/QGIS/blob/master/src/core/vector/qgsvectorlayer.cpp#L6177) |
-| Geometry column | Pole geometrii | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Geometry column | Pole geometrii | okno „Twórz warstwę wirtualną” → grupa „Geometria” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | Standard column | Standardowa kolumna | okno „Dodaj kolumnę” → grupa „Typ kolumny” | [qgsrasterattributetableaddcolumndialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/raster/qgsrasterattributetableaddcolumndialogbase.ui) |
 | Temporal Column | Kolumna czasu | kod: klasa `QgsPostgresRasterProvider` | [qgspostgresrasterprovider.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/postgres/raster/qgspostgresrasterprovider.cpp#L802) |
 | Attribute column | Kolumna atrybutu | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
@@ -123,7 +123,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Error adding new column | Błąd dodawania nowej kolumny | okno „Tabela atrybutów rastra” (tekst ustawiany w kodzie) | [qgsrasterattributetablewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/raster/qgsrasterattributetablewidget.cpp#L374) |
 | Follow Column Alignment (×2) | zgodne z kolumną | okno „Tabela atrybutów” (tekst ustawiany w kodzie) | [qgslayoutattributetablewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/layout/qgslayoutattributetablewidget.cpp#L105) |
 | %1 at line %2 column %3 (×5) | %1 w wierszu %2 kolumnie %3 | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassmapcalc.cpp](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassmapcalc.cpp#L1148) |
-| Unique identifier column | Kolumna z wartością unikalną | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Unique identifier column | Kolumna z wartością unikalną | okno „Twórz warstwę wirtualną” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | Width of tiles (columns) | Szerokość kafelków (w kolumnach) | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Column name or expression | Nazwa kolumny dla wyrażenia | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |
 | Column with height values | Kolumna z wartościami wysokości | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | — |

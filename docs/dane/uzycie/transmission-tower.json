@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\btransmission[\\s\\-]*tower(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Transmission Tower","pl":"Wieża transmisyjna","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/pointcloud/qgspointclouddataprovider.cpp","w":"134","n":1}]}

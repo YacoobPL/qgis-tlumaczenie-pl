@@ -8,7 +8,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 
 | Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
 |---|---|---|---|
-| Schema | Schemat | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Schema | Schemat | okno „Importuj warstwę wektorową” → grupa „Wyjście” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Schema | Schemat | kod: klasa `QgsHanaTableModel` | [qgshanatablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/hana/qgshanatablemodel.cpp#L35) |
 | Schema | Schemat | kod: klasa `QgsMssqlTableModel` | [qgsmssqltablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/mssql/qgsmssqltablemodel.cpp#L35) |
 | Schema | Schemat | okno „Twórz tabelę” | [qgsnewvectortabledialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewvectortabledialogbase.ui) |

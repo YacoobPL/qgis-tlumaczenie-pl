@@ -16,7 +16,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | QGIS Server | QGIS Server | okno „Właściwości warstwy rastrowej” | [qgsrasterlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsrasterlayerpropertiesbase.ui) |
 | QGIS Server | QGIS Server | okno „Właściwości warstwy” | [qgsvectorlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayerpropertiesbase.ui) |
 | QGIS Server | QGIS Server | okno „Właściwości warstwy kafli wektorowych” | [qgsvectortilelayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectortilelayerpropertiesbase.ui) |
-| Server type | Typ serwera | kod: klasa `QgsAuthPlanetaryComputerEdit` | [qgsauthplanetarycomputeredit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/planetary_computer/gui/qgsauthplanetarycomputeredit.ui) |
+| Server type | Typ serwera | panel `QgsAuthPlanetaryComputerEdit` | [qgsauthplanetarycomputeredit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/planetary_computer/gui/qgsauthplanetarycomputeredit.ui) |
 | MS SQL Server | MS SQL Server | kod programu (bez przypisanej klasy) | [qgsogrproviderutils.cpp](https://github.com/qgis/QGIS/blob/master/src/core/providers/ogr/qgsogrproviderutils.cpp#L397) |
 | MS SQL Server | MS SQL Server | kod: klasa `QgsMssqlProvider` | [qgsmssqlprovider.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/mssql/qgsmssqlprovider.cpp#L191) |
 | Saving server | Zapisywanie serwera | okno „MetaSearch” (tekst ustawiany w kodzie) | — |

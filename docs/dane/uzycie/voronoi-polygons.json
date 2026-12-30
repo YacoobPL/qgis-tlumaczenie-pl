@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bVoronoi[\\s\\-]*polygons(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Voronoi polygons","pl":"Poligony Woronoja","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmvoronoipolygons.cpp","w":"37","n":1}]}

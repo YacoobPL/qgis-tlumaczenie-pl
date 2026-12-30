@@ -10,7 +10,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 |---|---|---|---|
 | MultiLineString | Wielolinia | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmexecutesql.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmexecutesql.cpp#L39) |
 | MULTILINESTRING | wielolinia | kod: klasa `QgsSpatiaLiteConnection` | [qgsspatialiteconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialiteconnection.cpp#L326) |
-| MultiLineString | Wielolinia (MultiLineString) | kod: klasa `QgsVirtualLayerSourceSelect` | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L89) |
+| MultiLineString | Wielolinia (MultiLineString) | okno „Twórz warstwę wirtualną” (tekst ustawiany w kodzie) | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L89) |
 | Multilinestrings | Linie wieloczęściowe | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmconvertgeometrytype.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmconvertgeometrytype.cpp#L75) |
 | LineString / MultiLineString | Linia / wielolinia | kod: klasa `QgsGeometryGeneratorSymbolLayerWidget` | [qgssymbollayerwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/symbology/qgssymbollayerwidget.cpp#L5153) |
 | LineString / MultiLineString | Linia / wielolinia | okno „Ustawienia etykietowania warstw” (tekst ustawiany w kodzie) | [qgstextformatwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgstextformatwidget.cpp#L699) |

@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\blow[\\s\\-]*point(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Low Point (Noise)","pl":"Niski punkt (hałas)","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/pointcloud/qgspointclouddataprovider.cpp","w":"126","n":1}]}

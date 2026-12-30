@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"(?-i:\\bGNSS\\b)","reczny":false,"wiersze":[{"en":"GNSS (Global Navigation Satellite System)","pl":"GNSS (globalny system nawigacji satelitarnej)","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/gui/proj/qgscoordinateoperationwidget.cpp","w":"369","n":1}]}

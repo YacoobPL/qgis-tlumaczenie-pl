@@ -22,8 +22,8 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Geometry | Geometria | kod: klasa `QgsPostgresConn` | [qgspostgresconn.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/postgres/qgspostgresconn.cpp#L2650) |
 | GEOMETRY | GEOMETRY | kod: klasa `QgsSpatiaLiteConnection` | [qgsspatialiteconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialiteconnection.cpp#L311) |
 | Geometry | Geometria | okno „Zapisz warstwę wektorową jako” | [qgsvectorlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayersaveasdialogbase.ui) |
-| Geometry | Geometria | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
-| geometry | geom | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Geometry | Geometria | okno „Twórz warstwę wirtualną” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| geometry | geom | okno „Twórz warstwę wirtualną” → grupa „Geometria” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | $geometry | $geometry | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
 | Geometry | Geometria | okno „Właściwości warstwy” | [qgsvectorlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayerpropertiesbase.ui) |
 | &lt;geometry&gt; | &lt;geometry&gt; | okno „Kalkulator pól” (tekst ustawiany w kodzie) | [qgsfieldcalculator.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/vector/qgsfieldcalculator.cpp#L573) |
@@ -33,7 +33,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | No Geometry | Bez geometrii | okno „Twórz tabelę” (tekst ustawiany w kodzie) | [qgsnewvectortabledialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsnewvectortabledialog.cpp#L149) |
 | No Geometry | Bez geometrii | kod: klasa `QgsSensorThingsEntityContainerItem` | [qgssensorthingsdataitems.cpp](https://github.com/qgis/QGIS/blob/master/src/core/providers/sensorthings/qgssensorthingsdataitems.cpp#L188) |
 | No Geometry | Bez geometrii | okno „QgsSensorThingsSourceWidgetBase” (tekst ustawiany w kodzie) | [qgssensorthingssourcewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/providers/sensorthings/qgssensorthingssourcewidget.cpp#L423) |
-| No geometry | Bez geometrii | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| No geometry | Bez geometrii | okno „Twórz warstwę wirtualną” → grupa „Geometria” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | Fix geometry | Napraw geometrie | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmfixgeometryangle.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmfixgeometryangle.cpp#L55) |
 | Geometry CRS | Układ współrzędnych | okno „Utwórz warstwę na podstawie pliku rozdzielanego separatorem” → grupa „Ustawienia geometrii” | [qgsdelimitedtextsourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdelimitedtextsourceselectbase.ui) |
 | geometry: %1 | geometria: %1 | Kreator wyrażeń (lista funkcji i ich pomoc) | [qgsexpression.cpp](https://github.com/qgis/QGIS/blob/master/src/core/expression/qgsexpression.cpp#L1104) |
@@ -65,7 +65,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | change geometry | zmień geometrię | kod programu (bez przypisanej klasy) | [qgsvectorlayerundopassthroughcommand.cpp](https://github.com/qgis/QGIS/blob/master/src/core/vector/qgsvectorlayerundopassthroughcommand.cpp#L196) |
 | Geometry checks | Sprawdzanie geometrii | panel `QgsVectorLayerDigitizingPropertiesPage` | [qgsvectorlayerdigitizingproperties.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayerdigitizingproperties.ui) |
 | Geometry column | Pole geometrii | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmexporttopostgresql.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmexporttopostgresql.cpp#L63) |
-| Geometry column | Kolumna geometrii | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Geometry column | Kolumna geometrii | okno „Importuj warstwę wektorową” → grupa „Opcje” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsMssqlTableModel` | [qgsmssqltablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/mssql/qgsmssqltablemodel.cpp#L35) |
 | Geometry column | Pole geometrii | okno „Nowa warstwa GeoPackage” → grupa „Zaawansowane” | [qgsnewgeopackagelayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewgeopackagelayerdialogbase.ui) |
 | Geometry column | Kolumna geometrii | okno „Nowa warstwa SpatiaLite” → grupa „Zaawansowane” | [qgsnewspatialitelayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewspatialitelayerdialogbase.ui) |
@@ -74,7 +74,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Geometry column | Kolumna geometrii | panel `QgsQueryResultPanelWidgetBase` → grupa „Wczytaj jako nową warstwę” | [qgsqueryresultpanelwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsqueryresultpanelwidgetbase.ui) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsSpatiaLiteTableModel` | [qgsspatialitetablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialitetablemodel.cpp#L31) |
 | Geometry column | Kolumna geometrii | kod: klasa `QgsVectorLayer` | [qgsvectorlayer.cpp](https://github.com/qgis/QGIS/blob/master/src/core/vector/qgsvectorlayer.cpp#L6177) |
-| Geometry column | Pole geometrii | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Geometry column | Pole geometrii | okno „Twórz warstwę wirtualną” → grupa „Geometria” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | geometry object | obiekt z geometrią | Kreator wyrażeń (lista funkcji i ich pomoc) | — |
 | Vector geometry | Wektor — geometria | kod: klasa `EliminateSelection` | — |
 | Vector geometry | Wektor — geometria | kod: klasa `KNearestConcaveHull` | — |

@@ -10,7 +10,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 |---|---|---|---|
 | Session ROLE | Rola sesji | okno „Utwórz nowe połączenie PostgreSQL” → grupa „Szczegóły połączenia” | [qgspgnewconnectionbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgspgnewconnectionbase.ui) |
 | Clear Session | Wyczyść sesję | kod: klasa `QgsCodeEditor` | [qgscodeeditor.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/codeeditors/qgscodeeditor.cpp#L361) |
-| Token session | Sesja tokenu | kod: klasa `QgsAuthOAuth2Edit` | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
+| Token session | Sesja tokenu | panel `QgsAuthOAuth2Edit` → karta „Konfiguruj” → grupa „Zaawansowane” | [qgsauthoauth2edit.ui](https://github.com/qgis/QGIS/blob/master/src/auth/oauth2/gui/qgsauthoauth2edit.ui) |
 | Session cipher | Szyfr sesji | kod: klasa `QgsAuthSslImportDialog` | [qgsauthsslimportdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/auth/qgsauthsslimportdialog.cpp#L238) |
 | Ignore for Session | Ignoruj w trakcie tej sesji | okno „Podaj dane uwierzytelniające” (tekst ustawiany w kodzie) | [qgscredentialdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgscredentialdialog.cpp#L69) |
 | Wayland Session Detected | Wykryto sesję Wayland | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L2059) |

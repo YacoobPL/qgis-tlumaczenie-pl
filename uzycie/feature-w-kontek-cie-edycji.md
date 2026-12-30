@@ -80,7 +80,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Delete Feature | Usuń obiekt | kod: klasa `QgsRelationEditorWidget` | [qgsrelationeditorwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsrelationeditorwidget.cpp#L568) |
 | Feature Action | Akcja | Okno główne QGIS | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
 | Feature filter | Filtr obiektów | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmfilter.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmfilter.cpp#L35) |
-| Feature filter | Filtr obiektów | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Feature filter | Filtr obiektów | okno „Importuj warstwę wektorową” → grupa „Filtrowanie” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Feature filter | Filtr obiektów | panel `QgsProcessingFeatureSourceOptionsBase` | [qgsprocessingfeaturesourceoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/processing/qgsprocessingfeaturesourceoptionsbase.ui) |
 | Feature format | Format obiektów | okno „Utwórz nowe połączenie” → grupa „Opcje WFS” | [qgsnewhttpconnectionbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewhttpconnectionbase.ui) |
 | Feature ID: %1 | ID obiektu: %1 | kod: klasa `QgsAttributeTableModel` | [qgsattributetablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/attributetable/qgsattributetablemodel.cpp#L658) |

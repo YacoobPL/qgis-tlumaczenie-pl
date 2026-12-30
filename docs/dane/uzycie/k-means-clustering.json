@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bK[\\s\\-]*means[\\s\\-]*clustering(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"K-means clustering","pl":"Klastry K-średnich","m":"Panel algorytmów Processing (nazwa, parametr lub opis algorytmu)","r":"kategoria","plik":"src/analysis/processing/qgsalgorithmkmeansclustering.cpp","w":"40","n":1}]}

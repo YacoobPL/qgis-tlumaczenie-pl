@@ -81,7 +81,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Extent minimum X | minimalne X zasięgu geograficznego | kod programu (bez przypisanej klasy) | [qgscompositionconverter.cpp](https://github.com/qgis/QGIS/blob/master/src/core/layout/qgscompositionconverter.cpp#L115) |
 | Extent minimum Y | minimalne Y zasięgu geograficznego | kod programu (bez przypisanej klasy) | [qgscompositionconverter.cpp](https://github.com/qgis/QGIS/blob/master/src/core/layout/qgscompositionconverter.cpp#L116) |
 | Extent not known | Zasięg nieznany | kod: klasa `QgsProjectionSelectionTreeWidget` | [qgsprojectionselectiontreewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/proj/qgsprojectionselectiontreewidget.cpp#L492) |
-| Filter by Extent | Filtruj według zasięgu | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Filter by Extent | Filtruj według zasięgu | okno „Importuj warstwę wektorową” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Change Map Extent | Zmień zasięg mapy | okno „Opcje mapy” (tekst ustawiany w kodzie) | [qgslayoutmapwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/layout/qgslayoutmapwidget.cpp#L588) |
 | Map Canvas Extent | Zasięg widoku mapy | panel `QgsExtentGroupBoxWidget` | [qgsextentgroupboxwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsextentgroupboxwidget.ui) |
 | Show Extents Only | Pokaż tylko zasięgi | kod: klasa `QgsPointCloud3DSymbolWidget` | [qgspointcloud3dsymbolwidget.cpp](https://github.com/qgis/QGIS/blob/master/src/app/3d/qgspointcloud3dsymbolwidget.cpp#L155) |

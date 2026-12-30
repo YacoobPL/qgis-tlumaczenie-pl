@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\bcreated,[\\s\\-]*never[\\s\\-]*classified(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Created, Never Classified","pl":"Utworzono, nigdy nie sklasyfikowano","m":"kod programu (bez przypisanej klasy)","r":"klasa","plik":"src/core/pointcloud/qgspointclouddataprovider.cpp","w":"119","n":1}]}

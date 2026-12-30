@@ -11,7 +11,8 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Browse | Przeglądaj | okno „Zarządzanie połączeniami” | [manageconnectionsdialog.ui](https://github.com/qgis/QGIS/blob/master/python/plugins/MetaSearch/ui/manageconnectionsdialog.ui) |
 | Browse | Przeglądaj | kod: klasa `QgsFileWidget` | [qgsfilewidget.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsfilewidget.cpp#L75) |
 | Browse | Przeglądaj | panel `QgsGeometryCheckerSetupTab` → grupa „Wyjściowe warstwy wektorowe” | [qgsgeometrycheckersetuptab.ui](https://github.com/qgis/QGIS/blob/master/src/plugins/geometry_checker/qgsgeometrycheckersetuptab.ui) |
-| Browse (×2) | Przeglądaj | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassmoduleparam.cpp](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassmoduleparam.cpp#L541) |
+| Browse | Przeglądaj | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassmoduleparam.cpp](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassmoduleparam.cpp#L541) |
+| Browse | Przeglądaj | okno „Opcje GRASS” → grupa „Instalacja GRASS” | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
 | Browse | Przeglądaj | okno „Obsługa niedostępnych warstw” (tekst ustawiany w kodzie) | [qgshandlebadlayers.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgshandlebadlayers.cpp#L86) |
 | Browse… | Przeglądaj… | okno „Dodaj warstwę GRASS” | [qgsgrassselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/plugins/grass/qgsgrassselectbase.ui) |
 | Browse… | Przeglądaj… | okno „Twórz projekt offline” | [offline_editing_plugin_guibase.ui](https://github.com/qgis/QGIS/blob/master/src/plugins/offline_editing/offline_editing_plugin_guibase.ui) |

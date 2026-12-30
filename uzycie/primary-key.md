@@ -8,7 +8,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 
 | Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
 |---|---|---|---|
-| Primary key | Klucz główny | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| Primary key | Klucz główny | okno „Importuj warstwę wektorową” → grupa „Opcje” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Primary Keys SQL | Klucze główne SQL | kod: klasa `QgsPostgresRasterProvider` | [qgspostgresrasterprovider.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/postgres/raster/qgspostgresrasterprovider.cpp#L801) |
 | Primary key field | Klucz główny | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmexporttopostgresql.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmexporttopostgresql.cpp#L62) |
 | Primary key column | Kolumna z kluczem głównym | kod: klasa `QgsMssqlTableModel` | [qgsmssqltablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/mssql/qgsmssqltablemodel.cpp#L35) |

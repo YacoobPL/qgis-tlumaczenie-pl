@@ -20,7 +20,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | POINT | punkt | kod: klasa `QgsSpatiaLiteConnection` | [qgsspatialiteconnection.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialiteconnection.cpp#L314) |
 | Point | Punkt | kod: klasa `QgsSpatiaLiteTableModel` | [qgsspatialitetablemodel.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/spatialite/qgsspatialitetablemodel.cpp#L202) |
 | Point | Punkt | okno „Ustawienia etykietowania warstw” → grupa „Oparte na danych” | [qgstextformatwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgstextformatwidgetbase.ui) |
-| Point | Punkt | kod: klasa `QgsVirtualLayerSourceSelect` | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L85) |
+| Point | Punkt | okno „Twórz warstwę wirtualną” (tekst ustawiany w kodzie) | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L85) |
 | Points (×2) | Punkty | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmpointsinpolygon.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmpointsinpolygon.cpp#L35) |
 | points | punkty | kod programu (bez przypisanej klasy) | [qgsunittypes.cpp](https://github.com/qgis/QGIS/blob/master/src/core/qgsunittypes.cpp#L3483) |
 | points | punktów | kod programu (bez przypisanej klasy) | [qgsunittypes.cpp](https://github.com/qgis/QGIS/blob/master/src/core/qgsunittypes.cpp#L3611) |

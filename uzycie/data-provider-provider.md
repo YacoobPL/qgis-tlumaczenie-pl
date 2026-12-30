@@ -17,7 +17,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Provider | Dostawca | kod: klasa `QgsLayerMetadataResultsModel` | [qgslayermetadataresultsmodel.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgslayermetadataresultsmodel.cpp#L136) |
 | Provider | Dostawca | kod: klasa `QgsMapLayer` | [qgsmaplayer.cpp](https://github.com/qgis/QGIS/blob/master/src/core/qgsmaplayer.cpp#L3290) |
 | Provider | Dostawca | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsprocessingwidgetwrapperimpl.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/processing/qgsprocessingwidgetwrapperimpl.cpp#L5673) |
-| Provider | Dostawca | kod: klasa `QgsVirtualLayerSourceSelect` | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L55) |
+| Provider | Dostawca | okno „Twórz warstwę wirtualną” (tekst ustawiany w kodzie) | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L55) |
 | Providers | Dostawcy algorytmów | kod: klasa `ConfigDialog` | — |
 | Providers | Dostawcy | okno „O QGIS” | [qgsabout.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsabout.ui) |
 | Provider/DSN | Dostawca / DSN | okno „Utwórz nowe połączenie MS SQL Server” → grupa „Szczegóły połączenia” | [qgsmssqlnewconnectionbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsmssqlnewconnectionbase.ui) |

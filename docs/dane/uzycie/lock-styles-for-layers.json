@@ -1,0 +1,1 @@
+{"tekstow":1,"roznych":1,"wzorzec":"\\block[\\s\\-]*styles[\\s\\-]*for[\\s\\-]*layers(?:s|es|ed|d|ing)?\\b","reczny":false,"wiersze":[{"en":"Lock styles for layers","pl":"Zablokuj style dla warstw","m":"okno „Opcje mapy” → grupa „Warstwy”","r":"ścieżka","plik":"src/ui/layout/qgslayoutmapwidgetbase.ui","w":null,"n":1}]}

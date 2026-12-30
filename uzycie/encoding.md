@@ -17,7 +17,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Encoding | Kodowanie | panel `QgsRasterVectorFieldRendererWidget` | [qgsrastervectorfieldrendererwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/raster/qgsrastervectorfieldrendererwidget.ui) |
 | Encoding | Kodowanie | kod: klasa `QgsVectorLayer` | [qgsvectorlayer.cpp](https://github.com/qgis/QGIS/blob/master/src/core/vector/qgsvectorlayer.cpp#L6156) |
 | Encoding | Kodowanie | okno „Zapisz warstwę wektorową jako” | [qgsvectorlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayersaveasdialogbase.ui) |
-| Encoding | Kodowanie | kod: klasa `QgsVirtualLayerSourceSelect` | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L56) |
+| Encoding | Kodowanie | okno „Twórz warstwę wirtualną” (tekst ustawiany w kodzie) | [qgsvirtuallayersourceselect.cpp](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselect.cpp#L56) |
 | Encoding: | Kodowanie: | kod: klasa `QgsEncodingFileDialog` | [qgsencodingfiledialog.cpp](https://github.com/qgis/QGIS/blob/master/src/gui/qgsencodingfiledialog.cpp#L41) |
 | CPG Encoding | Kodowanie CPG | Panel algorytmów Processing (nazwa, parametr lub opis algorytmu) | [qgsalgorithmshpencodinginfo.cpp](https://github.com/qgis/QGIS/blob/master/src/analysis/processing/qgsalgorithmshpencodinginfo.cpp#L79) |
 | File encoding | Kodowanie pliku | okno „Nowa warstwa Shapefile” | [qgsnewvectorlayerdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsnewvectorlayerdialogbase.ui) |

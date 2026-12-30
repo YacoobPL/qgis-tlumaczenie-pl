@@ -45,7 +45,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Layer | Warstwa | okno „Dodaj warstwy z serwera WM(T)S” → karta „Kolejność warstw” | [qgswmssourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgswmssourceselectbase.ui) |
 | &Layer | W&arstwa | Okno główne QGIS | [qgisapp.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgisapp.ui) |
 | Layers | Warstwy | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L4981) |
-| Layers | Warstwy | Panel algorytmów → dostawca GRASS (nazwa lub opis algorytmu) | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
+| Layers | Warstwy | okno „Opcje GRASS” | [qgsgrassoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/grass/qgsgrassoptionsbase.ui) |
 | Layers | Warstwy | okno „Ustawienia przekroju wysokościowego” | [qgslayoutelevationprofilewidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutelevationprofilewidgetbase.ui) |
 | Layers | Warstwy | okno „Opcje mapy” | [qgslayoutmapwidgetbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutmapwidgetbase.ui) |
 | Layers | Warstwy | okno „Dodaj warstwę WMS” | [qgsowssourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsowssourceselectbase.ui) |
@@ -102,7 +102,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Layer name | Nazwa warstwy | okno „Właściwości warstwy” → grupa „Ustawienia” | [qgsvectorlayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayerpropertiesbase.ui) |
 | Layer name | Nazwa warstwy | okno „Zapisz warstwę wektorową jako” | [qgsvectorlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectorlayersaveasdialogbase.ui) |
 | Layer name | Nazwa warstwy | okno „Właściwości warstwy kafli wektorowych” | [qgsvectortilelayerpropertiesbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectortilelayerpropertiesbase.ui) |
-| Layer name | Nazwa warstwy | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Layer name | Nazwa warstwy | okno „Twórz warstwę wirtualną” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | Layer Size | Rozmiar warstwy | okno „Zapisz warstwę rastrową jako” → grupa „Rozdzielczość” | [qgsrasterlayersaveasdialogbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsrasterlayersaveasdialogbase.ui) |
 | Layer tree | Drzewo warstw | kod: klasa `QgisApp` | [qgisapp.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgisapp.cpp#L1196) |
 | Layer Type | Typ warstwy | kod: klasa `QgsEsriI3SDataProvider` | [qgsesrii3sdataprovider.cpp](https://github.com/qgis/QGIS/blob/master/src/core/tiledscene/qgsesrii3sdataprovider.cpp#L983) |

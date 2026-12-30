@@ -1,0 +1,19 @@
+# .qgs → plik projektu QGS (XML)
+
+Status: **do potwierdzenia**, pewność: wysoka. Bez rozbieżności z obecnym tłumaczeniem.
+
+Tekstów QGIS zawierających termin: **9** (eksport Transifex `qgis_pl_transifex_2026-12-07.ts`). Szukano wzorcem: `\bqgs(?:s|es|ed|d|ing)?\b`. Wzorzec łapie słowo, nie znaczenie, więc mogą tu być także inne użycia tego samego wyrazu.
+
+Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłowie).
+
+| Tekst w QGIS (EN) | Obecne tłumaczenie (PL) | Gdzie w QGIS | Kod źródłowy |
+|---|---|---|---|
+| QGS XML project format | Format QGS XML | okno „Opcje” → grupa „Pliki projektu” | [qgsoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoptionsbase.ui) |
+| QGIS project files (*.qgs *.qgz) | Pliki projektu QGIS (*.qgs *.qgz) | okno „Opcje” (tekst ustawiany w kodzie) | [qgsoptions.cpp](https://github.com/qgis/QGIS/blob/master/src/app/options/qgsoptions.cpp#L2286) |
+| Unable to write temporary qgs file | Nie można zapisać tymczasowego pliku QGS | kod: klasa `QgsProject` | [qgsproject.cpp](https://github.com/qgis/QGIS/blob/master/src/core/project/qgsproject.cpp#L4848) |
+| Cannot read unzipped qgs project file | Nie można odczytać rozpakowanego pliku projektu QGS | kod: klasa `QgsProject` | [qgsproject.cpp](https://github.com/qgis/QGIS/blob/master/src/core/project/qgsproject.cpp#L4816) |
+| Project files (*.qgs *.qgz *.QGS *.QGZ) | Pliki projektu (*.qgs *.qgz *.QGS *.QGZ) | okno „Opcje” (tekst ustawiany w kodzie) | [qgsoptions.cpp](https://github.com/qgis/QGIS/blob/master/src/app/options/qgsoptions.cpp#L2167) |
+| The auxiliary data will be kept in a separate .qgd data file which must be distributed along with the .qgs project file. | Dane pomocnicze będą zapisywane w oddzielnym pliku .qgd, który musi być przesyłany razem z plikiem projektu .qgs. | okno „Opcje” → grupa „Pliki projektu” | [qgsoptionsbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsoptionsbase.ui) |
+| Path to a QGIS project file (*.qgs or *.qgz), if specified it will override the query string MAP argument and the QGIS_PROJECT_FILE environment variable. | Ścieżka do pliku projektu QGIS (*.qgs lub *.qgz), jeśli zostanie podana, ma pierwszeństwo przed argumentem MAP w ciągu znaków zapytania oraz zmienną środowiskową QGIS_PROJECT_FILE. | kod programu (bez przypisanej klasy) | [qgis_mapserver.cpp](https://github.com/qgis/QGIS/blob/master/src/server/qgis_mapserver.cpp#L568) |
+| TS file generated with source language %1. - open it with Qt Linguist - translate strings - save the TS file with the suffix of the target language (e.g. _de.ts) - release to get the QM file including the suffix (e.g. aproject_de.qm) - open the original QGIS f… | Plik TS wygenerowany w języku źródłowym %1. - otwórz go za pomocą Qt Linguist - przetłumacz teksty - zapisz plik TS z przyrostkiem języka docelowego (np. _de.ts) - wydaj, aby uzyskać plik QM zawierający przyrostek (np. aproject_de.qm) - otwórz oryginalny plik… | okno „Właściwości projektu” (tekst ustawiany w kodzie) | [qgsprojectproperties.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgsprojectproperties.cpp#L2888) |
+| Select how to store path in the attribute field - Absolute path: stores the filenames with their absolute full paths - Relative to project path: stores the filenames with relative paths from the current QGIS project path. For example, if your QGIS project is i… | Wybierz sposób zapisywania ścieżki w polu atrybutu - Ścieżka bezwzględna: zapisuje nazwy plików wraz z ich pełnymi ścieżkami bezwzględnymi - Względem ścieżki projektu: zapisuje nazwy plików wraz ze ścieżkami względnymi wobec ścieżki bieżącego projektu QGIS. Na… | panel `QgsExternalResourceConfigDlg` → grupa „Ścieżka” | [qgsexternalresourceconfigdlg.ui](https://github.com/qgis/QGIS/blob/master/src/ui/editorwidgets/qgsexternalresourceconfigdlg.ui) |

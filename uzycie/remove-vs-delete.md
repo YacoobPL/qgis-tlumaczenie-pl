@@ -15,7 +15,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Delete | Usuń | okno „Zakładki przestrzenne” | [qgsbookmarksbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsbookmarksbase.ui) |
 | Delete | Usuń | panel `QgsCategorized3DRendererWidget` | [qgscategorized3drendererwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/3d/qgscategorized3drendererwidget.ui) |
 | Delete | Usuń | panel `QgsCategorizedSymbolRendererWidget` | [qgscategorizedsymbolrendererwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgscategorizedsymbolrendererwidget.ui) |
-| delete | usuń | kod: klasa `QgsDbImportVectorLayerDialog` | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
+| delete | usuń | okno „Importuj warstwę wektorową” → grupa „Atrybuty” | [qgsdbimportvectorlayerdialog.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsdbimportvectorlayerdialog.ui) |
 | Delete | Usuń | panel `QgsEditConditionalRuleWidget` | [qgseditconditionalformatrulewidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgseditconditionalformatrulewidget.ui) |
 | Delete | Usuń | okno „Opis w formularzu” (tekst ustawiany w kodzie) | [qgsformannotationdialog.cpp](https://github.com/qgis/QGIS/blob/master/src/app/qgsformannotationdialog.cpp#L64) |
 | Delete | Usuń | panel `QgsGraduatedSymbolRendererWidget` → karta „Liczba klas” | [qgsgraduatedsymbolrendererwidget.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsgraduatedsymbolrendererwidget.ui) |
@@ -45,7 +45,7 @@ Aby znaleźć tekst w Transifex, wklej go w filtr tekstowy edytora (w cudzysłow
 | Remove | Usuń | panel `QgsTileSourceSelectBase` → grupa „Połączenia” | [qgstilesourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgstilesourceselectbase.ui) |
 | Remove | Usuń | panel `QgsTiledSceneSourceSelectBase` → grupa „Połączenia” | [qgstiledscenesourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgstiledscenesourceselectbase.ui) |
 | Remove | Usuń | panel `QgsVectorTileSourceSelectBase` → grupa „Połączenia” | [qgsvectortilesourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgsvectortilesourceselectbase.ui) |
-| Remove | Usuń | kod: klasa `QgsVirtualLayerSourceSelectBase` | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
+| Remove | Usuń | okno „Twórz warstwę wirtualną” → grupa „Warstwy osadzone” | [qgsvirtuallayersourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/providers/virtual/qgsvirtuallayersourceselectbase.ui) |
 | Remove | Usuń | okno „Dodaj warstwę WFS z serwera” → grupa „Połączenia z serwerami” | [qgswfssourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgswfssourceselectbase.ui) |
 | Remove | Usuń | okno „Dodaj warstwy z serwera WM(T)S” → karta „Warstwy” | [qgswmssourceselectbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/qgswmssourceselectbase.ui) |
 | &Delete | &Usuń | okno układu wydruku → menu „Edycja” | [qgslayoutdesignerbase.ui](https://github.com/qgis/QGIS/blob/master/src/ui/layout/qgslayoutdesignerbase.ui) |
